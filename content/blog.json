@@ -37,11 +37,11 @@
         "it": "Egitto a dicembre: clima, luoghi principali e trasporto privato con autista al Cairo. Pianifica il tuo viaggio invernale."
       },
       "seo_title": {
-        "ar": "السياحة في مصر في ديسمبر | أفضل الأماكن والأنشطة والرحلات",
-        "en": "Egypt in December: Best Places to Visit, Weather & Travel Tips",
-        "fr": "Égypte en décembre : météo, lieux incontournables et conseils de voyage",
-        "de": "Ägypten im Dezember: Wetter, Sehenswürdigkeiten und Reisetipps",
-        "it": "Egitto a dicembre: clima, luoghi da visitare e consigli di viaggio"
+        "ar": "السياحة في مصر في ديسمبر: دليل شامل",
+        "en": "Egypt in December: Places & Weather Guide",
+        "fr": "Égypte en décembre : guide complet",
+        "de": "Ägypten im Dezember: Reiseführer",
+        "it": "Egitto a dicembre: guida completa"
       },
       "body": {
         "ar": [
@@ -132,6 +132,13 @@
             "link",
             "الأسعار الثابتة للسيارة والسائق ←",
             "/ar/prices/"
+          ],
+          [
+            "img",
+            "/media/car-geely-okavango.webp",
+            "سيارة سوداء بسائق خاص تستعد لرحلة في القاهرة",
+            960,
+            600
           ],
           [
             "h2",
@@ -268,6 +275,13 @@
             "/en/prices/"
           ],
           [
+            "img",
+            "/media/car-geely-okavango.webp",
+            "A private car with a driver ready for a day trip in Cairo",
+            960,
+            600
+          ],
+          [
             "h2",
             "Essential Travel Tips for Egypt in December"
           ],
@@ -400,6 +414,13 @@
             "link",
             "Tarifs fixes voiture et chauffeur →",
             "/fr/prices/"
+          ],
+          [
+            "img",
+            "/media/car-geely-okavango.webp",
+            "Une voiture privée avec chauffeur prête pour une excursion au Caire",
+            960,
+            600
           ],
           [
             "h2",
@@ -536,6 +557,13 @@
             "/de/prices/"
           ],
           [
+            "img",
+            "/media/car-geely-okavango.webp",
+            "Ein privates Auto mit Fahrer bereit für einen Tagesausflug in Kairo",
+            960,
+            600
+          ],
+          [
             "h2",
             "Praktische Reisetipps"
           ],
@@ -668,6 +696,13 @@
             "link",
             "Prezzi fissi per auto e autista →",
             "/it/prices/"
+          ],
+          [
+            "img",
+            "/media/car-geely-okavango.webp",
+            "Un'auto privata con autista pronta per una gita al Cairo",
+            960,
+            600
           ],
           [
             "h2",
