@@ -30,11 +30,11 @@
         "it": "Egitto a dicembre: scopri il fascino del sole invernale, le meraviglie antiche e le destinazioni più belle"
       },
       "excerpt": {
-        "ar": "اكتشف جمال مصر في ديسمبر، من أهرامات الجيزة ونهر النيل إلى الإسكندرية وأسوان. استمتع بالطقس المعتدل والمعالم التاريخية وتجربة مريحة بسيارة خاصة وسائق في القاهرة.",
-        "en": "Discover Egypt in December! Explore the Pyramids of Giza, Cairo, the Nile Corniche, Alexandria, Luxor and Aswan. Enjoy mild winter weather and discover convenient private car and driver services in Cairo.",
-        "fr": "Découvrez l'Égypte en décembre : les pyramides de Gizeh, Le Caire, Alexandrie, Louxor et Assouan. Profitez d'un climat agréable et d'un transport privé avec chauffeur au Caire.",
-        "de": "Entdecken Sie Ägypten im Dezember! Besuchen Sie die Pyramiden von Gizeh, Kairo, Alexandria, Luxor und Assuan. Genießen Sie angenehmes Winterwetter und private Transfers mit Fahrer in Kairo.",
-        "it": "Scopri l'Egitto a dicembre! Visita le Piramidi di Giza, il Cairo, Alessandria, Luxor e Assuan. Goditi il clima mite e i servizi di auto privata con autista al Cairo."
+        "ar": "دليل السياحة في مصر في ديسمبر: الطقس وأهم الأماكن، ونقل سياحي مريح بسيارة وسائق خاص في القاهرة.",
+        "en": "Egypt in December: weather, top places and private car and driver transport in Cairo. Plan your winter trip with ease.",
+        "fr": "L'Égypte en décembre : météo, lieux clés et transport privé avec chauffeur au Caire. Préparez votre voyage d'hiver.",
+        "de": "Ägypten im Dezember: Wetter, Highlights und private Fahrten mit Fahrer in Kairo. Planen Sie Ihre Winterreise.",
+        "it": "Egitto a dicembre: clima, luoghi principali e trasporto privato con autista al Cairo. Pianifica il tuo viaggio invernale."
       },
       "seo_title": {
         "ar": "السياحة في مصر في ديسمبر | أفضل الأماكن والأنشطة والرحلات",
@@ -121,7 +121,17 @@
           ],
           [
             "p",
-            "وسيارة أو الانتقال من مطار القاهرة الدولي وإلى المطار، اختر سيارة تناسب عدد المسافرين والحقائب، ويمكن للمجموعات الأكبر الاستفادة من المينيفان. اكتشف خيارات التنقل عبر cairovoyage.com."
+            "الأهرامات والمتحف المصري الكبير والقاهرة القديمة يمكن زيارتها في يوم واحد بسيارة خاصة وسائق يعرف الطرق ويلتزم بالمواعيد. ولو وصلت لمطار القاهرة، نرتب توصيلًا من المطار إلى الفندق في الموعد الذي تحدده. وللمجموعات الكبيرة نقل سياحي بالميني فان."
+          ],
+          [
+            "link",
+            "تفاصيل سائق خاص القاهرة وباقة اليوم ←",
+            "/ar/private-driver-cairo/"
+          ],
+          [
+            "link",
+            "الأسعار الثابتة للسيارة والسائق ←",
+            "/ar/prices/"
           ],
           [
             "h2",
@@ -245,7 +255,17 @@
           ],
           [
             "p",
-            "Cairo is a large and vibrant city, with attractions spread across different districts. Planning transportation is an important part of enjoying your holiday. A private car with driver in Cairo offers flexibility and convenience, particularly for families, couples and small groups. You can arrange visits to the Pyramids of Giza, the Grand Egyptian Museum, Saqqara and historic Cairo without arranging separate transport at every stop. Travellers arriving at Cairo International Airport can arrange a private airport transfer. Whether you need a private driver in Cairo, a Cairo Terminal 2 car service or a vehicle for a full day of sightseeing, choosing suitable transportation makes a difference. A minivan tour in Cairo can be practical for larger groups. Explore options at cairovoyage.com."
+            "The Pyramids, the Grand Egyptian Museum and old Cairo can be visited in one day with a private car and a driver who knows the roads and keeps to the schedule. Arriving at Cairo airport? We can arrange a transfer from the airport to your hotel at the time you choose. For larger groups we offer a minivan tour."
+          ],
+          [
+            "link",
+            "Private driver in Cairo: day package and details →",
+            "/en/private-driver-cairo/"
+          ],
+          [
+            "link",
+            "Fixed prices for car and driver →",
+            "/en/prices/"
           ],
           [
             "h2",
@@ -369,7 +389,17 @@
           ],
           [
             "p",
-            "Le Caire est une grande métropole où les attractions sont réparties dans plusieurs quartiers. Un service de voiture privée avec chauffeur au Caire offre confort et flexibilité, notamment aux familles et aux groupes. Vous pouvez organiser vos visites des pyramides, du Grand Musée Égyptien, de Saqqarah et des quartiers historiques selon votre programme. Un transfert privé depuis l'aéroport international du Caire facilite également l'arrivée à l'hôtel. Que vous recherchiez un chauffeur privé, un transfert depuis le terminal 2 ou une voiture pour une journée de découverte, un transport adapté simplifie le séjour. Un minivan privé peut convenir aux groupes. Découvrez les options sur cairovoyage.com."
+            "Les pyramides, le Grand Musée égyptien et le Vieux Caire peuvent se visiter en une journée avec une voiture privée et un chauffeur qui connaît les routes et respecte le programme. Vous arrivez à l'aéroport du Caire ? Nous organisons le transfert vers votre hôtel à l'heure choisie. Pour les groupes, un minivan est disponible."
+          ],
+          [
+            "link",
+            "Chauffeur privé au Caire : forfait journée →",
+            "/fr/private-driver-cairo/"
+          ],
+          [
+            "link",
+            "Tarifs fixes voiture et chauffeur →",
+            "/fr/prices/"
           ],
           [
             "h2",
@@ -493,7 +523,17 @@
           ],
           [
             "p",
-            "Kairo ist eine weitläufige Metropole, und viele Sehenswürdigkeiten liegen in unterschiedlichen Stadtteilen. Ein privater Mietwagen mit Fahrer in Kairo bietet Komfort und Flexibilität, besonders für Familien und Reisegruppen. Sie können Ausflüge zu den Pyramiden, zum Grand Egyptian Museum, nach Saqqara und in die historische Altstadt individuell planen. Ein privater Flughafentransfer vom internationalen Flughafen Kairo erleichtert die Ankunft im Hotel. Ob privater Fahrer, Transfer vom Terminal 2 oder Fahrzeug für einen ganzen Besichtigungstag – die passende Transportlösung macht die Reise entspannter. Für größere Gruppen kann ein Minivan praktisch sein. Weitere Informationen finden Sie auf cairovoyage.com."
+            "Pyramiden, das Große Ägyptische Museum und die Altstadt lassen sich mit einem privaten Auto und Fahrer an einem Tag besuchen. Der Fahrer kennt die Strecken und hält den Zeitplan ein. Ankunft am Flughafen Kairo? Wir organisieren den Transfer zu Ihrem Hotel zur gewünschten Zeit. Für Gruppen bieten wir einen Minivan an."
+          ],
+          [
+            "link",
+            "Privatfahrer in Kairo: Tagespaket →",
+            "/de/private-driver-cairo/"
+          ],
+          [
+            "link",
+            "Feste Preise für Auto und Fahrer →",
+            "/de/prices/"
           ],
           [
             "h2",
@@ -617,7 +657,17 @@
           ],
           [
             "p",
-            "Il Cairo è una grande metropoli e le attrazioni si trovano in diverse zone. Un servizio di auto privata con autista al Cairo offre comodità e flessibilità, soprattutto per famiglie e piccoli gruppi. Puoi organizzare le visite alle Piramidi di Giza, al Grand Egyptian Museum, a Saqqara e al Cairo storico secondo il tuo programma. Chi arriva all'Aeroporto Internazionale del Cairo può prenotare un trasferimento privato fino all'hotel. Che tu abbia bisogno di un autista privato, di un trasferimento dal Terminal 2 o di un'auto per una giornata di visite, scegliere il servizio giusto rende il viaggio più piacevole. Un minivan privato può essere pratico per gruppi più grandi. Scopri le opzioni su cairovoyage.com."
+            "Piramidi, Grande Museo Egizio e il Cairo storico si visitano in una giornata con un'auto privata e un autista che conosce le strade e rispetta il programma. Arrivi all'aeroporto del Cairo? Organizziamo il trasferimento in hotel all'orario che scegli. Per i gruppi c'è un minivan."
+          ],
+          [
+            "link",
+            "Autista privato al Cairo: pacchetto giornaliero →",
+            "/it/private-driver-cairo/"
+          ],
+          [
+            "link",
+            "Prezzi fissi per auto e autista →",
+            "/it/prices/"
           ],
           [
             "h2",
