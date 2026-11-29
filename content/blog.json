@@ -2,7 +2,7 @@
   "posts": [
     {
       "slug": "egypt-in-december",
-      "draft": true,
+      "draft": false,
       "date": "2026-11-29",
       "cover": "/media/library/pyramids-of-giza.webp",
       "cover_alt": {
