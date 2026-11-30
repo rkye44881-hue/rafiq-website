@@ -379,6 +379,84 @@
         "de": "Jetour X90 Plus, Heckansicht",
         "it": "Jetour X90 Plus, vista posteriore"
       }
+    },
+    {
+      "slug": "grand-egyptian-museum-own-01",
+      "category": "museums",
+      "caption": {
+        "ar": "قناع ذهبي بخطوط زرقاء في عرض زجاجي بالمتحف المصري الكبير",
+        "en": "Gold and blue striped mask in a glass display at the Grand Egyptian Museum",
+        "fr": "Masque doré à rayures bleues dans une vitrine du Musée égyptien de Grand",
+        "de": "Goldene Maske mit blauen Streifen in einer Glasvitrine im Großen Ägyptischen Museum",
+        "it": "Maschera d'oro a strisce blu in una vetrina del Grande Museo Egizio"
+      }
+    },
+    {
+      "slug": "grand-egyptian-museum-own-02",
+      "category": "museums",
+      "caption": {
+        "ar": "تمثالان: جالس من الجرانيت وواقف ملون",
+        "en": "Two statues: a seated granite figure and a painted standing figure",
+        "fr": "Deux statues : une figure assise en granit et une figure debout peinte",
+        "de": "Zwei Statuen: eine sitzende Granitfigur und eine bemalte stehende Figur",
+        "it": "Due statue: una figura seduta in granito e una figura in piedi dipinta"
+      }
+    },
+    {
+      "slug": "grand-egyptian-museum-own-03",
+      "category": "museums",
+      "caption": {
+        "ar": "تمثال جالس من الحجر الأسود من الجانب",
+        "en": "Seated dark stone statue, side view",
+        "fr": "Statue assise en pierre sombre, vue de profil",
+        "de": "Sitzende dunkle Steinstatue, Seitenansicht",
+        "it": "Statua seduta in pietra scura, vista di profilo"
+      }
+    },
+    {
+      "slug": "grand-egyptian-museum-own-04",
+      "category": "museums",
+      "caption": {
+        "ar": "الجزء الخلفي من قناع ذهبي عليه كتابات هيروغليفية",
+        "en": "Back of a gold mask with hieroglyphic inscriptions",
+        "fr": "Arrière d'un masque doré orné d'inscriptions hiéroglyphiques",
+        "de": "Rückseite einer goldenen Maske mit Hieroglyphen",
+        "it": "Retro di una maschera d'oro con iscrizioni geroglifiche"
+      }
+    },
+    {
+      "slug": "grand-egyptian-museum-own-05",
+      "category": "museums",
+      "caption": {
+        "ar": "تمثال ضخم لملك واقف في الردهة الكبرى للمتحف",
+        "en": "Colossal standing statue of a king in the museum's grand atrium",
+        "fr": "Statue colossale d'un roi debout dans le grand hall du musée",
+        "de": "Kolossale stehende Königsstatue in der großen Eingangshalle des Museums",
+        "it": "Statua colossale di un re in piedi nel grande atrio del museo"
+      }
+    },
+    {
+      "slug": "grand-egyptian-museum-own-06",
+      "category": "museums",
+      "caption": {
+        "ar": "قناع ذهبي من الجانب بخطوط زرقاء ولحية مستعارة",
+        "en": "Gold mask in profile with blue stripes and a ceremonial beard",
+        "fr": "Masque doré de profil à rayures bleues et barbe cérémonielle",
+        "de": "Goldene Maske im Profil mit blauen Streifen und zeremoniellem Bart",
+        "it": "Maschera d'oro di profilo a strisce blu con barba cerimoniale"
+      }
+    },
+    {
+      "slug": "museum-own-video-1",
+      "type": "video",
+      "category": "museums",
+      "caption": {
+        "ar": "فيديو قصير من داخل المتحف المصري الكبير",
+        "en": "Short video inside the Grand Egyptian Museum",
+        "fr": "Courte vidéo à l'intérieur du Musée égyptien de Grand",
+        "de": "Kurzes Video im Großen Ägyptischen Museum",
+        "it": "Breve video all'interno del Grande Museo Egizio"
+      }
     }
   ]
 }
