@@ -426,6 +426,9 @@ function renderGallery(lang, c) {
 
 const DRIVER_LINK = { ar: "شوف الأسعار", en: "See prices", fr: "Voir les prix", de: "Preise ansehen", it: "Vedi i prezzi" };
 /* ---------- service page: private driver in Cairo, with a price table (prices include driver, fuel and taxes) ---------- */
+/* longer explanatory copy under the prices, driver and reviews pages (text from content/longcopy.json) */
+const LONG_COPY = require("../content/longcopy.json");
+const longCopy = (lang, key) => { const blocks = (LONG_COPY[key] || {})[lang]; if (!blocks) return ""; return '<section class="sec longcopy"><div class="wrap lc-wrap">' + blocks.map(b => '<h2 class="svc-h">' + esc(b[0]) + '</h2><p class="lc-p">' + esc(b[1]) + '</p>').join("") + '</div></section>'; };
 function renderDriverPage(lang, c) {
   const ar = lang === "ar", T = c.driverPage[lang], set = c.settings;
   const brand = ar ? set.brand_ar : set.brand_latin;
@@ -451,6 +454,7 @@ function renderDriverPage(lang, c) {
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(T.msg) + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>'
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.faq_title) + '</h2>' + T.faq.map(f => '<details class="gcity"><summary><span>' + esc(f[0]) + '</span></summary><p class="gp-h" style="padding:14px 18px">' + esc(f[1]) + '</p></details>').join("") + '</div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
+    + longCopy(lang, "driver")
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body + '</body></html>';
 }
@@ -508,6 +512,7 @@ function renderReviews(lang, c) {
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(R.title) + '</h1><p class="sub">' + esc(R.intro) + '</p></div></section>'
     + '<section class="sec"><div class="wrap"><div class="ta-row">' + TA + IG + '</div>' + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
+    + longCopy(lang, "reviews")
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body + '</body></html>';
 }
@@ -649,6 +654,7 @@ function renderPrices(lang, c) {
     + '<ul class="svc-list">' + P.notes.map(n => '<li>' + esc(n) + '</li>').join("") + '</ul>'
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa("Hello {B}") + '">' + ic("chat") + esc(P.cta) + '</a> <a class="svc-more" href="/' + lang + '/offers/">' + esc(P.offer_link) + '</a></p></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
+    + longCopy(lang, "prices")
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body + '</body></html>';
 }

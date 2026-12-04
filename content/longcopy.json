@@ -1,0 +1,93 @@
+{
+  "prices": {
+    "ar": [
+      ["ليه السعر واضح من الأول؟", "الأسعار في الجدول للعربية كاملة: السائق والبنزين والضريبة كلهم داخلين في السعر، فمفيش مصاريف مخفية في آخر الرحلة. الباقة اليومية بتتحسب على 10 ساعات أو 120 كيلومتر، أيهما يجي الأول، والاتفاق على السعر بيتم قبل ما تتحرك."],
+      ["توصيل المطار", "توصيل المطار اتجاه واحد. مطار القاهرة (CAI) ومطار السفنكس (SPX) داخلين في السعر المعلن. لو رحلتك من مطار تاني، اطلب السعر على واتساب وهنرد عليك بسرعة."],
+      ["الزيادات اللي لازم تعرفها", "لو احتاجت ساعات زيادة أو كيلومترات زيادة، الاتفاق عليها بيكون قبل الرحلة. ولو رحلتك في الشيخ زايد أو أكتوبر، فيه زيادة 10$ على توصيل المطار والسواق باليوم. الزيادات دي مكتوبة بوضوح حتى تعرف الرقم النهائي من الأول."],
+      ["ازاي تحجز؟", "ابعتلنا على واتساب: مكان الاستلام، والوجهة، والتاريخ، وعدد الركاب، ونوع العربية اللي تحبها. هنرد عليك بالسعر النهائي، ولما تتأكد يبقى الحجز متظبط."]
+    ],
+    "en": [
+      ["Why the price is clear from the start", "The prices in the table are for the whole car: the driver, fuel and taxes are all included, so there are no hidden costs at the end of the trip. The day package is counted as 10 hours or 120 km, whichever comes first, and the price is agreed before you set off."],
+      ["Airport transfers", "Airport transfers are one way. Cairo International Airport (CAI) and Sphinx Airport (SPX) are included in the listed price. If your flight lands at another airport, ask us on WhatsApp for a price and we will reply quickly."],
+      ["Extra charges to know about", "If you need extra hours or extra kilometres, we agree them before the trip. For transfers to or from Sheikh Zayed or October, there is an extra $10 on airport transfers and on day trips. These extras are listed clearly, so you know the final amount from the start."],
+      ["How to book", "Send us a WhatsApp message with your pick-up point, destination, date, number of passengers and the car you prefer. We will reply with the final price, and once you confirm, the booking is set."]
+    ],
+    "fr": [
+      ["Pourquoi le prix est clair dès le départ", "Les prix du tableau concernent la voiture complète : le chauffeur, le carburant et les taxes sont inclus, donc aucun frais caché en fin de trajet. Le forfait journée se compte en 10 heures ou 120 km, selon ce qui arrive en premier, et le prix est convenu avant le départ."],
+      ["Transferts aéroport", "Les transferts aéroport sont aller simple. L'aéroport international du Caire (CAI) et l'aéroport Sphinx (SPX) sont inclus dans le prix affiché. Si votre vol atterrit dans un autre aéroport, demandez-nous un prix sur WhatsApp, nous répondrons rapidement."],
+      ["Suppléments à connaître", "Si vous avez besoin d'heures ou de kilomètres supplémentaires, nous les convenons avant le trajet. Pour les transferts vers ou depuis Sheikh Zayed ou October, un supplément de 10 $ s'applique sur les transferts aéroport et les journées. Ces suppléments sont indiqués clairement."],
+      ["Comment réserver ?", "Envoyez-nous un message WhatsApp avec le lieu de prise en charge, la destination, la date, le nombre de passagers et le véhicule souhaité. Nous vous répondrons avec le prix final, et la réservation est confirmée dès votre accord."]
+    ],
+    "de": [
+      ["Warum der Preis von Anfang an klar ist", "Die Preise in der Tabelle gelten für das ganze Auto: Fahrer, Kraftstoff und Steuern sind enthalten, es gibt also keine versteckten Kosten am Ende der Fahrt. Das Tagespaket wird als 10 Stunden oder 120 km berechnet, je nachdem, was zuerst eintritt, und der Preis wird vor der Abfahrt vereinbart."],
+      ["Flughafentransfers", "Flughafentransfers sind einfache Fahrten. Der internationale Flughafen Kairo (CAI) und der Sphinx-Flughafen (SPX) sind im angegebenen Preis enthalten. Wenn Ihr Flug an einem anderen Flughafen landet, fragen Sie uns per WhatsApp nach einem Preis, wir antworten schnell."],
+      ["Zuschläge, die Sie kennen sollten", "Wenn Sie zusätzliche Stunden oder Kilometer brauchen, vereinbaren wir sie vor der Fahrt. Für Transfers nach oder von Sheikh Zayed oder October gibt es einen Zuschlag von 10 $ bei Flughafentransfers und Tagesfahrten. Diese Zuschläge sind klar angegeben."],
+      ["So buchen Sie", "Schicken Sie uns eine WhatsApp-Nachricht mit Abholort, Ziel, Datum, Anzahl der Fahrgäste und dem gewünschten Fahrzeug. Wir antworten mit dem endgültigen Preis, und nach Ihrer Bestätigung ist die Buchung fix."]
+    ],
+    "it": [
+      ["Perché il prezzo è chiaro fin dall'inizio", "I prezzi in tabella sono per l'auto completa: autista, carburante e tasse sono inclusi, quindi non ci sono costi nascosti alla fine del viaggio. Il pacchetto giornaliero si calcola su 10 ore o 120 km, a seconda di cosa arriva prima, e il prezzo viene concordato prima della partenza."],
+      ["Trasferimenti aeroportuali", "I trasferimenti aeroportuali sono di sola andata. L'aeroporto internazionale del Cairo (CAI) e l'aeroporto Sphinx (SPX) sono inclusi nel prezzo indicato. Se il tuo volo atterra in un altro aeroporto, chiedici un prezzo su WhatsApp e ti risponderemo rapidamente."],
+      ["Supplementi da sapere", "Se hai bisogno di ore o chilometri extra, li concordiamo prima del viaggio. Per i trasferimenti da o verso Sheikh Zayed o October c'è un supplemento di 10 $ sui trasferimenti aeroportuali e sulle giornate. Questi supplementi sono indicati chiaramente."],
+      ["Come prenotare", "Mandaci un messaggio WhatsApp con punto di ritiro, destinazione, data, numero di passeggeri e auto preferita. Ti risponderemo con il prezzo finale e, una volta confermato, la prenotazione è fatta."]
+    ]
+  },
+  "driver": {
+    "ar": [
+      ["سواق خاص بيعرف القاهرة", "السواق في الباقة اليومية بيقضي معاك اليوم كله: بيوصلك للمعالم، وبيستناك وقت الزيارة، وبيعرف أحسن طرق تفاديًا للزحمة. ده مفيد جدًا لو رحلتك فيها أكتر من مكان في يوم واحد."],
+      ["إيه اللي بيشمله السعر؟", "السعر بيشمل العربية والسواق والبنزين والضريبة. الباقة اليومية 10 ساعات أو 120 كيلومتر، ولو احتجت أكتر، بنتفق على الزيادة قبل ما تبدأ."],
+      ["مين بيناسبه؟", "الباقة مناسبة للعيلة اللي عندها أطفال أو كبار في السن، ولرجال الأعمال اللي عندهم مواعيد متعددة، وللسياح اللي عايزين يشوفوا القاهرة براحتهم من غير ما يشيلوا همّ المواصلات."],
+      ["ازاي تبدأ الحجز؟", "ابعتلنا على واتساب بالتاريخ ومكان الاستلام والوجهات اللي عايز تزورها، وهنرتب معاك البرنامج والسعر النهائي قبل ما تتحرك."]
+    ],
+    "en": [
+      ["A driver who knows Cairo", "In the day package, the driver is with you for the whole day: he takes you to the sights, waits for you during visits, and knows the best routes to avoid traffic. This is especially useful if your trip includes several places in one day."],
+      ["What the price includes", "The price includes the car, the driver, fuel and taxes. The day package is 10 hours or 120 km, and if you need more, we agree the extra before you start."],
+      ["Who it suits", "The package suits families with children or older relatives, business travellers with several appointments, and visitors who want to see Cairo at their own pace without worrying about transport."],
+      ["How to start booking", "Send us a WhatsApp message with the date, the pick-up point and the places you want to visit, and we will plan the programme and the final price with you before you set off."]
+    ],
+    "fr": [
+      ["Un chauffeur qui connaît Le Caire", "Avec le forfait journée, le chauffeur est avec vous toute la journée : il vous conduit vers les sites, vous attend pendant les visites et connaît les meilleurs itinéraires pour éviter les embouteillages. Très utile si votre journée comprend plusieurs lieux."],
+      ["Ce que comprend le prix", "Le prix comprend la voiture, le chauffeur, le carburant et les taxes. Le forfait journée est de 10 heures ou 120 km, et si vous en avez besoin davantage, nous convenons du supplément avant le départ."],
+      ["À qui cela convient", "Le forfait convient aux familles avec enfants ou personnes âgées, aux voyageurs d'affaires avec plusieurs rendez-vous et aux visiteurs qui veulent découvrir Le Caire à leur rythme, sans se soucier des transports."],
+      ["Comment commencer la réservation", "Envoyez-nous un message WhatsApp avec la date, le lieu de prise en charge et les lieux que vous souhaitez visiter. Nous préparerons le programme et le prix final avec vous avant le départ."]
+    ],
+    "de": [
+      ["Ein Fahrer, der Kairo kennt", "Beim Tagespaket ist der Fahrer den ganzen Tag bei Ihnen: Er bringt Sie zu den Sehenswürdigkeiten, wartet während der Besuche und kennt die besten Routen, um Staus zu vermeiden. Das ist besonders hilfreich, wenn Sie mehrere Orte an einem Tag besuchen."],
+      ["Was der Preis enthält", "Der Preis umfasst das Auto, den Fahrer, den Kraftstoff und die Steuern. Das Tagespaket gilt für 10 Stunden oder 120 km. Wenn Sie mehr brauchen, vereinbaren wir den Zuschlag vor dem Start."],
+      ["Für wen es passt", "Das Paket passt zu Familien mit Kindern oder älteren Angehörigen, zu Geschäftsreisenden mit mehreren Terminen und zu Besuchern, die Kairo in ihrem Tempo entdecken möchten, ohne sich um den Transport zu kümmern."],
+      ["So beginnen Sie mit der Buchung", "Schreiben Sie uns per WhatsApp mit Datum, Abholort und den Orten, die Sie besuchen möchten. Wir planen mit Ihnen das Programm und den endgültigen Preis, bevor Sie losfahren."]
+    ],
+    "it": [
+      ["Un autista che conosce il Cairo", "Nel pacchetto giornaliero l'autista è con te per tutta la giornata: ti porta alle attrazioni, ti aspetta durante le visite e conosce i percorsi migliori per evitare il traffico. È utile soprattutto se nella giornata ci sono più tappe."],
+      ["Cosa include il prezzo", "Il prezzo include auto, autista, carburante e tasse. Il pacchetto giornaliero vale 10 ore o 120 km, e se ne servono di più, concordiamo il supplemento prima della partenza."],
+      ["A chi è adatto", "Il pacchetto è adatto a famiglie con bambini o parenti anziani, a viaggiatori d'affari con più appuntamenti e ai visitatori che vogliono scoprire il Cairo con il proprio ritmo, senza pensare ai trasporti."],
+      ["Come iniziare la prenotazione", "Scrivici su WhatsApp con la data, il punto di ritiro e i luoghi che vuoi visitare. Prepareremo insieme il programma e il prezzo finale prima della partenza."]
+    ]
+  },
+  "reviews": {
+    "ar": [
+      ["ليه التقييمات مهمة؟", "التقييمات بتقولك إيه اللي حصل فعلاً مع عملاء زاروا القاهرة. مش كلامنا عن نفسنا، ده كلام العملاء اللي جربوا الخدمة."],
+      ["ازاي تقرأ التقييم؟", "شوف إزاي السواق كان في الموعد، ونظافة العربية، ووضوح السعر من الأول. ولو فيه حاجة مش عجبت حد، ده بيقولك إيه اللي ممكن يتحسن."],
+      ["عايز تتأكد بنفسك؟", "اقرأ التقييمات على TripAdvisor، أو كلمنا على واتساب وهنرد على أي سؤال قبل ما تحجز."]
+    ],
+    "en": [
+      ["Why reviews matter", "Reviews tell you what actually happened with clients who visited Cairo. It is not our own description of ourselves, but the words of people who used the service."],
+      ["How to read a review", "Look at whether the driver was on time, how clean the car was, and how clear the price was from the start. If someone was not happy with something, that tells you what could be better."],
+      ["Want to check for yourself?", "Read the reviews on TripAdvisor, or message us on WhatsApp and we will answer any question before you book."]
+    ],
+    "fr": [
+      ["Pourquoi les avis comptent", "Les avis vous disent ce qui s'est réellement passé avec des clients venus au Caire. Ce ne sont pas nos propres mots, mais ceux de personnes qui ont utilisé le service."],
+      ["Comment lire un avis", "Regardez si le chauffeur était à l'heure, la propreté de la voiture et la clarté du prix dès le départ. Si quelqu'un n'était pas satisfait d'un point, cela indique ce qui peut être amélioré."],
+      ["Envie de vérifier vous-même ?", "Lisez les avis sur TripAdvisor, ou écrivez-nous sur WhatsApp et nous répondrons à vos questions avant la réservation."]
+    ],
+    "de": [
+      ["Warum Bewertungen wichtig sind", "Bewertungen zeigen, was bei Gästen in Kairo tatsächlich passiert ist. Es sind nicht unsere eigenen Worte, sondern die von Menschen, die den Service genutzt haben."],
+      ["So lesen Sie eine Bewertung", "Achten Sie darauf, ob der Fahrer pünktlich war, wie sauber das Auto war und wie klar der Preis von Anfang an war. Wenn jemand mit etwas nicht zufrieden war, zeigt das, was besser werden kann."],
+      ["Möchten Sie selbst prüfen?", "Lesen Sie die Bewertungen auf TripAdvisor oder schreiben Sie uns per WhatsApp, wir beantworten Ihre Fragen vor der Buchung."]
+    ],
+    "it": [
+      ["Perché le recensioni contano", "Le recensioni ti dicono cosa è successo davvero ai clienti che hanno visitato il Cairo. Non sono parole nostre su noi stessi, ma di persone che hanno usato il servizio."],
+      ["Come leggere una recensione", "Guarda se l'autista è stato puntuale, quanto era pulita l'auto e quanto era chiaro il prezzo fin dall'inizio. Se qualcuno non era soddisfatto di qualcosa, ti dice cosa si può migliorare."],
+      ["Vuoi verificare di persona?", "Leggi le recensioni su TripAdvisor, oppure scrivici su WhatsApp e risponderemo a ogni domanda prima della prenotazione."]
+    ]
+  }
+}
