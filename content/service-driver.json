@@ -55,7 +55,7 @@
     ],
     "cta": "Book on WhatsApp",
     "msg": "Hello {B}, I'd like a private driver in Cairo: 8 hours or 12 hours. Date: ...",
-    "offer": "November offer: Jetour T2 at $90 instead of $100 for 10 hours or 120 km.",
+    "offer": "",
     "offer_link": "See offers"
   },
   "ar": {
@@ -114,7 +114,7 @@
     ],
     "cta": "احجز على واتساب",
     "msg": "مرحبًا {B}، عايز سواق خاص في القاهرة: 8 ساعات أو 12 ساعة. التاريخ: ...",
-    "offer": "عرض نوفمبر: جيتور T2 بـ 90$ بدل 100$ لـ 10 ساعات أو 120 كم.",
+    "offer": "",
     "offer_link": "شوف العروض"
   },
   "fr": {
@@ -232,7 +232,7 @@
     ],
     "cta": "Per WhatsApp buchen",
     "msg": "Hallo {B}, ich möchte einen Privatfahrer in Kairo: 8 oder 12 Stunden. Datum: ...",
-    "offer": "November-Angebot: Jetour T2 für 90 € statt 100 € für 10 Stunden oder 120 km.",
+    "offer": "",
     "offer_link": "Angebote ansehen"
   },
   "it": {
