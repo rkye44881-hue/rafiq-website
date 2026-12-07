@@ -685,6 +685,11 @@ body.has-picks .fab{display:none}
 .rev-card video{width:100%;aspect-ratio:9/16;height:auto;display:block;background:var(--dark2);object-fit:cover}
 .rev-card figcaption{padding:12px 14px 16px;display:grid;gap:4px;font-size:.92rem}
 .rev-trip{color:var(--muted);font-size:.85rem}
+.rev-h{font-size:1.02rem;line-height:1.35;margin:0;color:var(--ink)}
+.rev-d{margin:2px 0 0;color:var(--muted);font-size:.88rem;line-height:1.6}
+.rev-tx{margin-top:6px;font-size:.85rem}
+.rev-tx summary{cursor:pointer;color:var(--acc,#9A4C26);font-weight:600}
+.rev-tx p{margin:6px 0 0;line-height:1.7;color:var(--ink)}
 .rev-card q{color:var(--ink);font-style:italic;margin-top:4px}
 .rev-empty{padding:40px 0;color:var(--muted);text-align:center;font-size:1.05rem}
 .rev-link{display:inline-block;color:var(--on-dark);text-decoration:underline;text-underline-offset:3px;font-weight:600}
