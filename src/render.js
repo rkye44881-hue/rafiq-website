@@ -243,7 +243,18 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     + '<div class="v2-map" aria-hidden="true">' + v2Route() + '<span class="v2-map-t">' + esc(V.map) + '</span></div>'
     + '<a class="v2-card v2-big" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.pyr)) + '">' + heroImg("/media/home/pyramids-card.webp", V.pyr) + '<span class="v2-pill v2-pill-top">' + esc(V.pyr) + '</span>' + corner + '<span class="v2-pill v2-pill-bot">' + esc(V.send) + ' <i>' + (ar ? "&#8598;" : "&#8599;") + '</i></span></a>'
     + '</div></div></section>';
-  const v2Marquee = () => { const row = V.words.map(w => '<span>' + esc(w) + '</span>' + ANKH).join(""); return '<div class="v2-marquee" aria-hidden="true"><div class="v2-mq-track">' + row + row + '</div></div>'; };
+  /* one small line drawing beside each word of the moving strip (same order in every language) */
+  const MQ_ICONS = [
+    '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 13 13l-4.5 2.5L11 11z"/>',
+    '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8.5 7 10 4.5h4L15.5 7"/><circle cx="12" cy="13.5" r="3.5"/>',
+    '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>',
+    '<path d="M2.5 12s3.5-5.5 9.5-5.5 9.5 5.5 9.5 5.5-3.5 5.5-9.5 5.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.6"/><path d="M8.5 17.2 7 21.5M13.5 17.4l1.5 3.6 3-.8"/>',
+    '<path d="M12 2v2.5M10 4.5h4l-.6 2.5h-2.8zM10.6 7l-.9 14h4.6l-.9-14M9.7 21h4.6M8 21h8M10.2 12h3.6M10 16h4"/>',
+    '<path d="M1.5 20h21M3.5 20 10 7l6.5 13M13 14l3-4 4.5 10"/>',
+    '<path d="M9 21V9h6v12M8 9h8M10 9V6h4v3M12 2.5V6M7.5 21h9M3 4.5l3 1.5M21 4.5l-3 1.5"/>',
+    '<path d="M3 11a9 6 0 0 1 18 0zM12 11v9M2 21c2.5-1.5 4.5-1.5 7 0s4.5 1.5 7 0 4.5-1.5 6 0"/>'
+  ];
+  const v2Marquee = () => { const row = V.words.map((w, i) => '<span class="v2-mq-w"><svg class="v2-mq-ic" viewBox="0 0 24 24" aria-hidden="true">' + (MQ_ICONS[i] || '') + '</svg>' + esc(w) + '</span>' + ANKH).join(""); return '<div class="v2-marquee" aria-hidden="true"><div class="v2-mq-track">' + row + row + '</div></div>'; };
   /* airport band (idea from an airport-transfer site): photo under a deep blue veil, big centered title, white booking card */
   const v2Book = () => { const A = V.air; return '<section class="v2-air" id="s-book"><div class="v2-air-bg">' + img("/media/library/jetour-t2-airport-front.webp", "") + '</div><div class="wrap"><div class="v2-air-head"><h2>' + md(A.title) + '</h2><p>' + esc(A.sub) + '</p></div>' + v2Bar() + '</div></section>'; };
   /* fleet showcase (idea from a chauffeur fleet page): a tab per car, one car at a time, big photo, arrows and dots */

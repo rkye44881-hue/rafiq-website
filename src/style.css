@@ -1235,3 +1235,8 @@ p,li,.sub,.meta,small{color:inherit}
 .v2-route .v2-r-car{transform-box:fill-box}.v2-route .v2-r-car rect{fill:#111}
 .v2-route .v2-r-car rect.win{fill:#8FA3B8}
 @media (prefers-reduced-motion:reduce){.v2-r-plane,.v2-r-car{display:none}}
+
+/* moving strip: a small drawing beside each word */
+.v2-mq-w{display:inline-flex;align-items:center;gap:10px}
+.v2-mq-ic{width:30px;height:30px;flex:none;fill:none;stroke:#B08A3A;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:520px){.v2-mq-ic{width:24px;height:24px}}
