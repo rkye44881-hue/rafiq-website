@@ -47,7 +47,8 @@ function analytics(lang, set) {
   const adsSendTo = (set.google_ads_send_to || "").trim();
   const adsHead = !id || !adsSendTo ? "" : '<script>gtag("config",' + JSON.stringify(adsSendTo.split("/")[0]) + ');'
     + 'document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(\'a[href*="wa.me"], a[href^="tel:"]\');'
-    + 'if(a)gtag("event","conversion",{send_to:' + JSON.stringify(adsSendTo) + ',value:1.0,currency:"EGP"})},true);</script>';
+    + 'if(a&&!(document.getElementById("wac")&&a.matches(".fab,.m-bar .m-wa")))gtag("event","conversion",{send_to:' + JSON.stringify(adsSendTo) + ',value:1.0,currency:"EGP"})},true);'
+    + 'document.addEventListener("wac-send",function(){gtag("event","conversion",{send_to:' + JSON.stringify(adsSendTo) + ',value:1.0,currency:"EGP"})});</script>';
   const head = googleHead + adsHead + tiktokHead;
   const body = '<div class="cookie" id="cookie" hidden><p>' + esc(u.text) + '</p><div class="cookie-b">'
     + '<button type="button" data-consent="denied">' + esc(u.reject) + '</button><button type="button" data-consent="granted">' + esc(u.accept) + '</button></div></div>'
@@ -72,6 +73,15 @@ const FOUNDER_LABEL = { ar: "المؤسس", en: "Founder", fr: "Fondateur", de: 
 const founderLine = (set, lang) => '<span>' + esc(FOUNDER_LABEL[lang]) + ': ' + esc(lang === "ar" ? set.founder_ar : set.founder_en) + '</span>';
 /* the contact email as a tap-to-write link */
 const emailLink = set => '<a href="mailto:' + esc(set.email) + '">' + esc(set.email) + '</a>';
+/* small WhatsApp chat box: opens from the WhatsApp buttons, writes the message, sends on WhatsApp (no outside script) */
+const WAC = {
+  ar: { t: "تواصل معانا", s: "الرد على واتساب", hi: "أهلًا بيك 👋 عاوز تحجز إيه؟ اختار أو اكتب رسالتك.", q: ["توصيل من/إلى مطار القاهرة", "يوم في الأهرامات والمتحف الكبير", "عربية بسواق يوم كامل", "رحلة إسكندرية أو الساحل"], ph: "اكتب رسالتك...", send: "ابعت على واتساب", close: "إغلاق" },
+  en: { t: "Chat with us", s: "We reply on WhatsApp", hi: "Hello 👋 What would you like to book? Pick one or type your message.", q: ["Cairo airport transfer", "Pyramids & Grand Egyptian Museum day", "Car with driver, full day", "Alexandria or North Coast trip"], ph: "Type your message...", send: "Send on WhatsApp", close: "Close" },
+  fr: { t: "Écrivez-nous", s: "Réponse sur WhatsApp", hi: "Bonjour 👋 Que souhaitez-vous réserver ? Choisissez ou écrivez votre message.", q: ["Transfert aéroport du Caire", "Journée Pyramides & Grand Musée", "Voiture avec chauffeur, journée", "Alexandrie ou Côte Nord"], ph: "Votre message...", send: "Envoyer sur WhatsApp", close: "Fermer" },
+  de: { t: "Schreiben Sie uns", s: "Antwort per WhatsApp", hi: "Hallo 👋 Was möchten Sie buchen? Wählen Sie oder schreiben Sie uns.", q: ["Flughafentransfer Kairo", "Tag: Pyramiden & Großes Museum", "Auto mit Fahrer, ganzer Tag", "Alexandria oder Nordküste"], ph: "Ihre Nachricht...", send: "Per WhatsApp senden", close: "Schließen" },
+  it: { t: "Scrivici", s: "Rispondiamo su WhatsApp", hi: "Ciao 👋 Cosa vuoi prenotare? Scegli o scrivi il tuo messaggio.", q: ["Transfer aeroporto del Cairo", "Giornata Piramidi e Grande Museo", "Auto con autista, giornata intera", "Alessandria o Costa Nord"], ph: "Scrivi il messaggio...", send: "Invia su WhatsApp", close: "Chiudi" }
+};
+const waChat = (lang, set) => { const W = WAC[lang] || WAC.en; return '<div class="wac" id="wac" hidden data-n="' + esc(set.whatsapp) + '" role="dialog" aria-label="' + esc(W.t) + '"><div class="wac-h"><span class="wac-av" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M76 24 A36 36 0 1 0 76 76" fill="none" stroke="#F7F5EF" stroke-width="12" stroke-linecap="round"/><path d="M38 80 H62 L52 34 H48z" fill="#C9A04A"/></svg></span><span><b>' + esc(W.t) + '</b><small>' + esc(W.s) + '</small></span><button type="button" class="wac-x" aria-label="' + esc(W.close) + '">×</button></div><div class="wac-b"><p class="wac-msg">' + esc(W.hi) + '</p><div class="wac-q">' + W.q.map(q => '<button type="button">' + esc(q) + '</button>').join("") + '</div></div><form class="wac-f"><textarea rows="2" aria-label="' + esc(W.ph) + '" placeholder="' + esc(W.ph) + '"></textarea><button type="submit">' + esc(W.send) + '</button></form></div>'; };
 /* mobile bottom bar: book, WhatsApp and call (replaces the floating WhatsApp button under 900px) */
 const MBAR = { ar: { book: "احجز", wa: "واتساب" }, en: { book: "Book", wa: "WhatsApp" }, fr: { book: "Réserver", wa: "WhatsApp" }, de: { book: "Buchen", wa: "WhatsApp" }, it: { book: "Prenota", wa: "WhatsApp" } };
 const mobileBar = (lang, set) => { const M = MBAR[lang]; return '<nav class="m-bar" aria-label="' + esc(M.book) + '"><a class="m-book" href="#s-book">' + esc(M.book) + '</a><a class="m-wa" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, "Hello " + (lang === "ar" ? set.brand_ar : set.brand_latin)) + '">' + esc(M.wa) + '</a></nav>'; };
@@ -451,7 +461,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
   const body = offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
     : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + v2Fleet() + v2Reviews() + explore() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + blogTeaser(lang, c) + ncPromo();
-  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + '</div>' + analytics(lang, c.settings).body
+  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
 }

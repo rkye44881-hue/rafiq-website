@@ -314,3 +314,21 @@
   const onScroll = () => document.body.classList.toggle("v2-scrolled", window.scrollY > 520);
   window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
 })();
+
+/* WhatsApp chat box */
+(function () {
+  const box = document.getElementById("wac"); if (!box) return;
+  const ta = box.querySelector("textarea");
+  const open = () => { box.hidden = false; requestAnimationFrame(() => box.classList.add("on")); };
+  const close = () => { box.classList.remove("on"); setTimeout(() => { box.hidden = true; }, 200); };
+  const send = t => { t = (t || "").trim(); if (!t) { ta.focus(); return; } document.dispatchEvent(new Event("wac-send")); window.open("https://wa.me/" + box.dataset.n + "?text=" + encodeURIComponent(t), "_blank", "noopener"); close(); };
+  document.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest(".fab, .m-bar .m-wa");
+    if (a) { e.preventDefault(); box.hidden ? open() : close(); }
+  });
+  box.querySelector(".wac-x").addEventListener("click", close);
+  box.querySelectorAll(".wac-q button").forEach(b => b.addEventListener("click", () => { ta.value = b.textContent; send(ta.value); }));
+  box.querySelector(".wac-f").addEventListener("submit", e => { e.preventDefault(); send(ta.value); });
+  ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(ta.value); } });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) close(); });
+})();
