@@ -1467,3 +1467,6 @@ p,li,.sub,.meta,small{color:inherit}
 .tm-card ul{margin:0;padding-inline-start:20px;display:grid;gap:8px;color:#24343A;line-height:1.7}
 .tm-card li::marker{color:#9A4C26}
 .v2-terms-more{text-align:center;margin:12px 0 0}.v2-terms-more a{color:#F7F5EF;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+
+/* contrast: section labels on sand/cream need a darker sage (>=4.5:1) */
+.v2 .v2-head .eyebrow,.v2 .v2-ta-head .eyebrow,.v2-eyebrow{color:#356660;opacity:1}

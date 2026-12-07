@@ -32,6 +32,12 @@ const CONSENT_UI = {
   fr: { text: "Nous utilisons des cookies pour comprendre les visites et améliorer le site.", accept: "Accepter", reject: "Refuser" },
   de: { text: "Wir verwenden Cookies, um Besuche zu verstehen und die Website zu verbessern.", accept: "Akzeptieren", reject: "Ablehnen" }
 };
+/* speed: a 400px copy (name-sm.webp) of a home photo, if there is one, so phones download a smaller file */
+const _fs = require("fs"), _path = require("path");
+const smSet = src => { if (!/^\/media\/home\/[\w-]+\.webp$/.test(src)) return ""; const sm = src.replace(/\.webp$/, "-sm.webp"); if (!_fs.existsSync(_path.join(__dirname, "..", sm))) return ""; return ' srcset="' + sm + ' 400w, ' + src + ' 760w" sizes="(max-width: 640px) 50vw, 440px"'; };
+/* speed: the whole stylesheet inlined in the home pages, so the first paint does not wait for another download */
+let _css = null;
+const inlineCss = () => { if (_css === null) _css = _fs.readFileSync(_path.join(__dirname, "style.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n").replace(/\n+/g, "\n").trim() + "\n" + _fs.readFileSync(_path.join(__dirname, "..", "media/fonts/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"); return _css; };
 function analytics(lang, set) {
   const id = (set.ga_id || "").trim();
   const pixel = (set.tiktok_pixel_id || "").replace(/[^A-Za-z0-9]/g, "");
@@ -40,16 +46,21 @@ function analytics(lang, set) {
   const googleHead = !id ? "" : '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
     + 'gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});'
     + 'gtag("js",new Date());gtag("config",' + JSON.stringify(id) + ');</script>'
-    + '<script async src="https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id) + '"></script>';
+    ;
   // The TikTok pixel script is sync so ttq exists before the banner script runs; it holds events until consent is granted.
-  const tiktokHead = pixel ? '<script defer src="/tiktok-pixel.js"></script>' : "";
+  const tiktokHead = "";
+  /* speed: Google and TikTok scripts start after the first scroll/tap, or 3.5 s after the page has loaded, so they do not slow the first view.
+     gtag() and the consent default above queue everything until then, so no event is lost. */
+  const later = [id ? "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id) : "", pixel ? "/tiktok-pixel.js" : ""].filter(Boolean);
+  const lazyHead = '<script>(function(){var d=0,s=' + JSON.stringify(later) + ';function L(){if(d)return;d=1;s.forEach(function(u){var e=document.createElement("script");e.async=true;e.src=u;document.head.appendChild(e)})}'
+    + '["scroll","pointerdown","keydown","touchstart"].forEach(function(t){addEventListener(t,L,{once:true,passive:true})});addEventListener("load",function(){setTimeout(L,3500)})})();</script>';
   // Google Ads: WhatsApp and phone taps count as conversions. Uses the same gtag and consent as Analytics.
   const adsSendTo = (set.google_ads_send_to || "").trim();
   const adsHead = !id || !adsSendTo ? "" : '<script>gtag("config",' + JSON.stringify(adsSendTo.split("/")[0]) + ');'
     + 'document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(\'a[href*="wa.me"], a[href^="tel:"]\');'
     + 'if(a&&!(document.getElementById("wac")&&a.matches(".fab,.m-bar .m-wa")))gtag("event","conversion",{send_to:' + JSON.stringify(adsSendTo) + ',value:1.0,currency:"EGP"})},true);'
     + 'document.addEventListener("wac-send",function(){gtag("event","conversion",{send_to:' + JSON.stringify(adsSendTo) + ',value:1.0,currency:"EGP"})});</script>';
-  const head = googleHead + adsHead + tiktokHead;
+  const head = googleHead + adsHead + tiktokHead + lazyHead;
   const body = '<div class="cookie" id="cookie" hidden><p>' + esc(u.text) + '</p><div class="cookie-b">'
     + '<button type="button" data-consent="denied">' + esc(u.reject) + '</button><button type="button" data-consent="granted">' + esc(u.accept) + '</button></div></div>'
     + '<script>(function(){var k="cv-consent",b=document.getElementById("cookie"),c=null;try{c=localStorage.getItem(k)}catch(e){}'
@@ -196,7 +207,7 @@ function renderPage(lang, c, page) {
   const wa = text => waLink(set.whatsapp, fill(text));
   const num = n => arDigits(n, lang);
   const arrow = ar ? " ←" : " →";
-  const img = (src, alt) => src ? '<img src="' + esc(src) + '" alt="' + esc(alt || "") + '" loading="lazy">' : "";
+  const img = (src, alt) => src ? '<img src="' + esc(src) + '"' + smSet(src) + ' alt="' + esc(alt || "") + '" loading="lazy" decoding="async">' : "";
   const heroImg = (src, alt) => src ? '<img src="' + esc(src) + '" alt="' + esc(alt || "") + '" fetchpriority="high">' : "";
   const secHead = s => '<div class="sec-head"><p class="eyebrow">' + esc(s.eyebrow) + '</p><h2>' + md(s.title) + '</h2>' + (s.intro ? '<p>' + esc(s.intro) + '</p>' : '') + '</div>';
   const services = c.services.filter(s => s.visible);
@@ -514,8 +525,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
     
     + (!sahel && !offersPg ? '<link rel="preload" as="image" href="/media/home/pyramids-card.webp" fetchpriority="high">' : '')
-    + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
-    + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">'
+    + '<style>' + inlineCss() + '</style>'
     + ld(business) + (offersPg ? ld({ "@context": "https://schema.org", "@type": "OfferCatalog", name: OU.title, url: base + "/" + lang + "/offers/", itemListElement: offers.filter(o => o.end >= today && o.price != null).map(o => ({ "@type": "Offer", name: o["title_" + lang], description: String(o["points_" + lang] || "").split("\n").join(" · "), price: o.price, priceCurrency: "USD", validFrom: o.start, validThrough: o.end, availability: "https://schema.org/InStock", url: base + "/" + lang + "/offers/" })) }) : ld(faqLd)) + analytics(lang, c.settings).head
     + '</head><body>';
 
