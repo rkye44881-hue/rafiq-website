@@ -3,7 +3,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, LANGS } = require("./src/render.js");
+const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia } = require("./src/encyclopedia.js");
 const ROOT = __dirname;
@@ -28,6 +28,7 @@ const content = {
   about: JSON.parse(fs.readFileSync(path.join(ROOT, "content/about.json"), "utf8").split("{clients}").join(String(require("./src/render.js").clientsNow(read("content/settings.json"))))).about,
   blog: read("content/blog.json").posts,
   prices: read("content/prices.json"),
+  terms: read("content/terms.json"),
   previewDrafts: process.env.PREVIEW === "1",
   offers: fs.existsSync(path.join(ROOT, "content/offers.json")) ? read("content/offers.json").offers : [],
   text: Object.fromEntries(LANGS.map(l => [l, read("content/text/" + l + ".json")])),
@@ -58,6 +59,8 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, "blog", "index.html"), renderBlog(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "prices"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "prices", "index.html"), renderPrices(lang, content));
+  fs.mkdirSync(path.join(OUT, lang, "terms"), { recursive: true });
+  fs.writeFileSync(path.join(OUT, lang, "terms", "index.html"), renderTerms(lang, content));
   for (const post of blogPosts(content, lang)) {
     fs.mkdirSync(path.join(OUT, lang, "blog", post.slug), { recursive: true });
     fs.writeFileSync(path.join(OUT, lang, "blog", post.slug, "index.html"), renderPost(lang, content, post));
@@ -92,7 +95,7 @@ const base = (content.settings.site_url || "").replace(/\/$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + ["", "offers/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "reviews/", "about/", "blog/", "prices/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
+  + ["", "offers/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
   + "\n</urlset>\n");
 fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\nDisallow: /fleet/\nSitemap: " + base + "/sitemap.xml\n");
 

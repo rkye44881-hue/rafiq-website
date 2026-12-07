@@ -1457,3 +1457,13 @@ p,li,.sub,.meta,small{color:inherit}
 .page-nc .hdr-clock,.page-of .hdr-clock{background:transparent;border-color:rgba(220,203,178,.5);color:#F7F5EF}
 .page-nc .hdr-clock small,.page-of .hdr-clock small{color:#DCCBB2}
 @media (min-width:981px){.hdr .wrap>.logo{margin-inline-end:0}.hdr-clock{margin-inline-end:auto}}
+
+/* booking & cancellation terms page */
+.tm-hl{margin:0 auto 26px}
+.tm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.tm-card{background:#fff;border:1px solid #DCCBB2;border-radius:var(--radius);padding:20px 22px;box-shadow:0 10px 24px rgba(16,63,73,.08)}
+.tm-card h2{display:flex;align-items:center;gap:10px;font-size:1.25rem;margin:0 0 10px;color:#103F49}
+.tm-card h2 span{width:32px;height:32px;border-radius:50%;background:#103F49;color:#F7F5EF;display:grid;place-items:center;font-size:.95rem;flex:none}
+.tm-card ul{margin:0;padding-inline-start:20px;display:grid;gap:8px;color:#24343A;line-height:1.7}
+.tm-card li::marker{color:#9A4C26}
+.v2-terms-more{text-align:center;margin:12px 0 0}.v2-terms-more a{color:#F7F5EF;font-weight:700;text-decoration:underline;text-underline-offset:4px}

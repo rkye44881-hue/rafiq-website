@@ -67,7 +67,8 @@ const phoneLinks = set => '<bdi dir="ltr">' + (set.phones || []).map(n => '<a hr
 const REV_LINK = { ar: "آراء العملاء", en: "Client reviews", fr: "Avis clients", de: "Kundenbewertungen", it: "Recensioni" };
 const ABOUT_LINK = { ar: "عنّا", en: "About", fr: "À propos", de: "Über uns", it: "Chi siamo" };
 const BLOG_LINK = { ar: "المدونة", en: "Blog", fr: "Blog", de: "Blog", it: "Blog" };
-const revLink = lang => '<a class="rev-link" href="/' + lang + '/prices/">' + PRICE_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/reviews/">' + REV_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/about/">' + ABOUT_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/blog/">' + BLOG_LINK[lang] + '</a>';
+const TERMS_LINK = { ar: "شروط الحجز والإلغاء", en: "Booking & cancellation", fr: "Réservation et annulation", de: "Buchung & Stornierung", it: "Prenotazione e cancellazione" };
+const revLink = lang => '<a class="rev-link" href="/' + lang + '/prices/">' + PRICE_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/reviews/">' + REV_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/about/">' + ABOUT_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/blog/">' + BLOG_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/terms/">' + TERMS_LINK[lang] + '</a>';
 /* the founder line shown in every footer */
 const FOUNDER_LABEL = { ar: "المؤسس", en: "Founder", fr: "Fondateur", de: "Gründer", it: "Fondatore" };
 const founderLine = (set, lang) => '<span>' + esc(FOUNDER_LABEL[lang]) + ': ' + esc(lang === "ar" ? set.founder_ar : set.founder_en) + '</span>';
@@ -166,7 +167,7 @@ function menuDrawer(lang, c, pre) {
   const navM = '<div class="nav-m">'
     + '<a class="mm-book" href="' + pre + '#s-book"><span class="mm-book-tx"><b>' + esc(MM.book[0]) + '</b><small>' + esc(MM.book[1]) + '</small></span><span class="mm-book-go" aria-hidden="true">' + (ar ? "&larr;" : "&rarr;") + '</span></a>'
     + '<div class="mm-grid">' + MM.items.map((it, i) => '<a class="mm-card" href="' + mmLinks[i] + '" style="--d:' + (i + 1) + '"><span class="mm-ic">' + ic(mmIcons[i]) + '</span><b>' + esc(it[0]) + '</b><small>' + esc(it[1]) + '</small></a>').join("") + '</div>'
-    + '<p class="mm-more-h"><span>☥</span>' + esc(MM.more) + '<span>☥</span></p><div class="mm-more"><a href="/' + lang + '/offers/">' + esc(OU.nav) + '</a><a href="/' + lang + '/prices/">' + esc(MM.prices) + '</a><a href="/' + lang + '/north-coast/">' + esc(sahelLinkText) + '</a><a href="/' + lang + '/reviews/">' + esc(MM.reviews) + '</a><a href="/' + lang + '/guide/">' + esc(GUIDE_UI[lang].title) + '</a></div>'
+    + '<p class="mm-more-h"><span>☥</span>' + esc(MM.more) + '<span>☥</span></p><div class="mm-more"><a href="/' + lang + '/offers/">' + esc(OU.nav) + '</a><a href="/' + lang + '/prices/">' + esc(MM.prices) + '</a><a href="/' + lang + '/north-coast/">' + esc(sahelLinkText) + '</a><a href="/' + lang + '/reviews/">' + esc(MM.reviews) + '</a><a href="/' + lang + '/terms/">' + esc(TERMS_LINK[lang]) + '</a><a href="/' + lang + '/guide/">' + esc(GUIDE_UI[lang].title) + '</a></div>'
     + '<div class="mm-cta"><a class="mm-wa" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a><a class="mm-call" href="tel:+' + esc(set.whatsapp) + '">' + esc(MM.call) + '</a></div></div>';
   return { MM, navM, mmLinks };
 }
@@ -318,7 +319,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
   ];
   const v2Marquee = () => { const row = V.words.map((w, i) => '<span class="v2-mq-w"><svg class="v2-mq-ic" viewBox="0 0 24 24" aria-hidden="true">' + (MQ_ICONS[i] || '') + '</svg>' + esc(w) + '</span>' + ANKH).join(""); return '<div class="v2-marquee" aria-hidden="true"><div class="v2-mq-track">' + row + row + '</div></div>'; };
   /* airport band (idea from an airport-transfer site): photo under a deep blue veil, big centered title, white booking card */
-  const v2Book = () => { const A = V.air; return '<section class="v2-air" id="s-book"><div class="v2-air-bg">' + img("/media/library/jetour-t2-airport-front.webp", "") + '</div><div class="wrap"><div class="v2-air-head"><h2>' + md(A.title) + '</h2><p>' + esc(A.sub) + '</p></div>' + v2Bar() + '<ul class="v2-terms">' + V.terms.map(t => '<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>' + esc(t) + '</li>').join("") + '</ul></div></section>'; };
+  const v2Book = () => { const A = V.air; return '<section class="v2-air" id="s-book"><div class="v2-air-bg">' + img("/media/library/jetour-t2-airport-front.webp", "") + '</div><div class="wrap"><div class="v2-air-head"><h2>' + md(A.title) + '</h2><p>' + esc(A.sub) + '</p></div>' + v2Bar() + '<ul class="v2-terms">' + V.terms.map(t => '<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>' + esc(t) + '</li>').join("") + '</ul><p class="v2-terms-more"><a href="/' + lang + '/terms/">' + esc(TERMS_LINK[lang]) + ' ' + arrow + '</a></p></div></section>'; };
   /* fleet showcase (idea from a chauffeur fleet page): a tab per car, one car at a time, big photo, arrows and dots */
   const carShort = n => String(n).split("·").pop().trim();
   const v2Fleet = () => '<section class="v2-fleet sec" id="s-fleet"><div class="wrap">' + secHead(X.sections.fleet)
@@ -889,4 +890,31 @@ function renderEncyclopedia(lang, c) {
     + '</div>' + analytics(lang, set).body + '<script src="/assets/guide-search.js?v=' + c.version + '" defer></script></body></html>';
 }
 
-module.exports = { clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, LANGS };
+/* ---------- booking & cancellation terms (content/terms.json): only facts the owner gave ---------- */
+function renderTerms(lang, c) {
+  const ar = lang === "ar", T = c.terms[lang], set = c.settings;
+  const brand = ar ? set.brand_ar : set.brand_latin;
+  const base = (set.site_url || "").replace(/\/$/, "");
+  const url = base + "/" + lang + "/terms/";
+  const ld = { "@context": "https://schema.org", "@type": "WebPage", name: T.title, description: T.seo_desc, url, inLanguage: lang, publisher: { "@type": "Organization", name: set.brand_latin, url: base + "/" } };
+  const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+    + '<title>' + esc(T.seo_title) + '</title><meta name="description" content="' + esc(T.seo_desc) + '">'
+    + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/terms/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/terms/"><link rel="canonical" href="' + url + '">'
+    + '<meta property="og:title" content="' + esc(T.seo_title) + '"><meta property="og:description" content="' + esc(T.seo_desc) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + url + '"><meta property="og:site_name" content="' + esc(set.brand_latin) + '">'
+    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
+    + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
+    + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + analytics(lang, set).head
+    + '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script></head><body>';
+  const hdr = siteHeader(lang, c, "terms/");
+  const chk = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>';
+  const ask = { ar: "مرحبًا، عندي سؤال عن شروط الحجز.", en: "Hello, I have a question about the booking terms.", fr: "Bonjour, j'ai une question sur les conditions de réservation.", de: "Hallo, ich habe eine Frage zu den Buchungsbedingungen.", it: "Ciao, ho una domanda sulle condizioni di prenotazione." }[lang];
+  const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(T.title) + '</h1><p class="sub">' + esc(T.intro) + '</p></div></section>'
+    + '<section class="sec"><div class="wrap"><ul class="v2-terms tm-hl">' + T.highlights.map(h => '<li>' + chk + esc(h) + '</li>').join("") + '</ul>'
+    + '<div class="tm-grid">' + T.sections.map((s, i) => '<div class="tm-card"><h2><span>' + arDigits(i + 1, lang) + '</span>' + esc(s.h) + '</h2><ul>' + s.items.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul></div>').join("") + '</div>'
+    + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, ask) + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>';
+  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '</div>' + analytics(lang, set).body + '</body></html>';
+}
+
+module.exports = { clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
