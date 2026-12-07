@@ -135,6 +135,8 @@ const OFFERS_UI = {
 const cairoToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo" }).format(new Date());
 
 /* new home page (v2): the few words it adds, per language */
+/* strings for the flight field, price hint, hero rating, reviews block and Cairo clock */
+const V5 = {"ar": {"flight": "رقم الرحلة", "flightPh": "مثال: MS 986", "from": "يبدأ من", "air": "توصيل المطار", "day": "يوم كامل", "fin": "السعر النهائي بيتأكد على واتساب حسب العربية والمشوار.", "ta": "على تريب أدفايزر", "cairo": "القاهرة", "vids": "شاهد آراء العملاء بالفيديو", "revT": "آراء عملائنا"}, "en": {"flight": "Flight number", "flightPh": "e.g. MS 986", "from": "From", "air": "Airport transfer", "day": "Full day", "fin": "Final price confirmed on WhatsApp, based on the car and the trip.", "ta": "on TripAdvisor", "cairo": "Cairo", "vids": "Watch our clients on video", "revT": "What our clients say"}, "fr": {"flight": "Numéro de vol", "flightPh": "ex. MS 986", "from": "À partir de", "air": "Transfert aéroport", "day": "Journée", "fin": "Prix final confirmé sur WhatsApp selon la voiture et le trajet.", "ta": "sur TripAdvisor", "cairo": "Le Caire", "vids": "Nos clients en vidéo", "revT": "L'avis de nos clients"}, "de": {"flight": "Flugnummer", "flightPh": "z. B. MS 986", "from": "Ab", "air": "Flughafentransfer", "day": "Ganzer Tag", "fin": "Endpreis per WhatsApp bestätigt, je nach Auto und Strecke.", "ta": "auf TripAdvisor", "cairo": "Kairo", "vids": "Unsere Kunden im Video", "revT": "Das sagen unsere Kunden"}, "it": {"flight": "Numero del volo", "flightPh": "es. MS 986", "from": "Da", "air": "Transfer aeroporto", "day": "Giornata intera", "fin": "Prezzo finale confermato su WhatsApp in base all'auto e al viaggio.", "ta": "su TripAdvisor", "cairo": "Il Cairo", "vids": "I nostri clienti in video", "revT": "Cosa dicono i clienti"}};
 const V2_UI = {
   ar: { terms: ["إلغاء مجاني حتى ٢٤ ساعة قبل الرحلة", "بدون أي مقدم للحجز", "ادفع آخر اليوم أو في آخر الرحلة"], searchPh: "ابحث عن مكان: المتحف، الأهرامات، المطار…", searchWa: "لم تجد المكان؟ راسلنا على واتساب ←", stops: ["المطار", "المتحف الكبير", "الأهرامات", "خان الخليلي"], gem: "المتحف المصري الكبير", air: { title: "توصيل المطار *براحة وفخامة*", sub: "استقبال من مطار القاهرة أو توصيل إليه بسيارة نظيفة وسائق يتابع موعد رحلتك. السعر ثابت قبل أن تتحرك." }, ret: "رحلة عودة", retMsg: "مع رحلة عودة", book: "احجز", map: "من المطار لأي مكان في مصر", pyr: "الأهرامات", clients: "عميل سعيد", years: "سنة على الطريق", tourism: "سنة في السياحة", send: "احجز على واتساب", words: ["استكشف", "عيش التجربة", "استمتع", "مصر", "القاهرة", "الأهرامات", "الإسكندرية", "الساحل"], revTitle: "آراء عملائنا بالفيديو", revText: "عملاء حقيقيون يحكون عن رحلاتهم معنا، بصوتهم.", revAll: "شاهد كل الآراء" },
   en: { terms: ["Free cancellation up to 24 hours before", "No deposit to book", "Pay at the end of the day or the trip"], searchPh: "Search a place: museum, pyramids, airport…", searchWa: "Not listed? Message us on WhatsApp →", stops: ["Airport", "Grand Museum", "Pyramids", "Khan el-Khalili"], gem: "the Grand Egyptian Museum", air: { title: "Airport transfers, *in comfort and style*", sub: "Pick-up from or drop-off at Cairo Airport in a clean car, with a driver who follows your flight time. A fixed price before you ride." }, ret: "Return trip", retMsg: "With a return trip", book: "Book", map: "From the airport to anywhere in Egypt", pyr: "The Pyramids", clients: "happy clients", years: "years on the road", tourism: "years in tourism", send: "Book on WhatsApp", words: ["Explore", "Experience", "Enjoy", "Egypt", "Cairo", "Pyramids", "Alexandria", "North Coast"], revTitle: "Our clients, on video", revText: "Real clients talking about their trips with us, in their own words.", revAll: "Watch all reviews" },
@@ -194,7 +196,7 @@ function renderPage(lang, c, page) {
       + '<div class="mm-cta"><a class="mm-wa" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a><a class="mm-call" href="tel:+' + esc(set.whatsapp) + '">' + esc(MM.call) + '</a></div></div>';
     const navHead = '<div class="nav-head"><span class="nav-brand">' + esc(lang === "ar" ? set.brand_ar : set.brand_latin) + '</span><button class="nav-x" type="button" aria-label="' + esc(L.menu) + '">&#10005;</button></div>';
     const nav = '<nav class="nav" id="nav">' + navHead + tiles + navM + '<div class="nav-list">' + L.nav.map((n, i) => '<a href="' + pre + '#' + NAV_IDS[i] + '">' + esc(n) + '</a>').join("") + '</div><div class="nav-langs">' + langs + '</div></nav>';
-    return '<header class="hdr" id="hdr"><div class="wrap">' + logo + nav + langs
+    return '<header class="hdr" id="hdr"><div class="wrap">' + logo + '<span class="hdr-clock" id="cairoClock" data-lang="' + (ar ? 'ar-EG' : lang) + '" title="' + esc(V5[lang].cairo) + '" hidden><small>' + esc(V5[lang].cairo) + '</small><b></b></span>' + nav + langs
       + '<a class="btn btn-acc btn-wa-h" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a>'
       + '<button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="' + esc(L.menu) + '"><span class="mb-bars" aria-hidden="true"><i></i><i></i><i></i></span></button></div></header>';
   };
@@ -220,6 +222,11 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
   const clients = num(clientsNow(set));
   const cnt = '<b' + clientsAttrs(set) + ' data-plus>' + clients + '+</b>';
   const v2Stats = '<div class="v2-stats"><div>' + cnt + '<span>' + esc(V.clients) + '</span></div><div><b>' + num(25) + '</b><span>' + esc(V.years) + '</span></div><div><b>' + num(15) + '</b><span>' + esc(V.tourism) + '</span></div></div>';
+  /* "from $X": the lowest real price of the price table, for the airport and full-day tabs */
+  const priceMin = rows => { const ok = (rows || []).map(r => ({ t: r[1], n: parseFloat(String(r[1]).replace(/[^0-9.]/g, "")) })).filter(r => r.n > 0); return ok.length ? ok.sort((a, b) => a.n - b.n)[0].t : ""; };
+  const priceHint = () => { const P = (c.prices || {})[lang]; if (!P) return ""; const a = priceMin(P.rows_air), d = priceMin(P.rows_hourly), T = V5[lang];
+    return '<p class="v2-price" id="bk-price" hidden data-airport="' + esc(a ? T.from + ' ' + a + ' · ' + T.air : '') + '" data-driver="' + esc(d ? T.from + ' ' + d + ' · ' + T.day + ' (' + (P.h_hourly.split(":").pop() || "").trim() + ')' : '') + '"><b></b><span>' + esc(T.fin) + '</span> <a href="/' + lang + '/prices/">' + esc(P.title) + '</a></p>'; };
+  const taNum = v => ar ? String(v).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]).replace(".", "٫") : String(v);
   const v2Bar = () => {
     const B = L.book;
     const tabs = L.bookTabs.filter(([k]) => services.some(s => s.id === k));
@@ -232,9 +239,10 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
       + f("bk-date", B.date, '<input id="bk-date" type="date">', "clock")
       + f("bk-time", B.time, '<input id="bk-time" type="time" value="09:00">', "clock")
       + f("bk-pax", B.pax, '<select id="bk-pax">' + [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14].map(n => '<option>' + n + '</option>').join("") + '</select>', "user")
+      + f("bk-flight", V5[lang].flight, '<input id="bk-flight" type="text" autocomplete="off" placeholder="' + esc(V5[lang].flightPh) + '" data-lab="' + esc(V5[lang].flight) + '">', "plane")
       + '<label class="v2-ret"><input type="checkbox" id="bk-return" data-msg="' + esc(V.retMsg) + '"> ' + esc(V.ret) + '</label>'
       + '<a class="v2-send" id="bk-send" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(V.send) + '</a></div>'
-      + '<p class="v2-note">' + esc(B.note) + '</p></form>';
+      + priceHint() + '<p class="v2-note">' + esc(B.note) + '</p></form>';
   };
   /* hero in the light "travel landing" look: copy + clients counter on one side, three framed photo cards on the other */
   const ANKH = '<svg class="v2-ankh" viewBox="0 0 20 32" aria-hidden="true"><ellipse cx="10" cy="7.5" rx="4.8" ry="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M2.5 15.5h15M10 13.5V30" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
@@ -269,7 +277,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
     + '<div class="v2-ctas"><a class="v2-btn dark" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
     + '<div class="v2-search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="v2q" type="search" autocomplete="off" placeholder="' + esc(V.searchPh) + '" aria-label="' + esc(V.searchPh) + '" data-empty="' + esc(V.searchWa) + '"><div class="v2-qr" id="v2qr" hidden></div></div>'
-    + '<div class="v2-happy"><span class="v2-faces">' + [1, 2, 3].map(i => '<img src="/media/home/client-' + i + '.webp" alt="" width="60" height="60">').join("") + '</span><span>' + cnt + '<small>' + esc(V.clients) + '</small></span></div>'
+    + '<div class="v2-happy"><span class="v2-faces">' + [1, 2, 3].map(i => '<img src="/media/home/client-' + i + '.webp" alt="" width="60" height="60">').join("") + '</span><span>' + cnt + '<small>' + esc(V.clients) + '</small></span>' + (set.tripadvisor_rating ? '<a class="v2-ta-chip" href="#s-reviews"><b>' + taNum(set.tripadvisor_rating) + '</b><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><small>' + esc(V5[lang].ta) + '</small></a>' : '') + '</div>'
     + '<h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p></div>'
     + '<div class="v2-cards">'
     + '<a class="v2-card v2-small" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.gem)) + '">' + img("/media/home/card-jetour-gem.webp", V.gem) + corner + '</a>'
@@ -310,11 +318,13 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     fr: ["Notre note sur TripAdvisor", "sur 5", "avis", "Extraits d'avis clients sur TripAdvisor, traduits. Lisez les avis originaux complets sur le site.", "Lire tous les avis"],
     de: ["Unsere Bewertung auf TripAdvisor", "von 5", "Bewertungen", "Kurze Auszüge aus Kundenbewertungen auf TripAdvisor, übersetzt. Die vollständigen Originale finden Sie dort.", "Alle Bewertungen lesen"],
     it: ["La nostra valutazione su TripAdvisor", "su 5", "recensioni", "Brevi estratti di recensioni su TripAdvisor, tradotti. Leggi le recensioni originali complete sul sito.", "Leggi tutte le recensioni"] }[lang];
-  const taNum = v => ar ? String(v).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]).replace(".", "٫") : String(v);
   const taDate = ym => { try { return new Intl.DateTimeFormat(lang === "ar" ? "ar-EG" : lang, { month: "long", year: "numeric" }).format(new Date(ym + "-15")); } catch (e) { return ym; } };
   const v2TA = () => { const list = c.tripadvisor || []; if (!list.length || !set.tripadvisor_url) return "";
-    return '<section class="v2-ta sec" id="s-tripadvisor"><div class="wrap"><div class="v2-ta-head"><div class="v2-ta-score"><b>' + taNum(set.tripadvisor_rating) + '</b><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><small>' + esc(TAH[1]) + '</small><small>' + taNum(set.tripadvisor_count) + ' ' + esc(TAH[2]) + '</small></div><div><h2>' + esc(TAH[0]) + '</h2><p>' + esc(TAH[3]) + '</p></div><a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(set.tripadvisor_url) + '">' + esc(TAH[4]) + arrow + '</a></div>'
-      + '<div class="v2-ta-list">' + list.map(r => '<figure class="v2-ta-card"><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><blockquote>' + esc(r.t[lang] || r.t.en) + '</blockquote><figcaption><b>' + esc(r.n) + '</b><small>' + (r.loc ? esc(r.loc[lang] || r.loc.en) + ' · ' : '') + esc(taDate(r.d)) + '</small></figcaption></figure>').join("") + '</div></div></section>'; };
+    const vids = (c.reviews || []).slice(0, 4);
+    return '<section class="v2-ta sec" id="s-reviews"><div class="wrap"><div class="v2-ta-head"><div class="v2-ta-score"><b>' + taNum(set.tripadvisor_rating) + '</b><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><small>' + esc(TAH[1]) + '</small><small>' + taNum(set.tripadvisor_count) + ' ' + esc(TAH[2]) + '</small></div><div><p class="eyebrow">' + esc(TAH[0]) + '</p><h2>' + esc(V5[lang].revT) + '</h2><p>' + esc(TAH[3]) + '</p></div><a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(set.tripadvisor_url) + '">' + esc(TAH[4]) + arrow + '</a></div>'
+      + '<div class="v2-ta-list">' + list.map(r => '<figure class="v2-ta-card"><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><blockquote>' + esc(r.t[lang] || r.t.en) + '</blockquote><figcaption><b>' + esc(r.n) + '</b><small>' + (r.loc ? esc(r.loc[lang] || r.loc.en) + ' · ' : '') + esc(taDate(r.d)) + '</small></figcaption></figure>').join("") + '</div>'
+      + (vids.length ? '<div class="v2-ta-vids"><p class="v2-ta-vh">' + esc(V5[lang].vids) + '</p><div class="v2-rev-vids">' + vids.map(r => '<a class="v2-vid" href="/' + lang + '/reviews/"><img src="/media/reviews/' + esc(r.video) + '-poster.webp" alt="' + esc(V.revTitle) + '" loading="lazy"><span class="v2-play" aria-hidden="true">&#9654;</span></a>').join("") + '</div><a class="v2-ta-all" href="/' + lang + '/reviews/">' + esc(V.revAll) + ' ' + arrow + '</a></div>' : '')
+      + '</div></section>'; };
 
   const explore = () => {
     const visCount = id => id === "tours" ? c.tours.filter(t => t.visible).length : (c.places[id] || []).filter(p => p.visible).length;
@@ -489,7 +499,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
 
   const body = offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + v2Fleet() + v2Reviews() + v2TA() + explore() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + blogTeaser(lang, c) + ncPromo();
+    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + v2Fleet() + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';

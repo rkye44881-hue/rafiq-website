@@ -1430,3 +1430,25 @@ p,li,.sub,.meta,small{color:inherit}
   .hdr .wrap>.langs{margin-inline-start:auto}
 }
 .v2-sub{text-transform:none;letter-spacing:0;font-size:.95rem;font-weight:500;line-height:1.65;max-width:44ch}
+/* flight number field + "from $X" price hint */
+.v2-price{margin:10px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:.86rem;color:#24343A}
+.v2-price[hidden]{display:none}
+.v2-price b{color:#9A4C26;font-size:1rem}
+.v2-price a{color:#103F49;font-weight:600}
+/* hero: TripAdvisor rating chip beside the clients counter */
+.v2-ta-chip{display:grid;gap:1px;justify-items:start;padding:6px 14px;margin-inline-start:6px;border-inline-start:1px solid #DCCBB2;text-decoration:none;color:#103F49}
+.v2-ta-chip b{font-size:1.5rem;line-height:1;font-weight:700}
+.v2-ta-chip .v2-ta-dots{font-size:.7rem;letter-spacing:1px}
+.v2-ta-chip small{font-size:.7rem;color:#5A6A6F;font-weight:600}
+/* reviews: videos under the TripAdvisor cards */
+.v2-ta-vids{margin-top:clamp(22px,3vw,34px);display:grid;gap:12px}
+.v2-ta-vh{margin:0;font-weight:700;color:#103F49}
+.v2-ta-all{justify-self:start;color:#9A4C26;font-weight:700;text-decoration:none}
+/* Cairo clock beside the logo */
+.hdr-clock{display:inline-grid;line-height:1.1;padding:4px 10px;border-radius:12px;background:#fff;border:1px solid #DCCBB2;color:#103F49;flex:none;text-align:center}
+.hdr-clock[hidden]{display:none}
+.hdr-clock small{font-size:.62rem;color:#42766F;font-weight:600}
+.hdr-clock b{font-size:.85rem;font-weight:700;white-space:nowrap}
+.page-nc .hdr-clock,.page-of .hdr-clock{background:transparent;border-color:rgba(220,203,178,.5);color:#F7F5EF}
+.page-nc .hdr-clock small,.page-of .hdr-clock small{color:#DCCBB2}
+@media (min-width:981px){.hdr .wrap>.logo{margin-inline-end:0}.hdr-clock{margin-inline-end:auto}}

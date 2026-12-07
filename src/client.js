@@ -134,13 +134,19 @@
     const svc = svcSel.selectedIndex >= 0 ? svcSel.options[svcSel.selectedIndex].text : "—";
     const noRoute = NO_ROUTE.includes(svcSel.value);
     routeFlds.forEach(f => { f.hidden = noRoute; });
+    const fl = document.getElementById("bk-flight"), isAir = svcSel.value === "airport";
+    if (fl) fl.parentNode.hidden = !isAir;
+    const ph = document.getElementById("bk-price");
+    if (ph) { const t = ph.dataset[svcSel.value === "driver" ? "driver" : isAir ? "airport" : "x"] || ""; ph.hidden = !t; ph.querySelector("b").textContent = t; }
     const tpl = noRoute ? L.wa.booking.split("\n").filter(l => !/\{(from|to)\}/.test(l)).join("\n") : L.wa.booking;
     const msg = tpl.replace("{svc}", svc).replace("{from}", v("bk-from")).replace("{to}", v("bk-to"))
       .replace("{date}", v("bk-date")).replace("{time}", v("bk-time")).replace("{pax}", v("bk-pax")).replace("{name}", v("bk-name"));
+    const fl2 = document.getElementById("bk-flight");
+    const msg2 = fl2 && svcSel.value === "airport" && fl2.value.trim() ? msg + "\n" + fl2.dataset.lab + ": " + fl2.value.trim() : msg;
     const rt = document.getElementById("bk-return");
-    document.getElementById("bk-send").href = wa(rt && rt.checked ? msg + "\n" + rt.dataset.msg : msg);
+    document.getElementById("bk-send").href = wa(rt && rt.checked ? msg2 + "\n" + rt.dataset.msg : msg2);
   }
-  ["bk-svc", "bk-from", "bk-to", "bk-date", "bk-time", "bk-pax", "bk-name", "bk-return"].forEach(id => {
+  ["bk-svc", "bk-from", "bk-to", "bk-date", "bk-time", "bk-pax", "bk-name", "bk-return", "bk-flight"].forEach(id => {
     const el = document.getElementById(id); if (el) { el.addEventListener("input", updateBooking); el.addEventListener("change", updateBooking); }
   });
   /* choosing the service from the list also lights up the matching tab */
@@ -340,4 +346,12 @@
     tabs.forEach(t => t.setAttribute("aria-selected", t === b));
     document.querySelectorAll(".faq details[data-g]").forEach(d => { d.hidden = d.dataset.g !== b.dataset.g; if (d.hidden) d.open = false; });
   }));
+})();
+
+/* Cairo clock next to the logo */
+(function () {
+  const el = document.getElementById("cairoClock"); if (!el) return;
+  let f; try { f = new Intl.DateTimeFormat(el.dataset.lang, { timeZone: "Africa/Cairo", hour: "numeric", minute: "2-digit" }); } catch (e) { return; }
+  const tick = () => { el.querySelector("b").textContent = f.format(new Date()); };
+  tick(); el.hidden = false; setInterval(tick, 20000);
 })();
