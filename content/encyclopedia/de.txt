@@ -740,26 +740,6 @@ P|Betreten Sie keine Tunnel, Gräber, geschlossenen Gebäude oder nicht genehmig
 P|Befolgen Sie die Anweisungen des Sicherheitspersonals und der Mitarbeiter an archäologischen und religiösen Stätten.
 SEC|17.5|Barrierefreiheit
 P|Einige archäologische Stätten haben unebene Böden, Treppen und enge Gänge; nehmen Sie daher nicht an, dass jede Stätte für Rollstühle oder Kinderwagen geeignet ist. Fragen Sie den Betreiber nach alternativen Eingängen, Toiletten, Sitzgelegenheiten, schattigen Bereichen und Aufzügen und legen Sie den erforderlichen Gehgrad fest, bevor Sie das Programm bestätigen.
-SEC|17.6|Betriebliche Hinweise für ein Unternehmen für Touristentransport
-P|Bestätigen Sie den Namen des Kunden, die Kontaktnummer, das Hotel, den Treffpunkt und die Abfahrtszeit vor dem Besuchstag.
-P|Klären Sie, ob der Preis Fahrzeug, Fahrer, Kraftstoff, Wartezeit, Straßen- und Parkgebühren, Tickets und Guide einschließt.
-P|Erklären Sie schriftlich die Dauer des Tages, die Entfernung, die Gebühren für zusätzliche Zeit oder Strecke und die Eintrittskosten.
-P|Versprechen Sie nicht die Öffnung einer Stätte, eines Grabes oder einer inneren Pyramide, bevor Betrieb und Tickets geprüft sind.
-P|Stellen Sie den Fahrer nicht als lizenzierten archäologischen Guide dar, sofern er nicht die passende Lizenz besitzt.
-P|Verwenden Sie einen lizenzierten Reiseleiter, wenn der Kunde eine spezialisierte archäologische Erklärung braucht.
-P|Vermeiden Sie es, Touristen zum Kauf von Produkten, zum Kamelreiten oder zu Trinkgeldern zu drängen.
-P|Senden Sie nach jedem Besuch einen schriftlichen Plan mit den Stationen, Pausenpunkten und dem Treffpunkt.
-P|Notieren Sie den Namen des Fahrers, die Fahrzeugnummer und die Kontakt- und Notfalldaten.
-P|Checkliste vor der Bestätigung eines Programms
-H|☐ Besuchstag und Öffnungszeiten bei der offiziellen Quelle bestätigen.
-P|☐ Ticketart, Nationalität, Altersgruppe und besondere Anforderungen bestätigen.
-P|☐ Prüfen, ob eine Vorabbuchung nötig ist oder eine Einlasszeit gewählt werden muss.
-P|☐ Regeln zu Fotografie, Taschen, Essen und Trinken prüfen.
-P|☐ Fahrzeit mit einer Reserve für den Andrang einplanen.
-P|☐ Absetz-, Warte- und Treffpunkte festlegen.
-P|☐ Sicherstellen, dass die Strecke für Kinder, ältere Menschen und Menschen mit Behinderungen geeignet ist.
-P|☐ Dem Kunden mitteilen, was der Preis einschließt und was nicht.
-P|☐ Buchungen und Kontaktdaten speichern und dem Kunden eine Kopie senden.
 CH|18|Verzeichnis der Orte nach Besuchertyp
 P|Besuchertyp
 P|Vorrangige Orte
@@ -870,15 +850,6 @@ P|Einige Stätten benötigen eine spezialisierte Organisation oder die Prüfung 
 H|Modernes und kulturelles Giza
 P|Universität Kairo, Orman-Garten, Landwirtschaftsmuseum, das Pharaonische Dorf, die Gebiete des 6. Oktober und Sheikh Zayed
 P|Verbindet Architektur, Bildung und Unterhaltung
-P|Anhang B. Ideen für erweiterte touristische Inhalte auf der Website
-H|Ein eigener einführender Artikel für jedes wichtige Denkmal, auf Arabisch und Englisch.
-P|Eine eigene Seite für jedes geografische Gebiet mit Karte und vorgeschlagenen Besuchsstationen.
-P|Eine Museumsseite mit der wichtigsten Sammlung, den bemerkenswertesten Objekten, der voraussichtlichen Dauer und dem Link zur offiziellen Stelle.
-P|Eine Seite für das islamische, koptische und jüdische Erbe, die auf Genauigkeit der Begriffe und Respekt vor der Privatsphäre achtet.
-P|Artikel über ägyptische Küche, Handwerk, Märkte und Alltagskultur mit aktualisierten Empfehlungen.
-H|Seiten für verschiedene Touristenprogramme je nach Aufenthaltsdauer und Interessen.
-P|Ein interner Bereich für Fahrer mit der Reihenfolge der Stationen, Treffpunkten und Hinweisen zu Verkehr und Wartezeit.
-P|Eine Bibliothek mit lizenzierten Fotos, Karten und Prüflinks sowie einem Datum der letzten Aktualisierung für jede Seite.
 CH|20|Quellen und Websites
 P|Dieses Verzeichnis ist ein Ausgangspunkt für Recherche und Aktualisierung. Verwenden Sie zuerst die offiziellen Quellen, wenn Sie den Status eines Besuchs, die Fotoregeln, Tickets oder Zeiten prüfen. Enzyklopädien helfen, das Verzeichnis zu erweitern und weitere Namen zu finden, sind aber nicht die endgültige operative Referenz.
 H|A. Internationale Quellen und Welterbe
