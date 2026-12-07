@@ -1429,3 +1429,4 @@ p,li,.sub,.meta,small{color:inherit}
   .mb-bars i:nth-child(2){width:70%}
   .hdr .wrap>.langs{margin-inline-start:auto}
 }
+.v2-sub{text-transform:none;letter-spacing:0;font-size:.95rem;font-weight:500;line-height:1.65;max-width:44ch}
