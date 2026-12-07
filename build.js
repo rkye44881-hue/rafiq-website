@@ -23,6 +23,7 @@ const content = {
   library: read("content/library.json").photos,
   driverPage: read("content/service-driver.json"),
   reviews: read("content/reviews.json").reviews,
+  tripadvisor: read("content/tripadvisor.json"),
   /* {clients} in the About text is filled from settings.clients_count (one number for the whole site) */
   about: JSON.parse(fs.readFileSync(path.join(ROOT, "content/about.json"), "utf8").split("{clients}").join(String(require("./src/render.js").clientsNow(read("content/settings.json"))))).about,
   blog: read("content/blog.json").posts,

@@ -30,5 +30,8 @@
   "clients_count": 887,
   "clients_start_date": "2026-12-07",
   "clients_per_day": 1,
-  "tidio_script_disabled_until_flow_fixed": true
+  "tidio_script_disabled_until_flow_fixed": true,
+  "tripadvisor_rating": 4.9,
+  "tripadvisor_count": 23,
+  "tripadvisor_url": "https://www.tripadvisor.com.eg/Attraction_Review-g294201-d33028807-Reviews-Abu_Khalid_Tourist_Transport_in_Cairo-Cairo_Cairo_Governorate.html"
 }

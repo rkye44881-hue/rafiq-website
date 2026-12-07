@@ -53,6 +53,21 @@
           "type": "number"
         },
         {
+          "name": "tripadvisor_rating",
+          "label": "تقييم تريب أدفايزر (مثال: 4.9)",
+          "type": "number"
+        },
+        {
+          "name": "tripadvisor_count",
+          "label": "عدد التقييمات على تريب أدفايزر (مثال: 23)",
+          "type": "number"
+        },
+        {
+          "name": "tripadvisor_url",
+          "label": "لينك صفحة تريب أدفايزر",
+          "type": "string"
+        },
+        {
           "name": "site_url",
           "label": "رابط الموقع (مثال: https://cairovoyage.com)",
           "type": "string"

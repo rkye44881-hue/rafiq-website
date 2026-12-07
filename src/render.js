@@ -291,6 +291,18 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
   const v2Reviews = () => { const vids = (c.reviews || []).slice(0, 4); return '<section class="v2-rev sec"><div class="wrap v2-rev-grid"><div class="v2-rev-count">' + cnt + '<span>' + esc(V.clients) + '</span><h2>' + esc(V.revTitle) + '</h2><p>' + esc(V.revText) + '</p><a class="v2-btn gold" href="/' + lang + '/reviews/">' + esc(V.revAll) + arrow + '</a></div>'
     + '<div class="v2-rev-vids">' + vids.map(r => '<a class="v2-vid" href="/' + lang + '/reviews/"><img src="/media/reviews/' + esc(r.video) + '-poster.webp" alt="' + esc(V.revTitle) + '" loading="lazy"><span class="v2-play" aria-hidden="true">&#9654;</span></a>').join("") + '</div></div></section>'; };
 
+  /* TripAdvisor: real rating + short excerpts (shown translated, with a link to the originals) */
+  const TAH = { ar: ["تقييمنا على تريب أدفايزر", "من ٥", "تقييم على الموقع", "مقتطفات من تقييمات العملاء على TripAdvisor، مترجمة. اقرأ التقييمات الأصلية كاملة على الموقع.", "اقرأ كل التقييمات"],
+    en: ["Rated on TripAdvisor", "out of 5", "reviews", "Short excerpts from client reviews on TripAdvisor, some translated. Read the full original reviews there.", "Read all reviews"],
+    fr: ["Notre note sur TripAdvisor", "sur 5", "avis", "Extraits d'avis clients sur TripAdvisor, traduits. Lisez les avis originaux complets sur le site.", "Lire tous les avis"],
+    de: ["Unsere Bewertung auf TripAdvisor", "von 5", "Bewertungen", "Kurze Auszüge aus Kundenbewertungen auf TripAdvisor, übersetzt. Die vollständigen Originale finden Sie dort.", "Alle Bewertungen lesen"],
+    it: ["La nostra valutazione su TripAdvisor", "su 5", "recensioni", "Brevi estratti di recensioni su TripAdvisor, tradotti. Leggi le recensioni originali complete sul sito.", "Leggi tutte le recensioni"] }[lang];
+  const taNum = v => ar ? String(v).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]).replace(".", "٫") : String(v);
+  const taDate = ym => { try { return new Intl.DateTimeFormat(lang === "ar" ? "ar-EG" : lang, { month: "long", year: "numeric" }).format(new Date(ym + "-15")); } catch (e) { return ym; } };
+  const v2TA = () => { const list = c.tripadvisor || []; if (!list.length || !set.tripadvisor_url) return "";
+    return '<section class="v2-ta sec" id="s-tripadvisor"><div class="wrap"><div class="v2-ta-head"><div class="v2-ta-score"><b>' + taNum(set.tripadvisor_rating) + '</b><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><small>' + esc(TAH[1]) + '</small><small>' + taNum(set.tripadvisor_count) + ' ' + esc(TAH[2]) + '</small></div><div><h2>' + esc(TAH[0]) + '</h2><p>' + esc(TAH[3]) + '</p></div><a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(set.tripadvisor_url) + '">' + esc(TAH[4]) + arrow + '</a></div>'
+      + '<div class="v2-ta-list">' + list.map(r => '<figure class="v2-ta-card"><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><blockquote>' + esc(r.t[lang] || r.t.en) + '</blockquote><figcaption><b>' + esc(r.n) + '</b><small>' + (r.loc ? esc(r.loc[lang] || r.loc.en) + ' · ' : '') + esc(taDate(r.d)) + '</small></figcaption></figure>').join("") + '</div></div></section>'; };
+
   const explore = () => {
     const visCount = id => id === "tours" ? c.tours.filter(t => t.visible).length : (c.places[id] || []).filter(p => p.visible).length;
     const cats = X.categories.filter(cat => visCount(cat.id) > 0).map(cat => '<button type="button" class="ex-cat" data-cat="' + cat.id + '" aria-expanded="false" aria-pressed="false"><span class="ic">' + ic(CAT_ICONS[cat.id] || "pin") + '</span><b>' + esc(cat.name) + '</b><small>' + esc(L.explore.count.replace("{n}", num(visCount(cat.id)))) + '</small><i class="chev" aria-hidden="true"></i></button>').join("");
@@ -460,7 +472,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
 
   const body = offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + v2Fleet() + v2Reviews() + explore() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + blogTeaser(lang, c) + ncPromo();
+    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + v2Fleet() + v2Reviews() + v2TA() + explore() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + blogTeaser(lang, c) + ncPromo();
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
@@ -606,7 +618,7 @@ function renderReviews(lang, c) {
   const hdr = '<header class="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a><div class="langs" role="group">' + LANGS.map(k => '<a class="lang-pick" href="/' + k + '/reviews/" aria-current="' + (k === lang) + '">' + LANG_BTN[k] + '</a>').join("") + '</div></div></header>';
   const list = cards ? '<div class="rev-grid">' + cards + '</div>' : '<p class="rev-empty">' + esc(R.empty) + '</p>';
   /* TripAdvisor: a navy card at the top of the page, linking to the Abu Khalid reviews (no third-party script, no review text copied) */
-  const TA_URL = "https://www.tripadvisor.com.eg/Attraction_Review-g294201-d33028807-Reviews-Abu_Khalid_Tourist_Transport_in_Cairo-Cairo_Cairo_Governorate.html";
+  const TA_URL = set.tripadvisor_url || "https://www.tripadvisor.com.eg/Attraction_Review-g294201-d33028807-Reviews-Abu_Khalid_Tourist_Transport_in_Cairo-Cairo_Cairo_Governorate.html";
   const TA_UI = {
     ar: ["شوف تقييمات العملاء على TripAdvisor", "تقييمات حقيقية من عملاء زاروا القاهرة مع أبو خالد.", "اقرأ التقييمات"],
     en: ["See client reviews on TripAdvisor", "Real reviews from clients who visited Cairo with Abu Khalid.", "Read reviews"],
@@ -614,7 +626,7 @@ function renderReviews(lang, c) {
     de: ["Kundenbewertungen auf TripAdvisor ansehen", "Echte Bewertungen von Gästen, die mit Abu Khalid in Kairo unterwegs waren.", "Bewertungen lesen"],
     it: ["Guarda le recensioni dei clienti su TripAdvisor", "Recensioni reali di clienti che hanno visitato il Cairo con Abu Khalid.", "Leggi le recensioni"]
   }[lang];
-  const TA = '<div class="ta-card"><span class="ta-stars" aria-hidden="true">★★★★★</span><p class="ta-t">' + esc(TA_UI[0]) + '</p><p class="ta-d">' + esc(TA_UI[1]) + '</p><a class="ta-btn" target="_blank" rel="noopener" href="' + TA_URL + '">' + esc(TA_UI[2]) + '</a></div>';
+  const TA = '<div class="ta-card"><span class="ta-stars" aria-hidden="true">★★★★★</span><p class="ta-t">' + esc(TA_UI[0]) + '</p>' + (set.tripadvisor_rating ? '<p class="ta-t">' + arDigits(set.tripadvisor_rating, lang) + ' / ' + arDigits(5, lang) + ' · ' + arDigits(set.tripadvisor_count, lang) + '</p>' : '') + '<p class="ta-d">' + esc(TA_UI[1]) + '</p><a class="ta-btn" target="_blank" rel="noopener" href="' + TA_URL + '">' + esc(TA_UI[2]) + '</a></div>';
   /* Instagram: the highlight with real client videos, same card style as the TripAdvisor one */
   const IG_URL = "https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTY1MzE5ODc5NDQ2NTg1?story_media_id=3159125926405558390&cnvx=bjJlYm0wZXFuejE2";
   const IG_UI = {

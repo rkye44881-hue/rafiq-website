@@ -1348,3 +1348,21 @@ p,li,.sub,.meta,small{color:inherit}
 .v2-terms{list-style:none;margin:18px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 12px}
 .v2-terms li{display:flex;align-items:center;gap:7px;background:rgba(11,47,55,.78);border:1px solid rgba(220,203,178,.55);color:#F7F5EF;border-radius:999px;padding:8px 14px;font-size:.9rem;font-weight:600;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .v2-terms svg{width:18px;height:18px;fill:none;stroke:#C9A04A;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* TripAdvisor rating + excerpts */
+.v2-ta{background:#F7F5EF}
+.v2-ta-head{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(16px,3vw,40px);align-items:center;margin-bottom:clamp(20px,3vw,36px)}
+.v2-ta-score{display:grid;justify-items:center;gap:4px;background:#103F49;color:#F7F5EF;border-radius:22px;padding:18px 26px;min-width:150px}
+.v2-ta-score b{font:700 3.2rem/1 "Cormorant Garamond",Amiri,serif;color:#F7F5EF}
+.v2-ta-score small{color:#DCCBB2;font-size:.85rem;line-height:1.3}
+.v2-ta-dots{color:#00AA6C;letter-spacing:2px;font-size:1rem}
+.v2-ta-score .v2-ta-dots{color:#34E0A1}
+.v2 .v2-ta-head h2{color:#103F49;margin:0 0 6px;font-size:clamp(1.6rem,3vw,2.3rem)}
+.v2-ta-head p{margin:0;color:#24343A;opacity:.85;max-width:56ch;font-size:.92rem}
+.v2-ta-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.v2-ta-card{margin:0;background:#fff;border:1px solid #DCCBB2;border-radius:20px;padding:20px;display:grid;gap:12px;align-content:start}
+.v2-ta-card blockquote{margin:0;color:#24343A;line-height:1.75;font-size:.95rem}
+.v2-ta-card figcaption{display:grid;gap:2px;border-top:1px solid #EFE6D8;padding-top:10px}
+.v2-ta-card figcaption b{color:#103F49}.v2-ta-card figcaption small{color:#5A6A6F;font-size:.82rem}
+@media (max-width:980px){.v2-ta-head{grid-template-columns:auto 1fr}.v2-ta-head .v2-btn{grid-column:1/-1;justify-self:start}.v2-ta-list{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.v2-ta-card{scroll-snap-align:start}}
+@media (max-width:560px){.v2-ta-head{grid-template-columns:1fr}.v2-ta-score{justify-self:start}}
