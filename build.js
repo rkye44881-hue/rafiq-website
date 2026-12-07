@@ -63,7 +63,8 @@ for (const lang of LANGS) {
   }
 }
 
-fs.copyFileSync(path.join(ROOT, "src/style.css"), path.join(OUT, "assets/style.css"));
+/* the stylesheet ships without comments and line breaks (smaller download, same rules) */
+fs.writeFileSync(path.join(OUT, "assets/style.css"), fs.readFileSync(path.join(ROOT, "src/style.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n").replace(/\n+/g, "\n").trim());
 fs.copyFileSync(path.join(ROOT, "src/guide-search.js"), path.join(OUT, "assets/guide-search.js"));
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
   fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8"));

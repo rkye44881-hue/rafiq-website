@@ -1240,3 +1240,74 @@ p,li,.sub,.meta,small{color:inherit}
 .v2-mq-w{display:inline-flex;align-items:center;gap:10px}
 .v2-mq-ic{width:30px;height:30px;flex:none;fill:none;stroke:#B08A3A;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:520px){.v2-mq-ic{width:24px;height:24px}}
+
+/* ===== brand pass (from the design report): only the logo colours (lapis navy, gold, sand), display serif for headings, readable contrast ===== */
+.v2{--v2-ink:#1B2B57;--v2-ink2:#14213F;--v2-grey:#1B2B57;--v2-gold:#C9A04A;--v2-gold2:#E4C987;--v2-gold-dk:#8A6D2E;--v2-gold-lg:#A8822F;--v2-sand:#F4EEE3;--v2-line:rgba(201,160,74,.32)}
+.v2 .v2-copy h1,.v2 .v2-head h2,.v2 .sec-head h2,.v2 .v2-air-head h2,.v2 .v2-ftx h3,.v2 .v2-rev-count h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;letter-spacing:-.005em}
+.v2.ar .v2-copy h1,.v2.ar .v2-head h2,.v2.ar .sec-head h2,.v2.ar .v2-air-head h2,.v2.ar .v2-ftx h3,.v2.ar .v2-rev-count h2{font-family:"Amiri","IBM Plex Sans Arabic",serif;font-weight:700;letter-spacing:0;line-height:1.35}
+.v2 .v2-copy h1{color:var(--v2-ink)}
+.v2 .v2-copy h1 em,.v2 .v2-copy h1 strong,.v2 .v2-head h2 em,.v2 .v2-head h2 strong{color:var(--v2-gold-lg)}
+.v2 .logo .l2,.v2-eyebrow,.v2 .eyebrow{color:var(--v2-gold-dk)}
+.v2 .v2-rev .eyebrow,.v2 .dark-band .eyebrow{color:var(--v2-gold2)}
+.v2-happy b{color:var(--v2-ink)}
+.v2-sub{color:#2B3550}
+/* airport band in lapis instead of bright blue */
+.v2-air-bg::after{background:linear-gradient(180deg,rgba(27,43,87,.90),rgba(20,33,63,.86) 60%,rgba(14,22,44,.94))}
+.v2 .v2-air-head h2 em,.v2 .v2-air-head h2 strong{color:var(--v2-gold2)}
+.v2 .v2-air #bk-send.v2-send{background:var(--v2-ink)}
+.v2 .v2-air #bk-send.v2-send:hover{background:var(--v2-gold);color:var(--v2-ink)}
+.v2-air .v2-tabs button[aria-pressed="true"],.v2-tabs button[aria-pressed="true"]{background:var(--v2-ink);border-color:var(--v2-ink);color:#fff}
+.v2-ret input{accent-color:var(--v2-ink)}
+.v2-air .v2-fl,.v2-fl{color:#5B4719}
+.v2-f input::placeholder{color:#767676}
+.v2-note{color:#6B6B6B}
+/* fleet: gold from the logo instead of yellow */
+.v2-ftabs button[aria-selected="true"]{box-shadow:inset 0 -3px 0 var(--v2-gold);color:var(--v2-ink)}
+.v2-fbook{background:var(--v2-gold);color:var(--v2-ink);box-shadow:0 6px 16px rgba(201,160,74,.35)}
+.v2-fbook:hover{background:var(--v2-gold2)}
+.v2-fdots i.on{background:var(--v2-gold)}
+/* moving strip on sand, lapis words, gold drawings */
+.v2-marquee{background:linear-gradient(90deg,#EFE6D4,#F7F1E6 50%,#EFE6D4)}
+.v2-mq-track span{color:var(--v2-ink)}
+.v2-ankh{color:var(--v2-gold)}
+.v2-mq-ic{stroke:var(--v2-gold-dk)}
+/* buttons and pills in lapis */
+.v2-btn.dark{background:var(--v2-ink);border-color:var(--v2-ink)}
+.v2-btn.line{border-color:var(--v2-ink);color:var(--v2-ink)}
+.v2-pill-bot i{background:var(--v2-ink)}
+.v2-big{border-color:var(--v2-gold2)}
+.v2 .lang-pick[aria-current="true"]{background:var(--v2-ink)}
+.v2-route .v2-r-ic path{stroke:var(--v2-gold-dk)}
+.v2-route .v2-r-car rect{fill:#0E1426}
+/* hero quick search */
+.v2-search{position:relative;display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid rgba(27,43,87,.18);border-radius:999px;padding:4px 18px;max-width:440px;box-shadow:0 6px 18px rgba(27,43,87,.06)}
+.v2-search:focus-within{border-color:var(--v2-gold)}
+.v2-search>svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--v2-ink);stroke-width:1.8;stroke-linecap:round}
+.v2-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;padding:10px 0;font-size:.95rem;color:var(--v2-ink)}
+.v2-search input::placeholder{color:#6B6B6B}
+.v2-qr{position:absolute;top:calc(100% + 6px);inset-inline:0;z-index:30;background:#fff;border:1px solid rgba(27,43,87,.12);border-radius:18px;box-shadow:0 18px 40px rgba(27,43,87,.16);padding:6px;display:grid;max-height:340px;overflow:auto}
+.v2-qr a{display:grid;gap:1px;padding:9px 14px;border-radius:12px;text-decoration:none;color:var(--v2-ink)}
+.v2-qr a:hover,.v2-qr a:focus{background:var(--v2-sand)}
+.v2-qr a b{font-weight:600;font-size:.95rem}
+.v2-qr a small{color:#6B6B6B;font-size:.8rem}
+.v2-qr a.v2-qr-wa{color:var(--v2-gold-dk);font-weight:700;border-top:1px solid rgba(0,0,0,.06);border-radius:0 0 12px 12px;margin-top:4px}
+/* floating book bar (after the top of the page), on desktop too */
+.v2 .fab{display:none}
+.v2 .m-bar{position:fixed;z-index:45;display:grid;grid-template-columns:auto auto;gap:8px;bottom:calc(16px + env(safe-area-inset-bottom,0px));inset-inline:auto;left:50%;transform:translate(-50%,140%);background:rgba(27,43,87,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--v2-line);border-radius:999px;padding:6px;transition:transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:0 16px 40px rgba(14,22,44,.35)}
+.v2-scrolled .v2 .m-bar,body.v2-scrolled .v2 .m-bar{transform:translate(-50%,0)}
+.v2 .m-bar a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.95rem;border:0}
+.v2 .m-bar .m-book{background:var(--v2-gold);color:var(--v2-ink)}
+.v2 .m-bar .m-wa{background:transparent;color:#fff}
+@media (max-width:980px){.v2 .m-bar{left:12px;right:12px;transform:translateY(140%);grid-template-columns:1fr 1fr}body.v2-scrolled .v2 .m-bar{transform:none}}
+@media (prefers-reduced-motion:reduce){.v2 .m-bar{transition:none}}
+/* contrast fixes (WCAG 4.5:1 for small text) */
+.v2 .v2-head .eyebrow,.v2-eyebrow{color:#6E5519}
+.v2 .nc-card .eyebrow{color:var(--v2-gold2)}
+.v2-btn.gold{color:var(--v2-ink)}
+/* "find us on the map" (Google Business Profile location) */
+.map-row{margin-top:18px;display:flex;justify-content:center}
+.map-btn svg,.map-link svg{width:18px;height:18px;flex:none}
+.map-link{display:inline-flex;align-items:center;gap:6px}
+/* dark bands in the logo's lapis navy on the new home page */
+.v2 .dark-band,.v2 .sec.dark-band,.v2 #s-contact,.v2 .foot{background:linear-gradient(180deg,#1B2B57,#14213F)}
+.v2 .dark-band .cbox,.v2 #s-contact .cbox{background:rgba(255,255,255,.05);border-color:rgba(228,201,135,.25)}

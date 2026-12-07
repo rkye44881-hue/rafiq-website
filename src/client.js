@@ -178,6 +178,30 @@
     const select = () => { const el = b.closest(".cbox").querySelector(".v"); const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
     try { navigator.clipboard.writeText(b.dataset.copy).then(done, select); } catch (e) { select(); }
   }));
+
+  /* ---------- home v2: quick place search in the hero → WhatsApp ---------- */
+  const q = document.getElementById("v2q"), qr = document.getElementById("v2qr");
+  if (q && qr) {
+    const norm = s => String(s || "").toLowerCase().normalize("NFKD").replace(/[ً-ْـ̀-ͯ]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه");
+    const list = [];
+    ((L.where && L.where.items) || []).forEach(([, t, msg]) => list.push({ n: t, area: "", msg: L.wa.service.replace("{t}", msg) }));
+    Object.values(D.places || {}).forEach(arr => arr.forEach(p => list.push({ n: p.n, a: p.a, area: p.area, msg: L.wa.place.replace("{p}", p.n) })));
+    (D.tours || []).forEach(t => list.push({ n: t.n, area: t.city, msg: L.wa.tour.replace("{t}", t.n) }));
+    list.forEach(x => { x.k = norm([x.n, x.a, x.area].join(" ")); });
+    const render = () => {
+      const v = norm(q.value.trim());
+      if (v.length < 2) { qr.hidden = true; qr.innerHTML = ""; return; }
+      const hits = list.filter(x => x.k.includes(v)).slice(0, 6);
+      qr.innerHTML = hits.map(x => '<a target="_blank" rel="noopener" href="' + esc(wa(x.msg)) + '"><b>' + esc(x.n) + '</b>' + (x.area ? '<small>' + esc(x.area) + '</small>' : '') + '</a>').join("")
+        + '<a class="v2-qr-wa" target="_blank" rel="noopener" href="' + esc(wa(L.wa.place.replace("{p}", q.value.trim()))) + '">' + esc(q.dataset.empty) + '</a>';
+      qr.hidden = false;
+    };
+    q.addEventListener("input", render);
+    q.addEventListener("focus", render);
+    document.addEventListener("click", e => { if (!e.target.closest(".v2-search")) qr.hidden = true; });
+    q.addEventListener("keydown", e => { if (e.key === "Escape") { qr.hidden = true; q.blur(); } });
+  }
+
 })();
 
 /* ---------- gentle reveal while scrolling ----------
@@ -282,4 +306,11 @@
   tabs.forEach(t => t.addEventListener("click", () => show(+t.dataset.car)));
   dots.forEach(d => d.addEventListener("click", () => show(+d.dataset.car)));
   document.querySelectorAll(".v2-farr").forEach(b => b.addEventListener("click", () => show(cur + (b.classList.contains("next") ? 1 : -1))));
+})();
+
+/* home v2: the book bar floats at the bottom once the visitor scrolls past the top of the page (desktop and phone) */
+(function () {
+  if (!document.querySelector(".v2")) return;
+  const onScroll = () => document.body.classList.toggle("v2-scrolled", window.scrollY > 520);
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
 })();

@@ -103,6 +103,8 @@ function libraryStrip(lang, c) {
     + '<div class="ms-marquee"><div class="ms-track" style="--n:' + c.library.length + '">' + once + twice + '</div></div></section>';
 }
 
+const MAP_LINK = { ar: "موقعنا على الخريطة", en: "Find us on the map", fr: "Nous trouver sur la carte", de: "Auf der Karte finden", it: "Trovaci sulla mappa" };
+const mapLink = (set, lang, cls) => set.maps_url ? '<a class="' + (cls || "map-link") + '" target="_blank" rel="noopener" href="' + esc(set.maps_url) + '"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>' + MAP_LINK[lang] + '</a>' : "";
 const FOLLOW = { ar: "تابعنا", en: "Follow us", fr: "Suivez-nous", de: "Folgen Sie uns", it: "Seguici" };
 function socials(set, lang) {
   const links = [["instagram_url", "Instagram"], ["tiktok_url", "TikTok"], ["facebook_url", "Facebook"], ["x_url", "X"]]
@@ -124,11 +126,11 @@ const cairoToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Ca
 
 /* new home page (v2): the few words it adds, per language */
 const V2_UI = {
-  ar: { stops: ["المطار", "المتحف الكبير", "الأهرامات", "خان الخليلي"], gem: "المتحف المصري الكبير", air: { title: "توصيل المطار *براحة وفخامة*", sub: "استقبال من مطار القاهرة أو توصيل إليه بسيارة نظيفة وسائق يتابع موعد رحلتك. السعر ثابت قبل أن تتحرك." }, ret: "رحلة عودة", retMsg: "مع رحلة عودة", book: "احجز", map: "من المطار لأي مكان في مصر", pyr: "الأهرامات", clients: "عميل سعيد", years: "سنة على الطريق", tourism: "سنة في السياحة", send: "احجز على واتساب", words: ["استكشف", "عيش التجربة", "استمتع", "مصر", "القاهرة", "الأهرامات", "الإسكندرية", "الساحل"], revTitle: "آراء عملائنا بالفيديو", revText: "عملاء حقيقيون يحكون عن رحلاتهم معنا، بصوتهم.", revAll: "شاهد كل الآراء" },
-  en: { stops: ["Airport", "Grand Museum", "Pyramids", "Khan el-Khalili"], gem: "the Grand Egyptian Museum", air: { title: "Airport transfers, *in comfort and style*", sub: "Pick-up from or drop-off at Cairo Airport in a clean car, with a driver who follows your flight time. A fixed price before you ride." }, ret: "Return trip", retMsg: "With a return trip", book: "Book", map: "From the airport to anywhere in Egypt", pyr: "The Pyramids", clients: "happy clients", years: "years on the road", tourism: "years in tourism", send: "Book on WhatsApp", words: ["Explore", "Experience", "Enjoy", "Egypt", "Cairo", "Pyramids", "Alexandria", "North Coast"], revTitle: "Our clients, on video", revText: "Real clients talking about their trips with us, in their own words.", revAll: "Watch all reviews" },
-  fr: { stops: ["Aéroport", "Grand Musée", "Pyramides", "Khan el-Khalili"], gem: "le Grand Musée Égyptien", air: { title: "Transferts aéroport, *confort et élégance*", sub: "Prise en charge ou dépose à l'aéroport du Caire, voiture propre et chauffeur qui suit l'heure de votre vol. Prix fixe avant le départ." }, ret: "Aller-retour", retMsg: "Avec retour", book: "Réserver", map: "De l'aéroport partout en Égypte", pyr: "Les Pyramides", clients: "clients satisfaits", years: "ans sur la route", tourism: "ans dans le tourisme", send: "Réserver sur WhatsApp", words: ["Explorer", "Vivre", "Profiter", "Égypte", "Le Caire", "Pyramides", "Alexandrie", "Côte Nord"], revTitle: "Nos clients en vidéo", revText: "De vrais clients parlent de leur voyage avec nous, avec leurs mots.", revAll: "Voir tous les avis" },
-  de: { stops: ["Flughafen", "Großes Museum", "Pyramiden", "Khan el-Khalili"], gem: "das Große Ägyptische Museum", air: { title: "Flughafentransfer, *bequem und stilvoll*", sub: "Abholung oder Fahrt zum Flughafen Kairo im sauberen Auto, mit einem Fahrer, der Ihre Flugzeit verfolgt. Festpreis vor der Fahrt." }, ret: "Rückfahrt", retMsg: "Mit Rückfahrt", book: "Buchen", map: "Vom Flughafen überall hin in Ägypten", pyr: "Die Pyramiden", clients: "zufriedene Kunden", years: "Jahre am Steuer", tourism: "Jahre im Tourismus", send: "Über WhatsApp buchen", words: ["Entdecken", "Erleben", "Genießen", "Ägypten", "Kairo", "Pyramiden", "Alexandria", "Nordküste"], revTitle: "Unsere Kunden im Video", revText: "Echte Kunden erzählen von ihrer Reise mit uns, in eigenen Worten.", revAll: "Alle Bewertungen ansehen" },
-  it: { stops: ["Aeroporto", "Grande Museo", "Piramidi", "Khan el-Khalili"], gem: "il Grande Museo Egizio", air: { title: "Transfer aeroporto, *comodità e stile*", sub: "Prelievo o accompagnamento all'aeroporto del Cairo in un'auto pulita, con un autista che segue l'orario del tuo volo. Prezzo fisso prima di partire." }, ret: "Andata e ritorno", retMsg: "Con ritorno", book: "Prenota", map: "Dall'aeroporto ovunque in Egitto", pyr: "Le Piramidi", clients: "clienti soddisfatti", years: "anni alla guida", tourism: "anni nel turismo", send: "Prenota su WhatsApp", words: ["Esplora", "Vivi", "Goditi", "Egitto", "Il Cairo", "Piramidi", "Alessandria", "Costa Nord"], revTitle: "I nostri clienti in video", revText: "Clienti veri raccontano il loro viaggio con noi, con parole loro.", revAll: "Guarda tutte le recensioni" }
+  ar: { searchPh: "ابحث عن مكان: المتحف، الأهرامات، المطار…", searchWa: "لم تجد المكان؟ راسلنا على واتساب ←", stops: ["المطار", "المتحف الكبير", "الأهرامات", "خان الخليلي"], gem: "المتحف المصري الكبير", air: { title: "توصيل المطار *براحة وفخامة*", sub: "استقبال من مطار القاهرة أو توصيل إليه بسيارة نظيفة وسائق يتابع موعد رحلتك. السعر ثابت قبل أن تتحرك." }, ret: "رحلة عودة", retMsg: "مع رحلة عودة", book: "احجز", map: "من المطار لأي مكان في مصر", pyr: "الأهرامات", clients: "عميل سعيد", years: "سنة على الطريق", tourism: "سنة في السياحة", send: "احجز على واتساب", words: ["استكشف", "عيش التجربة", "استمتع", "مصر", "القاهرة", "الأهرامات", "الإسكندرية", "الساحل"], revTitle: "آراء عملائنا بالفيديو", revText: "عملاء حقيقيون يحكون عن رحلاتهم معنا، بصوتهم.", revAll: "شاهد كل الآراء" },
+  en: { searchPh: "Search a place: museum, pyramids, airport…", searchWa: "Not listed? Message us on WhatsApp →", stops: ["Airport", "Grand Museum", "Pyramids", "Khan el-Khalili"], gem: "the Grand Egyptian Museum", air: { title: "Airport transfers, *in comfort and style*", sub: "Pick-up from or drop-off at Cairo Airport in a clean car, with a driver who follows your flight time. A fixed price before you ride." }, ret: "Return trip", retMsg: "With a return trip", book: "Book", map: "From the airport to anywhere in Egypt", pyr: "The Pyramids", clients: "happy clients", years: "years on the road", tourism: "years in tourism", send: "Book on WhatsApp", words: ["Explore", "Experience", "Enjoy", "Egypt", "Cairo", "Pyramids", "Alexandria", "North Coast"], revTitle: "Our clients, on video", revText: "Real clients talking about their trips with us, in their own words.", revAll: "Watch all reviews" },
+  fr: { searchPh: "Chercher un lieu : musée, pyramides, aéroport…", searchWa: "Pas dans la liste ? Écrivez-nous sur WhatsApp →", stops: ["Aéroport", "Grand Musée", "Pyramides", "Khan el-Khalili"], gem: "le Grand Musée Égyptien", air: { title: "Transferts aéroport, *confort et élégance*", sub: "Prise en charge ou dépose à l'aéroport du Caire, voiture propre et chauffeur qui suit l'heure de votre vol. Prix fixe avant le départ." }, ret: "Aller-retour", retMsg: "Avec retour", book: "Réserver", map: "De l'aéroport partout en Égypte", pyr: "Les Pyramides", clients: "clients satisfaits", years: "ans sur la route", tourism: "ans dans le tourisme", send: "Réserver sur WhatsApp", words: ["Explorer", "Vivre", "Profiter", "Égypte", "Le Caire", "Pyramides", "Alexandrie", "Côte Nord"], revTitle: "Nos clients en vidéo", revText: "De vrais clients parlent de leur voyage avec nous, avec leurs mots.", revAll: "Voir tous les avis" },
+  de: { searchPh: "Ort suchen: Museum, Pyramiden, Flughafen…", searchWa: "Nicht dabei? Schreiben Sie uns auf WhatsApp →", stops: ["Flughafen", "Großes Museum", "Pyramiden", "Khan el-Khalili"], gem: "das Große Ägyptische Museum", air: { title: "Flughafentransfer, *bequem und stilvoll*", sub: "Abholung oder Fahrt zum Flughafen Kairo im sauberen Auto, mit einem Fahrer, der Ihre Flugzeit verfolgt. Festpreis vor der Fahrt." }, ret: "Rückfahrt", retMsg: "Mit Rückfahrt", book: "Buchen", map: "Vom Flughafen überall hin in Ägypten", pyr: "Die Pyramiden", clients: "zufriedene Kunden", years: "Jahre am Steuer", tourism: "Jahre im Tourismus", send: "Über WhatsApp buchen", words: ["Entdecken", "Erleben", "Genießen", "Ägypten", "Kairo", "Pyramiden", "Alexandria", "Nordküste"], revTitle: "Unsere Kunden im Video", revText: "Echte Kunden erzählen von ihrer Reise mit uns, in eigenen Worten.", revAll: "Alle Bewertungen ansehen" },
+  it: { searchPh: "Cerca un luogo: museo, piramidi, aeroporto…", searchWa: "Non c’è? Scrivici su WhatsApp →", stops: ["Aeroporto", "Grande Museo", "Piramidi", "Khan el-Khalili"], gem: "il Grande Museo Egizio", air: { title: "Transfer aeroporto, *comodità e stile*", sub: "Prelievo o accompagnamento all'aeroporto del Cairo in un'auto pulita, con un autista che segue l'orario del tuo volo. Prezzo fisso prima di partire." }, ret: "Andata e ritorno", retMsg: "Con ritorno", book: "Prenota", map: "Dall'aeroporto ovunque in Egitto", pyr: "Le Piramidi", clients: "clienti soddisfatti", years: "anni alla guida", tourism: "anni nel turismo", send: "Prenota su WhatsApp", words: ["Esplora", "Vivi", "Goditi", "Egitto", "Il Cairo", "Piramidi", "Alessandria", "Costa Nord"], revTitle: "I nostri clienti in video", revText: "Clienti veri raccontano il loro viaggio con noi, con parole loro.", revAll: "Guarda tutte le recensioni" }
 };
 function renderPage(lang, c, page) {
   page = page || "home";
@@ -236,12 +238,13 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
   const v2Hero = () => '<section class="v2-hero" id="top"><div class="v2-frame">'
     + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
     + '<div class="v2-ctas"><a class="v2-btn dark" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
+    + '<div class="v2-search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="v2q" type="search" autocomplete="off" placeholder="' + esc(V.searchPh) + '" aria-label="' + esc(V.searchPh) + '" data-empty="' + esc(V.searchWa) + '"><div class="v2-qr" id="v2qr" hidden></div></div>'
     + '<div class="v2-happy"><span class="v2-faces">' + [1, 2, 3].map(i => '<img src="/media/home/client-' + i + '.webp" alt="" width="60" height="60">').join("") + '</span><span><b>' + clients + '+</b><small>' + esc(V.clients) + '</small></span></div>'
     + '<h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p></div>'
     + '<div class="v2-cards">'
-    + '<a class="v2-card v2-small" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.gem)) + '">' + img("/media/hero-jetour-t2-arches.webp", V.gem) + corner + '</a>'
+    + '<a class="v2-card v2-small" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.gem)) + '">' + img("/media/home/card-jetour-gem.webp", V.gem) + corner + '</a>'
     + '<div class="v2-map" aria-hidden="true">' + v2Route() + '<span class="v2-map-t">' + esc(V.map) + '</span></div>'
-    + '<a class="v2-card v2-big" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.pyr)) + '">' + heroImg("/media/home/pyramids-card.webp", V.pyr) + '<span class="v2-pill v2-pill-top">' + esc(V.pyr) + '</span>' + corner + '<span class="v2-pill v2-pill-bot">' + esc(V.send) + ' <i>' + (ar ? "&#8598;" : "&#8599;") + '</i></span></a>'
+    + '<a class="v2-card v2-big" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.pyr)) + '">' + '<img src="/media/home/pyramids-card.webp" alt="' + esc(V.pyr) + '" width="720" height="700" fetchpriority="high">' + '<span class="v2-pill v2-pill-top">' + esc(V.pyr) + '</span>' + corner + '<span class="v2-pill v2-pill-bot">' + esc(V.send) + ' <i>' + (ar ? "&#8598;" : "&#8599;") + '</i></span></a>'
     + '</div></div></section>';
   /* one small line drawing beside each word of the moving strip (same order in every language) */
   const MQ_ICONS = [
@@ -264,7 +267,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     + '<div class="v2-fstage">' + c.fleet.map((f, i) => '<article class="v2-fcar" data-car="' + i + '"' + (i ? ' hidden' : '') + '><div class="v2-fpic"><button type="button" class="v2-farr prev" aria-label="&lsaquo;">' + "&lsaquo;" + '</button>' + img(f.image, f["name_" + lang]) + '<button type="button" class="v2-farr next" aria-label="&rsaquo;">' + "&rsaquo;" + '</button><p class="v2-fcap">' + esc(carShort(f["name_" + lang])) + '</p></div>'
       + '<div class="v2-ftx"><p class="eyebrow">' + esc(String(f["name_" + lang]).split("·")[0].trim()) + '</p><h3>' + esc(carShort(f["name_" + lang])) + '</h3><p>' + esc(f["desc_" + lang]) + '</p><div class="v2-fspec"><span>' + ic("user") + num(f.seats) + ' ' + esc(L.seats) + '</span>' + (f.bags != null ? '<span>' + ic("bag") + num(f.bags) + ' ' + esc(L.bags) + '</span>' : '') + '</div><a class="v2-fbook" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", f["name_" + lang])) + '">' + esc(V.book) + '</a></div></article>').join("") + '</div>'
     + '<div class="v2-fdots">' + c.fleet.map((f, i) => '<i data-car="' + i + '"' + (i ? '' : ' class="on"') + '></i>').join("") + '</div></div></section>';
-  const V2_CITY_IMG = { cairo: "/media/library/pyramids-of-giza.webp", alex: "/media/city-alexandria-qaitbay.webp", sahel: "/media/library/marina-north-coast-pool.webp", egypt: "/media/city-egypt-desert-road.webp" };
+  const V2_CITY_IMG = { cairo: "/media/home/mosaic-cairo.webp", alex: "/media/home/mosaic-alex.webp", sahel: "/media/home/mosaic-sahel.webp", egypt: "/media/home/mosaic-egypt.webp" };
   const v2Places = () => '<section class="v2-places sec" id="s-cities"><div class="wrap"><div class="v2-head"><div>' + '<p class="eyebrow">' + esc(X.sections.cities.eyebrow) + '</p><h2>' + md(X.sections.cities.title) + '</h2></div><p>' + esc(X.sections.cities.intro || "") + '</p></div>'
     + '<div class="v2-mosaic">' + X.cities.map((ct, i) => '<a class="v2-pc v2-pc' + i + '" ' + (ct.id === "sahel" ? 'href="/' + lang + '/north-coast/"' : 'target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", ct.name)) + '"') + '>' + img(V2_CITY_IMG[ct.id] || (set.city_images || {})[ct.id], ct.name) + '<span class="v2-pc-tx"><b>' + esc(ct.name) + '</b><small>' + esc((ct.chips || []).slice(0, 3).join(" · ")) + '</small></span><span class="v2-pc-go" aria-hidden="true">' + (ar ? "&#8598;" : "&#8599;") + '</span></a>').join("")
     + '</div></div></section>';
@@ -328,10 +331,10 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     return '<section class="sec dark-band contact" id="s-contact"><div class="wrap">' + secHead(X.sections.contact) + '<div class="grid">'
       + '<div class="cbox"><span class="k">' + esc(C.wa) + '</span><span class="v">' + esc(phone) + '</span><div class="acts"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(C.open) + '</a><button class="btn btn-ghost" type="button" data-copy="' + esc(phone) + '">' + ic("copy") + '<span>' + esc(C.copy) + '</span></button></div></div>'
       + '<div class="cbox"><span class="k">' + esc(C.email) + '</span><span class="v">' + esc(set.email) + '</span><div class="acts"><a class="btn btn-ghost" href="mailto:' + esc(set.email) + '">' + ic("mail") + esc(C.mail) + '</a><button class="btn btn-ghost" type="button" data-copy="' + esc(set.email) + '">' + ic("copy") + '<span>' + esc(C.copy) + '</span></button></div></div>'
-      + '</div></div></section>';
+      + '</div>' + (set.maps_url ? '<p class="map-row">' + mapLink(set, lang, "btn btn-ghost map-btn") + '</p>' : '') + '</div></section>';
   };
 
-  const footer = () => '<footer class="foot"><div class="wrap"><span class="logo">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></span><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '. ' + esc(X.footer) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
+  const footer = () => '<footer class="foot"><div class="wrap"><span class="logo">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></span><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '. ' + esc(X.footer) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '<a class="fab" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '" aria-label="WhatsApp">' + ic("chat") + '<span>' + esc(L.whatsapp) + '</span></a>';
 
   const ncPromo = () => { const P = N.promo; return '<section class="nc-promo" id="s-north-coast"><div class="wrap"><a class="nc-card" href="/' + lang + '/north-coast/"><div class="nc-pic">' + (NC.hero_image ? '<img src="' + esc(NC.hero_image) + '" alt="' + esc(N.nav) + '" loading="lazy">' : scene("sahel")) + '</div><div class="nc-tx"><p class="eyebrow">' + esc(P.eyebrow) + '</p><h2>' + md(P.title) + '</h2><p>' + esc(P.text) + '</p><div class="hero-pills">' + P.chips.map((t, i) => '<span>' + ic(["car", "clock", "fork", "music"][i % 4]) + esc(t) + '</span>').join("") + '</div><span class="btn btn-acc">' + ic("wave") + esc(P.button) + arrow + '</span></div></a></div></section>'; };
@@ -416,6 +419,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     founder: { "@type": "Person", name: lang === "ar" ? set.founder_ar : set.founder_en },
     image: set.hero_image ? base + set.hero_image : undefined, logo: base + "/favicon.svg",
     address: { "@type": "PostalAddress", addressLocality: "Cairo", addressCountry: "EG" },
+    hasMap: set.maps_url || undefined,
     areaServed: ["Cairo", "Giza", "Alexandria", "North Coast", "Egypt"].map(n => ({ "@type": "Place", name: n })),
     knowsLanguage: ["ar", "en", "fr", "de"], openingHours: "Mo-Su 00:00-23:59",
     makesOffer: services.map(s => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s["title_" + lang], description: s["desc_" + lang] } }))
@@ -431,6 +435,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     + '<meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(desc) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + base + '/' + lang + '/' + path + '"><meta property="og:site_name" content="' + esc(set.brand_latin) + '"><meta property="og:locale" content="' + OG_LOCALE[lang] + '">' + ((sahel ? NC.hero_image : set.hero_image) ? '<meta property="og:image" content="' + esc(base + (sahel ? NC.hero_image : set.hero_image)) + '"><meta name="twitter:card" content="summary_large_image">' : '')
     + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0C0A1F">'
     
+    + (!sahel && !offersPg ? '<link rel="preload" as="image" href="/media/home/pyramids-card.webp" fetchpriority="high">' : '')
     + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
     + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">'
     + ld(business) + (offersPg ? ld({ "@context": "https://schema.org", "@type": "OfferCatalog", name: OU.title, url: base + "/" + lang + "/offers/", itemListElement: offers.filter(o => o.end >= today && o.price != null).map(o => ({ "@type": "Offer", name: o["title_" + lang], description: String(o["points_" + lang] || "").split("\n").join(" · "), price: o.price, priceCurrency: "USD", validFrom: o.start, validThrough: o.end, availability: "https://schema.org/InStock", url: base + "/" + lang + "/offers/" })) }) : ld(faqLd)) + analytics(lang, c.settings).head
@@ -484,7 +489,7 @@ function renderGuide(lang, c) {
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(U.title) + '</h1><p class="sub">' + esc(U.intro) + '</p></div></section>'
     + '<section class="sec guide-list"><div class="wrap">' + cities.map(([cn, cat, first]) => city(cat, cn, first)).join("") + tips + svc + '</div></section>'
     + libraryStrip(lang, c)
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body
     + '<script type="application/json" id="data">' + JSON.stringify({ lang, brand, whatsapp: set.whatsapp, labels: c.labels[lang], categories: [], places: {}, tours: [] }).replace(/</g, "\\u003c") + '</script>'
     + '</body></html>';
@@ -515,7 +520,7 @@ function renderGallery(lang, c) {
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(G.title) + '</h1><p class="sub">' + esc(G.intro) + '</p><p class="sub">' + esc(G.more) + '</p></div></section>'
     + '<section class="sec gal-sec"><div class="wrap"><div class="gal">' + figs + '</div></div></section>'
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
@@ -550,7 +555,7 @@ function renderDriverPage(lang, c) {
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.faq_title) + '</h2>' + T.faq.map(f => '<details class="gcity"><summary><span>' + esc(f[0]) + '</span></summary><p class="gp-h" style="padding:14px 18px">' + esc(f[1]) + '</p></details>').join("") + '</div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + longCopy(lang, "driver")
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
@@ -608,7 +613,7 @@ function renderReviews(lang, c) {
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(R.title) + '</h1><p class="sub">' + esc(R.intro) + '</p></div></section>'
     + '<section class="sec"><div class="wrap"><div class="ta-row">' + TA + IG + '</div>' + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
     + longCopy(lang, "reviews")
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 const L_HELLO = lang => ({ ar: "مرحبًا {B}، عايز أحجز رحلة.", en: "Hello {B}, I'd like to book a trip.", fr: "Bonjour {B}, je souhaite réserver un voyage.", de: "Hallo {B}, ich möchte eine Reise buchen.", it: "Ciao {B}, vorrei prenotare un viaggio." })[lang];
@@ -638,7 +643,7 @@ function renderAbout(lang, c) {
     + '<blockquote class="ab-quote">' + esc(A.quote) + '</blockquote>'
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(A.cta) + '</a></p></div></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
@@ -678,7 +683,7 @@ function blogHeader(lang, c, section) {
 }
 function blogFoot(lang, c) {
   const set = c.settings, ar = lang === "ar", brand = ar ? set.brand_ar : set.brand_latin;
-  return '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>';
+  return '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>';
 }
 function renderBlog(lang, c) {
   const B = BLOG_UI[lang], set = c.settings, base = (set.site_url || "").replace(/\/$/, "");
@@ -750,7 +755,7 @@ function renderPrices(lang, c) {
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa("Hello {B}") + '">' + ic("chat") + esc(P.cta) + '</a> <a class="svc-more" href="/' + lang + '/offers/">' + esc(P.offer_link) + '</a></p></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + longCopy(lang, "prices")
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
@@ -798,7 +803,7 @@ function renderEncyclopedia(lang, c) {
     + '<section class="sec guide-hero enc-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(U.title) + '</h1><p class="sub">' + esc(E.subtitle) + '</p></div></section>'
     + '<section class="sec enc-sec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p></div>' + toc + front + body + cta + '</div></section>'
     + guideListOnly(lang, c)
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '</div>' + analytics(lang, set).body + '<script src="/assets/guide-search.js?v=' + c.version + '" defer></script></body></html>';
 }
 
