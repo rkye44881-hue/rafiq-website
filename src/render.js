@@ -122,6 +122,14 @@ const OFFERS_UI = {
 /* today's date in Cairo as YYYY-MM-DD (offers switch on Cairo time) */
 const cairoToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo" }).format(new Date());
 
+/* new home page (v2): the few words it adds, per language */
+const V2_UI = {
+  ar: { clients: "عميل سعيد", years: "سنة على الطريق", tourism: "سنة في السياحة", send: "احجز على واتساب", words: ["القاهرة", "الأهرامات", "المتحف المصري الكبير", "الإسكندرية", "الساحل الشمالي", "مطار القاهرة"], revTitle: "آراء عملائنا بالفيديو", revText: "عملاء حقيقيون يحكون عن رحلاتهم معنا، بصوتهم.", revAll: "شاهد كل الآراء" },
+  en: { clients: "happy clients", years: "years on the road", tourism: "years in tourism", send: "Book on WhatsApp", words: ["Cairo", "Pyramids", "Grand Egyptian Museum", "Alexandria", "North Coast", "Cairo Airport"], revTitle: "Our clients, on video", revText: "Real clients talking about their trips with us, in their own words.", revAll: "Watch all reviews" },
+  fr: { clients: "clients satisfaits", years: "ans sur la route", tourism: "ans dans le tourisme", send: "Réserver sur WhatsApp", words: ["Le Caire", "Pyramides", "Grand Musée Égyptien", "Alexandrie", "Côte Nord", "Aéroport du Caire"], revTitle: "Nos clients en vidéo", revText: "De vrais clients parlent de leur voyage avec nous, avec leurs mots.", revAll: "Voir tous les avis" },
+  de: { clients: "zufriedene Kunden", years: "Jahre am Steuer", tourism: "Jahre im Tourismus", send: "Über WhatsApp buchen", words: ["Kairo", "Pyramiden", "Großes Ägyptisches Museum", "Alexandria", "Nordküste", "Flughafen Kairo"], revTitle: "Unsere Kunden im Video", revText: "Echte Kunden erzählen von ihrer Reise mit uns, in eigenen Worten.", revAll: "Alle Bewertungen ansehen" },
+  it: { clients: "clienti soddisfatti", years: "anni alla guida", tourism: "anni nel turismo", send: "Prenota su WhatsApp", words: ["Il Cairo", "Piramidi", "Grande Museo Egizio", "Alessandria", "Costa Nord", "Aeroporto del Cairo"], revTitle: "I nostri clienti in video", revText: "Clienti veri raccontano il loro viaggio con noi, con parole loro.", revAll: "Guarda tutte le recensioni" }
+};
 function renderPage(lang, c, page) {
   page = page || "home";
   const sahel = page === "sahel", offersPg = page === "offers";
@@ -175,6 +183,39 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
       + '<div class="hx-media">' + heroImg("/media/car-jetour-t2.webp", "سيارة جيتور T2 مع سائق خاص في القاهرة") + '</div>'
       + whereCard + '<div class="hx-trust">' + X.highlights.map((t, i) => '<span>' + ic(TRUST_ICONS[i % 4]) + esc(t) + '</span>').join("") + '</div></div></section>'
     : '<section class="hero-lt" id="top"><div class="scene">' + (set.hero_image ? heroImg(set.hero_image, X.hero.title.replace(/\*/g, "")) : scene("giza")) + '</div><div class="veil"></div><div class="wrap">' + heroText + '</div></section>';
+
+  /* ---------- home v2 (Dec 2026 redesign): dark luxury hero with a booking bar, then light tourism sections ---------- */
+  const V = V2_UI[lang];
+  const clients = num(set.clients_count || 887);
+  const v2Stats = '<div class="v2-stats"><div><b>' + clients + '+</b><span>' + esc(V.clients) + '</span></div><div><b>' + num(25) + '</b><span>' + esc(V.years) + '</span></div><div><b>' + num(15) + '</b><span>' + esc(V.tourism) + '</span></div></div>';
+  const v2Bar = () => {
+    const B = L.book;
+    const tabs = L.bookTabs.filter(([k]) => services.some(s => s.id === k));
+    const f = (id, lab, inp, icn) => '<label class="v2-f" for="' + id + '"><span class="v2-fl">' + ic(icn) + esc(lab) + '</span>' + inp + '</label>';
+    return '<form class="v2-bar" id="bookForm" aria-label="' + esc(B.title) + '"><div class="v2-tabs" role="group">' + tabs.map(([k, t], i) => '<button type="button" data-bt="' + k + '" aria-pressed="' + (i === 0) + '">' + esc(t) + '</button>').join("") + '</div>'
+      + '<select id="bk-svc" class="v2-hide" tabindex="-1" aria-hidden="true">' + services.map(s => '<option value="' + s.id + '">' + esc(s["title_" + lang]) + '</option>').join("") + '</select>'
+      + '<div class="v2-fields">'
+      + f("bk-from", B.from, '<input id="bk-from" type="text" placeholder="' + esc(B.fromPh) + '">', "pin")
+      + f("bk-to", B.to, '<input id="bk-to" type="text" placeholder="' + esc(B.toPh) + '">', "route")
+      + f("bk-date", B.date, '<input id="bk-date" type="date">', "clock")
+      + f("bk-time", B.time, '<input id="bk-time" type="time" value="09:00">', "clock")
+      + f("bk-pax", B.pax, '<select id="bk-pax">' + [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14].map(n => '<option>' + n + '</option>').join("") + '</select>', "user")
+      + '<a class="v2-send" id="bk-send" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(V.send) + '</a></div>'
+      + '<p class="v2-note">' + esc(B.note) + '</p></form>';
+  };
+  const v2Hero = () => '<section class="v2-hero" id="top"><div class="v2-frame">'
+    + '<div class="v2-photo">' + heroImg("/media/hero-jetour-t2-arches.webp", ar ? "سيارة جيتور T2 مع سائق خاص في القاهرة" : "Jetour T2 with a private driver in Cairo") + '</div>'
+    + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
+    + '<div class="v2-ctas"><a class="v2-btn gold" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
+    + '<p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p>' + v2Stats + '</div>'
+    + v2Bar() + '</div></section>';
+  const v2Marquee = () => { const row = V.words.map(w => '<span>' + esc(w) + '</span><i aria-hidden="true">&#10022;</i>').join(""); return '<div class="v2-marquee" aria-hidden="true"><div class="v2-mq-track">' + row + row + '</div></div>'; };
+  const V2_CITY_IMG = { cairo: "/media/library/pyramids-of-giza.webp", alex: "/media/city-alexandria-qaitbay.webp", sahel: "/media/library/marina-north-coast-pool.webp", egypt: "/media/city-egypt-desert-road.webp" };
+  const v2Places = () => '<section class="v2-places sec" id="s-cities"><div class="wrap"><div class="v2-head"><div>' + '<p class="eyebrow">' + esc(X.sections.cities.eyebrow) + '</p><h2>' + md(X.sections.cities.title) + '</h2></div><p>' + esc(X.sections.cities.intro || "") + '</p></div>'
+    + '<div class="v2-mosaic">' + X.cities.map((ct, i) => '<a class="v2-pc v2-pc' + i + '" ' + (ct.id === "sahel" ? 'href="/' + lang + '/north-coast/"' : 'target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", ct.name)) + '"') + '>' + img(V2_CITY_IMG[ct.id] || (set.city_images || {})[ct.id], ct.name) + '<span class="v2-pc-tx"><b>' + esc(ct.name) + '</b><small>' + esc((ct.chips || []).slice(0, 3).join(" · ")) + '</small></span><span class="v2-pc-go" aria-hidden="true">' + (ar ? "&#8598;" : "&#8599;") + '</span></a>').join("")
+    + '</div></div></section>';
+  const v2Reviews = () => { const vids = (c.reviews || []).slice(0, 4); return '<section class="v2-rev sec"><div class="wrap v2-rev-grid"><div class="v2-rev-count"><b>' + clients + '+</b><span>' + esc(V.clients) + '</span><h2>' + esc(V.revTitle) + '</h2><p>' + esc(V.revText) + '</p><a class="v2-btn gold" href="/' + lang + '/reviews/">' + esc(V.revAll) + arrow + '</a></div>'
+    + '<div class="v2-rev-vids">' + vids.map(r => '<a class="v2-vid" href="/' + lang + '/reviews/"><img src="/media/reviews/' + esc(r.video) + '-poster.webp" alt="' + esc(V.revTitle) + '" loading="lazy"><span class="v2-play" aria-hidden="true">&#9654;</span></a>').join("") + '</div></div></section>'; };
 
   const explore = () => {
     const visCount = id => id === "tours" ? c.tours.filter(t => t.visible).length : (c.places[id] || []).filter(p => p.visible).length;
@@ -343,8 +384,8 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
 
   const body = offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + hero + explore() + booking() + servicesSec() + '<div class="combo combo-places">' + cities() + fleet() + '</div>' + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + blogTeaser(lang, c) + ncPromo();
-  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : "") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + '</div>' + analytics(lang, c.settings).body
+    : offerStrip + v2Hero() + v2Marquee() + v2Places() + servicesSec() + fleet() + v2Reviews() + explore() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + blogTeaser(lang, c) + ncPromo();
+  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + '<script src="/assets/app.js?v=' + c.version + '" defer></script></body></html>';
 }

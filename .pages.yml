@@ -33,6 +33,11 @@
           "type": "string"
         },
         {
+          "name": "clients_count",
+          "label": "عدد العملاء (يظهر في الصفحة الرئيسية وصفحة عنّا، مثال: 887)",
+          "type": "number"
+        },
+        {
           "name": "site_url",
           "label": "رابط الموقع (مثال: https://cairovoyage.com)",
           "type": "string"

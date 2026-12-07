@@ -23,7 +23,8 @@ const content = {
   library: read("content/library.json").photos,
   driverPage: read("content/service-driver.json"),
   reviews: read("content/reviews.json").reviews,
-  about: read("content/about.json").about,
+  /* {clients} in the About text is filled from settings.clients_count (one number for the whole site) */
+  about: JSON.parse(fs.readFileSync(path.join(ROOT, "content/about.json"), "utf8").split("{clients}").join(String(read("content/settings.json").clients_count || 887))).about,
   blog: read("content/blog.json").posts,
   prices: read("content/prices.json"),
   previewDrafts: process.env.PREVIEW === "1",
