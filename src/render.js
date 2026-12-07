@@ -216,11 +216,11 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     return '<svg class="v2-route" viewBox="2 2 196 192" preserveAspectRatio="xMidYMid meet">'
       + '<path d="' + air + '" class="v2-r-air"/><path d="' + road + '" class="v2-r-road"/>'
       /* airport: tower */
-      + '<g class="v2-r-pt" transform="translate(38 50)"><circle r="4.5"/><path d="M-1.5 -14h3v9h-3zM-4 -17h8v3h-8z"/></g>' + lab(38, 34, S[0])
+      + '<g class="v2-r-pt" transform="translate(38 50)"><circle r="4.5"/><path d="M-1.5 -14h3v9h-3zM-4 -17h8v3h-8z"/></g>' + lab(38, 27, S[0])
       /* Grand Egyptian Museum: triangular facade */
-      + '<g class="v2-r-ic" transform="translate(150 72)"><path d="M-13 6 L-4 -10 L13 6 Z"/><path d="M-8 6v-5M-3 6v-8M2 6v-6M7 6v-3" class="ln"/></g>' + lab(150, 92, S[1])
+      + '<g class="v2-r-ic" transform="translate(150 72)"><path d="M-13 6 L-4 -10 L13 6 Z"/><path d="M-8 6v-5M-3 6v-8M2 6v-6M7 6v-3" class="ln"/></g>' + lab(124, 92, S[1])
       /* pyramids */
-      + '<g class="v2-r-ic" transform="translate(132 148)"><path d="M-14 6 L-4 -10 L6 6 Z"/><path d="M2 6 L9 -4 L16 6 Z"/></g>' + lab(132, 166, S[2])
+      + '<g class="v2-r-ic" transform="translate(132 148)"><path d="M-14 6 L-4 -10 L6 6 Z"/><path d="M2 6 L9 -4 L16 6 Z"/></g>' + lab(150, 170, S[2])
       /* Khan el-Khalili: lantern */
       + '<g class="v2-r-ic" transform="translate(56 164)"><path d="M0 -14v3M-4 -11h8l3 5-3 8h-8l-3-8z"/><path d="M-2 2h4v3h-4z"/></g>' + lab(56, 184, S[3])
       /* plane: flies in and lands, then fades */
