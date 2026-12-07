@@ -332,3 +332,12 @@
   ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(ta.value); } });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) close(); });
 })();
+
+/* FAQ tabs */
+(function () {
+  const tabs = document.querySelectorAll(".faq-tabs button"); if (!tabs.length) return;
+  tabs.forEach(b => b.addEventListener("click", () => {
+    tabs.forEach(t => t.setAttribute("aria-selected", t === b));
+    document.querySelectorAll(".faq details[data-g]").forEach(d => { d.hidden = d.dataset.g !== b.dataset.g; if (d.hidden) d.open = false; });
+  }));
+})();

@@ -1366,3 +1366,10 @@ p,li,.sub,.meta,small{color:inherit}
 .v2-ta-card figcaption b{color:#103F49}.v2-ta-card figcaption small{color:#5A6A6F;font-size:.82rem}
 @media (max-width:980px){.v2-ta-head{grid-template-columns:auto 1fr}.v2-ta-head .v2-btn{grid-column:1/-1;justify-self:start}.v2-ta-list{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.v2-ta-card{scroll-snap-align:start}}
 @media (max-width:560px){.v2-ta-head{grid-template-columns:1fr}.v2-ta-score{justify-self:start}}
+
+/* FAQ tabs */
+.faq-box{display:grid;gap:14px;min-width:0}
+.faq-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.faq-tabs::-webkit-scrollbar{display:none}
+.faq-tabs button{flex:none;background:#fff;border:1px solid #DCCBB2;color:#103F49;border-radius:999px;padding:9px 16px;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;min-height:42px}
+.faq-tabs button[aria-selected="true"]{background:#103F49;border-color:#103F49;color:#F7F5EF}

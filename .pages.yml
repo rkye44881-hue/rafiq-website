@@ -2337,6 +2337,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },
@@ -2700,6 +2713,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },
@@ -3063,6 +3089,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },
@@ -3426,6 +3465,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },
@@ -3789,6 +3841,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },

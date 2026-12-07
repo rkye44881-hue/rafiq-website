@@ -351,9 +351,13 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     + X.promises.map((p, i) => '<div class="pr">' + ic(PROM_ICONS[i % PROM_ICONS.length]) + '<div><h3>' + esc(p.title) + '</h3><p>' + esc(p.description) + '</p></div></div>').join("")
     + '</div></div></section>';
 
-  const faq = (head, list) => '<section class="sec" id="s-faq" style="padding-top:0"><div class="wrap faq-grid">' + secHead(head || X.sections.faq) + '<div class="faq">'
-    + (list || X.faq).map((f, i) => '<details' + (i === 0 ? " open" : "") + '><summary>' + esc(f.question) + '</summary><p>' + esc(f.answer) + '</p></details>').join("")
-    + '</div></div></section>';
+  /* FAQ: when the questions carry a group, show one tab per group and only that group's questions (each one closed until tapped) */
+  const FAQ_G = { ar: { book: "الحجز والخدمات", air: "المطار", cars: "السيارات والمدة", pay: "الأسعار والدفع" }, en: { book: "Booking", air: "Airport", cars: "Cars & hours", pay: "Prices & payment" }, fr: { book: "Réservation", air: "Aéroport", cars: "Voitures & durée", pay: "Prix & paiement" }, de: { book: "Buchung", air: "Flughafen", cars: "Autos & Dauer", pay: "Preise & Zahlung" }, it: { book: "Prenotazione", air: "Aeroporto", cars: "Auto e durata", pay: "Prezzi e pagamento" } }[lang];
+  const faq = (head, list) => { const items = list || X.faq; const groups = [...new Set(items.map(f => f.group).filter(g => FAQ_G[g]))];
+    const tabs = groups.length > 1 ? '<div class="faq-tabs" role="tablist">' + groups.map((g, i) => '<button type="button" role="tab" data-g="' + g + '" aria-selected="' + (i === 0) + '">' + esc(FAQ_G[g]) + '</button>').join("") + '</div>' : '';
+    return '<section class="sec" id="s-faq" style="padding-top:0"><div class="wrap faq-grid">' + secHead(head || X.sections.faq) + '<div class="faq-box">' + tabs + '<div class="faq">'
+    + items.map((f, i) => '<details' + (tabs ? ' data-g="' + esc(f.group || groups[0]) + '"' + ((f.group || groups[0]) !== groups[0] ? ' hidden' : '') : (i === 0 ? " open" : "")) + '><summary>' + esc(f.question) + '</summary><p>' + esc(f.answer) + '</p></details>').join("")
+    + '</div></div></div></section>'; };
 
   const contact = () => {
     const C = L.contact, phone = prettyPhone(set.whatsapp);

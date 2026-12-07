@@ -179,32 +179,89 @@
   ],
   "faq": [
     {
-      "question": "Wie buche ich?",
-      "answer": "Schicken Sie uns die Fahrtdetails per WhatsApp oder nutzen Sie das Formular oben auf der Seite. Sie erhalten einen Festpreis; nach Ihrer Zusage ist die Buchung bestätigt."
+      "question": "Wie buche ich ein Auto mit Fahrer in Kairo?",
+      "answer": "Kontaktieren Sie uns per WhatsApp oder über das Buchungsformular. Senden Sie Datum, Abholort, Ziel sowie Anzahl der Personen und Gepäckstücke, und wir schicken Ihnen ein Angebot und die Details des verfügbaren Autos.",
+      "group": "book"
     },
     {
-      "question": "Ist der Preis wirklich fest?",
-      "answer": "Ja. Es gilt der vor der Fahrt vereinbarte Preis, solange Sie Route oder Dauer nicht ändern."
+      "question": "Kann ich schon vor der Ankunft in Ägypten buchen?",
+      "answer": "Ja, Sie können vor Ihrer Reise buchen. Wir empfehlen eine frühe Buchung, damit das passende Auto zu Ihrer Ankunftszeit verfügbar ist.",
+      "group": "book"
     },
     {
-      "question": "Wie sind die Stornobedingungen?",
-      "answer": "Sie können bis 24 Stunden vor der Fahrt kostenlos stornieren."
+      "question": "Kann ich ein Auto ohne Fahrer oder nur einen Fahrer mieten?",
+      "answer": "Wir bieten ein Privatauto mit Fahrer. Autos ohne Fahrer oder Fahrer für das eigene Auto des Kunden bieten wir nicht an.",
+      "group": "book"
     },
     {
-      "question": "Muss ich bei der Buchung etwas anzahlen?",
-      "answer": "Nein, es gibt keine Anzahlung. Sie zahlen am Ende jedes Tages, zur Hälfte der Zeit oder am Ende der Reise, wie es Ihnen passt."
+      "question": "Fahren Sie auch außerhalb von Kairo?",
+      "answer": "Unser Kernangebot ist der Großraum Kairo. Fragen Sie gern nach Fahrten in andere Städte; wir prüfen die Machbarkeit und senden ein separates Angebot.",
+      "group": "book"
     },
     {
-      "question": "Kann ich einen Fahrer für den ganzen Tag buchen?",
-      "answer": "Ja, für 8 oder 12 Stunden, mit beliebig vielen Stopps innerhalb der Stadt."
+      "question": "Holen Sie mich am Flughafen Kairo ab?",
+      "answer": "Ja, wir bieten private Abholung vom Flughafen Kairo zu Ihrem Hotel sowie Fahrten vom Hotel zum Flughafen.",
+      "group": "air"
     },
     {
-      "question": "Fahren Sie auch außerhalb von Kairo, Alexandria und der Nordküste?",
-      "answer": "Ja, in jede Stadt Ägyptens. Nennen Sie uns Ziel und Datum, wir schicken Ihnen den Preis."
+      "question": "Welche Angaben brauchen Sie für die Flughafenabholung?",
+      "answer": "Flugnummer, Ankunftsdatum und -zeit, Flughafen und Terminal, Anzahl der Personen und Gepäckstücke sowie Hotelname oder Zieladresse. Bitte senden Sie ein Foto Ihres Tickets.",
+      "group": "air"
     },
     {
       "question": "Was passiert, wenn mein Flug Verspätung hat?",
-      "answer": "Ihr Fahrer verfolgt den Flug und wartet zur tatsächlichen Ankunftszeit auf Sie."
+      "answer": "Bitte senden Sie Ihre Flugnummer und informieren Sie uns über Änderungen. Wir stimmen die Abholzeit nach den Updates und der Verfügbarkeit des Fahrers ab; zusätzliche Wartezeiten werden bei der Buchung geklärt.",
+      "group": "air"
+    },
+    {
+      "question": "Bieten Sie einen VIP-Empfang im Flughafen an?",
+      "answer": "Ja, ein VIP-Empfang mit Begleitung im Flughafen kann gebucht werden. Er kostet extra; der Preis wird bei der Buchung genannt.",
+      "group": "air"
+    },
+    {
+      "question": "Welche Autos haben Sie?",
+      "answer": "Unsere Flotte umfasst Jetour T2, Jetour X95 und Geely Okavango sowie eine Mercedes-Limousine. Wir empfehlen das passende Auto je nach Personen, Gepäck und Verfügbarkeit.",
+      "group": "cars"
+    },
+    {
+      "question": "Wie viele Stunden umfasst ein ganzer Tag?",
+      "answer": "Ein ganzer Tag umfasst 10 Stunden oder 120 km, je nachdem, was zuerst erreicht ist. Alles darüber hinaus wird gemäß unserer Preisregelung berechnet.",
+      "group": "cars"
+    },
+    {
+      "question": "Kann ich mehrere Orte an einem Tag besuchen?",
+      "answer": "Ja, wählen Sie die Orte aus, und Ihr Fahrer hilft Ihnen, den Plan umzusetzen. Teilen Sie die Route vorab, damit wir Zeit, Strecke und Preis genau planen können.",
+      "group": "cars"
+    },
+    {
+      "question": "Kann ich ein Auto passend zu Personen und Gepäck wählen?",
+      "answer": "Natürlich. Nennen Sie uns die Zahl der Reisenden und Gepäckstücke (und deren Größe), und wir helfen bei der Wahl. Der Kofferraum ist je nach Auto verschieden.",
+      "group": "cars"
+    },
+    {
+      "question": "Wie wird der Preis festgelegt?",
+      "answer": "Der Preis hängt von Auto, Art der Leistung, Dauer und Strecke ab. Sie erhalten vor der Bestätigung ein klares Angebot.",
+      "group": "pay"
+    },
+    {
+      "question": "Ist der Preis wirklich fest?",
+      "answer": "Ja. Es gilt der vor der Fahrt vereinbarte Preis, solange Sie Route oder Dauer nicht ändern.",
+      "group": "pay"
+    },
+    {
+      "question": "Sind Fahrer und Kraftstoff im Preis enthalten?",
+      "answer": "Unser Service ist ein Privatauto mit Fahrer. Das Angebot zeigt genau, was enthalten ist, auch Kraftstoff und eventuelle Zusatzgebühren.",
+      "group": "pay"
+    },
+    {
+      "question": "Wie sind die Stornobedingungen?",
+      "answer": "Sie können bis 24 Stunden vor der Fahrt kostenlos stornieren.",
+      "group": "pay"
+    },
+    {
+      "question": "Muss ich bei der Buchung etwas anzahlen?",
+      "answer": "Nein, es gibt keine Anzahlung. Sie zahlen am Ende jedes Tages, zur Hälfte der Zeit oder am Ende der Reise, wie es Ihnen passt.",
+      "group": "pay"
     }
   ],
   "footer": "Privatfahrer und private Touren in Ägypten.",

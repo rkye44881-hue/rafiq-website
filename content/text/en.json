@@ -179,32 +179,89 @@
   ],
   "faq": [
     {
-      "question": "How do I book?",
-      "answer": "Send your trip details on WhatsApp or use the form at the top of the page. We reply with a fixed price, and your booking is confirmed once you agree."
+      "question": "How do I book a car with a driver in Cairo?",
+      "answer": "Contact us on WhatsApp or use the booking form on the site. Send the date, pick-up point, destination, and number of passengers and bags, and we'll send you a quote and the details of the available car.",
+      "group": "book"
+    },
+    {
+      "question": "Can I book before I arrive in Egypt?",
+      "answer": "Yes, you can book before you travel. We recommend booking early so the right car is available for your arrival time and needs.",
+      "group": "book"
+    },
+    {
+      "question": "Can I rent a car without a driver, or hire a driver only?",
+      "answer": "We provide a private car with a driver. We don't rent cars without a driver, and we don't provide a driver for the client's own car.",
+      "group": "book"
+    },
+    {
+      "question": "Do you offer transport outside Cairo?",
+      "answer": "Our core service is getting around Greater Cairo. You can ask about trips to other cities; we'll check whether we can do it and send you a separate quote.",
+      "group": "book"
+    },
+    {
+      "question": "Do you offer pick-up at Cairo Airport?",
+      "answer": "Yes, we offer private pick-up from Cairo Airport to your hotel or accommodation, and drop-off from your hotel to the airport.",
+      "group": "air"
+    },
+    {
+      "question": "What information do you need for an airport pick-up?",
+      "answer": "Your flight number, arrival date and time, airport and terminal, number of passengers and bags, and the hotel name or drop-off address. Please send a photo of your ticket to make the pick-up easier to arrange.",
+      "group": "air"
+    },
+    {
+      "question": "What if my flight is delayed?",
+      "answer": "Please send your flight number and tell us about any change to your arrival time. We'll follow up with you to arrange the pick-up time according to the updates and driver availability; any extra waiting arrangements are explained when you book.",
+      "group": "air"
+    },
+    {
+      "question": "Do you offer VIP meet & assist inside the airport?",
+      "answer": "Yes, VIP meet & assist inside the airport can be requested. It is an extra service with a separate fee, explained when you book.",
+      "group": "air"
+    },
+    {
+      "question": "Which cars do you have?",
+      "answer": "Our fleet includes the Jetour T2, Jetour X95 and Geely Okavango, plus a Mercedes sedan. We suggest the right car based on passengers, luggage and availability on your date.",
+      "group": "cars"
+    },
+    {
+      "question": "How many hours does a full-day car include?",
+      "answer": "A full day includes 10 hours or 120 km, whichever comes first. Anything beyond the agreed limits is charged extra according to our pricing policy.",
+      "group": "cars"
+    },
+    {
+      "question": "Can I visit several places in one day?",
+      "answer": "Yes, choose the places you want to visit and your driver will help you follow your plan. Please share your itinerary in advance so we can plan time and distance and price it accurately.",
+      "group": "cars"
+    },
+    {
+      "question": "Can I choose a car that fits my passengers and luggage?",
+      "answer": "Of course. Tell us how many travellers and how many bags (and their size), and we'll help you pick the right car. Luggage space differs from car to car.",
+      "group": "cars"
+    },
+    {
+      "question": "How is the price set?",
+      "answer": "The price depends on the car, the type of service, the duration and the distance. We send you a clear quote before you confirm.",
+      "group": "pay"
     },
     {
       "question": "Is the price really fixed?",
-      "answer": "Yes. The price agreed before the trip is the price you pay, unless you ask to change the route or the duration."
+      "answer": "Yes. The price agreed before the trip is the price you pay, unless you ask to change the route or the duration.",
+      "group": "pay"
+    },
+    {
+      "question": "Does the price include the driver and fuel?",
+      "answer": "Our service is a private car with a driver. The quote we send you details what the price includes, including fuel and any extra fees or services that apply to your trip.",
+      "group": "pay"
     },
     {
       "question": "What is your cancellation policy?",
-      "answer": "You can cancel free of charge up to 24 hours before your trip."
+      "answer": "You can cancel free of charge up to 24 hours before your trip.",
+      "group": "pay"
     },
     {
       "question": "Do I pay a deposit when I book?",
-      "answer": "No, there is no deposit. You pay at the end of each day, halfway through, or at the end of your trip, whichever suits you."
-    },
-    {
-      "question": "Can I hire a driver for a full day?",
-      "answer": "Yes, for 8 or 12 hours, with as many stops as you like within the city."
-    },
-    {
-      "question": "Do you go beyond Cairo, Alexandria and the North Coast?",
-      "answer": "Yes, to any city in Egypt. Send us the destination and date and we'll reply with a price."
-    },
-    {
-      "question": "What if my flight is late?",
-      "answer": "Your driver tracks your flight and is waiting when you actually land."
+      "answer": "No, there is no deposit. You pay at the end of each day, halfway through, or at the end of your trip, whichever suits you.",
+      "group": "pay"
     }
   ],
   "footer": "Private driver and private tours in Egypt.",

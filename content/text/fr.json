@@ -179,32 +179,89 @@
   ],
   "faq": [
     {
-      "question": "Comment réserver ?",
-      "answer": "Envoyez-nous les détails du trajet sur WhatsApp ou remplissez le formulaire en haut de la page. Nous répondons avec un prix fixe ; la réservation est confirmée après votre accord."
+      "question": "Comment réserver une voiture avec chauffeur au Caire ?",
+      "answer": "Contactez-nous sur WhatsApp ou via le formulaire du site. Indiquez la date, le lieu de prise en charge, la destination, le nombre de passagers et de bagages, et nous vous enverrons un devis et les détails de la voiture disponible.",
+      "group": "book"
+    },
+    {
+      "question": "Puis-je réserver avant d'arriver en Égypte ?",
+      "answer": "Oui, vous pouvez réserver avant votre voyage. Nous conseillons de réserver tôt pour garantir la bonne voiture à votre heure d'arrivée.",
+      "group": "book"
+    },
+    {
+      "question": "Puis-je louer une voiture sans chauffeur, ou seulement un chauffeur ?",
+      "answer": "Nous proposons une voiture privée avec chauffeur. Nous ne louons pas de voiture sans chauffeur et ne fournissons pas de chauffeur pour la voiture du client.",
+      "group": "book"
+    },
+    {
+      "question": "Proposez-vous des transports hors du Caire ?",
+      "answer": "Notre service principal couvre le Grand Caire. Vous pouvez nous demander des trajets vers d'autres villes : nous vérifierons la faisabilité et vous enverrons un devis séparé.",
+      "group": "book"
+    },
+    {
+      "question": "Proposez-vous l'accueil à l'aéroport du Caire ?",
+      "answer": "Oui, nous assurons l'accueil privé à l'aéroport du Caire jusqu'à votre hôtel, ainsi que le transfert de l'hôtel vers l'aéroport.",
+      "group": "air"
+    },
+    {
+      "question": "Quelles informations faut-il pour un accueil à l'aéroport ?",
+      "answer": "Numéro de vol, date et heure d'arrivée, aéroport et terminal, nombre de passagers et de bagages, nom de l'hôtel ou adresse. Merci d'envoyer une photo du billet pour faciliter l'organisation.",
+      "group": "air"
+    },
+    {
+      "question": "Et si mon vol est retardé ?",
+      "answer": "Envoyez-nous votre numéro de vol et prévenez-nous de tout changement. Nous ajusterons l'heure de prise en charge selon les mises à jour et la disponibilité du chauffeur ; toute attente supplémentaire est précisée à la réservation.",
+      "group": "air"
+    },
+    {
+      "question": "Proposez-vous un accueil VIP dans l'aéroport ?",
+      "answer": "Oui, un service d'accueil et d'assistance VIP dans l'aéroport peut être demandé, en supplément, avec un tarif précisé à la réservation.",
+      "group": "air"
+    },
+    {
+      "question": "Quelles voitures proposez-vous ?",
+      "answer": "Notre flotte comprend des Jetour T2, Jetour X95 et Geely Okavango, ainsi qu'une berline Mercedes. Nous proposons la voiture adaptée selon les passagers, les bagages et la disponibilité.",
+      "group": "cars"
+    },
+    {
+      "question": "Combien d'heures comprend la location à la journée ?",
+      "answer": "La journée comprend 10 heures ou 120 km, selon le premier atteint. Tout dépassement est facturé selon notre politique tarifaire.",
+      "group": "cars"
+    },
+    {
+      "question": "Puis-je visiter plusieurs lieux dans la journée ?",
+      "answer": "Oui, choisissez les lieux à visiter et le chauffeur vous aidera à suivre votre programme. Partagez l'itinéraire à l'avance pour que nous organisions le temps, la distance et le prix.",
+      "group": "cars"
+    },
+    {
+      "question": "Puis-je choisir une voiture adaptée aux passagers et aux bagages ?",
+      "answer": "Bien sûr. Indiquez le nombre de voyageurs et de bagages (et leur taille), et nous vous aiderons à choisir. L'espace bagages varie selon la voiture.",
+      "group": "cars"
+    },
+    {
+      "question": "Comment le prix est-il fixé ?",
+      "answer": "Le prix dépend de la voiture, du type de service, de la durée et de la distance. Nous vous envoyons un devis clair avant la confirmation.",
+      "group": "pay"
     },
     {
       "question": "Le prix est-il vraiment fixe ?",
-      "answer": "Oui. Le prix convenu avant le départ est celui que vous payez, sauf modification de l'itinéraire ou de la durée à votre demande."
+      "answer": "Oui. Le prix convenu avant le départ est celui que vous payez, sauf modification de l'itinéraire ou de la durée à votre demande.",
+      "group": "pay"
+    },
+    {
+      "question": "Le prix comprend-il le chauffeur et le carburant ?",
+      "answer": "Notre service est une voiture privée avec chauffeur. Le devis précise ce qui est inclus, dont le carburant et tout frais ou service supplémentaire.",
+      "group": "pay"
     },
     {
       "question": "Quelles sont les conditions d'annulation ?",
-      "answer": "Vous pouvez annuler gratuitement jusqu'à 24 heures avant votre trajet."
+      "answer": "Vous pouvez annuler gratuitement jusqu'à 24 heures avant votre trajet.",
+      "group": "pay"
     },
     {
       "question": "Dois-je verser un acompte à la réservation ?",
-      "answer": "Non, aucun acompte. Vous payez à la fin de chaque journée, à mi-séjour ou à la fin du voyage, comme vous préférez."
-    },
-    {
-      "question": "Peut-on réserver un chauffeur pour la journée ?",
-      "answer": "Oui, pour 8 ou 12 heures, avec autant d'arrêts que vous le souhaitez en ville."
-    },
-    {
-      "question": "Allez-vous au-delà du Caire, d'Alexandrie et de la Côte Nord ?",
-      "answer": "Oui, dans toute l'Égypte. Indiquez-nous la destination et la date, nous vous envoyons un prix."
-    },
-    {
-      "question": "Et si mon vol a du retard ?",
-      "answer": "Le chauffeur suit votre vol et vous attend à l'heure réelle d'arrivée."
+      "answer": "Non, aucun acompte. Vous payez à la fin de chaque journée, à mi-séjour ou à la fin du voyage, comme vous préférez.",
+      "group": "pay"
     }
   ],
   "footer": "Chauffeur privé et excursions privées en Égypte.",
