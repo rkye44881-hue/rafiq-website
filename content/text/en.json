@@ -187,6 +187,14 @@
       "answer": "Yes. The price agreed before the trip is the price you pay, unless you ask to change the route or the duration."
     },
     {
+      "question": "What is your cancellation policy?",
+      "answer": "You can cancel free of charge up to 24 hours before your trip."
+    },
+    {
+      "question": "Do I pay a deposit when I book?",
+      "answer": "No, there is no deposit. You pay at the end of each day, halfway through, or at the end of your trip, whichever suits you."
+    },
+    {
       "question": "Can I hire a driver for a full day?",
       "answer": "Yes, for 8 or 12 hours, with as many stops as you like within the city."
     },

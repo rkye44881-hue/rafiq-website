@@ -187,6 +187,14 @@
       "answer": "Oui. Le prix convenu avant le départ est celui que vous payez, sauf modification de l'itinéraire ou de la durée à votre demande."
     },
     {
+      "question": "Quelles sont les conditions d'annulation ?",
+      "answer": "Vous pouvez annuler gratuitement jusqu'à 24 heures avant votre trajet."
+    },
+    {
+      "question": "Dois-je verser un acompte à la réservation ?",
+      "answer": "Non, aucun acompte. Vous payez à la fin de chaque journée, à mi-séjour ou à la fin du voyage, comme vous préférez."
+    },
+    {
       "question": "Peut-on réserver un chauffeur pour la journée ?",
       "answer": "Oui, pour 8 ou 12 heures, avec autant d'arrêts que vous le souhaitez en ville."
     },

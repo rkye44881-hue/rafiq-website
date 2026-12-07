@@ -187,6 +187,14 @@
       "answer": "Ja. Es gilt der vor der Fahrt vereinbarte Preis, solange Sie Route oder Dauer nicht ändern."
     },
     {
+      "question": "Wie sind die Stornobedingungen?",
+      "answer": "Sie können bis 24 Stunden vor der Fahrt kostenlos stornieren."
+    },
+    {
+      "question": "Muss ich bei der Buchung etwas anzahlen?",
+      "answer": "Nein, es gibt keine Anzahlung. Sie zahlen am Ende jedes Tages, zur Hälfte der Zeit oder am Ende der Reise, wie es Ihnen passt."
+    },
+    {
       "question": "Kann ich einen Fahrer für den ganzen Tag buchen?",
       "answer": "Ja, für 8 oder 12 Stunden, mit beliebig vielen Stopps innerhalb der Stadt."
     },

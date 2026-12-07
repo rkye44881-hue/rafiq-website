@@ -187,6 +187,14 @@
       "answer": "Sì. Il prezzo concordato prima del viaggio è quello che pagate, a meno che non cambiate percorso o durata."
     },
     {
+      "question": "Qual è la politica di cancellazione?",
+      "answer": "Puoi cancellare gratuitamente fino a 24 ore prima del viaggio."
+    },
+    {
+      "question": "Devo versare un anticipo alla prenotazione?",
+      "answer": "No, nessun anticipo. Paghi alla fine di ogni giornata, a metà periodo o alla fine del viaggio, come preferisci."
+    },
+    {
       "question": "Posso prenotare un autista per tutta la giornata?",
       "answer": "Certo, per 8 o 12 ore, con tutte le soste che volete dentro la città."
     },
