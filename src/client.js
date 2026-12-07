@@ -137,9 +137,10 @@
     const tpl = noRoute ? L.wa.booking.split("\n").filter(l => !/\{(from|to)\}/.test(l)).join("\n") : L.wa.booking;
     const msg = tpl.replace("{svc}", svc).replace("{from}", v("bk-from")).replace("{to}", v("bk-to"))
       .replace("{date}", v("bk-date")).replace("{time}", v("bk-time")).replace("{pax}", v("bk-pax")).replace("{name}", v("bk-name"));
-    document.getElementById("bk-send").href = wa(msg);
+    const rt = document.getElementById("bk-return");
+    document.getElementById("bk-send").href = wa(rt && rt.checked ? msg + "\n" + rt.dataset.msg : msg);
   }
-  ["bk-svc", "bk-from", "bk-to", "bk-date", "bk-time", "bk-pax", "bk-name"].forEach(id => {
+  ["bk-svc", "bk-from", "bk-to", "bk-date", "bk-time", "bk-pax", "bk-name", "bk-return"].forEach(id => {
     const el = document.getElementById(id); if (el) { el.addEventListener("input", updateBooking); el.addEventListener("change", updateBooking); }
   });
   /* choosing the service from the list also lights up the matching tab */
@@ -264,4 +265,21 @@
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
   }, { threshold: 0.15 });
   targets.forEach(function (el) { el.classList.add("rv"); io.observe(el); });
+})();
+
+/* home v2 fleet showcase: tabs, arrows and dots switch the car shown */
+(function () {
+  const cars = document.querySelectorAll(".v2-fcar");
+  if (!cars.length) return;
+  const tabs = document.querySelectorAll(".v2-ftabs [data-car]"), dots = document.querySelectorAll(".v2-fdots [data-car]");
+  let cur = 0;
+  const show = i => {
+    cur = (i + cars.length) % cars.length;
+    cars.forEach((c, k) => { c.hidden = k !== cur; });
+    tabs.forEach((t, k) => t.setAttribute("aria-selected", String(k === cur)));
+    dots.forEach((d, k) => d.classList.toggle("on", k === cur));
+  };
+  tabs.forEach(t => t.addEventListener("click", () => show(+t.dataset.car)));
+  dots.forEach(d => d.addEventListener("click", () => show(+d.dataset.car)));
+  document.querySelectorAll(".v2-farr").forEach(b => b.addEventListener("click", () => show(cur + (b.classList.contains("next") ? 1 : -1))));
 })();
