@@ -179,24 +179,89 @@
   ],
   "faq": [
     {
-      "question": "Come si prenota?",
-      "answer": "Scrivete i dettagli del viaggio su WhatsApp oppure usate il modulo in cima alla pagina. Vi rispondiamo con un prezzo fisso e la prenotazione è confermata quando siete d'accordo."
+      "question": "Come prenoto un'auto con autista al Cairo?",
+      "answer": "Contattaci su WhatsApp o usa il modulo di prenotazione. Invia data, luogo di partenza, destinazione, numero di passeggeri e bagagli, e ti manderemo un preventivo e i dettagli dell'auto disponibile.",
+      "group": "book"
+    },
+    {
+      "question": "Posso prenotare prima di arrivare in Egitto?",
+      "answer": "Sì, puoi prenotare prima del viaggio. Consigliamo di prenotare presto per avere l'auto giusta all'orario del tuo arrivo.",
+      "group": "book"
+    },
+    {
+      "question": "Posso noleggiare un'auto senza autista o solo un autista?",
+      "answer": "Offriamo un'auto privata con autista. Non noleggiamo auto senza autista né forniamo un autista per l'auto del cliente.",
+      "group": "book"
+    },
+    {
+      "question": "Offrite trasporti fuori dal Cairo?",
+      "answer": "Il nostro servizio principale copre la Grande Cairo. Puoi chiederci viaggi verso altre città: verificheremo la fattibilità e ti invieremo un preventivo separato.",
+      "group": "book"
+    },
+    {
+      "question": "Offrite il ritiro all'aeroporto del Cairo?",
+      "answer": "Sì, offriamo il ritiro privato dall'aeroporto del Cairo al tuo hotel e il trasferimento dall'hotel all'aeroporto.",
+      "group": "air"
+    },
+    {
+      "question": "Quali informazioni servono per il ritiro in aeroporto?",
+      "answer": "Numero del volo, data e ora di arrivo, aeroporto e terminal, numero di passeggeri e bagagli, nome dell'hotel o indirizzo. Ti chiediamo una foto del biglietto per organizzare meglio.",
+      "group": "air"
+    },
+    {
+      "question": "E se il volo è in ritardo?",
+      "answer": "Inviaci il numero del volo e avvisaci di ogni cambiamento. Coordineremo l'orario del ritiro in base agli aggiornamenti e alla disponibilità dell'autista; eventuali attese extra sono chiarite alla prenotazione.",
+      "group": "air"
+    },
+    {
+      "question": "Offrite l'accoglienza VIP dentro l'aeroporto?",
+      "answer": "Sì, si può richiedere un servizio VIP di accoglienza e assistenza in aeroporto, con un costo a parte indicato alla prenotazione.",
+      "group": "air"
+    },
+    {
+      "question": "Quali auto avete?",
+      "answer": "La flotta comprende una berlina Fiat Tipo, SUV (Jetour T2, Jetour X70 Plus a 7 posti, Jetour X90 Plus a 7 posti e Geely Okavango a 7 posti) e un van Hyundai H1 per i gruppi. Consigliamo l'auto giusta in base a passeggeri, bagagli e disponibilità.",
+      "group": "cars"
+    },
+    {
+      "question": "Quante ore include il noleggio giornaliero?",
+      "answer": "La giornata include 10 ore o 120 km, quale si raggiunge prima. Ogni eccedenza è addebitata secondo la nostra politica dei prezzi.",
+      "group": "cars"
+    },
+    {
+      "question": "Posso visitare più luoghi in un giorno?",
+      "answer": "Sì, scegli i luoghi da visitare e l'autista ti aiuterà a seguire il programma. Condividi l'itinerario in anticipo così organizziamo tempi, distanze e prezzo.",
+      "group": "cars"
+    },
+    {
+      "question": "Posso scegliere l'auto adatta a passeggeri e bagagli?",
+      "answer": "Certo. Dicci quanti viaggiatori e quanti bagagli (e le dimensioni) e ti aiuteremo a scegliere. Lo spazio bagagli cambia da auto ad auto.",
+      "group": "cars"
+    },
+    {
+      "question": "Come viene stabilito il prezzo?",
+      "answer": "Il prezzo dipende dall'auto, dal tipo di servizio, dalla durata e dalla distanza. Ti inviamo un preventivo chiaro prima della conferma.",
+      "group": "pay"
     },
     {
       "question": "Il prezzo è davvero fisso?",
-      "answer": "Sì. Il prezzo concordato prima del viaggio è quello che pagate, a meno che non cambiate percorso o durata."
+      "answer": "Sì. Il prezzo concordato prima del viaggio è quello che pagate, a meno che non cambiate percorso o durata.",
+      "group": "pay"
     },
     {
-      "question": "Posso prenotare un autista per tutta la giornata?",
-      "answer": "Certo, per 8 o 12 ore, con tutte le soste che volete dentro la città."
+      "question": "Il prezzo include autista e carburante?",
+      "answer": "Il nostro servizio è un'auto privata con autista. Il preventivo indica cosa è incluso, compreso il carburante ed eventuali costi o servizi extra.",
+      "group": "pay"
     },
     {
-      "question": "Andate anche fuori dal Cairo, Alessandria e la Costa Nord?",
-      "answer": "Sì, in qualsiasi città dell'Egitto. Scriveteci destinazione e data e vi rispondiamo con il prezzo."
+      "question": "Qual è la politica di cancellazione?",
+      "answer": "Puoi cancellare gratuitamente fino a 24 ore prima del viaggio.",
+      "group": "pay"
     },
     {
-      "question": "E se il volo ha ritardo?",
-      "answer": "L'autista segue il volo e vi aspetta quando atterrate davvero."
+      "question": "Devo versare un anticipo alla prenotazione?",
+      "answer": "No, nessun anticipo. Paghi alla fine di ogni giornata, a metà periodo o alla fine del viaggio, come preferisci.",
+      "group": "pay"
     }
   ],
   "footer": "Autista privato e tour privati in Egitto.",

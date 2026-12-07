@@ -740,26 +740,6 @@ P|Do not enter tunnels, tombs, closed buildings or areas that are not authorised
 P|Follow the instructions of the security staff and employees at archaeological and religious sites.
 SEC|17.5|Accessibility
 P|Some archaeological sites have uneven floors, stairs and narrow passages, so do not assume that every site suits wheelchairs or pushchairs. Ask the operator about alternative entrances, toilets, seating, shaded areas and lifts, and specify the level of walking required before confirming the programme.
-SEC|17.6|Operational guidance for a tourist transport company
-P|Confirm the client's name, contact number, hotel, meeting point and departure time before the day of the visit.
-P|Clarify whether the price includes the car, the driver, fuel, waiting time, road and parking fees, tickets and the guide.
-P|Explain in writing the length of the day, the distance, the charges for extra time or distance, and the entry costs.
-P|Do not guarantee the opening of a site, a tomb or an internal pyramid before checking the operation and tickets.
-P|Do not present the driver as a licensed archaeological guide unless he holds the appropriate licence.
-P|Use a licensed tourist guide when the client needs specialised archaeological explanation.
-P|Avoid pressuring the tourist to buy products, ride camels or pay tips.
-P|Send a written plan of the stops, rest points and meeting place after each visit.
-P|Record the driver's name, the car number and the contact and emergency details.
-P|Checklist before confirming a programme
-H|☐ Confirm the visit day and opening hours from the official source.
-P|☐ Confirm the type of ticket, the nationality, the age group and any special requirements.
-P|☐ Check whether advance booking is needed or whether an entry time must be chosen.
-P|☐ Review the rules on photography, bags, food and drink.
-P|☐ Allow travel time with a margin for crowds.
-P|☐ Set the drop-off, waiting and meeting points.
-P|☐ Make sure the route suits children, older people and people with disabilities.
-P|☐ Tell the client what the price includes and what it does not include.
-P|☐ Save the bookings and contact details and send a copy to the client.
 CH|18|Index of places by type of visitor
 P|Type of visitor
 P|Priority places
@@ -870,15 +850,6 @@ P|Some sites need specialised arrangement or a check of restrictions
 H|Modern and cultural Giza
 P|Cairo University, the Orman Garden, the Agriculture Museum, the Pharaonic Village, the areas of 6th of October and Sheikh Zayed
 P|Combines architecture, education and entertainment
-P|Appendix B. Ideas for expanded tourism content on the website
-H|A separate introductory article for each main landmark in Arabic and English.
-P|A separate page for each geographic area, with a map and suggested visiting stops.
-P|A museum page that includes the main collection, the notable exhibits, the expected duration and the link to the official body.
-P|A page dedicated to Islamic, Coptic and Jewish heritage that respects the accuracy of terms and the privacy of places.
-P|Articles on Egyptian food, crafts, markets and daily culture, with updated recommendations.
-H|Pages for different tour programmes according to length of stay and interests.
-P|An internal guide for drivers with the order of stops, meeting points and notes on traffic and waiting.
-P|A library of licensed photos, maps, verification links and a date of last update for each page.
 CH|20|References and websites
 P|This record is a starting point for research and updating. Use official sources first when checking the status of a visit, photography rules, tickets or times. Encyclopedias help expand the index and discover additional names, but they are not the final operational reference.
 H|A. International sources and world heritage

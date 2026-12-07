@@ -2,7 +2,7 @@
   "about": {
     "ar": {
       "seoTitle": "عنّا | رمضان أبو خالد، مؤسس رحلة القاهرة",
-      "seoDesc": "رمضان ممدوح يونس، المعروف بأبو خالد: 25 سنة سواقة و15 سنة في السياحة، وأكتر من 1000 عميل.",
+      "seoDesc": "رمضان ممدوح يونس، المعروف بأبو خالد: 25 سنة سواقة و15 سنة في السياحة، وأكتر من {clients} عميل.",
       "eyebrow": "عنّا",
       "title": "من سائق تاكسي إلى مؤسس شركة نقل سياحي",
       "name": "رمضان ممدوح يونس – أبو خالد",
@@ -17,7 +17,7 @@
           "سنة في السياحة"
         ],
         [
-          "1000+",
+          "{clients}+",
           "عميل"
         ]
       ],
@@ -34,7 +34,7 @@
     },
     "en": {
       "seoTitle": "About | Ramadan Abu Khaled, founder of Cairo Voyage",
-      "seoDesc": "Ramadan Mamdouh Younis, known as Abu Khaled: 25 years of driving, 15 years in tourism, and over 1,000 clients.",
+      "seoDesc": "Ramadan Mamdouh Younis, known as Abu Khaled: 25 years of driving, 15 years in tourism, and over {clients} clients.",
       "eyebrow": "About us",
       "title": "From taxi driver to founder of a tourist transport company",
       "name": "Ramadan Mamdouh Younis – Abu Khaled",
@@ -49,7 +49,7 @@
           "years in tourism"
         ],
         [
-          "1,000+",
+          "{clients}+",
           "clients"
         ]
       ],
@@ -66,7 +66,7 @@
     },
     "fr": {
       "seoTitle": "À propos | Ramadan Abu Khaled, fondateur de Cairo Voyage",
-      "seoDesc": "Ramadan Mamdouh Younis, dit Abu Khaled : 25 ans de conduite, 15 ans dans le tourisme et plus de 1 000 clients.",
+      "seoDesc": "Ramadan Mamdouh Younis, dit Abu Khaled : 25 ans de conduite, 15 ans dans le tourisme et plus de {clients} clients.",
       "eyebrow": "À propos",
       "title": "De chauffeur de taxi à fondateur d'une société de transport touristique",
       "name": "Ramadan Mamdouh Younis – Abu Khaled",
@@ -81,7 +81,7 @@
           "ans dans le tourisme"
         ],
         [
-          "1 000+",
+          "{clients}+",
           "clients"
         ]
       ],
@@ -98,7 +98,7 @@
     },
     "de": {
       "seoTitle": "Über uns | Ramadan Abu Khaled, Gründer von Cairo Voyage",
-      "seoDesc": "Ramadan Mamdouh Younis, bekannt als Abu Khaled: 25 Jahre am Steuer, 15 Jahre im Tourismus und über 1.000 Kunden.",
+      "seoDesc": "Ramadan Mamdouh Younis, bekannt als Abu Khaled: 25 Jahre am Steuer, 15 Jahre im Tourismus und über {clients} Kunden.",
       "eyebrow": "Über uns",
       "title": "Vom Taxifahrer zum Gründer eines Touristik-Transportunternehmens",
       "name": "Ramadan Mamdouh Younis – Abu Khaled",
@@ -113,7 +113,7 @@
           "Jahre im Tourismus"
         ],
         [
-          "1.000+",
+          "{clients}+",
           "Kunden"
         ]
       ],
@@ -130,7 +130,7 @@
     },
     "it": {
       "seoTitle": "Chi siamo | Ramadan Abu Khaled, fondatore di Cairo Voyage",
-      "seoDesc": "Ramadan Mamdouh Younis, noto come Abu Khaled: 25 anni alla guida, 15 anni nel turismo e oltre 1.000 clienti.",
+      "seoDesc": "Ramadan Mamdouh Younis, noto come Abu Khaled: 25 anni alla guida, 15 anni nel turismo e oltre {clients} clienti.",
       "eyebrow": "Chi siamo",
       "title": "Da tassista a fondatore di un'azienda di trasporti turistici",
       "name": "Ramadan Mamdouh Younis – Abu Khaled",
@@ -145,7 +145,7 @@
           "anni nel turismo"
         ],
         [
-          "1.000+",
+          "{clients}+",
           "clienti"
         ]
       ],

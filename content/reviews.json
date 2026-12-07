@@ -1,53 +1,215 @@
 {
   "reviews": [
     {
+      "video": "review-13",
+      "name": "",
+      "city": "Brasil",
+      "trip": null,
+      "quote": null,
+      "title": {
+        "ar": "عيلة من البرازيل: ٣ أيام في القاهرة وإسكندرية",
+        "en": "A family from Brazil: 3 days in Cairo and Alexandria",
+        "fr": "Une famille du Brésil : 3 jours au Caire et à Alexandrie",
+        "de": "Eine Familie aus Brasilien: 3 Tage in Kairo und Alexandria",
+        "it": "Una famiglia dal Brasile: 3 giorni tra Il Cairo e Alessandria"
+      },
+      "desc": {
+        "ar": "عيلة برازيلية قضت معانا ٣ أيام بين القاهرة وإسكندرية مع سواق خاص. بيحكوا إن السواقة كانت هادية ومريحة وسط زحمة القاهرة، وإنهم حسّوا بأمان، وإن السواق كان بيدّيهم نصايح وودّاهم مطاعم حلوة. الفيديو مترجم للعربي والإنجليزي.",
+        "en": "A Brazilian family spent 3 days with us in Cairo and Alexandria with a private driver. They talk about calm, smooth driving in Cairo traffic, feeling safe, and a driver who gave them tips and took them to great restaurants. Subtitled in Arabic and English.",
+        "fr": "Une famille brésilienne a passé 3 jours avec nous entre Le Caire et Alexandrie avec un chauffeur privé : conduite calme dans la circulation du Caire, sentiment de sécurité, conseils et bons restaurants. Sous-titres arabe et anglais.",
+        "de": "Eine brasilianische Familie war 3 Tage mit uns und einem Privatfahrer in Kairo und Alexandria: ruhiges Fahren im Kairoer Verkehr, ein sicheres Gefühl, gute Tipps und tolle Restaurants. Mit arabischen und englischen Untertiteln.",
+        "it": "Una famiglia brasiliana ha passato 3 giorni con noi tra Il Cairo e Alessandria con autista privato: guida tranquilla nel traffico del Cairo, sicurezza, consigli e ottimi ristoranti. Sottotitoli in arabo e inglese."
+      },
+      "date": "2026-12-07",
+      "duration": "PT1M18S",
+      "transcript": {
+        "ar": "أهلًا يا جماعة، أنا هنا مع سواقنا سواقنا طول التلات أيام هنا في القاهرة وإسكندرية وهو يستاهل الفيديو ده اللي بنعمله عشانه لأنه سواق ممتاز، هادي جدًا ومريح في السواقة وسط زحمة القاهرة بجد كويس جدًا، وأنصح بيه جدًا كانت تجربة حلوة جدًا حرفيًا هو «نيمار» السواقة! عمل شغل جامد عمل أسيست وجاب جون! خلّانا مرتاحين جدًا، وحسّينا بأمان كبير معاه بيدّي نصايح كتير، وجاوب على كل أسئلتنا وودّانا مطاعم تحفة وهو أكتر من سواق… هو صاحبنا وممكن كمان يبقى من العيلة برافو عليك! برافو! شكرًا! شكرًا! شكرًا!",
+        "en": "Hi everyone, I'm here with our driver Our driver for all three days here in Cairo and Alexandria and he deserves this video we're making for him because he's an excellent driver, very calm and smooth driving through Cairo's traffic Really, really good, and I highly recommend him It was a really great experience He's literally the \"Neymar\" of driving! Great job He made an assist and scored a goal! He made us very comfortable, and we felt very safe with him He gives lots of tips and answered all our questions and took us to amazing restaurants He's more than a driver… he's our friend and could even be family Bravo! Bravo! Thank you! Thank you! Thank you!"
+      }
+    },
+    {
+      "video": "review-12",
+      "name": "",
+      "city": "",
+      "trip": null,
+      "quote": null,
+      "title": {
+        "ar": "ضيوف من اليابان بيقولوا شكرًا",
+        "en": "Guests from Japan say thank you",
+        "fr": "Des voyageurs japonais nous remercient",
+        "de": "Gäste aus Japan sagen Danke",
+        "it": "Ospiti dal Giappone ci ringraziano"
+      },
+      "desc": {
+        "ar": "ضيوف من اليابان بعد مشوارهم معانا في القاهرة، بيسلّموا ويشكرونا بالعربي ويدّونا خمس نجوم.",
+        "en": "Guests from Japan after their ride with us in Cairo, greeting and thanking us in Arabic and giving five stars.",
+        "fr": "Des voyageurs japonais après leur trajet avec nous au Caire : ils nous saluent et nous remercient en arabe, cinq étoiles.",
+        "de": "Gäste aus Japan nach ihrer Fahrt mit uns in Kairo: Sie grüßen, bedanken sich auf Arabisch und geben fünf Sterne.",
+        "it": "Ospiti giapponesi dopo il loro viaggio con noi al Cairo: ci salutano e ringraziano in arabo, cinque stelle."
+      },
+      "date": "2026-12-07",
+      "duration": "PT22S"
+    },
+    {
       "video": "review-10",
       "name": "",
       "city": "France",
       "trip": null,
-      "quote": null
+      "quote": null,
+      "title": {
+        "ar": "عيلة من فرنسا: حلّينا مشكلة الفندق",
+        "en": "A family from France: we solved their hotel problem",
+        "fr": "Une famille française : un problème d'hôtel résolu",
+        "de": "Eine Familie aus Frankreich: Hotelproblem gelöst",
+        "it": "Una famiglia dalla Francia: problema d'albergo risolto"
+      },
+      "desc": {
+        "ar": "عيلة فرنسية معاها أطفال صغيرين. حصلت لهم مشكلة في الفندق، فلقينا لهم فندق تاني ممتاز. بيوصفوا السواق بإنه أمين ولطيف جدًا وبيهتم بكل حاجة، وبيقولوا تقدروا تروحوا معاه وانتم مطمّنين.",
+        "en": "A French family travelling with young children. When their hotel fell through, we found them a great one. They describe the driver as honest, very kind and attentive, and say you can travel with him with full confidence.",
+        "fr": "Une famille française avec de jeunes enfants. Problème d'hôtel : nous leur avons trouvé un super hôtel. Ils décrivent un chauffeur honnête, très gentil et prévenant, en qui on peut avoir toute confiance.",
+        "de": "Eine französische Familie mit kleinen Kindern. Als es Probleme mit dem Hotel gab, fanden wir ein tolles neues. Sie beschreiben den Fahrer als ehrlich, sehr freundlich und aufmerksam.",
+        "it": "Una famiglia francese con bambini piccoli. Quando l'hotel ha dato problemi, ne abbiamo trovato uno ottimo. Descrivono l'autista come onesto, gentilissimo e premuroso."
+      },
+      "duration": "PT28S",
+      "date": "2026-11-14"
     },
     {
       "video": "review-11",
       "name": "",
       "city": "",
       "trip": null,
-      "quote": null
+      "quote": null,
+      "title": {
+        "ar": "ضيوف بيتكلموا إنجليزي: خدمة حلوة وسواق لطيف",
+        "en": "Good service and a kind driver",
+        "fr": "Un bon service et un chauffeur aimable",
+        "de": "Guter Service und ein freundlicher Fahrer",
+        "it": "Buon servizio e un autista gentile"
+      },
+      "desc": {
+        "ar": "ضيفين بيتكلموا عن الخدمة الحلوة والسواق اللطيف، وإنهم اتفاهموا معاه بالإنجليزي في كل حاجة، وادّونا خمس نجوم.",
+        "en": "Two guests talk about good service and a kind driver they could talk to in English about everything, and give us five stars.",
+        "fr": "Deux voyageurs parlent d'un bon service et d'un chauffeur aimable avec qui ils ont tout pu se dire en anglais. Cinq étoiles.",
+        "de": "Zwei Gäste erzählen von gutem Service und einem freundlichen Fahrer, mit dem sie sich auf Englisch gut verständigt haben. Fünf Sterne.",
+        "it": "Due ospiti parlano di un buon servizio e di un autista gentile con cui si sono capiti in inglese. Cinque stelle."
+      },
+      "duration": "PT16S",
+      "date": "2026-11-14"
     },
     {
       "video": "review-4",
       "name": "",
-      "city": "",
+      "city": "France",
       "trip": null,
-      "quote": null
+      "quote": null,
+      "title": {
+        "ar": "عيلة من فرنسا: يوم جميل وسواقة بحذر",
+        "en": "A family from France: a great day, careful driving",
+        "fr": "Une famille française : une super journée, conduite prudente",
+        "de": "Eine Familie aus Frankreich: ein toller Tag, vorsichtiges Fahren",
+        "it": "Una famiglia francese: una bella giornata, guida prudente"
+      },
+      "desc": {
+        "ar": "عيلة فرنسية من ٤ أفراد في يوم كامل معانا. بيقولوا إن السواق ممتاز وبيسوق بحذر، وإنهم قضوا يوم جميل بفضله.",
+        "en": "A French family of four on a full day with us. They say the driver is great and drives carefully, and that they had a wonderful day thanks to him.",
+        "fr": "Une famille française de quatre pour une journée avec nous : un super chauffeur, une conduite prudente et une très belle journée grâce à lui.",
+        "de": "Eine vierköpfige Familie aus Frankreich, einen ganzen Tag mit uns: ein toller, vorsichtiger Fahrer und ein wunderbarer Tag.",
+        "it": "Una famiglia francese di quattro persone per una giornata con noi: autista fantastico, guida prudente e una giornata splendida."
+      },
+      "duration": "PT18S",
+      "date": "2026-11-14"
     },
     {
       "video": "review-5",
       "name": "",
-      "city": "",
+      "city": "USA",
       "trip": null,
-      "quote": null
+      "quote": null,
+      "title": {
+        "ar": "ضيوف من أمريكا في مطار القاهرة",
+        "en": "Guests from the US at Cairo Airport",
+        "fr": "Des voyageurs américains à l'aéroport du Caire",
+        "de": "Gäste aus den USA am Flughafen Kairo",
+        "it": "Ospiti dagli Stati Uniti all'aeroporto del Cairo"
+      },
+      "desc": {
+        "ar": "ضيوف من أمريكا في مطار القاهرة بعد رحلتهم معانا. بيقولوا إن السواق كان رائع، عارف يعمل إيه ويروح فين، وكانت السواقة مريحة وبيقف بيهم في أماكن مختلفة.",
+        "en": "Guests from the US at Cairo Airport after their trip with us. They call the driver amazing: he knew what to do and where to go, with a smooth, comfortable ride and stops at different places.",
+        "fr": "Des voyageurs américains à l'aéroport du Caire : un chauffeur génial qui sait quoi faire et où aller, une conduite confortable et des arrêts à plusieurs endroits.",
+        "de": "Gäste aus den USA am Flughafen Kairo: ein großartiger Fahrer, der weiß, was zu tun ist und wohin es geht, mit angenehmer Fahrt und Stopps an verschiedenen Orten.",
+        "it": "Ospiti americani all'aeroporto del Cairo: un autista fantastico che sa cosa fare e dove andare, viaggio comodo e soste in vari posti."
+      },
+      "duration": "PT30S",
+      "date": "2026-11-14"
     },
     {
       "video": "review-6",
       "name": "",
       "city": "",
       "trip": null,
-      "quote": null
+      "quote": null,
+      "title": {
+        "ar": "ضيوفنا في الطريق",
+        "en": "Our guests on the road",
+        "fr": "Nos voyageurs en route",
+        "de": "Unsere Gäste unterwegs",
+        "it": "I nostri ospiti in viaggio"
+      },
+      "desc": {
+        "ar": "ضيوفنا وهم معانا في العربية أثناء الرحلة.",
+        "en": "Our guests in the car with us during their trip.",
+        "fr": "Nos voyageurs dans la voiture pendant leur voyage.",
+        "de": "Unsere Gäste mit uns im Auto während ihrer Reise.",
+        "it": "I nostri ospiti in auto con noi durante il viaggio."
+      },
+      "duration": "PT19S",
+      "date": "2026-11-14"
     },
     {
       "video": "review-7",
       "name": "",
       "city": "",
       "trip": null,
-      "quote": null
+      "quote": null,
+      "title": {
+        "ar": "تحية من ضيوفنا",
+        "en": "A wave from our guests",
+        "fr": "Un salut de nos voyageurs",
+        "de": "Ein Gruß unserer Gäste",
+        "it": "Un saluto dai nostri ospiti"
+      },
+      "desc": {
+        "ar": "ضيوفنا بيحيّونا من العربية في مشوارهم معانا.",
+        "en": "Our guests wave from the car during their ride with us.",
+        "fr": "Nos voyageurs nous saluent depuis la voiture pendant leur trajet.",
+        "de": "Unsere Gäste winken aus dem Auto während ihrer Fahrt mit uns.",
+        "it": "I nostri ospiti salutano dall'auto durante il viaggio con noi."
+      },
+      "duration": "PT7S",
+      "date": "2026-11-14"
     },
     {
       "video": "review-8",
       "name": "",
       "city": "",
       "trip": null,
-      "quote": null
+      "quote": null,
+      "title": {
+        "ar": "يوم في إسكندرية: المسرح الروماني",
+        "en": "A day in Alexandria: the Roman Theatre",
+        "fr": "Une journée à Alexandrie : le théâtre romain",
+        "de": "Ein Tag in Alexandria: das römische Theater",
+        "it": "Una giornata ad Alessandria: il teatro romano"
+      },
+      "desc": {
+        "ar": "لقطات من رحلة يوم لإسكندرية مع ضيوفنا: المسرح الروماني والآثار اللي في الحديقة المفتوحة جنبه.",
+        "en": "Moments from a day trip to Alexandria with our guests: the Roman Theatre and the open-air antiquities beside it.",
+        "fr": "Moments d'une excursion à Alexandrie avec nos voyageurs : le théâtre romain et les antiquités en plein air à côté.",
+        "de": "Momente eines Tagesausflugs nach Alexandria mit unseren Gästen: das römische Theater und die Altertümer im Freigelände daneben.",
+        "it": "Momenti di una gita ad Alessandria con i nostri ospiti: il teatro romano e i reperti all'aperto accanto."
+      },
+      "duration": "PT31S",
+      "date": "2026-11-14"
     },
     {
       "video": "review-9",
@@ -56,7 +218,23 @@
       "trip": null,
       "quote": {
         "en": "\"We're so, so happy. We spent the best time in Cairo, with the best and friendliest service. We'll leave happy and we'll always come back.\""
-      }
+      },
+      "title": {
+        "ar": "عيلة من المكسيك: أحلى وقت في القاهرة",
+        "en": "A family from Mexico: the best time in Cairo",
+        "fr": "Une famille mexicaine : le meilleur moment au Caire",
+        "de": "Eine Familie aus Mexiko: die schönste Zeit in Kairo",
+        "it": "Una famiglia dal Messico: il momento più bello al Cairo"
+      },
+      "desc": {
+        "ar": "عيلة من المكسيك وهي ماشية من القاهرة، بيشكروا السواق وبيقولوا إنهم قضوا أحلى وقت بأحسن خدمة، وإنهم هيرجعوا تاني.",
+        "en": "A family from Mexico on their way out of Cairo, thanking the driver for the best time and the friendliest service, and saying they will come back.",
+        "fr": "Une famille mexicaine sur le départ remercie le chauffeur pour le meilleur moment au Caire et le service le plus aimable. Ils reviendront.",
+        "de": "Eine Familie aus Mexiko bei der Abreise bedankt sich beim Fahrer für die schönste Zeit in Kairo und den freundlichsten Service. Sie kommen wieder.",
+        "it": "Una famiglia messicana in partenza ringrazia l'autista per il momento più bello al Cairo e il servizio più gentile. Torneranno."
+      },
+      "duration": "PT22S",
+      "date": "2026-11-14"
     }
   ]
 }

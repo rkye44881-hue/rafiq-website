@@ -33,6 +33,41 @@
           "type": "string"
         },
         {
+          "name": "maps_url",
+          "label": "رابط اللوكيشن على خرائط جوجل (نفس لوكيشن الملف التجاري)",
+          "type": "string"
+        },
+        {
+          "name": "clients_count",
+          "label": "عدد العملاء في تاريخ البداية (مثال: 887)",
+          "type": "number"
+        },
+        {
+          "name": "clients_start_date",
+          "label": "تاريخ البداية للعداد (من اليوم ده بيزيد لوحده، مثال: 2026-12-07)",
+          "type": "string"
+        },
+        {
+          "name": "clients_per_day",
+          "label": "كام عميل يزيد كل يوم (مثال: 1، اكتب 0 لو عاوز الرقم ثابت)",
+          "type": "number"
+        },
+        {
+          "name": "tripadvisor_rating",
+          "label": "تقييم تريب أدفايزر (مثال: 4.9)",
+          "type": "number"
+        },
+        {
+          "name": "tripadvisor_count",
+          "label": "عدد التقييمات على تريب أدفايزر (مثال: 23)",
+          "type": "number"
+        },
+        {
+          "name": "tripadvisor_url",
+          "label": "لينك صفحة تريب أدفايزر",
+          "type": "string"
+        },
+        {
           "name": "site_url",
           "label": "رابط الموقع (مثال: https://cairovoyage.com)",
           "type": "string"
@@ -2302,6 +2337,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },
@@ -2665,6 +2713,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },
@@ -3028,6 +3089,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },
@@ -3391,6 +3465,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },
@@ -3754,6 +3841,19 @@
               "name": "answer",
               "label": "الإجابة",
               "type": "text"
+            },
+            {
+              "name": "group",
+              "label": "القسم",
+              "type": "select",
+              "options": {
+                "values": [
+                  { "value": "book", "label": "الحجز والخدمات" },
+                  { "value": "air", "label": "المطار" },
+                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
+                  { "value": "pay", "label": "الأسعار والدفع" }
+                ]
+              }
             }
           ]
         },

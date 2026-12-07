@@ -134,12 +134,19 @@
     const svc = svcSel.selectedIndex >= 0 ? svcSel.options[svcSel.selectedIndex].text : "—";
     const noRoute = NO_ROUTE.includes(svcSel.value);
     routeFlds.forEach(f => { f.hidden = noRoute; });
+    const fl = document.getElementById("bk-flight"), isAir = svcSel.value === "airport";
+    if (fl) fl.parentNode.hidden = !isAir;
+    const ph = document.getElementById("bk-price");
+    if (ph) { const t = ph.dataset[svcSel.value === "driver" ? "driver" : isAir ? "airport" : "x"] || ""; ph.hidden = !t; ph.querySelector("b").textContent = t; }
     const tpl = noRoute ? L.wa.booking.split("\n").filter(l => !/\{(from|to)\}/.test(l)).join("\n") : L.wa.booking;
     const msg = tpl.replace("{svc}", svc).replace("{from}", v("bk-from")).replace("{to}", v("bk-to"))
       .replace("{date}", v("bk-date")).replace("{time}", v("bk-time")).replace("{pax}", v("bk-pax")).replace("{name}", v("bk-name"));
-    document.getElementById("bk-send").href = wa(msg);
+    const fl2 = document.getElementById("bk-flight");
+    const msg2 = fl2 && svcSel.value === "airport" && fl2.value.trim() ? msg + "\n" + fl2.dataset.lab + ": " + fl2.value.trim() : msg;
+    const rt = document.getElementById("bk-return");
+    document.getElementById("bk-send").href = wa(rt && rt.checked ? msg2 + "\n" + rt.dataset.msg : msg2);
   }
-  ["bk-svc", "bk-from", "bk-to", "bk-date", "bk-time", "bk-pax", "bk-name"].forEach(id => {
+  ["bk-svc", "bk-from", "bk-to", "bk-date", "bk-time", "bk-pax", "bk-name", "bk-return", "bk-flight"].forEach(id => {
     const el = document.getElementById(id); if (el) { el.addEventListener("input", updateBooking); el.addEventListener("change", updateBooking); }
   });
   /* choosing the service from the list also lights up the matching tab */
@@ -177,6 +184,30 @@
     const select = () => { const el = b.closest(".cbox").querySelector(".v"); const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
     try { navigator.clipboard.writeText(b.dataset.copy).then(done, select); } catch (e) { select(); }
   }));
+
+  /* ---------- home v2: quick place search in the hero → WhatsApp ---------- */
+  const q = document.getElementById("v2q"), qr = document.getElementById("v2qr");
+  if (q && qr) {
+    const norm = s => String(s || "").toLowerCase().normalize("NFKD").replace(/[ً-ْـ̀-ͯ]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه");
+    const list = [];
+    ((L.where && L.where.items) || []).forEach(([, t, msg]) => list.push({ n: t, area: "", msg: L.wa.service.replace("{t}", msg) }));
+    Object.values(D.places || {}).forEach(arr => arr.forEach(p => list.push({ n: p.n, a: p.a, area: p.area, msg: L.wa.place.replace("{p}", p.n) })));
+    (D.tours || []).forEach(t => list.push({ n: t.n, area: t.city, msg: L.wa.tour.replace("{t}", t.n) }));
+    list.forEach(x => { x.k = norm([x.n, x.a, x.area].join(" ")); });
+    const render = () => {
+      const v = norm(q.value.trim());
+      if (v.length < 2) { qr.hidden = true; qr.innerHTML = ""; return; }
+      const hits = list.filter(x => x.k.includes(v)).slice(0, 6);
+      qr.innerHTML = hits.map(x => '<a target="_blank" rel="noopener" href="' + esc(wa(x.msg)) + '"><b>' + esc(x.n) + '</b>' + (x.area ? '<small>' + esc(x.area) + '</small>' : '') + '</a>').join("")
+        + '<a class="v2-qr-wa" target="_blank" rel="noopener" href="' + esc(wa(L.wa.place.replace("{p}", q.value.trim()))) + '">' + esc(q.dataset.empty) + '</a>';
+      qr.hidden = false;
+    };
+    q.addEventListener("input", render);
+    q.addEventListener("focus", render);
+    document.addEventListener("click", e => { if (!e.target.closest(".v2-search")) qr.hidden = true; });
+    q.addEventListener("keydown", e => { if (e.key === "Escape") { qr.hidden = true; q.blur(); } });
+  }
+
 })();
 
 /* ---------- gentle reveal while scrolling ----------
@@ -264,4 +295,63 @@
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
   }, { threshold: 0.15 });
   targets.forEach(function (el) { el.classList.add("rv"); io.observe(el); });
+})();
+
+/* home v2 fleet showcase: tabs, arrows and dots switch the car shown */
+(function () {
+  const cars = document.querySelectorAll(".v2-fcar");
+  if (!cars.length) return;
+  const tabs = document.querySelectorAll(".v2-ftabs [data-car]"), dots = document.querySelectorAll(".v2-fdots [data-car]");
+  let cur = 0;
+  const show = i => {
+    cur = (i + cars.length) % cars.length;
+    cars.forEach((c, k) => { c.hidden = k !== cur; });
+    tabs.forEach((t, k) => t.setAttribute("aria-selected", String(k === cur)));
+    dots.forEach((d, k) => d.classList.toggle("on", k === cur));
+  };
+  tabs.forEach(t => t.addEventListener("click", () => show(+t.dataset.car)));
+  dots.forEach(d => d.addEventListener("click", () => show(+d.dataset.car)));
+  document.querySelectorAll(".v2-farr").forEach(b => b.addEventListener("click", () => show(cur + (b.classList.contains("next") ? 1 : -1))));
+})();
+
+/* home v2: the book bar floats at the bottom once the visitor scrolls past the top of the page (desktop and phone) */
+(function () {
+  if (!document.querySelector(".v2")) return;
+  const onScroll = () => document.body.classList.toggle("v2-scrolled", window.scrollY > 520);
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+})();
+
+/* WhatsApp chat box */
+(function () {
+  const box = document.getElementById("wac"); if (!box) return;
+  const ta = box.querySelector("textarea");
+  const open = () => { box.hidden = false; requestAnimationFrame(() => box.classList.add("on")); };
+  const close = () => { box.classList.remove("on"); setTimeout(() => { box.hidden = true; }, 200); };
+  const send = t => { t = (t || "").trim(); if (!t) { ta.focus(); return; } document.dispatchEvent(new Event("wac-send")); window.open("https://wa.me/" + box.dataset.n + "?text=" + encodeURIComponent(t), "_blank", "noopener"); close(); };
+  document.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest(".fab, .m-bar .m-wa");
+    if (a) { e.preventDefault(); box.hidden ? open() : close(); }
+  });
+  box.querySelector(".wac-x").addEventListener("click", close);
+  box.querySelectorAll(".wac-q button").forEach(b => b.addEventListener("click", () => { ta.value = b.textContent; send(ta.value); }));
+  box.querySelector(".wac-f").addEventListener("submit", e => { e.preventDefault(); send(ta.value); });
+  ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(ta.value); } });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) close(); });
+})();
+
+/* FAQ tabs */
+(function () {
+  const tabs = document.querySelectorAll(".faq-tabs button"); if (!tabs.length) return;
+  tabs.forEach(b => b.addEventListener("click", () => {
+    tabs.forEach(t => t.setAttribute("aria-selected", t === b));
+    document.querySelectorAll(".faq details[data-g]").forEach(d => { d.hidden = d.dataset.g !== b.dataset.g; if (d.hidden) d.open = false; });
+  }));
+})();
+
+/* Cairo clock next to the logo */
+(function () {
+  const el = document.getElementById("cairoClock"); if (!el) return;
+  let f; try { f = new Intl.DateTimeFormat(el.dataset.lang, { timeZone: "Africa/Cairo", hour: "numeric", minute: "2-digit" }); } catch (e) { return; }
+  const tick = () => { el.querySelector("b").textContent = f.format(new Date()); };
+  tick(); el.hidden = false; setInterval(tick, 20000);
 })();

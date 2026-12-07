@@ -3,6 +3,7 @@
   "brand_latin": "Cairo Voyage",
   "whatsapp": "201201573544",
   "email": "info@cairovoyage.com",
+  "maps_url": "https://maps.app.goo.gl/y4EBWnChXoLUCcDE9",
   "site_url": "https://cairovoyage.com",
   "hero_image": "/media/hero-jetour-black.webp",
   "hero_image_tall": "/media/hero-jetour-t2-arches.webp",
@@ -26,5 +27,11 @@
   ],
   "founder_ar": "رمضان ممدوح يونس – أبو خالد",
   "founder_en": "Ramadan Mamdouh Younis – Abu Khaled",
-  "tidio_script_disabled_until_flow_fixed": true
+  "clients_count": 887,
+  "clients_start_date": "2026-12-07",
+  "clients_per_day": 1,
+  "tidio_script_disabled_until_flow_fixed": true,
+  "tripadvisor_rating": 4.9,
+  "tripadvisor_count": 23,
+  "tripadvisor_url": "https://www.tripadvisor.com.eg/Attraction_Review-g294201-d33028807-Reviews-Abu_Khalid_Tourist_Transport_in_Cairo-Cairo_Cairo_Governorate.html"
 }

@@ -740,26 +740,6 @@ P|N'entrez pas dans les tunnels, les tombes, les bâtiments fermés ou les zones
 P|Suivez les instructions du personnel de sécurité et des employés sur les sites archéologiques et religieux.
 SEC|17.5|Accessibilité
 P|Certains sites archéologiques ont des sols inégaux, des escaliers et des passages étroits ; ne supposez donc pas que chaque site convient aux fauteuils roulants ou aux poussettes. Demandez à l'opérateur les entrées alternatives, les toilettes, les sièges, les zones d'ombre et les ascenseurs, et précisez le niveau de marche requis avant de confirmer le programme.
-SEC|17.6|Consignes opérationnelles pour une entreprise de transport touristique
-P|Confirmez le nom du client, son numéro de contact, son hôtel, le point de rendez-vous et l'heure de départ avant le jour de la visite.
-P|Précisez si le prix inclut la voiture, le chauffeur, le carburant, le temps d'attente, les frais de route et de stationnement, les billets et le guide.
-P|Expliquez par écrit la durée de la journée, la distance, les frais de temps ou de distance supplémentaires et les frais d'entrée.
-P|Ne garantissez pas l'ouverture d'un site, d'une tombe ou de l'intérieur d'une pyramide avant d'avoir vérifié le fonctionnement et les billets.
-P|Ne présentez pas le chauffeur comme un guide archéologique agréé, sauf s'il possède la licence appropriée.
-P|Faites appel à un guide touristique agréé lorsque le client a besoin d'une explication archéologique spécialisée.
-P|Évitez de faire pression sur le touriste pour qu'il achète des produits, monte à dos de chameau ou donne des pourboires.
-P|Envoyez un plan écrit des étapes, des points de repos et du lieu de rendez-vous après chaque visite.
-P|Notez le nom du chauffeur, le numéro de la voiture et les coordonnées de contact et d'urgence.
-P|Liste de contrôle avant de confirmer un programme
-H|☐ Confirmer le jour de la visite et les horaires d'ouverture auprès de la source officielle.
-P|☐ Confirmer le type de billet, la nationalité, la tranche d'âge et les éventuelles exigences particulières.
-P|☐ Vérifier si une réservation préalable est nécessaire ou si une heure d'entrée doit être choisie.
-P|☐ Revoir les règles sur la photographie, les sacs, la nourriture et les boissons.
-P|☐ Prévoir le temps de trajet avec une marge pour la foule.
-P|☐ Fixer les points de dépose, d'attente et de rendez-vous.
-P|☐ S'assurer que le parcours convient aux enfants, aux personnes âgées et aux personnes handicapées.
-P|☐ Informer le client de ce que comprend le prix et de ce qu'il ne comprend pas.
-P|☐ Conserver les réservations et les coordonnées, et envoyer une copie au client.
 CH|18|Index des lieux par type de visiteur
 P|Type de visiteur
 P|Lieux prioritaires
@@ -870,15 +850,6 @@ P|Certains sites exigent une organisation spécialisée ou une vérification des
 H|Gizeh moderne et culturelle
 P|Université du Caire, jardin Orman, musée de l'agriculture, Village pharaonique, zones de 6 Octobre et de Sheikh Zayed
 P|Associe architecture, éducation et loisirs
-P|Annexe B. Idées de contenus touristiques élargis pour le site
-H|Un article de présentation distinct pour chaque monument principal, en arabe et en anglais.
-P|Une page indépendante pour chaque zone géographique, avec une carte et les étapes de visite suggérées.
-P|Une page de musée comprenant la collection principale, les pièces les plus remarquables, la durée prévue et le lien vers l'organisme officiel.
-P|Une page consacrée au patrimoine islamique, copte et juif, qui respecte la justesse des termes et l'intimité des lieux.
-P|Des articles sur la cuisine égyptienne, l'artisanat, les marchés et la culture quotidienne, avec des recommandations mises à jour.
-H|Des pages de programmes touristiques différents selon la durée du séjour et les centres d'intérêt.
-P|Un annexe interne pour les chauffeurs, avec l'ordre des étapes, les points de rendez-vous et les notes sur la circulation et l'attente.
-P|Une médiathèque de photos sous licence, de cartes, de liens de vérification et une date de dernière mise à jour pour chaque page.
 CH|20|Références et sites web
 P|Ce registre est un point de départ pour la recherche et la mise à jour. Utilisez en premier les sources officielles pour vérifier l'état d'une visite, les règles de photographie, les billets ou les horaires. Les encyclopédies aident à élargir l'index et à découvrir des noms supplémentaires, mais elles ne constituent pas la référence opérationnelle finale.
 H|A. Sources internationales et patrimoine mondial
