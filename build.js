@@ -24,7 +24,7 @@ const content = {
   driverPage: read("content/service-driver.json"),
   reviews: read("content/reviews.json").reviews,
   /* {clients} in the About text is filled from settings.clients_count (one number for the whole site) */
-  about: JSON.parse(fs.readFileSync(path.join(ROOT, "content/about.json"), "utf8").split("{clients}").join(String(read("content/settings.json").clients_count || 887))).about,
+  about: JSON.parse(fs.readFileSync(path.join(ROOT, "content/about.json"), "utf8").split("{clients}").join(String(require("./src/render.js").clientsNow(read("content/settings.json"))))).about,
   blog: read("content/blog.json").posts,
   prices: read("content/prices.json"),
   previewDrafts: process.env.PREVIEW === "1",

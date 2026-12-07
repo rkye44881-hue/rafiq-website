@@ -28,5 +28,7 @@
   "founder_ar": "رمضان ممدوح يونس – أبو خالد",
   "founder_en": "Ramadan Mamdouh Younis – Abu Khaled",
   "clients_count": 887,
+  "clients_start_date": "2026-12-07",
+  "clients_per_day": 1,
   "tidio_script_disabled_until_flow_fixed": true
 }
