@@ -124,11 +124,11 @@ const cairoToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Ca
 
 /* new home page (v2): the few words it adds, per language */
 const V2_UI = {
-  ar: { clients: "عميل سعيد", years: "سنة على الطريق", tourism: "سنة في السياحة", send: "احجز على واتساب", words: ["القاهرة", "الأهرامات", "المتحف المصري الكبير", "الإسكندرية", "الساحل الشمالي", "مطار القاهرة"], revTitle: "آراء عملائنا بالفيديو", revText: "عملاء حقيقيون يحكون عن رحلاتهم معنا، بصوتهم.", revAll: "شاهد كل الآراء" },
-  en: { clients: "happy clients", years: "years on the road", tourism: "years in tourism", send: "Book on WhatsApp", words: ["Cairo", "Pyramids", "Grand Egyptian Museum", "Alexandria", "North Coast", "Cairo Airport"], revTitle: "Our clients, on video", revText: "Real clients talking about their trips with us, in their own words.", revAll: "Watch all reviews" },
-  fr: { clients: "clients satisfaits", years: "ans sur la route", tourism: "ans dans le tourisme", send: "Réserver sur WhatsApp", words: ["Le Caire", "Pyramides", "Grand Musée Égyptien", "Alexandrie", "Côte Nord", "Aéroport du Caire"], revTitle: "Nos clients en vidéo", revText: "De vrais clients parlent de leur voyage avec nous, avec leurs mots.", revAll: "Voir tous les avis" },
-  de: { clients: "zufriedene Kunden", years: "Jahre am Steuer", tourism: "Jahre im Tourismus", send: "Über WhatsApp buchen", words: ["Kairo", "Pyramiden", "Großes Ägyptisches Museum", "Alexandria", "Nordküste", "Flughafen Kairo"], revTitle: "Unsere Kunden im Video", revText: "Echte Kunden erzählen von ihrer Reise mit uns, in eigenen Worten.", revAll: "Alle Bewertungen ansehen" },
-  it: { clients: "clienti soddisfatti", years: "anni alla guida", tourism: "anni nel turismo", send: "Prenota su WhatsApp", words: ["Il Cairo", "Piramidi", "Grande Museo Egizio", "Alessandria", "Costa Nord", "Aeroporto del Cairo"], revTitle: "I nostri clienti in video", revText: "Clienti veri raccontano il loro viaggio con noi, con parole loro.", revAll: "Guarda tutte le recensioni" }
+  ar: { map: "من المطار لأي مكان في مصر", pyr: "الأهرامات", clients: "عميل سعيد", years: "سنة على الطريق", tourism: "سنة في السياحة", send: "احجز على واتساب", words: ["استكشف", "عيش التجربة", "استمتع", "مصر", "القاهرة", "الأهرامات", "الإسكندرية", "الساحل"], revTitle: "آراء عملائنا بالفيديو", revText: "عملاء حقيقيون يحكون عن رحلاتهم معنا، بصوتهم.", revAll: "شاهد كل الآراء" },
+  en: { map: "From the airport to anywhere in Egypt", pyr: "The Pyramids", clients: "happy clients", years: "years on the road", tourism: "years in tourism", send: "Book on WhatsApp", words: ["Explore", "Experience", "Enjoy", "Egypt", "Cairo", "Pyramids", "Alexandria", "North Coast"], revTitle: "Our clients, on video", revText: "Real clients talking about their trips with us, in their own words.", revAll: "Watch all reviews" },
+  fr: { map: "De l'aéroport partout en Égypte", pyr: "Les Pyramides", clients: "clients satisfaits", years: "ans sur la route", tourism: "ans dans le tourisme", send: "Réserver sur WhatsApp", words: ["Explorer", "Vivre", "Profiter", "Égypte", "Le Caire", "Pyramides", "Alexandrie", "Côte Nord"], revTitle: "Nos clients en vidéo", revText: "De vrais clients parlent de leur voyage avec nous, avec leurs mots.", revAll: "Voir tous les avis" },
+  de: { map: "Vom Flughafen überall hin in Ägypten", pyr: "Die Pyramiden", clients: "zufriedene Kunden", years: "Jahre am Steuer", tourism: "Jahre im Tourismus", send: "Über WhatsApp buchen", words: ["Entdecken", "Erleben", "Genießen", "Ägypten", "Kairo", "Pyramiden", "Alexandria", "Nordküste"], revTitle: "Unsere Kunden im Video", revText: "Echte Kunden erzählen von ihrer Reise mit uns, in eigenen Worten.", revAll: "Alle Bewertungen ansehen" },
+  it: { map: "Dall'aeroporto ovunque in Egitto", pyr: "Le Piramidi", clients: "clienti soddisfatti", years: "anni alla guida", tourism: "anni nel turismo", send: "Prenota su WhatsApp", words: ["Esplora", "Vivi", "Goditi", "Egitto", "Il Cairo", "Piramidi", "Alessandria", "Costa Nord"], revTitle: "I nostri clienti in video", revText: "Clienti veri raccontano il loro viaggio con noi, con parole loro.", revAll: "Guarda tutte le recensioni" }
 };
 function renderPage(lang, c, page) {
   page = page || "home";
@@ -203,13 +203,22 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
       + '<a class="v2-send" id="bk-send" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(V.send) + '</a></div>'
       + '<p class="v2-note">' + esc(B.note) + '</p></form>';
   };
+  /* hero in the light "travel landing" look: copy + clients counter on one side, three framed photo cards on the other */
+  const ANKH = '<svg class="v2-ankh" viewBox="0 0 20 32" aria-hidden="true"><ellipse cx="10" cy="7.5" rx="4.8" ry="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M2.5 15.5h15M10 13.5V30" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';
+  const PLANE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>';
+  const corner = '<span class="v2-corner" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.2"/></svg></span>';
   const v2Hero = () => '<section class="v2-hero" id="top"><div class="v2-frame">'
-    + '<div class="v2-photo">' + heroImg("/media/hero-jetour-t2-arches.webp", ar ? "سيارة جيتور T2 مع سائق خاص في القاهرة" : "Jetour T2 with a private driver in Cairo") + '</div>'
-    + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
-    + '<div class="v2-ctas"><a class="v2-btn gold" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
-    + '<p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p>' + v2Stats + '</div>'
-    + v2Bar() + '</div></section>';
-  const v2Marquee = () => { const row = V.words.map(w => '<span>' + esc(w) + '</span><i aria-hidden="true">&#10022;</i>').join(""); return '<div class="v2-marquee" aria-hidden="true"><div class="v2-mq-track">' + row + row + '</div></div>'; };
+    + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
+    + '<div class="v2-ctas"><a class="v2-btn dark" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
+    + '<div class="v2-happy"><span class="v2-faces">' + [1, 2, 3].map(i => '<img src="/media/home/client-' + i + '.webp" alt="" width="60" height="60">').join("") + '</span><span><b>' + clients + '+</b><small>' + esc(V.clients) + '</small></span></div>'
+    + '<h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p></div>'
+    + '<div class="v2-cards">'
+    + '<a class="v2-card v2-small" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", (services.find(x => x.id === "intercity") || services[0])["title_" + lang])) + '">' + img("/media/city-egypt-desert-road.webp", X.cities[3] ? X.cities[3].name : "") + corner + '</a>'
+    + '<div class="v2-map" aria-hidden="true"><svg class="v2-path" viewBox="0 0 200 220" preserveAspectRatio="none"><path d="M' + (ar ? "170 30 C 50 40, 10 130, 90 160 S 190 190, 180 215" : "30 30 C 150 40, 190 130, 110 160 S 10 190, 20 215") + '" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/></svg><span class="v2-plane">' + PLANE + '</span><span class="v2-map-t">' + esc(V.map) + '</span></div>'
+    + '<a class="v2-card v2-big" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.pyr)) + '">' + heroImg("/media/home/pyramids-card.webp", V.pyr) + '<span class="v2-pill v2-pill-top">' + esc(V.pyr) + '</span>' + corner + '<span class="v2-pill v2-pill-bot">' + esc(V.send) + ' <i>' + (ar ? "&#8598;" : "&#8599;") + '</i></span></a>'
+    + '</div></div></section>';
+  const v2Marquee = () => { const row = V.words.map(w => '<span>' + esc(w) + '</span>' + ANKH).join(""); return '<div class="v2-marquee" aria-hidden="true"><div class="v2-mq-track">' + row + row + '</div></div>'; };
+  const v2Book = () => '<section class="v2-book" id="s-book"><div class="wrap">' + v2Bar() + '</div></section>';
   const V2_CITY_IMG = { cairo: "/media/library/pyramids-of-giza.webp", alex: "/media/city-alexandria-qaitbay.webp", sahel: "/media/library/marina-north-coast-pool.webp", egypt: "/media/city-egypt-desert-road.webp" };
   const v2Places = () => '<section class="v2-places sec" id="s-cities"><div class="wrap"><div class="v2-head"><div>' + '<p class="eyebrow">' + esc(X.sections.cities.eyebrow) + '</p><h2>' + md(X.sections.cities.title) + '</h2></div><p>' + esc(X.sections.cities.intro || "") + '</p></div>'
     + '<div class="v2-mosaic">' + X.cities.map((ct, i) => '<a class="v2-pc v2-pc' + i + '" ' + (ct.id === "sahel" ? 'href="/' + lang + '/north-coast/"' : 'target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", ct.name)) + '"') + '>' + img(V2_CITY_IMG[ct.id] || (set.city_images || {})[ct.id], ct.name) + '<span class="v2-pc-tx"><b>' + esc(ct.name) + '</b><small>' + esc((ct.chips || []).slice(0, 3).join(" · ")) + '</small></span><span class="v2-pc-go" aria-hidden="true">' + (ar ? "&#8598;" : "&#8599;") + '</span></a>').join("")
@@ -384,7 +393,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
 
   const body = offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + v2Places() + servicesSec() + fleet() + v2Reviews() + explore() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + blogTeaser(lang, c) + ncPromo();
+    : offerStrip + v2Hero() + v2Marquee() + v2Book() + v2Places() + servicesSec() + fleet() + v2Reviews() + explore() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + blogTeaser(lang, c) + ncPromo();
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + '<script src="/assets/app.js?v=' + c.version + '" defer></script></body></html>';
