@@ -355,3 +355,39 @@
   const tick = () => { el.querySelector("b").textContent = f.format(new Date()); };
   tick(); el.hidden = false; setInterval(tick, 20000);
 })();
+
+/* "Video of the week": nothing loads until the visitor presses play (only a small lazy poster image before that).
+   The page is built with the current video; if a new week has started since the last build, swap to it here. */
+(function () {
+  var sec = document.getElementById("s-video");
+  if (!sec) return;
+  try {
+    var list = JSON.parse(sec.getAttribute("data-list") || "[]"), every = +sec.getAttribute("data-every") || 7;
+    var today = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo" }).format(new Date());
+    var live = list.filter(function (x) { return x.s <= today; });
+    if (live.length) {
+      var last = live[live.length - 1];
+      var steps = Math.floor(Math.floor((Date.parse(today) - Date.parse(last.s)) / 864e5) / every);
+      var v = live[(live.length - 1 + steps) % live.length];
+      var a = sec.querySelector(".wv-play");
+      if (v && a && a.getAttribute("href") !== v.v) {
+        a.setAttribute("href", v.v);
+        var im = a.querySelector("img"); im.src = v.p; im.alt = v.t;
+        sec.querySelector(".wv-title").textContent = v.t;
+        sec.querySelector(".wv-desc").textContent = v.d;
+      }
+    }
+  } catch (e) {}
+  sec.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest(".wv-play");
+    if (!a) return;
+    e.preventDefault();
+    var vid = document.createElement("video");
+    vid.src = a.getAttribute("href");
+    vid.poster = a.querySelector("img").src;
+    vid.controls = true; vid.autoplay = true; vid.playsInline = true;
+    vid.setAttribute("playsinline", ""); vid.width = 540; vid.height = 960;
+    a.parentNode.replaceChild(vid, a);
+    var p = vid.play(); if (p && p.catch) p.catch(function () {});
+  });
+})();

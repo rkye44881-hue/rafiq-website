@@ -194,6 +194,21 @@ function siteHeader(lang, c, pagePath, extra) {
   return '<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a>' + cairoClock(lang)
     + '<nav class="nav" id="nav">' + navHead + navM + list + '<div class="nav-langs">' + langs + '</div></nav>' + langs + (extra || "") + menuButton(L) + '</div></header><script src="/assets/nav.js?v=' + c.version + '" defer></script>';
 }
+/* "Video of the week" (Arabic and English home pages only). The newest video whose start date has come is shown;
+   once the list runs out it keeps cycling through the same videos every interval_days.
+   The same rule runs in the browser (client.js), so the page stays right between builds. */
+const WEEKLY_UI = {
+  ar: { eyebrow: "فيديو الأسبوع", cta: "احجز على واتساب", play: "شغّل الفيديو", msg: "مرحبًا {B}، شفت فيديو الأسبوع وعايز أحجز." },
+  en: { eyebrow: "Video of the week", cta: "Book on WhatsApp", play: "Play video", msg: "Hello {B}, I watched your video of the week and I'd like to book." }
+};
+const pickWeekly = (list, today, every) => {
+  const live = list.filter(v => v.start <= today);
+  if (!live.length) return null;
+  const last = live[live.length - 1];
+  const days = Math.floor((Date.parse(today) - Date.parse(last.start)) / 864e5);
+  const steps = Math.floor(days / (every || 7));
+  return live[(live.length - 1 + steps) % live.length];
+};
 
 function renderPage(lang, c, page) {
   page = page || "home";
@@ -381,6 +396,17 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
       + '<div class="fld" style="align-self:end"><a class="btn btn-acc" id="bk-send" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(B.send) + '</a></div></div></form></details></div></section>';
   };
 
+  const weeklyList = (lang === "ar" || lang === "en") ? ((c.weekly || {}).videos || []).filter(v => v.visible !== false && v.lang === lang && v.start && v.video).sort((a, b) => a.start < b.start ? -1 : 1) : [];
+  const weeklyNow = pickWeekly(weeklyList, cairoToday(), (c.weekly || {}).interval_days);
+  const weeklySec = () => {
+    if (!weeklyNow) return "";
+    const W = WEEKLY_UI[lang], v = weeklyNow;
+    const list = weeklyList.map(x => ({ s: x.start, t: x.title, d: x.description, v: x.video, p: x.poster }));
+    return '<section class="sec wv-sec" id="s-video" data-every="' + ((c.weekly || {}).interval_days || 7) + '" data-list="' + esc(JSON.stringify(list)) + '"><div class="wrap wv-grid">'
+      + '<div class="wv-media"><a class="wv-play" href="' + esc(v.video) + '" aria-label="' + esc(W.play) + '"><img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div>'
+      + '<div class="wv-text"><p class="eyebrow">' + esc(W.eyebrow) + '</p><h2 class="wv-title">' + esc(v.title) + '</h2><p class="wv-desc">' + esc(v.description) + '</p>'
+      + '<a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(W.msg) + '">' + ic("chat") + esc(W.cta) + '</a></div></div></section>';
+  };
   const servicesSec = () => '<section class="sec" id="s-services"><div class="wrap">' + secHead(X.sections.services) + '<div class="svc-cards">'
     + services.map(s => '<article class="svc-card' + (s.id === "yourday" ? " feat" : "") + '"><div class="svc-ph"><img src="' + ({ yourday: "/media/cards/car-jetour-t2.webp", driver: "/media/cards/car-geely-okavango.webp", airport: "/media/cards/car-hyundai-h1.webp", tours: "/media/cards/tour-giza-pyramids-night.webp", intercity: "/media/cards/tour-alexandria-qaitbay.webp" }[s.id] || "/media/hero-jetour-black.webp") + '" alt="" loading="lazy"></div><div class="ic">' + ic(SVC_ICONS[s.id] || "car") + '</div><h3>' + esc(s["title_" + lang]) + '</h3><p>' + esc(s["desc_" + lang]) + '</p><ul>' + (s["points_" + lang] || []).map(p => '<li>' + esc(p) + '</li>').join("") + '</ul>' + (s.id === "driver" ? '<a class="svc-more" href="/' + lang + '/private-driver-cairo/">' + DRIVER_LINK[lang] + '</a>' : '') + '<a class="go" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", s["title_" + lang])) + '">' + esc(L.serviceLink) + arrow + '</a></article>').join("")
     + '</div></div></section>';
@@ -526,12 +552,12 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     
     + (!sahel && !offersPg ? '<link rel="preload" as="image" href="/media/home/pyramids-card.webp" fetchpriority="high">' : '')
     + '<style>' + inlineCss() + '</style>'
-    + ld(business) + (offersPg ? ld({ "@context": "https://schema.org", "@type": "OfferCatalog", name: OU.title, url: base + "/" + lang + "/offers/", itemListElement: offers.filter(o => o.end >= today && o.price != null).map(o => ({ "@type": "Offer", name: o["title_" + lang], description: String(o["points_" + lang] || "").split("\n").join(" · "), price: o.price, priceCurrency: "USD", validFrom: o.start, validThrough: o.end, availability: "https://schema.org/InStock", url: base + "/" + lang + "/offers/" })) }) : ld(faqLd)) + analytics(lang, c.settings).head
+    + ld(business) + ((page === "home" && weeklyNow) ? ld({ "@context": "https://schema.org", "@type": "VideoObject", name: weeklyNow.title, description: weeklyNow.description, inLanguage: lang, thumbnailUrl: base + weeklyNow.poster, contentUrl: base + weeklyNow.video, uploadDate: weeklyNow.start + "T00:00:00+02:00", duration: "PT" + (weeklyNow.seconds || 30) + "S", publisher: { "@id": base + "/#business" } }) : '') + (offersPg ? ld({ "@context": "https://schema.org", "@type": "OfferCatalog", name: OU.title, url: base + "/" + lang + "/offers/", itemListElement: offers.filter(o => o.end >= today && o.price != null).map(o => ({ "@type": "Offer", name: o["title_" + lang], description: String(o["points_" + lang] || "").split("\n").join(" · "), price: o.price, priceCurrency: "USD", validFrom: o.start, validThrough: o.end, availability: "https://schema.org/InStock", url: base + "/" + lang + "/offers/" })) }) : ld(faqLd)) + analytics(lang, c.settings).head
     + '</head><body>';
 
   const body = offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + v2Fleet() + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
+    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + weeklySec() + v2Fleet() + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';

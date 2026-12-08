@@ -1,0 +1,35 @@
+{
+  "interval_days": 7,
+  "videos": [
+    {
+      "lang": "ar",
+      "start": "2026-12-08",
+      "title": "سعر ثابت… من غير فصال ولا عمولات",
+      "description": "ارحم نفسك من زحمة القاهرة. سعر متفق عليه من الأول، سيارات SUV نضيفة ومكيّفة، وسواق محترف… ومشوارك إنت وبس، من غير لف على بازارات.",
+      "video": "/media/weekly/ar-no-haggling.mp4",
+      "poster": "/media/weekly/ar-no-haggling-poster.webp",
+      "seconds": 30,
+      "visible": true
+    },
+    {
+      "lang": "ar",
+      "start": "2026-12-15",
+      "title": "يومك في القاهرة مع رحلة القاهرة",
+      "description": "من الفندق للأهرامات والمتحف المصري الكبير، للقلعة والسلطان حسن، لحد النيل وقت الغروب. يوم كامل بسعر ثابت في سيارة مكيّفة مع سواق خاص.",
+      "video": "/media/weekly/ar-day-in-cairo.mp4",
+      "poster": "/media/weekly/ar-day-in-cairo-poster.webp",
+      "seconds": 30,
+      "visible": true
+    },
+    {
+      "lang": "en",
+      "start": "2026-12-08",
+      "title": "3 reasons travelers ride with Cairo Voyage",
+      "description": "A fixed price agreed before you ride, a private driver just for you with no shop stops or commissions, and modern SUVs with ice-cold A/C.",
+      "video": "/media/weekly/en-3-reasons.mp4",
+      "poster": "/media/weekly/en-3-reasons-poster.webp",
+      "seconds": 30,
+      "visible": true
+    }
+  ]
+}

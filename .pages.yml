@@ -245,6 +245,74 @@
       ]
     },
     {
+      "name": "weekly",
+      "label": "🎬 فيديو الأسبوع (الصفحة الرئيسية عربي + إنجليزي)",
+      "type": "file",
+      "path": "content/weekly-video.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "interval_days",
+          "label": "كل كام يوم الفيديو يتغير (مثال: 7 = كل أسبوع، 3 = كل 3 أيام)",
+          "type": "number"
+        },
+        {
+          "name": "videos",
+          "label": "الفيديوهات (الموقع بيعرض أحدث فيديو بدأ تاريخه، ولما القايمة تخلص بيلف عليهم تاني)",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "lang",
+              "label": "اللغة: ar للصفحة العربي، en للصفحة الإنجليزي",
+              "type": "select",
+              "options": {
+                "values": [
+                  "ar",
+                  "en"
+                ]
+              }
+            },
+            {
+              "name": "start",
+              "label": "تاريخ بداية ظهور الفيديو",
+              "type": "date"
+            },
+            {
+              "name": "title",
+              "label": "عنوان الفيديو (بنفس لغة الصفحة)",
+              "type": "string"
+            },
+            {
+              "name": "description",
+              "label": "وصف قصير (بيظهر تحت العنوان ولجوجل)",
+              "type": "text"
+            },
+            {
+              "name": "video",
+              "label": "ملف الفيديو (mp4 عمودي 720×1280، أقل من 5 ميجا)",
+              "type": "file"
+            },
+            {
+              "name": "poster",
+              "label": "صورة الغلاف (webp أو jpg عمودية)",
+              "type": "image"
+            },
+            {
+              "name": "seconds",
+              "label": "مدة الفيديو بالثواني",
+              "type": "number"
+            },
+            {
+              "name": "visible",
+              "label": "ظاهر؟",
+              "type": "boolean"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "places",
       "label": "📍 أماكن استكشف (القاهرة والجيزة)",
       "type": "file",

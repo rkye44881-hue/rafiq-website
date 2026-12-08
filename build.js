@@ -31,6 +31,7 @@ const content = {
   terms: read("content/terms.json"),
   previewDrafts: process.env.PREVIEW === "1",
   offers: fs.existsSync(path.join(ROOT, "content/offers.json")) ? read("content/offers.json").offers : [],
+  weekly: fs.existsSync(path.join(ROOT, "content/weekly-video.json")) ? read("content/weekly-video.json") : { videos: [] },
   text: Object.fromEntries(LANGS.map(l => [l, read("content/text/" + l + ".json")])),
   labels: Object.fromEntries(LANGS.map(l => [l, read("src/labels/" + l + ".json")]))
 };
