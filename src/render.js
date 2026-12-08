@@ -756,9 +756,9 @@ function blogTeaser(lang, c) {
 const BLOG_UI = {
   ar: { name: "من قلب القاهرة", intro: "نصايح عملية لزيارة القاهرة والجيزة والساحل، من حد بيعرف الطرق كويس.", more: "اقرأ المقال", soon: "قريبًا مقالات بالعربي.", back: "كل المقالات", min: "دقايق قراءة", cta: "احجز سواق خاص على واتساب", seoTitle: "من قلب القاهرة | مدونة رحلة القاهرة", seoDesc: "نصايح عملية لزيارة القاهرة والجيزة والساحل الشمالي، من سواقين بيعرفوا الطرق.", locale: "ar_EG" },
   en: { name: "From Cairo", intro: "Practical advice for visiting Cairo, Giza and the coast, from drivers who know the roads.", more: "Read the article", soon: "Articles in English are coming soon.", back: "All articles", min: "min read", cta: "Book a private driver on WhatsApp", seoTitle: "From Cairo | Cairo Voyage blog", seoDesc: "Practical advice for visiting Cairo, Giza and the North Coast, from drivers who know the roads.", locale: "en_US" },
-  fr: { name: "Depuis Le Caire", soon: "Les articles en français arrivent bientôt.", more: "Lire l'article", back: "Tous les articles", min: "min de lecture", cta: "Réserver un chauffeur sur WhatsApp", seoTitle: "Depuis Le Caire | Blog Cairo Voyage", seoDesc: "Conseils pratiques pour visiter Le Caire, Gizeh et la Côte Nord.", locale: "fr_FR", intro: "Conseils pratiques pour visiter Le Caire, Gizeh et la Côte Nord." },
-  de: { name: "Aus Kairo", soon: "Artikel auf Deutsch folgen bald.", more: "Artikel lesen", back: "Alle Artikel", min: "Min. Lesezeit", cta: "Privatfahrer per WhatsApp buchen", seoTitle: "Aus Kairo | Cairo Voyage Blog", seoDesc: "Praktische Tipps für Kairo, Gizeh und die Nordküste.", locale: "de_DE", intro: "Praktische Tipps für Kairo, Gizeh und die Nordküste." },
-  it: { name: "Da Il Cairo", soon: "Gli articoli in italiano arrivano presto.", more: "Leggi l'articolo", back: "Tutti gli articoli", min: "min di lettura", cta: "Prenota un autista su WhatsApp", seoTitle: "Da Il Cairo | Blog Cairo Voyage", seoDesc: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord.", locale: "it_IT", intro: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord." }
+  fr: { name: "Depuis Le Caire", soon: "Les articles en français arrivent bientôt.", more: "Lire l'article", back: "Tous les articles", min: "min de lecture", cta: "Réserver un chauffeur sur WhatsApp", seoTitle: "Depuis Le Caire | Blog Cairo Voyage", seoDesc: "Conseils pratiques pour visiter Le Caire, Gizeh et la Côte Nord avec un chauffeur privé : itinéraires, horaires et astuces locales.", locale: "fr_FR", intro: "Conseils pratiques pour visiter Le Caire, Gizeh et la Côte Nord." },
+  de: { name: "Aus Kairo", soon: "Artikel auf Deutsch folgen bald.", more: "Artikel lesen", back: "Alle Artikel", min: "Min. Lesezeit", cta: "Privatfahrer per WhatsApp buchen", seoTitle: "Aus Kairo | Cairo Voyage Blog", seoDesc: "Praktische Tipps für Kairo, Gizeh und die Nordküste mit privatem Fahrer: Routen, Zeiten und lokale Hinweise für Ihre Reise.", locale: "de_DE", intro: "Praktische Tipps für Kairo, Gizeh und die Nordküste." },
+  it: { name: "Da Il Cairo", soon: "Gli articoli in italiano arrivano presto.", more: "Leggi l'articolo", back: "Tutti gli articoli", min: "min di lettura", cta: "Prenota un autista su WhatsApp", seoTitle: "Da Il Cairo | Blog Cairo Voyage", seoDesc: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord con un autista privato: itinerari, orari e suggerimenti locali.", locale: "it_IT", intro: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord." }
 };
 const blogPosts = (c, lang) => (c.blog || []).filter(p => p.body && p.body[lang] && (!p.draft || c.previewDrafts));
 function blogHead(lang, c, title, desc, path, extra) {
@@ -878,14 +878,14 @@ function renderEncyclopedia(lang, c) {
   const brand = ar ? set.brand_ar : set.brand_latin;
   const base = (set.site_url || "").replace(/\/$/, "");
   const wa = text => waLink(set.whatsapp, text.split("{B}").join(brand));
-  const paras = arr => arr.map(t => t.charAt(0) === "\u0001" ? '<h4 class="enc-h">' + esc(t.slice(1)) + '</h4>' : '<p>' + esc(t) + '</p>').join("");
+  const paras = (arr, h) => arr.map(t => t.charAt(0) === "\u0001" ? '<' + (h || "h4") + ' class="enc-h">' + esc(t.slice(1)) + '</' + (h || "h4") + '>' : '<p>' + esc(t) + '</p>').join("");
   const chapters = E.chapters;
   const toc = '<nav class="enc-toc" aria-label="' + esc(U.toc) + '"><h2>' + esc(U.toc) + '</h2><ol>' + chapters.map(ch => '<li><a href="#ch-' + ch.num + '"><span class="n">' + ch.num + '</span>' + esc(ch.title) + '</a></li>').join("") + '</ol></nav>';
-  const body = chapters.map(ch => '<details class="enc-ch" id="ch-' + ch.num + '"><summary><span class="n">' + ch.num + '</span><span class="t">' + esc(ch.title) + '</span></summary><div class="enc-body">'
-    + paras(ch.blocks)
+  const body = chapters.map(ch => '<details class="enc-ch" id="ch-' + ch.num + '"><summary><span class="n">' + ch.num + '</span><h2 class="t">' + esc(ch.title) + '</h2></summary><div class="enc-body">'
+    + paras(ch.blocks, "h3")
     + ch.sections.map(s => '<h3><span class="sn">' + esc(s.num) + '</span> ' + esc(s.title) + '</h3>' + paras(s.blocks)).join("")
     + '</div></details>').join("");
-  const front = '<details class="enc-ch enc-front"><summary><span class="t">' + esc(U.intro) + '</span></summary><div class="enc-body">' + paras(E.front) + '</div></details>';
+  const front = '<details class="enc-ch enc-front"><summary><h2 class="t">' + esc(U.intro) + '</h2></summary><div class="enc-body">' + paras(E.front, "h3") + '</div></details>';
   const cta = '<div class="enc-cta"><p>' + esc(U.cta) + '</p><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.btn) + '</a></div>';
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(U.title + " | " + brand) + '</title><meta name="description" content="' + esc(U.desc) + '">'
