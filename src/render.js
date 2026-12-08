@@ -198,8 +198,8 @@ function siteHeader(lang, c, pagePath, extra) {
    once the list runs out it keeps cycling through the same videos every interval_days.
    The same rule runs in the browser (client.js), so the page stays right between builds. */
 const WEEKLY_UI = {
-  ar: { eyebrow: "فيديو الأسبوع", cta: "احجز على واتساب", play: "شغّل الفيديو", msg: "مرحبًا {B}، شفت فيديو الأسبوع وعايز أحجز." },
-  en: { eyebrow: "Video of the week", cta: "Book on WhatsApp", play: "Play video", msg: "Hello {B}, I watched your video of the week and I'd like to book." }
+  ar: { eyebrow: "فيديو الأسبوع", head: "شوف رحلتك قبل ما تركب", tag: "جديد كل أسبوع", pts: ["سعر ثابت", "سيارات SUV مكيّفة", "سواق خاص"], cta: "احجز على واتساب", play: "شغّل الفيديو", msg: "مرحبًا {B}، شفت فيديو الأسبوع وعايز أحجز." },
+  en: { eyebrow: "Video of the week", head: "See your ride before you book", tag: "New every week", pts: ["Fixed price", "A/C SUVs", "Private driver"], cta: "Book on WhatsApp", play: "Play video", msg: "Hello {B}, I watched your video of the week and I'd like to book." }
 };
 const pickWeekly = (list, today, every) => {
   const live = list.filter(v => v.start <= today);
@@ -402,10 +402,12 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     if (!weeklyNow) return "";
     const W = WEEKLY_UI[lang], v = weeklyNow;
     const list = weeklyList.map(x => ({ s: x.start, t: x.title, d: x.description, v: x.video, p: x.poster }));
-    return '<section class="sec wv-sec" id="s-video" data-every="' + ((c.weekly || {}).interval_days || 7) + '" data-list="' + esc(JSON.stringify(list)) + '"><div class="wrap wv-grid">'
-      + '<div class="wv-media"><a class="wv-play" href="' + esc(v.video) + '" aria-label="' + esc(W.play) + '"><img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div>'
-      + '<div class="wv-text"><p class="eyebrow">' + esc(W.eyebrow) + '</p><h2 class="wv-title">' + esc(v.title) + '</h2><p class="wv-desc">' + esc(v.description) + '</p>'
-      + '<a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(W.msg) + '">' + ic("chat") + esc(W.cta) + '</a></div></div></section>';
+    return '<section class="sec v2-wv" id="s-video" data-every="' + ((c.weekly || {}).interval_days || 7) + '" data-list="' + esc(JSON.stringify(list)) + '"><div class="wrap">'
+      + '<div class="sec-head"><p class="eyebrow">' + esc(W.eyebrow) + '</p><h2>' + esc(W.head) + '</h2></div>'
+      + '<div class="wv-panel"><div class="wv-media"><a class="wv-play" href="' + esc(v.video) + '" aria-label="' + esc(W.play) + '"><img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div>'
+      + '<div class="wv-text"><span class="wv-tag">' + esc(W.tag) + '</span><h3 class="wv-title">' + esc(v.title) + '</h3><p class="wv-desc">' + esc(v.description) + '</p>'
+      + '<ul class="wv-pts">' + W.pts.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
+      + '<a class="v2-btn gold" target="_blank" rel="noopener" href="' + wa(W.msg) + '">' + ic("chat") + esc(W.cta) + '</a></div></div></div></section>';
   };
   const servicesSec = () => '<section class="sec" id="s-services"><div class="wrap">' + secHead(X.sections.services) + '<div class="svc-cards">'
     + services.map(s => '<article class="svc-card' + (s.id === "yourday" ? " feat" : "") + '"><div class="svc-ph"><img src="' + ({ yourday: "/media/cards/car-jetour-t2.webp", driver: "/media/cards/car-geely-okavango.webp", airport: "/media/cards/car-hyundai-h1.webp", tours: "/media/cards/tour-giza-pyramids-night.webp", intercity: "/media/cards/tour-alexandria-qaitbay.webp" }[s.id] || "/media/hero-jetour-black.webp") + '" alt="" loading="lazy"></div><div class="ic">' + ic(SVC_ICONS[s.id] || "car") + '</div><h3>' + esc(s["title_" + lang]) + '</h3><p>' + esc(s["desc_" + lang]) + '</p><ul>' + (s["points_" + lang] || []).map(p => '<li>' + esc(p) + '</li>').join("") + '</ul>' + (s.id === "driver" ? '<a class="svc-more" href="/' + lang + '/private-driver-cairo/">' + DRIVER_LINK[lang] + '</a>' : '') + '<a class="go" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", s["title_" + lang])) + '">' + esc(L.serviceLink) + arrow + '</a></article>').join("")
