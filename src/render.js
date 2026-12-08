@@ -178,7 +178,7 @@ function menuDrawer(lang, c, pre) {
   const navM = '<div class="nav-m">'
     + '<a class="mm-book" href="' + pre + '#s-book"><span class="mm-book-tx"><b>' + esc(MM.book[0]) + '</b><small>' + esc(MM.book[1]) + '</small></span><span class="mm-book-go" aria-hidden="true">' + (ar ? "&larr;" : "&rarr;") + '</span></a>'
     + '<div class="mm-grid">' + MM.items.map((it, i) => '<a class="mm-card" href="' + mmLinks[i] + '" style="--d:' + (i + 1) + '"><span class="mm-ic">' + ic(mmIcons[i]) + '</span><b>' + esc(it[0]) + '</b><small>' + esc(it[1]) + '</small></a>').join("") + '</div>'
-    + '<p class="mm-more-h"><span>☥</span>' + esc(MM.more) + '<span>☥</span></p><div class="mm-more">' + ((lang === "ar" || lang === "en") ? '<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>' : '') + '<a href="/' + lang + '/offers/">' + esc(OU.nav) + '</a><a href="/' + lang + '/prices/">' + esc(MM.prices) + '</a><a href="/' + lang + '/north-coast/">' + esc(sahelLinkText) + '</a><a href="/' + lang + '/reviews/">' + esc(MM.reviews) + '</a><a href="/' + lang + '/terms/">' + esc(TERMS_LINK[lang]) + '</a><a href="/' + lang + '/guide/">' + esc(GUIDE_UI[lang].title) + '</a></div>'
+    + '<p class="mm-more-h"><span>☥</span>' + esc(MM.more) + '<span>☥</span></p><div class="mm-more">' + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + '<a href="/' + lang + '/offers/">' + esc(OU.nav) + '</a><a href="/' + lang + '/prices/">' + esc(MM.prices) + '</a><a href="/' + lang + '/north-coast/">' + esc(sahelLinkText) + '</a><a href="/' + lang + '/reviews/">' + esc(MM.reviews) + '</a><a href="/' + lang + '/terms/">' + esc(TERMS_LINK[lang]) + '</a><a href="/' + lang + '/guide/">' + esc(GUIDE_UI[lang].title) + '</a></div>'
     + '<div class="mm-cta"><a class="mm-wa" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a><a class="mm-call" href="tel:+' + esc(set.whatsapp) + '">' + esc(MM.call) + '</a></div></div>';
   return { MM, navM, mmLinks };
 }
@@ -190,7 +190,7 @@ function siteHeader(lang, c, pagePath, extra) {
   const { MM, navM, mmLinks } = menuDrawer(lang, c, pre);
   const langs = '<div class="langs" role="group" aria-label="Language">' + LANGS.map(k => '<a class="lang-pick" href="/' + k + '/' + pagePath + '" hreflang="' + k + '" aria-current="' + (k === lang) + '">' + LANG_BTN[k] + '</a>').join("") + '</div>';
   const navHead = '<div class="nav-head"><span class="nav-brand">' + esc(ar ? set.brand_ar : set.brand_latin) + '</span><button class="nav-x" type="button" aria-label="' + esc(L.menu) + '">&#10005;</button></div>';
-  const list = '<div class="nav-list">' + MM.items.map((it, i) => '<a href="' + mmLinks[i] + '">' + esc(it[0]) + '</a>').join("") + ((lang === "ar" || lang === "en") ? '<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>' : '') + '</div>';
+  const list = '<div class="nav-list">' + MM.items.map((it, i) => '<a href="' + mmLinks[i] + '">' + esc(it[0]) + '</a>').join("") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + '</div>';
   return '<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a>' + cairoClock(lang)
     + '<nav class="nav" id="nav">' + navHead + navM + list + '<div class="nav-langs">' + langs + '</div></nav>' + langs + (extra || "") + menuButton(L) + '</div></header><script src="/assets/nav.js?v=' + c.version + '" defer></script>';
 }
@@ -199,7 +199,10 @@ function siteHeader(lang, c, pagePath, extra) {
    The same rule runs in the browser (client.js), so the page stays right between builds. */
 const WEEKLY_UI = {
   ar: { nav: "فيديوهات", all: "شوف كل الفيديوهات", pageTitle: "فيديوهاتنا", pageIntro: "لقطات حقيقية من رحلاتنا وسياراتنا في القاهرة. فيديو جديد كل أسبوع.", seoTitle: "فيديوهات رحلة القاهرة | سواق خاص وسيارات SUV في القاهرة", eyebrow: "فيديو الأسبوع", head: "شوف رحلتك قبل ما تركب", tag: "جديد كل أسبوع", pts: ["سعر ثابت", "سيارات SUV مكيّفة", "سواق خاص"], cta: "احجز على واتساب", play: "شغّل الفيديو", msg: "مرحبًا {B}، شفت فيديو الأسبوع وعايز أحجز." },
-  en: { nav: "Videos", all: "See all videos", pageTitle: "Our videos", pageIntro: "Real clips from our trips and cars around Cairo. A new video every week.", seoTitle: "Cairo Voyage videos | Private driver and SUVs in Cairo", eyebrow: "Video of the week", head: "See your ride before you book", tag: "New every week", pts: ["Fixed price", "A/C SUVs", "Private driver"], cta: "Book on WhatsApp", play: "Play video", msg: "Hello {B}, I watched your video of the week and I'd like to book." }
+  en: { nav: "Videos", all: "See all videos", pageTitle: "Our videos", pageIntro: "Real clips from our trips and cars around Cairo. A new video every week.", seoTitle: "Cairo Voyage videos | Private driver and SUVs in Cairo", eyebrow: "Video of the week", head: "See your ride before you book", tag: "New every week", pts: ["Fixed price", "A/C SUVs", "Private driver"], cta: "Book on WhatsApp", play: "Play video", msg: "Hello {B}, I watched your video of the week and I'd like to book." },
+  fr: { nav: "Vidéos", pageTitle: "Nos vidéos", pageIntro: "De vraies séquences de nos trajets et de nos voitures au Caire (en anglais).", seoTitle: "Vidéos Cairo Voyage | Chauffeur privé et SUV au Caire", play: "Lire la vidéo", cta: "Réserver sur WhatsApp", msg: "Bonjour {B}, j'ai vu vos vidéos et je souhaite réserver." },
+  de: { nav: "Videos", pageTitle: "Unsere Videos", pageIntro: "Echte Aufnahmen unserer Fahrten und Autos in Kairo (auf Englisch).", seoTitle: "Cairo Voyage Videos | Privatfahrer und SUVs in Kairo", play: "Video abspielen", cta: "Auf WhatsApp buchen", msg: "Hallo {B}, ich habe Ihre Videos gesehen und möchte buchen." },
+  it: { nav: "Video", pageTitle: "I nostri video", pageIntro: "Clip reali dei nostri viaggi e delle nostre auto al Cairo (in inglese).", seoTitle: "Video Cairo Voyage | Autista privato e SUV al Cairo", play: "Riproduci video", cta: "Prenota su WhatsApp", msg: "Ciao {B}, ho visto i vostri video e vorrei prenotare." }
 };
 const pickWeekly = (list, today, every) => {
   const live = list.filter(v => v.start <= today);
@@ -243,7 +246,7 @@ function renderPage(lang, c, page) {
       + '<a class="nav-tile" href="/' + lang + '/north-coast/"><span class="nt-ic" aria-hidden="true">&#8962;</span><b>' + esc(sahelLinkText) + '</b></a></div>';
     const { MM, navM, mmLinks } = menuDrawer(lang, c, pre);
     const navHead = '<div class="nav-head"><span class="nav-brand">' + esc(lang === "ar" ? set.brand_ar : set.brand_latin) + '</span><button class="nav-x" type="button" aria-label="' + esc(L.menu) + '">&#10005;</button></div>';
-    const nav = '<nav class="nav" id="nav">' + navHead + tiles + navM + '<div class="nav-list">' + L.nav.map((n, i) => '<a href="' + pre + '#' + NAV_IDS[i] + '">' + esc(n) + '</a>').join("") + ((lang === "ar" || lang === "en") ? '<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>' : '') + '</div><div class="nav-langs">' + langs + '</div></nav>';
+    const nav = '<nav class="nav" id="nav">' + navHead + tiles + navM + '<div class="nav-list">' + L.nav.map((n, i) => '<a href="' + pre + '#' + NAV_IDS[i] + '">' + esc(n) + '</a>').join("") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + '</div><div class="nav-langs">' + langs + '</div></nav>';
     return '<header class="hdr" id="hdr"><div class="wrap">' + logo + '<span class="hdr-clock" id="cairoClock" data-lang="' + (ar ? 'ar-EG' : lang) + '" title="' + esc(V5[lang].cairo) + '" hidden><small>' + esc(V5[lang].cairo) + '</small><b></b></span>' + nav + langs
       + '<a class="btn btn-acc btn-wa-h" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a>'
       + '<button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="' + esc(L.menu) + '"><span class="mb-bars" aria-hidden="true"><i></i><i></i><i></i></span></button></div></header>';
@@ -959,20 +962,20 @@ function renderTerms(lang, c) {
 
 /* ---------- videos page (ar + en only): every video of that language, newest first; nothing loads until play ---------- */
 function renderVideos(lang, c) {
-  const ar = lang === "ar", set = c.settings, W = WEEKLY_UI[lang];
+  const ar = lang === "ar", set = c.settings, W = WEEKLY_UI[lang], vlang = (lang === "ar" || lang === "en") ? lang : "en";
   const brand = ar ? set.brand_ar : set.brand_latin;
   const base = (set.site_url || "").replace(/\/$/, "");
   const wa = text => waLink(set.whatsapp, text.split("{B}").join(brand));
   const today = cairoToday();
   /* every video of this language shows here from day one; the newest of those already featured on the home page comes first */
-  const all = ((c.weekly || {}).videos || []).filter(v => v.visible !== false && v.lang === lang && v.start && v.video && (v.added || v.start) <= today);
+  const all = ((c.weekly || {}).videos || []).filter(v => v.visible !== false && v.lang === vlang && v.start && v.video && (v.added || v.start) <= today);
   const vids = all.filter(v => v.start <= today).sort((a, b) => a.start < b.start ? 1 : -1).concat(all.filter(v => v.start > today).sort((a, b) => a.start < b.start ? -1 : 1));
-  const vo = v => ({ "@type": "VideoObject", name: v.title, description: v.description, inLanguage: lang, thumbnailUrl: base + v.poster, contentUrl: base + v.video, uploadDate: (v.start <= today ? v.start : (v.added || today)) + "T00:00:00+02:00", duration: "PT" + (v.seconds || 30) + "S" });
+  const vo = v => ({ "@type": "VideoObject", name: v.title, description: v.description, inLanguage: vlang, thumbnailUrl: base + v.poster, contentUrl: base + v.video, uploadDate: (v.start <= today ? v.start : (v.added || today)) + "T00:00:00+02:00", duration: "PT" + (v.seconds || 30) + "S" });
   const ld = { "@context": "https://schema.org", "@type": "ItemList", name: W.pageTitle, url: base + "/" + lang + "/videos/", itemListElement: vids.map((v, i) => ({ "@type": "ListItem", position: i + 1, item: vo(v) })) };
-  const date = d => new Intl.DateTimeFormat(ar ? "ar-EG" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d + "T00:00:00Z"));
+  const date = d => new Intl.DateTimeFormat(ar ? "ar-EG" : lang === "en" ? "en-GB" : lang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d + "T00:00:00Z"));
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(W.seoTitle) + '</title><meta name="description" content="' + esc(W.pageIntro) + '">'
-    + ["ar", "en"].map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/videos/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/videos/"><link rel="canonical" href="' + base + '/' + lang + '/videos/">'
+    + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/videos/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/videos/"><link rel="canonical" href="' + base + '/' + lang + '/videos/">'
     + '<meta property="og:title" content="' + esc(W.seoTitle) + '"><meta property="og:description" content="' + esc(W.pageIntro) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + base + '/' + lang + '/videos/">' + (vids[0] ? '<meta property="og:image" content="' + esc(base + vids[0].poster) + '">' : '')
     + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
     + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
