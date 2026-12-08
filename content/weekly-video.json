@@ -40,7 +40,7 @@
       "poster": "/media/weekly/ar-islamic-cairo-poster.webp",
       "seconds": 30,
       "added": "2026-12-08",
-      "visible": false
+      "visible": true
     },
     {
       "lang": "ar",
@@ -51,7 +51,7 @@
       "poster": "/media/weekly/ar-nile-sunset-poster.webp",
       "seconds": 30,
       "added": "2026-12-08",
-      "visible": false
+      "visible": true
     },
     {
       "lang": "ar",
@@ -62,7 +62,7 @@
       "poster": "/media/weekly/ar-our-fleet-poster.webp",
       "seconds": 30,
       "added": "2026-12-08",
-      "visible": false
+      "visible": true
     },
     {
       "lang": "ar",
@@ -73,7 +73,7 @@
       "poster": "/media/weekly/ar-your-driver-poster.webp",
       "seconds": 30,
       "added": "2026-12-08",
-      "visible": false
+      "visible": true
     }
   ]
 }
