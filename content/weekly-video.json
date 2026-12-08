@@ -9,7 +9,8 @@
       "video": "/media/weekly/ar-no-haggling.mp4",
       "poster": "/media/weekly/ar-no-haggling-poster.webp",
       "seconds": 30,
-      "visible": true
+      "visible": true,
+      "added": "2026-12-08"
     },
     {
       "lang": "ar",
@@ -19,7 +20,8 @@
       "video": "/media/weekly/ar-day-in-cairo.mp4",
       "poster": "/media/weekly/ar-day-in-cairo-poster.webp",
       "seconds": 30,
-      "visible": true
+      "visible": true,
+      "added": "2026-12-08"
     },
     {
       "lang": "en",
@@ -29,7 +31,8 @@
       "video": "/media/weekly/en-3-reasons.mp4",
       "poster": "/media/weekly/en-3-reasons-poster.webp",
       "seconds": 30,
-      "visible": true
+      "visible": true,
+      "added": "2026-12-08"
     },
     {
       "lang": "ar",

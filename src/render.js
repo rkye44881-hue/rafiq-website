@@ -200,9 +200,9 @@ function siteHeader(lang, c, pagePath, extra) {
 const WEEKLY_UI = {
   ar: { nav: "فيديوهات", all: "شوف كل الفيديوهات", pageTitle: "فيديوهاتنا", pageIntro: "لقطات حقيقية من رحلاتنا وسياراتنا في القاهرة. فيديو جديد كل أسبوع.", seoTitle: "فيديوهات رحلة القاهرة | سواق خاص وسيارات SUV في القاهرة", eyebrow: "فيديو الأسبوع", head: "شوف رحلتك قبل ما تركب", tag: "جديد كل أسبوع", pts: ["سعر ثابت", "سيارات SUV مكيّفة", "سواق خاص"], cta: "احجز على واتساب", play: "شغّل الفيديو", msg: "مرحبًا {B}، شفت فيديو الأسبوع وعايز أحجز." },
   en: { nav: "Videos", all: "See all videos", pageTitle: "Our videos", pageIntro: "Real clips from our trips and cars around Cairo. A new video every week.", seoTitle: "Cairo Voyage videos | Private driver and SUVs in Cairo", eyebrow: "Video of the week", head: "See your ride before you book", tag: "New every week", pts: ["Fixed price", "A/C SUVs", "Private driver"], cta: "Book on WhatsApp", play: "Play video", msg: "Hello {B}, I watched your video of the week and I'd like to book." },
-  fr: { nav: "Vidéos", pageTitle: "Nos vidéos", pageIntro: "De vraies séquences de nos trajets et de nos voitures au Caire (en anglais).", seoTitle: "Vidéos Cairo Voyage | Chauffeur privé et SUV au Caire", play: "Lire la vidéo", cta: "Réserver sur WhatsApp", msg: "Bonjour {B}, j'ai vu vos vidéos et je souhaite réserver." },
-  de: { nav: "Videos", pageTitle: "Unsere Videos", pageIntro: "Echte Aufnahmen unserer Fahrten und Autos in Kairo (auf Englisch).", seoTitle: "Cairo Voyage Videos | Privatfahrer und SUVs in Kairo", play: "Video abspielen", cta: "Auf WhatsApp buchen", msg: "Hallo {B}, ich habe Ihre Videos gesehen und möchte buchen." },
-  it: { nav: "Video", pageTitle: "I nostri video", pageIntro: "Clip reali dei nostri viaggi e delle nostre auto al Cairo (in inglese).", seoTitle: "Video Cairo Voyage | Autista privato e SUV al Cairo", play: "Riproduci video", cta: "Prenota su WhatsApp", msg: "Ciao {B}, ho visto i vostri video e vorrei prenotare." }
+  fr: { nav: "Vidéos", pageTitle: "Nos vidéos", pageIntro: "De vraies séquences de nos trajets et de nos voitures au Caire (en arabe et en anglais).", seoTitle: "Vidéos Cairo Voyage | Chauffeur privé et SUV au Caire", play: "Lire la vidéo", cta: "Réserver sur WhatsApp", msg: "Bonjour {B}, j'ai vu vos vidéos et je souhaite réserver." },
+  de: { nav: "Videos", pageTitle: "Unsere Videos", pageIntro: "Echte Aufnahmen unserer Fahrten und Autos in Kairo (auf Arabisch und Englisch).", seoTitle: "Cairo Voyage Videos | Privatfahrer und SUVs in Kairo", play: "Video abspielen", cta: "Auf WhatsApp buchen", msg: "Hallo {B}, ich habe Ihre Videos gesehen und möchte buchen." },
+  it: { nav: "Video", pageTitle: "I nostri video", pageIntro: "Clip reali dei nostri viaggi e delle nostre auto al Cairo (in arabo e in inglese).", seoTitle: "Video Cairo Voyage | Autista privato e SUV al Cairo", play: "Riproduci video", cta: "Prenota su WhatsApp", msg: "Ciao {B}, ho visto i vostri video e vorrei prenotare." }
 };
 const pickWeekly = (list, today, every) => {
   const live = list.filter(v => v.start <= today);
@@ -968,9 +968,10 @@ function renderVideos(lang, c) {
   const wa = text => waLink(set.whatsapp, text.split("{B}").join(brand));
   const today = cairoToday();
   /* every video of this language shows here from day one; the newest of those already featured on the home page comes first */
-  const all = ((c.weekly || {}).videos || []).filter(v => v.visible !== false && v.lang === vlang && v.start && v.video && (v.added || v.start) <= today);
-  const vids = all.filter(v => v.start <= today).sort((a, b) => a.start < b.start ? 1 : -1).concat(all.filter(v => v.start > today).sort((a, b) => a.start < b.start ? -1 : 1));
-  const vo = v => ({ "@type": "VideoObject", name: v.title, description: v.description, inLanguage: vlang, thumbnailUrl: base + v.poster, contentUrl: base + v.video, uploadDate: (v.start <= today ? v.start : (v.added || today)) + "T00:00:00+02:00", duration: "PT" + (v.seconds || 30) + "S" });
+  const all = ((c.weekly || {}).videos || []).filter(v => v.visible !== false && v.start && v.video && (v.added || v.start) <= today);
+  const own = v => v.lang === vlang ? 0 : 1;
+  const vids = all.filter(v => v.start <= today).sort((a, b) => a.start < b.start ? 1 : -1).concat(all.filter(v => v.start > today).sort((a, b) => a.start < b.start ? -1 : 1)).sort((a, b) => own(a) - own(b));
+  const vo = v => ({ "@type": "VideoObject", name: v.title, description: v.description, inLanguage: v.lang, thumbnailUrl: base + v.poster, contentUrl: base + v.video, uploadDate: (v.start <= today ? v.start : (v.added || today)) + "T00:00:00+02:00", duration: "PT" + (v.seconds || 30) + "S" });
   const ld = { "@context": "https://schema.org", "@type": "ItemList", name: W.pageTitle, url: base + "/" + lang + "/videos/", itemListElement: vids.map((v, i) => ({ "@type": "ListItem", position: i + 1, item: vo(v) })) };
   const date = d => new Intl.DateTimeFormat(ar ? "ar-EG" : lang === "en" ? "en-GB" : lang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d + "T00:00:00Z"));
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
@@ -982,7 +983,7 @@ function renderVideos(lang, c) {
     + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + analytics(lang, set).head
     + '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script></head><body>';
   const hdr = siteHeader(lang, c, "videos/");
-  const cards = vids.map(v => '<article class="vp-card"><div class="wv-media"><a class="wv-play" href="' + esc(v.video) + '" aria-label="' + esc(W.play + ": " + v.title) + '"><img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div>'
+  const cards = vids.map(v => '<article class="vp-card"' + (v.lang !== lang ? ' lang="' + esc(v.lang) + '" dir="' + (v.lang === "ar" ? "rtl" : "ltr") + '"' : '') + '><div class="wv-media"><a class="wv-play" href="' + esc(v.video) + '" aria-label="' + esc(W.play + ": " + v.title) + '"><img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div>'
     + '<div class="vp-tx">' + (v.start <= today ? '<time datetime="' + esc(v.start) + '">' + esc(date(v.start)) + '</time>' : '') + '<h2>' + esc(v.title) + '</h2><p>' + esc(v.description) + '</p></div></article>').join("");
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(W.pageTitle) + '</h1><p class="sub">' + esc(W.pageIntro) + '</p></div></section>'
     + '<section class="sec vp-sec"><div class="wrap"><div class="vp-grid">' + cards + '</div>'
