@@ -178,7 +178,7 @@ function menuDrawer(lang, c, pre) {
   const navM = '<div class="nav-m">'
     + '<a class="mm-book" href="' + pre + '#s-book"><span class="mm-book-tx"><b>' + esc(MM.book[0]) + '</b><small>' + esc(MM.book[1]) + '</small></span><span class="mm-book-go" aria-hidden="true">' + (ar ? "&larr;" : "&rarr;") + '</span></a>'
     + '<div class="mm-grid">' + MM.items.map((it, i) => '<a class="mm-card" href="' + mmLinks[i] + '" style="--d:' + (i + 1) + '"><span class="mm-ic">' + ic(mmIcons[i]) + '</span><b>' + esc(it[0]) + '</b><small>' + esc(it[1]) + '</small></a>').join("") + '</div>'
-    + '<p class="mm-more-h"><span>☥</span>' + esc(MM.more) + '<span>☥</span></p><div class="mm-more"><a href="/' + lang + '/offers/">' + esc(OU.nav) + '</a><a href="/' + lang + '/prices/">' + esc(MM.prices) + '</a><a href="/' + lang + '/north-coast/">' + esc(sahelLinkText) + '</a><a href="/' + lang + '/reviews/">' + esc(MM.reviews) + '</a><a href="/' + lang + '/terms/">' + esc(TERMS_LINK[lang]) + '</a><a href="/' + lang + '/guide/">' + esc(GUIDE_UI[lang].title) + '</a></div>'
+    + '<p class="mm-more-h"><span>☥</span>' + esc(MM.more) + '<span>☥</span></p><div class="mm-more">' + ((lang === "ar" || lang === "en") ? '<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>' : '') + '<a href="/' + lang + '/offers/">' + esc(OU.nav) + '</a><a href="/' + lang + '/prices/">' + esc(MM.prices) + '</a><a href="/' + lang + '/north-coast/">' + esc(sahelLinkText) + '</a><a href="/' + lang + '/reviews/">' + esc(MM.reviews) + '</a><a href="/' + lang + '/terms/">' + esc(TERMS_LINK[lang]) + '</a><a href="/' + lang + '/guide/">' + esc(GUIDE_UI[lang].title) + '</a></div>'
     + '<div class="mm-cta"><a class="mm-wa" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a><a class="mm-call" href="tel:+' + esc(set.whatsapp) + '">' + esc(MM.call) + '</a></div></div>';
   return { MM, navM, mmLinks };
 }
@@ -190,7 +190,7 @@ function siteHeader(lang, c, pagePath, extra) {
   const { MM, navM, mmLinks } = menuDrawer(lang, c, pre);
   const langs = '<div class="langs" role="group" aria-label="Language">' + LANGS.map(k => '<a class="lang-pick" href="/' + k + '/' + pagePath + '" hreflang="' + k + '" aria-current="' + (k === lang) + '">' + LANG_BTN[k] + '</a>').join("") + '</div>';
   const navHead = '<div class="nav-head"><span class="nav-brand">' + esc(ar ? set.brand_ar : set.brand_latin) + '</span><button class="nav-x" type="button" aria-label="' + esc(L.menu) + '">&#10005;</button></div>';
-  const list = '<div class="nav-list">' + MM.items.map((it, i) => '<a href="' + mmLinks[i] + '">' + esc(it[0]) + '</a>').join("") + '</div>';
+  const list = '<div class="nav-list">' + MM.items.map((it, i) => '<a href="' + mmLinks[i] + '">' + esc(it[0]) + '</a>').join("") + ((lang === "ar" || lang === "en") ? '<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>' : '') + '</div>';
   return '<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a>' + cairoClock(lang)
     + '<nav class="nav" id="nav">' + navHead + navM + list + '<div class="nav-langs">' + langs + '</div></nav>' + langs + (extra || "") + menuButton(L) + '</div></header><script src="/assets/nav.js?v=' + c.version + '" defer></script>';
 }
@@ -198,8 +198,8 @@ function siteHeader(lang, c, pagePath, extra) {
    once the list runs out it keeps cycling through the same videos every interval_days.
    The same rule runs in the browser (client.js), so the page stays right between builds. */
 const WEEKLY_UI = {
-  ar: { eyebrow: "فيديو الأسبوع", head: "شوف رحلتك قبل ما تركب", tag: "جديد كل أسبوع", pts: ["سعر ثابت", "سيارات SUV مكيّفة", "سواق خاص"], cta: "احجز على واتساب", play: "شغّل الفيديو", msg: "مرحبًا {B}، شفت فيديو الأسبوع وعايز أحجز." },
-  en: { eyebrow: "Video of the week", head: "See your ride before you book", tag: "New every week", pts: ["Fixed price", "A/C SUVs", "Private driver"], cta: "Book on WhatsApp", play: "Play video", msg: "Hello {B}, I watched your video of the week and I'd like to book." }
+  ar: { nav: "فيديوهات", all: "شوف كل الفيديوهات", pageTitle: "فيديوهاتنا", pageIntro: "لقطات حقيقية من رحلاتنا وسياراتنا في القاهرة. فيديو جديد كل أسبوع.", seoTitle: "فيديوهات رحلة القاهرة | سواق خاص وسيارات SUV في القاهرة", eyebrow: "فيديو الأسبوع", head: "شوف رحلتك قبل ما تركب", tag: "جديد كل أسبوع", pts: ["سعر ثابت", "سيارات SUV مكيّفة", "سواق خاص"], cta: "احجز على واتساب", play: "شغّل الفيديو", msg: "مرحبًا {B}، شفت فيديو الأسبوع وعايز أحجز." },
+  en: { nav: "Videos", all: "See all videos", pageTitle: "Our videos", pageIntro: "Real clips from our trips and cars around Cairo. A new video every week.", seoTitle: "Cairo Voyage videos | Private driver and SUVs in Cairo", eyebrow: "Video of the week", head: "See your ride before you book", tag: "New every week", pts: ["Fixed price", "A/C SUVs", "Private driver"], cta: "Book on WhatsApp", play: "Play video", msg: "Hello {B}, I watched your video of the week and I'd like to book." }
 };
 const pickWeekly = (list, today, every) => {
   const live = list.filter(v => v.start <= today);
@@ -243,7 +243,7 @@ function renderPage(lang, c, page) {
       + '<a class="nav-tile" href="/' + lang + '/north-coast/"><span class="nt-ic" aria-hidden="true">&#8962;</span><b>' + esc(sahelLinkText) + '</b></a></div>';
     const { MM, navM, mmLinks } = menuDrawer(lang, c, pre);
     const navHead = '<div class="nav-head"><span class="nav-brand">' + esc(lang === "ar" ? set.brand_ar : set.brand_latin) + '</span><button class="nav-x" type="button" aria-label="' + esc(L.menu) + '">&#10005;</button></div>';
-    const nav = '<nav class="nav" id="nav">' + navHead + tiles + navM + '<div class="nav-list">' + L.nav.map((n, i) => '<a href="' + pre + '#' + NAV_IDS[i] + '">' + esc(n) + '</a>').join("") + '</div><div class="nav-langs">' + langs + '</div></nav>';
+    const nav = '<nav class="nav" id="nav">' + navHead + tiles + navM + '<div class="nav-list">' + L.nav.map((n, i) => '<a href="' + pre + '#' + NAV_IDS[i] + '">' + esc(n) + '</a>').join("") + ((lang === "ar" || lang === "en") ? '<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>' : '') + '</div><div class="nav-langs">' + langs + '</div></nav>';
     return '<header class="hdr" id="hdr"><div class="wrap">' + logo + '<span class="hdr-clock" id="cairoClock" data-lang="' + (ar ? 'ar-EG' : lang) + '" title="' + esc(V5[lang].cairo) + '" hidden><small>' + esc(V5[lang].cairo) + '</small><b></b></span>' + nav + langs
       + '<a class="btn btn-acc btn-wa-h" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a>'
       + '<button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="' + esc(L.menu) + '"><span class="mb-bars" aria-hidden="true"><i></i><i></i><i></i></span></button></div></header>';
@@ -407,7 +407,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
       + '<div class="wv-panel"><div class="wv-media"><a class="wv-play" href="' + esc(v.video) + '" aria-label="' + esc(W.play) + '"><img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div>'
       + '<div class="wv-text"><span class="wv-tag">' + esc(W.tag) + '</span><h3 class="wv-title">' + esc(v.title) + '</h3><p class="wv-desc">' + esc(v.description) + '</p>'
       + '<ul class="wv-pts">' + W.pts.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
-      + '<a class="v2-btn gold" target="_blank" rel="noopener" href="' + wa(W.msg) + '">' + ic("chat") + esc(W.cta) + '</a></div></div></div></section>';
+      + '<a class="v2-btn gold" target="_blank" rel="noopener" href="' + wa(W.msg) + '">' + ic("chat") + esc(W.cta) + '</a> <a class="wv-all" href="/' + lang + '/videos/">' + esc(W.all) + (ar ? ' &larr;' : ' &rarr;') + '</a></div></div></div></section>';
   };
   const servicesSec = () => '<section class="sec" id="s-services"><div class="wrap">' + secHead(X.sections.services) + '<div class="svc-cards">'
     + services.map(s => '<article class="svc-card' + (s.id === "yourday" ? " feat" : "") + '"><div class="svc-ph"><img src="' + ({ yourday: "/media/cards/car-jetour-t2.webp", driver: "/media/cards/car-geely-okavango.webp", airport: "/media/cards/car-hyundai-h1.webp", tours: "/media/cards/tour-giza-pyramids-night.webp", intercity: "/media/cards/tour-alexandria-qaitbay.webp" }[s.id] || "/media/hero-jetour-black.webp") + '" alt="" loading="lazy"></div><div class="ic">' + ic(SVC_ICONS[s.id] || "car") + '</div><h3>' + esc(s["title_" + lang]) + '</h3><p>' + esc(s["desc_" + lang]) + '</p><ul>' + (s["points_" + lang] || []).map(p => '<li>' + esc(p) + '</li>').join("") + '</ul>' + (s.id === "driver" ? '<a class="svc-more" href="/' + lang + '/private-driver-cairo/">' + DRIVER_LINK[lang] + '</a>' : '') + '<a class="go" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", s["title_" + lang])) + '">' + esc(L.serviceLink) + arrow + '</a></article>').join("")
@@ -957,4 +957,35 @@ function renderTerms(lang, c) {
     + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
-module.exports = { clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
+/* ---------- videos page (ar + en only): every video of that language, newest first; nothing loads until play ---------- */
+function renderVideos(lang, c) {
+  const ar = lang === "ar", set = c.settings, W = WEEKLY_UI[lang];
+  const brand = ar ? set.brand_ar : set.brand_latin;
+  const base = (set.site_url || "").replace(/\/$/, "");
+  const wa = text => waLink(set.whatsapp, text.split("{B}").join(brand));
+  const today = cairoToday();
+  const vids = ((c.weekly || {}).videos || []).filter(v => v.visible !== false && v.lang === lang && v.start && v.video && v.start <= today).sort((a, b) => a.start < b.start ? 1 : -1);
+  const vo = v => ({ "@type": "VideoObject", name: v.title, description: v.description, inLanguage: lang, thumbnailUrl: base + v.poster, contentUrl: base + v.video, uploadDate: v.start + "T00:00:00+02:00", duration: "PT" + (v.seconds || 30) + "S" });
+  const ld = { "@context": "https://schema.org", "@type": "ItemList", name: W.pageTitle, url: base + "/" + lang + "/videos/", itemListElement: vids.map((v, i) => ({ "@type": "ListItem", position: i + 1, item: vo(v) })) };
+  const date = d => new Intl.DateTimeFormat(ar ? "ar-EG" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d + "T00:00:00Z"));
+  const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+    + '<title>' + esc(W.seoTitle) + '</title><meta name="description" content="' + esc(W.pageIntro) + '">'
+    + ["ar", "en"].map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/videos/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/videos/"><link rel="canonical" href="' + base + '/' + lang + '/videos/">'
+    + '<meta property="og:title" content="' + esc(W.seoTitle) + '"><meta property="og:description" content="' + esc(W.pageIntro) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + base + '/' + lang + '/videos/">' + (vids[0] ? '<meta property="og:image" content="' + esc(base + vids[0].poster) + '">' : '')
+    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
+    + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
+    + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + analytics(lang, set).head
+    + '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script></head><body>';
+  const hdr = siteHeader(lang, c, "videos/");
+  const cards = vids.map(v => '<article class="vp-card"><div class="wv-media"><a class="wv-play" href="' + esc(v.video) + '" aria-label="' + esc(W.play + ": " + v.title) + '"><img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div>'
+    + '<div class="vp-tx"><time datetime="' + esc(v.start) + '">' + esc(date(v.start)) + '</time><h2>' + esc(v.title) + '</h2><p>' + esc(v.description) + '</p></div></article>').join("");
+  const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(W.pageTitle) + '</h1><p class="sub">' + esc(W.pageIntro) + '</p></div></section>'
+    + '<section class="sec vp-sec"><div class="wrap"><div class="vp-grid">' + cards + '</div>'
+    + '<p class="svc-cta"><a class="v2-btn gold" target="_blank" rel="noopener" href="' + wa(W.msg) + '">' + ic("chat") + esc(W.cta) + '</a></p></div></section>';
+  const play = '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wv-play");if(!a)return;e.preventDefault();var v=document.createElement("video");v.src=a.getAttribute("href");v.poster=a.querySelector("img").src;v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute("playsinline","");v.width=540;v.height=960;a.parentNode.replaceChild(v,a);var p=v.play();if(p&&p.catch)p.catch(function(){});});</script>';
+  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '</div>' + analytics(lang, set).body + play + '</body></html>';
+}
+
+module.exports = { renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };

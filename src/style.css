@@ -1493,3 +1493,15 @@ p,li,.sub,.meta,small{color:inherit}
 .wv-pts li{font-size:.85rem;background:rgba(244,239,230,.1);border:1px solid rgba(220,203,178,.3);border-radius:999px;padding:5px 14px}
 .wv-panel .v2-btn svg{width:18px;height:18px}
 @media (max-width:720px){.wv-panel{grid-template-columns:1fr;justify-items:center;text-align:center}.wv-media{width:min(72vw,280px)}.wv-desc{margin-inline:auto}.wv-pts{justify-content:center}}
+
+/* link under the weekly video + videos page */
+.wv-all{display:inline-block;margin-inline-start:14px;color:#DCCBB2;font-weight:600;font-size:.92rem;text-decoration:none;border-bottom:1px solid rgba(220,203,178,.5)}
+.wv-all:hover{color:#fff}
+.vp-grid{display:grid;justify-content:center;grid-template-columns:repeat(auto-fill,minmax(260px,320px));gap:clamp(18px,3vw,32px)}
+.vp-card{background:#fff;border-radius:30px;padding:14px;box-shadow:0 1px 0 rgba(0,0,0,.02),0 18px 40px rgba(16,63,73,.12)}
+.vp-tx{padding:16px 8px 8px}
+.vp-tx time{font-size:.8rem;color:#42766F;font-weight:600}
+.vp-tx h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.5rem;line-height:1.25;color:#103F49;margin:6px 0 8px}
+.ar .vp-tx h2{font-family:"Amiri","IBM Plex Sans Arabic",serif;line-height:1.45}
+.vp-tx p{font-size:.95rem;line-height:1.75;color:#4b5b60;margin:0}
+.vp-sec .svc-cta{text-align:center;margin-top:36px}
