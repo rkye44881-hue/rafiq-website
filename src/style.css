@@ -1505,3 +1505,19 @@ p,li,.sub,.meta,small{color:inherit}
 .ar .vp-tx h2{font-family:"Amiri","IBM Plex Sans Arabic",serif;line-height:1.45}
 .vp-tx p{font-size:.95rem;line-height:1.75;color:#4b5b60;margin:0}
 .vp-sec .svc-cta{text-align:center;margin-top:36px}
+
+/* mobile menu v4: frosted glass panel (page shows through, blurred), glass cards; brand colours */
+@media (max-width:980px){
+  .hdr.open .nav{background:linear-gradient(160deg,rgba(247,245,239,.42),rgba(247,245,239,.26)),radial-gradient(circle at 100% 0,rgba(154,76,38,.18),transparent 45%),radial-gradient(circle at 0 100%,rgba(66,118,111,.22),transparent 50%);-webkit-backdrop-filter:blur(16px) saturate(1.6);backdrop-filter:blur(16px) saturate(1.6);border-inline-end:1px solid rgba(255,255,255,.6);box-shadow:0 0 0 100vmax rgba(11,47,55,.28),0 0 60px rgba(11,47,55,.35),inset 0 0 0 1px rgba(255,255,255,.35)}
+  .hdr.open .nav-head{border-bottom-color:rgba(16,63,73,.12);background:transparent}
+  .hdr.open .nav-x{background:rgba(255,255,255,.55);border-color:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .mm-book{box-shadow:0 14px 30px rgba(11,47,55,.28)}
+  .hdr .nav .mm-card{background:linear-gradient(145deg,rgba(255,255,255,.62),rgba(255,255,255,.3));border:1px solid rgba(255,255,255,.85);box-shadow:0 8px 22px rgba(11,47,55,.10),inset 0 1px 0 rgba(255,255,255,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .mm-card:active{background:rgba(255,255,255,.85)}
+  .mm-ic{background:linear-gradient(145deg,#103F49,#42766F);color:#F7F5EF;box-shadow:0 6px 14px rgba(16,63,73,.25)}
+  .hdr .nav .mm-more a,.hdr.open .nav-langs .lang-pick{background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.85);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .hdr.open .nav-langs .lang-pick[aria-current="true"]{background:#103F49;border-color:#103F49}
+  .hdr .nav .mm-call{background:rgba(255,255,255,.45)}
+  .mm-more-h{color:#356660}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){@media (max-width:980px){.hdr.open .nav{background:#F7F5EF}.hdr .nav .mm-card{background:#fff}}}
