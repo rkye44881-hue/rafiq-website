@@ -1,0 +1,22 @@
+# Rebuilds the site on Cloudflare Pages once a day, so the "video of the week" (and dated offers)
+# change in the page HTML that Google reads, not only in visitors' browsers.
+# Setup (once): Cloudflare Pages > the project > Settings > Builds > Deploy hooks > add one,
+# then GitHub repo > Settings > Secrets and variables > Actions > New secret named CF_PAGES_DEPLOY_HOOK with that URL.
+# Without the secret this workflow does nothing.
+name: Daily rebuild
+
+on:
+  schedule:
+    - cron: "7 22 * * *"   # 00:07 Cairo time (UTC+2)
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Cloudflare Pages build
+        env:
+          HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "CF_PAGES_DEPLOY_HOOK not set, skipping"; exit 0; fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "Rebuild requested"

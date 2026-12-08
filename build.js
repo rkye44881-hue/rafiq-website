@@ -3,7 +3,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS } = require("./src/render.js");
+const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderVideos, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia } = require("./src/encyclopedia.js");
 const ROOT = __dirname;
@@ -31,6 +31,7 @@ const content = {
   terms: read("content/terms.json"),
   previewDrafts: process.env.PREVIEW === "1",
   offers: fs.existsSync(path.join(ROOT, "content/offers.json")) ? read("content/offers.json").offers : [],
+  weekly: fs.existsSync(path.join(ROOT, "content/weekly-video.json")) ? read("content/weekly-video.json") : { videos: [] },
   text: Object.fromEntries(LANGS.map(l => [l, read("content/text/" + l + ".json")])),
   labels: Object.fromEntries(LANGS.map(l => [l, read("src/labels/" + l + ".json")]))
 };
@@ -88,6 +89,11 @@ fs.copyFileSync(path.join(ROOT, "fleet/firebase-config.json"), path.join(OUT, "f
 const pixelId = (content.settings.tiktok_pixel_id || "").replace(/[^A-Za-z0-9]/g, "");
 if (pixelId) fs.writeFileSync(path.join(OUT, "tiktok-pixel.js"), fs.readFileSync(path.join(ROOT, "src/tiktok-pixel.js"), "utf8").replace("__PIXEL_ID__", pixelId));
 if (fs.existsSync(path.join(ROOT, "media"))) fs.cpSync(path.join(ROOT, "media"), path.join(OUT, "media"), { recursive: true });
+// videos page: Arabic and English only
+for (const lang of ["ar", "en"]) {
+  fs.mkdirSync(path.join(OUT, lang, "videos"), { recursive: true });
+  fs.writeFileSync(path.join(OUT, lang, "videos", "index.html"), renderVideos(lang, content));
+}
 // The root address shows the Arabic home page itself (no redirect), with its canonical set to /ar/
 fs.writeFileSync(path.join(OUT, "index.html"), renderPage("ar", content));
 
@@ -96,6 +102,7 @@ const TODAY = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
   + ["", "offers/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
+  + "\n" + ["ar", "en"].map(l => "  <url><loc>" + base + "/" + l + "/videos/</loc><lastmod>" + TODAY + "</lastmod>" + ["ar", "en"].map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + '/videos/"/>').join("") + "</url>").join("\n")
   + "\n</urlset>\n");
 fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\nDisallow: /fleet/\nSitemap: " + base + "/sitemap.xml\n");
 

@@ -1470,3 +1470,38 @@ p,li,.sub,.meta,small{color:inherit}
 
 /* contrast: section labels on sand/cream need a darker sage (>=4.5:1) */
 .v2 .v2-head .eyebrow,.v2 .v2-ta-head .eyebrow,.v2-eyebrow{color:#356660;opacity:1}
+.nav-tile.gold{background:#E8C879;color:#0C0A1F;border-color:transparent}
+.nav-tile.gold .nt-ic{background:rgba(12,10,31,.12);color:#0C0A1F}
+.nav-tile.gold small{color:#0C0A1F;opacity:.85}
+.hdr.open .nav-list a::after{color:#E8C879}
+
+/* video of the week (home page, ar + en), in the v2 look: centered Amiri head, teal panel, gold-framed photo card */
+.v2-wv .sec-head{text-align:center;margin-inline:auto}
+.wv-panel{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;background:#103F49;color:#fff;border-radius:30px;padding:clamp(20px,3.4vw,44px);box-shadow:0 1px 0 rgba(0,0,0,.02),0 18px 40px rgba(16,63,73,.18);max-width:1000px;margin-inline:auto}
+.wv-media{position:relative;border-radius:24px;overflow:hidden;border:3px solid #DCCBB2;background:#0B2E35;aspect-ratio:9/16;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.wv-media img,.wv-media video{width:100%;height:100%;display:block;object-fit:cover}
+.wv-play{position:absolute;inset:0;display:block}
+.wv-btn{position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:rgba(251,250,247,.94);box-shadow:0 10px 26px rgba(0,0,0,.35);transition:transform .2s}
+.wv-btn::after{content:"";position:absolute;top:50%;left:54%;transform:translate(-50%,-50%);border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #103F49}
+.wv-play:hover .wv-btn,.wv-play:focus-visible .wv-btn{transform:scale(1.08)}
+.wv-play:focus-visible{outline:3px solid #DCCBB2;outline-offset:-3px}
+.wv-tag{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.06em;color:#103F49;background:#DCCBB2;border-radius:999px;padding:4px 14px}
+.wv-title{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.2;margin:14px 0 12px;color:#fff}
+.ar .wv-title{font-family:"Amiri","IBM Plex Sans Arabic",serif;line-height:1.4}
+.wv-desc{color:rgba(255,255,255,.78);font-size:1.02rem;line-height:1.85;margin:0 0 18px;max-width:52ch}
+.wv-pts{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0}
+.wv-pts li{font-size:.85rem;background:rgba(244,239,230,.1);border:1px solid rgba(220,203,178,.3);border-radius:999px;padding:5px 14px}
+.wv-panel .v2-btn svg{width:18px;height:18px}
+@media (max-width:720px){.wv-panel{grid-template-columns:1fr;justify-items:center;text-align:center}.wv-media{width:min(72vw,280px)}.wv-desc{margin-inline:auto}.wv-pts{justify-content:center}}
+
+/* link under the weekly video + videos page */
+.wv-all{display:inline-block;margin-inline-start:14px;color:#DCCBB2;font-weight:600;font-size:.92rem;text-decoration:none;border-bottom:1px solid rgba(220,203,178,.5)}
+.wv-all:hover{color:#fff}
+.vp-grid{display:grid;justify-content:center;grid-template-columns:repeat(auto-fill,minmax(260px,320px));gap:clamp(18px,3vw,32px)}
+.vp-card{background:#fff;border-radius:30px;padding:14px;box-shadow:0 1px 0 rgba(0,0,0,.02),0 18px 40px rgba(16,63,73,.12)}
+.vp-tx{padding:16px 8px 8px}
+.vp-tx time{font-size:.8rem;color:#42766F;font-weight:600}
+.vp-tx h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.5rem;line-height:1.25;color:#103F49;margin:6px 0 8px}
+.ar .vp-tx h2{font-family:"Amiri","IBM Plex Sans Arabic",serif;line-height:1.45}
+.vp-tx p{font-size:.95rem;line-height:1.75;color:#4b5b60;margin:0}
+.vp-sec .svc-cta{text-align:center;margin-top:36px}
