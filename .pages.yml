@@ -279,6 +279,11 @@
               "type": "date"
             },
             {
+              "name": "added",
+              "label": "تاريخ إضافة الفيديو للموقع (بيظهر في صفحة الفيديوهات من اليوم ده)",
+              "type": "date"
+            },
+            {
               "name": "title",
               "label": "عنوان الفيديو (بنفس لغة الصفحة)",
               "type": "string"
@@ -2412,10 +2417,22 @@
               "type": "select",
               "options": {
                 "values": [
-                  { "value": "book", "label": "الحجز والخدمات" },
-                  { "value": "air", "label": "المطار" },
-                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
-                  { "value": "pay", "label": "الأسعار والدفع" }
+                  {
+                    "value": "book",
+                    "label": "الحجز والخدمات"
+                  },
+                  {
+                    "value": "air",
+                    "label": "المطار"
+                  },
+                  {
+                    "value": "cars",
+                    "label": "السيارات ومدة الخدمة"
+                  },
+                  {
+                    "value": "pay",
+                    "label": "الأسعار والدفع"
+                  }
                 ]
               }
             }
@@ -2788,10 +2805,22 @@
               "type": "select",
               "options": {
                 "values": [
-                  { "value": "book", "label": "الحجز والخدمات" },
-                  { "value": "air", "label": "المطار" },
-                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
-                  { "value": "pay", "label": "الأسعار والدفع" }
+                  {
+                    "value": "book",
+                    "label": "الحجز والخدمات"
+                  },
+                  {
+                    "value": "air",
+                    "label": "المطار"
+                  },
+                  {
+                    "value": "cars",
+                    "label": "السيارات ومدة الخدمة"
+                  },
+                  {
+                    "value": "pay",
+                    "label": "الأسعار والدفع"
+                  }
                 ]
               }
             }
@@ -3164,10 +3193,22 @@
               "type": "select",
               "options": {
                 "values": [
-                  { "value": "book", "label": "الحجز والخدمات" },
-                  { "value": "air", "label": "المطار" },
-                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
-                  { "value": "pay", "label": "الأسعار والدفع" }
+                  {
+                    "value": "book",
+                    "label": "الحجز والخدمات"
+                  },
+                  {
+                    "value": "air",
+                    "label": "المطار"
+                  },
+                  {
+                    "value": "cars",
+                    "label": "السيارات ومدة الخدمة"
+                  },
+                  {
+                    "value": "pay",
+                    "label": "الأسعار والدفع"
+                  }
                 ]
               }
             }
@@ -3540,10 +3581,22 @@
               "type": "select",
               "options": {
                 "values": [
-                  { "value": "book", "label": "الحجز والخدمات" },
-                  { "value": "air", "label": "المطار" },
-                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
-                  { "value": "pay", "label": "الأسعار والدفع" }
+                  {
+                    "value": "book",
+                    "label": "الحجز والخدمات"
+                  },
+                  {
+                    "value": "air",
+                    "label": "المطار"
+                  },
+                  {
+                    "value": "cars",
+                    "label": "السيارات ومدة الخدمة"
+                  },
+                  {
+                    "value": "pay",
+                    "label": "الأسعار والدفع"
+                  }
                 ]
               }
             }
@@ -3916,10 +3969,22 @@
               "type": "select",
               "options": {
                 "values": [
-                  { "value": "book", "label": "الحجز والخدمات" },
-                  { "value": "air", "label": "المطار" },
-                  { "value": "cars", "label": "السيارات ومدة الخدمة" },
-                  { "value": "pay", "label": "الأسعار والدفع" }
+                  {
+                    "value": "book",
+                    "label": "الحجز والخدمات"
+                  },
+                  {
+                    "value": "air",
+                    "label": "المطار"
+                  },
+                  {
+                    "value": "cars",
+                    "label": "السيارات ومدة الخدمة"
+                  },
+                  {
+                    "value": "pay",
+                    "label": "الأسعار والدفع"
+                  }
                 ]
               }
             }

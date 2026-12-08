@@ -30,6 +30,50 @@
       "poster": "/media/weekly/en-3-reasons-poster.webp",
       "seconds": 30,
       "visible": true
+    },
+    {
+      "lang": "ar",
+      "start": "2026-12-22",
+      "title": "القاهرة الإسلامية مع سواقك الخاص",
+      "description": "خان الخليلي، وشارع المعز، ومسجد محمد علي، والسلطان حسن، والقلعة… لف القاهرة القديمة براحتك مع سواق خاص وسعر ثابت.",
+      "video": "/media/weekly/ar-islamic-cairo.mp4",
+      "poster": "/media/weekly/ar-islamic-cairo-poster.webp",
+      "seconds": 30,
+      "added": "2026-12-08",
+      "visible": false
+    },
+    {
+      "lang": "ar",
+      "start": "2026-12-29",
+      "title": "النيل وقت الغروب",
+      "description": "القاهرة على النيل حاجة تانية. سواقك الخاص يوصلك للنيل وبرج القاهرة وقت ما تحب، في سيارة مكيّفة وبسعر ثابت.",
+      "video": "/media/weekly/ar-nile-sunset.mp4",
+      "poster": "/media/weekly/ar-nile-sunset-poster.webp",
+      "seconds": 30,
+      "added": "2026-12-08",
+      "visible": false
+    },
+    {
+      "lang": "ar",
+      "start": "2027-01-05",
+      "title": "أسطول رحلة القاهرة",
+      "description": "سيارات SUV حديثة ومكيّفة: جيتور T2 وجيتور وجيلي أوكافانجو، بنجهزها وننضفها قبل كل مشوار. اختار السيارة اللي تناسب رحلتك.",
+      "video": "/media/weekly/ar-our-fleet.mp4",
+      "poster": "/media/weekly/ar-our-fleet-poster.webp",
+      "seconds": 30,
+      "added": "2026-12-08",
+      "visible": false
+    },
+    {
+      "lang": "ar",
+      "start": "2027-01-12",
+      "title": "سواقك الخاص في القاهرة",
+      "description": "مش مجرد سواق… حد يعرف القاهرة كويس. سعر ثابت من غير عمولات، وإنت مرتاح وإحنا نسوق.",
+      "video": "/media/weekly/ar-your-driver.mp4",
+      "poster": "/media/weekly/ar-your-driver-poster.webp",
+      "seconds": 30,
+      "added": "2026-12-08",
+      "visible": false
     }
   ]
 }
