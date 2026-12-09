@@ -1522,13 +1522,13 @@ p,li,.sub,.meta,small{color:inherit}
   .mm-more-h{color:#356660}
 }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){@media (max-width:980px){.hdr.open .nav{background:#F7F5EF}.hdr .nav .mm-card{background:#fff}}}
-/* mobile menu v5: keep the glass panel; cards become dark petrol glass with cream text so they read on any background */
+/* mobile menu v5: keep the glass panel; sand glass cards, round terracotta icons, centred text (petrol titles, brown captions) */
 @media (max-width:980px){
-  .hdr .nav .mm-card{background:linear-gradient(145deg,rgba(16,63,73,.86),rgba(66,118,111,.78));border:1px solid rgba(220,203,178,.55);box-shadow:0 10px 24px rgba(11,47,55,.22),inset 0 1px 0 rgba(255,255,255,.18)}
-  .mm-card:active{background:rgba(11,47,55,.92)}
-  .mm-card b{color:#F7F5EF;font-size:1rem;font-weight:700}
-  .mm-card small{color:#F7F5EF;font-size:.84rem;font-weight:500;line-height:1.45}
-  .mm-ic{background:rgba(247,245,239,.14);color:#F1D48A;box-shadow:inset 0 0 0 1px rgba(220,203,178,.45)}
+  .hdr .nav .mm-card{background:linear-gradient(150deg,rgba(247,245,239,.88),rgba(220,203,178,.55));border:1px solid rgba(255,255,255,.9);box-shadow:0 10px 24px rgba(11,47,55,.12);text-align:center;justify-items:center}
+  .mm-card:active{background:rgba(247,245,239,.95)}
+  .mm-ic{width:48px;height:48px;border-radius:50%;background:#9A4C26;color:#fff;box-shadow:0 6px 14px rgba(154,76,38,.35)}
+  .mm-card b{color:#103F49;font-size:1rem;font-weight:700}
+  .mm-card small{color:#7E3D1E;font-size:.84rem;font-weight:600;line-height:1.45}
   .mm-more-h{color:#103F49;font-weight:700}
   .hdr.open .nav{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 }
