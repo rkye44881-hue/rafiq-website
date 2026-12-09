@@ -96,7 +96,9 @@ const WAC = {
 const waChat = (lang, set) => { const W = WAC[lang] || WAC.en; return '<div class="wac" id="wac" hidden data-n="' + esc(set.whatsapp) + '" role="dialog" aria-label="' + esc(W.t) + '"><div class="wac-h"><span class="wac-av" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M76 24 A36 36 0 1 0 76 76" fill="none" stroke="#F7F5EF" stroke-width="12" stroke-linecap="round"/><path d="M38 80 H62 L52 34 H48z" fill="#C9A04A"/></svg></span><span><b>' + esc(W.t) + '</b><small>' + esc(W.s) + '</small></span><button type="button" class="wac-x" aria-label="' + esc(W.close) + '">×</button></div><div class="wac-b"><p class="wac-msg">' + esc(W.hi) + '</p><div class="wac-q">' + W.q.map(q => '<button type="button">' + esc(q) + '</button>').join("") + '</div></div><form class="wac-f"><textarea rows="2" aria-label="' + esc(W.ph) + '" placeholder="' + esc(W.ph) + '"></textarea><button type="submit">' + esc(W.send) + '</button></form></div>'; };
 /* mobile bottom bar: book, WhatsApp and call (replaces the floating WhatsApp button under 900px) */
 const MBAR = { ar: { book: "احجز", wa: "واتساب" }, en: { book: "Book", wa: "WhatsApp" }, fr: { book: "Réserver", wa: "WhatsApp" }, de: { book: "Buchen", wa: "WhatsApp" }, it: { book: "Prenota", wa: "WhatsApp" } };
-const mobileBar = (lang, set) => { const M = MBAR[lang]; return '<nav class="m-bar" aria-label="' + esc(M.book) + '"><a class="m-book" href="#s-book">' + esc(M.book) + '</a><a class="m-wa" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, "Hello " + (lang === "ar" ? set.brand_ar : set.brand_latin)) + '">' + esc(M.wa) + '</a></nav>'; };
+const mobileBar = (lang, set, bookHref) => { const M = MBAR[lang]; return '<nav class="m-bar" aria-label="' + esc(M.book) + '"><a class="m-book" href="' + (bookHref || "#s-book") + '">' + esc(M.book) + '</a><a class="m-wa" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, "Hello " + (lang === "ar" ? set.brand_ar : set.brand_latin)) + '">' + esc(M.wa) + '</a></nav>'; };
+/* WhatsApp button + mobile book/WhatsApp bar for inner pages (prices, service, blog, guide...); "Book" goes to the home booking card */
+const waKit = (lang, c) => { const set = c.settings, L = c.labels[lang], brand = lang === "ar" ? set.brand_ar : set.brand_latin; return '<a class="fab" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, String(L.wa.hello).split("{B}").join(brand)) + '" aria-label="WhatsApp">' + ic("chat") + '<span>' + esc(L.whatsapp) + '</span></a>' + mobileBar(lang, set, "/" + lang + "/#s-book") + '<div class="m-bar-sp" aria-hidden="true"></div>'; };
 /* Footer links for the social accounts that have a URL in settings (empty ones are skipped) */
 /* Photos and short clips of our Jetour T2, shown on every page just above the footer */
 const MEDIA_UI = {
@@ -609,7 +611,7 @@ function renderGuide(lang, c) {
     + '<section class="sec guide-list"><div class="wrap">' + cities.map(([cn, cat, first]) => city(cat, cn, first)).join("") + tips + svc + '</div></section>'
     + libraryStrip(lang, c)
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + '</div>' + analytics(lang, set).body
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body
     + '<script type="application/json" id="data">' + JSON.stringify({ lang, brand, whatsapp: set.whatsapp, labels: c.labels[lang], categories: [], places: {}, tours: [] }).replace(/</g, "\\u003c") + '</script>'
     + '</body></html>';
 }
@@ -640,7 +642,7 @@ function renderGallery(lang, c) {
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(G.title) + '</h1><p class="sub">' + esc(G.intro) + '</p><p class="sub">' + esc(G.more) + '</p></div></section>'
     + '<section class="sec gal-sec"><div class="wrap"><div class="gal">' + figs + '</div></div></section>'
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + '</div>' + analytics(lang, set).body + '</body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
 const DRIVER_LINK = { ar: "شوف الأسعار", en: "See prices", fr: "Voir les prix", de: "Preise ansehen", it: "Vedi i prezzi" };
@@ -675,7 +677,7 @@ function renderDriverPage(lang, c) {
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + longCopy(lang, "driver")
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + '</div>' + analytics(lang, set).body + '</body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
 /* ---------- client reviews page: video reviews, each with name, city, trip and a short quote ---------- */
@@ -740,7 +742,7 @@ function renderReviews(lang, c) {
     + '<section class="sec"><div class="wrap"><div class="ta-row">' + TA + IG + '</div>' + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
     + longCopy(lang, "reviews")
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + '</div>' + analytics(lang, set).body + '</body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 const L_HELLO = lang => ({ ar: "مرحبًا {B}، عايز أحجز رحلة.", en: "Hello {B}, I'd like to book a trip.", fr: "Bonjour {B}, je souhaite réserver un voyage.", de: "Hallo {B}, ich möchte eine Reise buchen.", it: "Ciao {B}, vorrei prenotare un viaggio." })[lang];
 
@@ -770,7 +772,7 @@ function renderAbout(lang, c) {
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(A.cta) + '</a></p></div></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + '</div>' + analytics(lang, set).body + '' + clientsScript + '</body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '' + clientsScript + '</body></html>';
 }
 
 /* home page: the latest articles, linking the blog to the home page (and the blog index) */
@@ -789,7 +791,7 @@ const BLOG_UI = {
   en: { name: "From Cairo", intro: "Practical advice for visiting Cairo, Giza and the coast, from drivers who know the roads.", more: "Read the article", soon: "Articles in English are coming soon.", back: "All articles", min: "min read", cta: "Book a private driver on WhatsApp", seoTitle: "From Cairo | Cairo Voyage blog", seoDesc: "Practical advice for visiting Cairo, Giza and the North Coast, from drivers who know the roads.", locale: "en_US" },
   fr: { name: "Depuis Le Caire", soon: "Les articles en français arrivent bientôt.", more: "Lire l'article", back: "Tous les articles", min: "min de lecture", cta: "Réserver un chauffeur sur WhatsApp", seoTitle: "Depuis Le Caire | Blog Cairo Voyage", seoDesc: "Conseils pratiques pour visiter Le Caire, Gizeh et la Côte Nord avec un chauffeur privé : itinéraires, horaires et astuces locales.", locale: "fr_FR", intro: "Conseils pratiques pour visiter Le Caire, Gizeh et la Côte Nord." },
   de: { name: "Aus Kairo", soon: "Artikel auf Deutsch folgen bald.", more: "Artikel lesen", back: "Alle Artikel", min: "Min. Lesezeit", cta: "Privatfahrer per WhatsApp buchen", seoTitle: "Aus Kairo | Cairo Voyage Blog", seoDesc: "Praktische Tipps für Kairo, Gizeh und die Nordküste mit privatem Fahrer: Routen, Zeiten und lokale Hinweise für Ihre Reise.", locale: "de_DE", intro: "Praktische Tipps für Kairo, Gizeh und die Nordküste." },
-  it: { name: "Da Il Cairo", soon: "Gli articoli in italiano arrivano presto.", more: "Leggi l'articolo", back: "Tutti gli articoli", min: "min di lettura", cta: "Prenota un autista su WhatsApp", seoTitle: "Da Il Cairo | Blog Cairo Voyage", seoDesc: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord con un autista privato: itinerari, orari e suggerimenti locali.", locale: "it_IT", intro: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord." }
+  it: { name: "Dal Cairo", soon: "Gli articoli in italiano arrivano presto.", more: "Leggi l'articolo", back: "Tutti gli articoli", min: "min di lettura", cta: "Prenota un autista su WhatsApp", seoTitle: "Dal Cairo | Blog Cairo Voyage", seoDesc: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord con un autista privato: itinerari, orari e suggerimenti locali.", locale: "it_IT", intro: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord." }
 };
 const blogPosts = (c, lang) => (c.blog || []).filter(p => p.body && p.body[lang] && (!p.draft || c.previewDrafts));
 function blogHead(lang, c, title, desc, path, extra) {
@@ -823,7 +825,7 @@ function renderBlog(lang, c) {
   return head + '<div id="site" class="' + (lang === "ar" ? "ar" : "lt") + ' page-guide">' + blogHeader(lang, c)
     + '<section class="sec guide-hero bl-hero"><div class="wrap"><p class="eyebrow">' + esc(set.brand_latin) + '</p><h1>' + esc(B.name) + '</h1><p class="sub">' + esc(B.intro) + '</p></div></section>'
     + '<section class="sec"><div class="wrap">' + (cards ? '<div class="bl-grid">' + cards + '</div>' : '<p class="rev-empty">' + esc(B.soon) + '</p>') + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, B.cta) + '">' + ic("chat") + esc(B.cta) + '</a></p></div></section>'
-    + blogFoot(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
+    + blogFoot(lang, c) + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 /* internal links at the end of every article: the services and prices that the article is about */
 const RELATED_UI = {
@@ -852,7 +854,7 @@ function renderPost(lang, c, post) {
     + '<figure class="bl-cover"><img src="' + esc(post.cover) + '" alt="' + esc(post.cover_alt[lang]) + '" width="720" height="480" fetchpriority="high"></figure>'
     + '<div class="wrap bl-body">' + blocks + '</div>'
     + '<div class="wrap bl-related"><h2 class="svc-h">' + esc(RELATED_UI[lang].title) + '</h2><ul>' + RELATED_UI[lang].links.map(l => '<li><a href="/' + lang + '/' + l[0] + '">' + esc(l[1]) + '</a></li>').join("") + '</ul></div></article>'
-    + blogFoot(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
+    + blogFoot(lang, c) + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
 /* ---------- prices page: hourly and airport tables, notes (euro prices for French, German and Italian) ---------- */
@@ -882,7 +884,7 @@ function renderPrices(lang, c) {
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + longCopy(lang, "prices")
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + '</div>' + analytics(lang, set).body + '</body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
 
@@ -930,7 +932,7 @@ function renderEncyclopedia(lang, c) {
     + '<section class="sec enc-sec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p></div>' + toc + front + body + cta + '</div></section>'
     + guideListOnly(lang, c)
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + '</div>' + analytics(lang, set).body + '<script src="/assets/guide-search.js?v=' + c.version + '" defer></script></body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '<script src="/assets/guide-search.js?v=' + c.version + '" defer></script></body></html>';
 }
 
 /* ---------- booking & cancellation terms (content/terms.json): only facts the owner gave ---------- */
@@ -957,7 +959,7 @@ function renderTerms(lang, c) {
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, ask) + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + '</div>' + analytics(lang, set).body + '</body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
 /* ---------- videos page (ar + en only): every video of that language, newest first; nothing loads until play ---------- */
@@ -991,7 +993,7 @@ function renderVideos(lang, c) {
   const play = '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wv-play");if(!a)return;e.preventDefault();var v=document.createElement("video");v.src=a.getAttribute("href");v.poster=a.querySelector("img").src;v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute("playsinline","");v.width=540;v.height=960;a.parentNode.replaceChild(v,a);var p=v.play();if(p&&p.catch)p.catch(function(){});});</script>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + '</div>' + analytics(lang, set).body + play + '</body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + play + '</body></html>';
 }
 
 module.exports = { renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };

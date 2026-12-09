@@ -763,7 +763,7 @@
       "cover_alt": {
         "ar": "تمثال جالس لرجل مع طفلين في المتحف المصري الكبير",
         "en": "Seated statue of a man with two children at the Grand Egyptian Museum",
-        "fr": "Statue assise d'un homme avec deux enfants au Musée égyptien de Grand",
+        "fr": "Statue assise d'un homme avec deux enfants au Grand Musée égyptien",
         "de": "Sitzende Statue eines Mannes mit zwei Kindern im Großen Ägyptischen Museum",
         "it": "Statua seduta di un uomo con due bambini al Grande Museo Egizio"
       },
@@ -777,21 +777,21 @@
       "title": {
         "ar": "المتحف المصري الكبير بسائق خاص: دليل زيارة يوم كامل",
         "en": "The Grand Egyptian Museum with a private driver: a full-day visit guide",
-        "fr": "Le Musée égyptien de Grand avec un chauffeur privé : guide d'une journée complète",
+        "fr": "Le Grand Musée égyptien avec un chauffeur privé : guide d'une journée complète",
         "de": "Das Große Ägyptische Museum mit Privatfahrer: Leitfaden für einen ganzen Tag",
         "it": "Il Grande Museo Egizio con autista privato: guida per una giornata intera"
       },
       "excerpt": {
         "ar": "دليلك لزيارة المتحف المصري الكبير بسيارة وسائق خاص: إزاي تخطط اليوم، وإيه أهم القاعات، وإزاي تضيف الأهرامات في نفس الرحلة من غير تعب أو زحمة.",
         "en": "How to plan a visit to the Grand Egyptian Museum with a private car and driver, which galleries to see, and how to add the Pyramids to the same day.",
-        "fr": "Comment organiser une visite du Musée égyptien de Grand en voiture avec chauffeur privé, quelles salles voir, et comment ajouter les Pyramides le même jour.",
+        "fr": "Comment organiser une visite du Grand Musée égyptien en voiture avec chauffeur privé, quelles salles voir, et comment ajouter les Pyramides le même jour.",
         "de": "So planen Sie einen Besuch des Großen Ägyptischen Museums mit privatem Auto und Fahrer, welche Säle sich lohnen und wie Sie die Pyramiden am selben Tag einplanen.",
         "it": "Come organizzare una visita al Grande Museo Egizio con auto e autista privati, quali sale vedere e come aggiungere le Piramidi nello stesso giorno."
       },
       "seo_title": {
         "ar": "المتحف المصري الكبير بسائق خاص: دليل زيارة كامل من القاهرة",
         "en": "Grand Egyptian Museum with a private driver: day guide",
-        "fr": "Musée de Grand avec chauffeur privé : guide d'une journée",
+        "fr": "Grand Musée égyptien avec chauffeur privé : guide d'une journée",
         "de": "Großes Ägyptisches Museum mit Fahrer: Tagesguide ab Kairo",
         "it": "Grande Museo Egizio con autista: guida di una giornata"
       },
@@ -985,7 +985,7 @@
         "fr": [
           [
             "p",
-            "Le Musée égyptien de Grand (GEM) mérite une journée entière au Caire. Le bâtiment est immense et abrite des milliers de pièces de l'histoire égyptienne. Avec une voiture et un chauffeur privés, vous pouvez vous concentrer sur la visite au lieu de perdre du temps dans les transports et les embouteillages."
+            "Le Grand Musée égyptien (GEM) mérite une journée entière au Caire. Le bâtiment est immense et abrite des milliers de pièces de l'histoire égyptienne. Avec une voiture et un chauffeur privés, vous pouvez vous concentrer sur la visite au lieu de perdre du temps dans les transports et les embouteillages."
           ],
           [
             "h2",
@@ -998,12 +998,12 @@
           [
             "img",
             "/media/hero-jetour-black.webp",
-            "Voiture Jetour noire avec chauffeur privé devant le Musée égyptien de Grand"
+            "Voiture Jetour noire avec chauffeur privé devant le Grand Musée égyptien"
           ],
           [
             "img",
             "/media/blog/gem/gem-1.webp",
-            "Statue assise d'un homme accompagné de deux enfants, exposée au Musée égyptien de Grand"
+            "Statue assise d'un homme accompagné de deux enfants, exposée au Grand Musée égyptien"
           ],
           [
             "h2",
@@ -1025,7 +1025,7 @@
           [
             "img",
             "/media/blog/gem/gem-3.webp",
-            "Statue assise en granit au Musée égyptien de Grand"
+            "Statue assise en granit au Grand Musée égyptien"
           ],
           [
             "h2",
@@ -1304,11 +1304,11 @@
         "it": "Come scegliere un'auto con autista al Cairo, la differenza tra il pacchetto giornaliero e il transfer aeroportuale, e cosa concordare prima di partire."
       },
       "seo_title": {
-        "ar": "سائق خاص في القاهرة وسيارة بسائق | رحلة القاهرة",
-        "en": "Private Driver in Cairo and Car with Driver | Cairo Voyage",
-        "fr": "Chauffeur privé au Caire et voiture avec chauffeur | Cairo Voyage",
-        "de": "Privatfahrer in Kairo und Auto mit Fahrer | Cairo Voyage",
-        "it": "Autista privato al Cairo e auto con autista | Cairo Voyage"
+        "ar": "سائق خاص في القاهرة وسيارة بسائق",
+        "en": "Private Driver in Cairo and Car with Driver",
+        "fr": "Chauffeur privé au Caire et voiture avec chauffeur",
+        "de": "Privatfahrer in Kairo und Auto mit Fahrer",
+        "it": "Autista privato al Cairo e auto con autista"
       },
       "body": {
         "ar": [
