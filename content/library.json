@@ -1386,6 +1386,169 @@
         "de": "Ein kurzer Clip der Hängenden Kirche im Religionskomplex: die zwei Türme, der Holzbalkon und die belebte Treppe. Besuchen Sie sie mit einem Privatfahrer von Cairo Voyage.",
         "it": "Una breve clip della Chiesa Sospesa nel complesso religioso: le due torri, il balcone in legno e la scalinata affollata. Visitala con un autista privato di Cairo Voyage."
       }
+    },
+    {
+      "slug": "place-manial-ceiling",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/ceiling.webp",
+      "full": "/media/manial/ceiling-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · سقف خشب مزخرف ومذهّب في قاعة من قاعات القصر",
+        "en": "Manial Palace · A carved and gilded wooden ceiling in one of the halls",
+        "fr": "Palais de Manial · Un plafond en bois sculpté et doré dans l'une des salles",
+        "de": "Manial-Palast · Eine geschnitzte, vergoldete Holzdecke in einem der Säle",
+        "it": "Palazzo Manial · Un soffitto in legno intagliato e dorato in una delle sale"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-inlay",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/inlay.webp",
+      "full": "/media/manial/inlay-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · نجمة هندسية مطعّمة بالصدف على باب خشب",
+        "en": "Manial Palace · A geometric star inlaid with mother-of-pearl on a wooden door",
+        "fr": "Palais de Manial · Une étoile géométrique incrustée de nacre sur une porte en bois",
+        "de": "Manial-Palast · Ein geometrischer Stern mit Perlmutt-Intarsien auf einer Holztür",
+        "it": "Palazzo Manial · Una stella geometrica intarsiata di madreperla su una porta di legno"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-inlaid-table",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/inlaid-table.webp",
+      "full": "/media/manial/inlaid-table-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · ترابيزة مطعّمة وأرضية خشب بأشكال هندسية",
+        "en": "Manial Palace · An inlaid side table on a geometric wooden floor",
+        "fr": "Palais de Manial · Une table incrustée sur un parquet géométrique",
+        "de": "Manial-Palast · Ein Beistelltisch mit Intarsien auf geometrischem Holzboden",
+        "it": "Palazzo Manial · Un tavolino intarsiato su un pavimento in legno geometrico"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-hall-carpet",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/hall-carpet.webp",
+      "full": "/media/manial/hall-carpet-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · قاعة بسجادة وقعدة عربي وحيطان قيشاني أزرق",
+        "en": "Manial Palace · A hall with a carpet, floor cushions and blue tiled walls",
+        "fr": "Palais de Manial · Une salle avec tapis, coussins au sol et murs de faïence bleue",
+        "de": "Manial-Palast · Ein Saal mit Teppich, Sitzkissen und blau gefliesten Wänden",
+        "it": "Palazzo Manial · Una sala con tappeto, cuscini a terra e pareti di piastrelle blu"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-marble-bust",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/marble-bust.webp",
+      "full": "/media/manial/marble-bust-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · تمثال نصفي من الرخام وسط حيطان قيشاني ورخام ملوّن",
+        "en": "Manial Palace · A marble bust framed by tiles and coloured marble",
+        "fr": "Palais de Manial · Un buste en marbre entouré de faïences et de marbres colorés",
+        "de": "Manial-Palast · Eine Marmorbüste zwischen Fliesen und farbigem Marmor",
+        "it": "Palazzo Manial · Un busto in marmo tra piastrelle e marmi colorati"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-salon",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/salon.webp",
+      "full": "/media/manial/salon-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · صالون بكراسي جلد ولوحات زيتية تحت سقف مزخرف",
+        "en": "Manial Palace · A salon with leather chairs and oil paintings under a decorated ceiling",
+        "fr": "Palais de Manial · Un salon avec fauteuils en cuir et tableaux sous un plafond décoré",
+        "de": "Manial-Palast · Ein Salon mit Ledersesseln und Ölgemälden unter einer verzierten Decke",
+        "it": "Palazzo Manial · Un salotto con poltrone in pelle e dipinti a olio sotto un soffitto decorato"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-carved-chair",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/carved-chair.webp",
+      "full": "/media/manial/carved-chair-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · كرسي خشب مشغول جنب الحيطة القيشاني",
+        "en": "Manial Palace · A carved wooden chair beside a tiled wall",
+        "fr": "Palais de Manial · Un fauteuil en bois sculpté près d’un mur de faïence",
+        "de": "Manial-Palast · Ein geschnitzter Holzstuhl an einer gefliesten Wand",
+        "it": "Palazzo Manial · Una sedia in legno intagliato accanto a una parete piastrellata"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-guest-staircase",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/guest-staircase.webp",
+      "full": "/media/manial/guest-staircase-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · السلم الخشب المشغول في مبنى الاستقبال",
+        "en": "Manial Palace · The carved wooden staircase in the reception building",
+        "fr": "Palais de Manial · L'escalier en bois sculpté du bâtiment de réception",
+        "de": "Manial-Palast · Die geschnitzte Holztreppe im Empfangsgebäude",
+        "it": "Palazzo Manial · La scala in legno intagliato dell'edificio di ricevimento"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-guest-balcony",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/guest-balcony.webp",
+      "full": "/media/manial/guest-balcony-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · من البلكونة: ممشى الحديقة والنخل",
+        "en": "Manial Palace · From a balcony: the garden path and palm trees",
+        "fr": "Palais de Manial · Depuis un balcon : l'allée du jardin et les palmiers",
+        "de": "Manial-Palast · Vom Balkon: der Gartenweg und die Palmen",
+        "it": "Palazzo Manial · Da un balcone: il viale del giardino e le palme"
+      },
+      "strip": false
+    },
+    {
+      "slug": "manial-palace-video",
+      "category": "cairo",
+      "type": "video",
+      "date": "2026-12-10",
+      "seconds": 6,
+      "caption": {
+        "ar": "فيديو: قصر المنيل",
+        "en": "Video: Manial Palace",
+        "fr": "Vidéo : palais de Manial",
+        "de": "Video: Manial-Palast",
+        "it": "Video: Palazzo Manial"
+      },
+      "title": {
+        "ar": "واجهة قصر الأمير محمد علي بالمنيل",
+        "en": "The façade of Prince Mohamed Ali Palace in Manial",
+        "fr": "La façade du palais du prince Mohamed Ali à Manial",
+        "de": "Die Fassade des Palastes von Prinz Mohamed Ali in Manial",
+        "it": "La facciata del palazzo del principe Mohamed Ali a Manial"
+      },
+      "desc": {
+        "ar": "لقطة قصيرة لواجهة قصر الأمير محمد علي في المنيل: الحجر والمشربيات الخشب والأقواس. زوره مع سواق خاص من رحلة القاهرة.",
+        "en": "A short clip of the façade of Prince Mohamed Ali Palace in Manial: stone walls, wooden mashrabiya windows and arches. Visit it with a private driver from Cairo Voyage.",
+        "fr": "Un court extrait de la façade du palais du prince Mohamed Ali à Manial : murs de pierre, moucharabiehs en bois et arcs. Visitez-le avec un chauffeur privé de Cairo Voyage.",
+        "de": "Ein kurzer Clip der Fassade des Palastes von Prinz Mohamed Ali in Manial: Steinmauern, hölzerne Maschrabiyya-Fenster und Bögen. Besuchen Sie ihn mit einem Privatfahrer von Cairo Voyage.",
+        "it": "Una breve clip della facciata del palazzo del principe Mohamed Ali a Manial: muri di pietra, finestre mashrabiya in legno e archi. Visitalo con un autista privato di Cairo Voyage."
+      }
     }
   ]
 }
