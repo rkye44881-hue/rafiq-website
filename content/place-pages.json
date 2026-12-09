@@ -6,7 +6,7 @@
       "match": "Giza Pyramids & the Sphinx",
       "type": "pharaonic",
       "image": "/media/place-giza-khafre.webp",
-      "official": "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau",
+      "official": "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
       "maps": "Giza Pyramids",
       "near": [
         "grand-egyptian-museum",
@@ -1333,7 +1333,7 @@
       "match": "Mosque of Amr ibn al-As",
       "type": "islamic",
       "image": "",
-      "official": "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as",
+      "official": "https://egymonuments.gov.eg/monuments/the-mosque-of-amr-ibn-al-as/",
       "maps": "Mosque of Amr ibn al-As",
       "near": [
         "hanging-church",
@@ -1619,7 +1619,7 @@
       "match": "Abdeen Palace Museum",
       "type": "museum",
       "image": "",
-      "official": "https://cairo.gov.eg/en/culture/cultural-destinations/cairo-museums/abdeen-palace-museum/",
+      "official": "",
       "maps": "Abdeen Palace Museum",
       "near": [
         "egyptian-museum-tahrir",
@@ -1642,8 +1642,7 @@
           "متحف الوثائق التاريخية"
         ],
         "tips": [
-          "قريب من المتحف المصري بالتحرير ومتحف الفن الإسلامي، فينفع تجمعهم في يوم",
-          "مواعيد الزيارة راجعها على الموقع الرسمي قبل ما تروح"
+          "قريب من المتحف المصري بالتحرير ومتحف الفن الإسلامي، فينفع تجمعهم في يوم"
         ],
         "faq": [
           [
@@ -1672,8 +1671,7 @@
           "The Historical Documents Museum"
         ],
         "tips": [
-          "It is close to the Egyptian Museum in Tahrir and the Museum of Islamic Art, so they fit in one day",
-          "Check visiting times on the official website before you go"
+          "It is close to the Egyptian Museum in Tahrir and the Museum of Islamic Art, so they fit in one day"
         ],
         "faq": [
           [
