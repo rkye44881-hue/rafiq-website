@@ -1134,18 +1134,9 @@
           "الشارع متحف مفتوح، وفيه حوالي 29 أثر حسب وزارة السياحة والآثار، من العصر الفاطمي لحد عصر أسرة محمد علي. اتسمى شارع المعز سنة 1937، وهو جزء من القاهرة التاريخية المسجلة في اليونسكو من 1979. وجزء كبير منه للمشي بس."
         ],
         "highlights": [
-          "مجموعة السلطان قلاوون",
-          "مسجد ومدرسة الناصر محمد بن قلاوون",
-          "مسجد السلطان برقوق",
-          "المدرسة الكاملية",
-          "مسجد وسبيل سليمان أغا السلحدار",
-          "قصر الأمير بشتاك",
-          "حمام إينال",
-          "معبد موسى بن ميمون",
-          "بيت السحيمي",
-          "وكالة بازرعة",
-          "مسجد الأقمر",
-          "باب الفتوح وباب النصر"
+          "متحف مفتوح فيه حوالي 29 أثر",
+          "آثار من العصر الفاطمي والأيوبي والمملوكي والعثماني",
+          "مشي ممتع بالليل والشارع منوّر"
         ],
         "tips": [
           "امشي من الشمال للجنوب وخلّص عند خان الخليلي",
@@ -1172,18 +1163,9 @@
           "The street is an open-air museum with about 29 monuments according to the Ministry of Tourism and Antiquities, from the Fatimid era to the Muhammad Ali dynasty. It was named al-Muizz in 1937 and is part of Historic Cairo, on the UNESCO list since 1979. Much of it is pedestrian only."
         ],
         "highlights": [
-          "The Qalawun complex",
-          "The mosque and madrasa of al-Nasir Muhammad ibn Qalawun",
-          "The mosque of Sultan Barquq",
-          "The Kamiliya madrasa",
-          "The mosque and sabil of Suleyman Agha al-Silahdar",
-          "The palace of Amir Bashtak",
-          "The bath of Inal",
-          "The Musa bin Maimun (Maimonides) synagogue",
-          "Bayt al-Suhaymi",
-          "Wikalat Bazaraa",
-          "Al-Aqmar Mosque",
-          "Bab al-Futuh and Bab al-Nasr"
+          "An open-air museum of about 29 monuments",
+          "Fatimid, Ayyubid, Mamluk and Ottoman buildings side by side",
+          "A lovely evening walk when the street is lit"
         ],
         "tips": [
           "Walk north to south and finish at Khan el-Khalili",
@@ -1200,7 +1182,169 @@
             "At Bab al-Futuh, then waits near Al-Azhar or Bab Zuweila so you never walk the same way twice."
           ]
         ]
-      }
+      },
+      "sites": [
+        {
+          "ar": [
+            "باب الفتوح وباب النصر",
+            "بوابتين من سور القاهرة الفاطمي في أول الشارع من الشمال."
+          ],
+          "en": [
+            "Bab al-Futuh and Bab al-Nasr",
+            "Two gates of the Fatimid city wall at the north end of the street."
+          ]
+        },
+        {
+          "ar": [
+            "جامع الحاكم بأمر الله",
+            "جامع فاطمي كبير جنب باب الفتوح، بصحن واسع ومئذنتين."
+          ],
+          "en": [
+            "Mosque of al-Hakim",
+            "A large Fatimid mosque beside Bab al-Futuh, with a wide courtyard and two minarets."
+          ]
+        },
+        {
+          "ar": [
+            "مسجد وسبيل سليمان أغا السلحدار",
+            "مسجد وسبيل من عصر محمد علي على الطراز العثماني."
+          ],
+          "en": [
+            "Mosque and sabil of Suleyman Agha al-Silahdar",
+            "An Ottoman-style mosque and public fountain from the Muhammad Ali era."
+          ]
+        },
+        {
+          "ar": [
+            "بيت السحيمي",
+            "بيت قاهري قديم من العصر العثماني بمشربيات وصحن مفتوح، في حارة الدرب الأصفر."
+          ],
+          "en": [
+            "Bayt al-Suhaymi",
+            "An Ottoman-era Cairo house with mashrabiya screens and an open courtyard, in Darb al-Asfar lane."
+          ]
+        },
+        {
+          "ar": [
+            "وكالة بازرعة",
+            "وكالة تجارية عثمانية كان التجار بينزلوا فيها ببضايعهم."
+          ],
+          "en": [
+            "Wikalat Bazaraa",
+            "An Ottoman caravanserai where merchants lodged with their goods."
+          ]
+        },
+        {
+          "ar": [
+            "مسجد الأقمر",
+            "مسجد فاطمي صغير مشهور بواجهته الحجرية المنقوشة."
+          ],
+          "en": [
+            "Al-Aqmar Mosque",
+            "A small Fatimid mosque known for its carved stone façade."
+          ]
+        },
+        {
+          "ar": [
+            "سبيل وكتاب عبد الرحمن كتخدا",
+            "سبيل لسقاية الناس وفوقه كتاب لتعليم الأطفال، في نص الشارع."
+          ],
+          "en": [
+            "Sabil-kuttab of Abd al-Rahman Katkhuda",
+            "A public water fountain with a children's school above it, in the middle of the street."
+          ]
+        },
+        {
+          "ar": [
+            "قصر الأمير بشتاك",
+            "قصر مملوكي من القرن الـ 14 بقاعات ومشربيات."
+          ],
+          "en": [
+            "Palace of Amir Bashtak",
+            "A 14th-century Mamluk palace with halls and mashrabiya windows."
+          ]
+        },
+        {
+          "ar": [
+            "حمام إينال",
+            "حمام عام من العصر المملوكي."
+          ],
+          "en": [
+            "Bath of Inal",
+            "A public bathhouse from the Mamluk era."
+          ]
+        },
+        {
+          "ar": [
+            "مسجد السلطان برقوق",
+            "مدرسة ومسجد مملوكي من أواخر القرن الـ 14."
+          ],
+          "en": [
+            "Mosque of Sultan Barquq",
+            "A Mamluk madrasa and mosque from the late 14th century."
+          ]
+        },
+        {
+          "ar": [
+            "مسجد ومدرسة الناصر محمد بن قلاوون",
+            "مدرسة مملوكية جنب مجموعة قلاوون، ليها مدخل قوطي ومئذنة منقوشة."
+          ],
+          "en": [
+            "Madrasa of al-Nasir Muhammad ibn Qalawun",
+            "A Mamluk madrasa next to the Qalawun complex, with a Gothic doorway and a carved minaret."
+          ]
+        },
+        {
+          "ar": [
+            "مجموعة السلطان قلاوون",
+            "مجموعة مملوكية فيها قبة ومدرسة وبيمارستان (مستشفى)، من أشهر آثار الشارع."
+          ],
+          "en": [
+            "The Qalawun complex",
+            "A Mamluk complex with a mausoleum, madrasa and hospital (bimaristan), one of the street's best-known monuments."
+          ]
+        },
+        {
+          "ar": [
+            "المدرسة الكاملية",
+            "مدرسة من العصر الأيوبي، من أقدم المباني على الشارع."
+          ],
+          "en": [
+            "The Kamiliya madrasa",
+            "An Ayyubid-era school, one of the oldest buildings on the street."
+          ]
+        },
+        {
+          "ar": [
+            "معبد موسى بن ميمون",
+            "معبد يهودي في حارة اليهود جنب الشارع، اترمم وفتح للزيارة."
+          ],
+          "en": [
+            "Musa bin Maimun (Maimonides) synagogue",
+            "A synagogue in the Jewish quarter off the street, restored and open to visitors."
+          ]
+        },
+        {
+          "ar": [
+            "مجموعة الغوري",
+            "مجموعة الغوري المملوكية: مسجد ومدرسة وقبة، جنب خان الخليلي والأزهر."
+          ],
+          "en": [
+            "The al-Ghuri complex",
+            "The Mamluk al-Ghuri complex: mosque, madrasa and dome, near Khan el-Khalili and al-Azhar."
+          ]
+        },
+        {
+          "ar": [
+            "باب زويلة",
+            "البوابة الجنوبية للقاهرة الفاطمية، وبتطلع فوق مئذنتيها لمنظر على المدينة."
+          ],
+          "en": [
+            "Bab Zuweila",
+            "The southern gate of Fatimid Cairo; you can climb its minarets for a view over the city."
+          ]
+        }
+      ]
     },
     {
       "slug": "bab-zuweila",
