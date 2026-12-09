@@ -943,8 +943,9 @@ function renderEncyclopedia(lang, c) {
   const hdr = siteHeader(lang, c, "guide/", '<a class="btn btn-acc btn-wa-h" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.wa) + '</a>');
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide enc-page">' + hdr
     + '<section class="sec guide-hero enc-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(U.title) + '</h1><p class="sub">' + esc(E.subtitle) + '</p></div></section>'
-    + '<section class="sec enc-sec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p></div>' + toc + front + body + cta + '</div></section>'
+    + '<section class="sec enc-sec enc-qsec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p></div></div></section>'
     + PP.topPlacesSection(lang, c)
+    + '<section class="sec enc-sec enc-main"><div class="wrap">' + toc + front + body + cta + '</div></section>'
     + guideListOnly(lang, c)
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '<script src="/assets/guide-search.js?v=' + c.version + '" defer></script>' + (PP.PP_LANGS.includes(lang) ? PP.PP_SCRIPT : '') + '</body></html>';

@@ -1598,3 +1598,9 @@ p,li,.sub,.meta,small{color:inherit}
 .md-install{margin-top:26px;padding:16px;border-radius:16px;background:#eef3f1;color:#24343A}
 .md-install p{margin:4px 0 0}
 @media (max-width:900px){.pp-hero-in,.pp-grid{grid-template-columns:1fr}.pp-pic{order:-1}.pp-side{position:static}}
+/* guide: search first, then top places, then the chapters */
+.enc-qsec{padding-block:24px 4px}
+.enc-qsec .enc-search{margin:0}
+.enc-main{padding-top:20px}
+.pp-card[hidden],#top-places[hidden]{display:none!important}
+.enc-qsec + .pp-top{padding-top:18px}

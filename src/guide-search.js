@@ -50,6 +50,15 @@
       pl.hidden = !hit;
       if (hit) { count++; }
     });
+    /* the top-places cards (between the search box and the chapters) filter too */
+    var tops = Array.prototype.slice.call(document.querySelectorAll(".pp-card")), topHit = 0;
+    tops.forEach(function (a) {
+      var t = norm(a.textContent);
+      var hit = !words.length || words.every(function (w) { return t.indexOf(w) > -1 || (w.indexOf("ال") === 0 && w.length > 4 && t.indexOf(w.slice(2)) > -1); });
+      a.hidden = !hit; if (hit && words.length) { topHit++; count++; }
+    });
+    var topSec = document.getElementById("top-places");
+    if (topSec) topSec.hidden = words.length > 0 && !topHit;
     /* while searching, the contents list and the intro step aside so the results start right under the search box */
     var toc = document.querySelector(".enc-toc"), intro = document.querySelector(".enc-front");
     if (toc) toc.hidden = words.length > 0;
