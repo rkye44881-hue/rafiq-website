@@ -900,6 +900,66 @@
       "place": "giza-pyramids"
     },
     {
+      "slug": "place-giza-grand-gallery",
+      "category": "giza",
+      "place": "giza-pyramids",
+      "src": "/media/giza/grand-gallery.webp",
+      "full": "/media/giza/grand-gallery-lg.webp",
+      "caption": {
+        "ar": "أهرامات الجيزة · البهو الكبير جوه الهرم الأكبر، والزوار طالعين لحجرة الملك",
+        "en": "Giza Pyramids · The Grand Gallery inside the Great Pyramid, with visitors climbing to the King's Chamber",
+        "fr": "Pyramides de Gizeh · La Grande Galerie à l'intérieur de la Grande Pyramide, avec des visiteurs montant vers la Chambre du Roi",
+        "de": "Pyramiden von Gizeh · Die Große Galerie in der Cheops-Pyramide, Besucher auf dem Weg zur Königskammer",
+        "it": "Piramidi di Giza · La Grande Galleria dentro la Grande Piramide, con i visitatori che salgono alla Camera del Re"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-giza-grand-gallery-2",
+      "category": "giza",
+      "place": "giza-pyramids",
+      "src": "/media/giza/grand-gallery-2.webp",
+      "full": "/media/giza/grand-gallery-2-lg.webp",
+      "caption": {
+        "ar": "أهرامات الجيزة · جدران البهو الكبير الحجرية العالية جوه الهرم الأكبر",
+        "en": "Giza Pyramids · The tall stone walls of the Grand Gallery inside the Great Pyramid",
+        "fr": "Pyramides de Gizeh · Les hauts murs de pierre de la Grande Galerie, dans la Grande Pyramide",
+        "de": "Pyramiden von Gizeh · Die hohen Steinwände der Großen Galerie in der Cheops-Pyramide",
+        "it": "Piramidi di Giza · Le alte pareti di pietra della Grande Galleria nella Grande Piramide"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-giza-grand-gallery-ceiling",
+      "category": "giza",
+      "place": "giza-pyramids",
+      "src": "/media/giza/grand-gallery-ceiling.webp",
+      "full": "/media/giza/grand-gallery-ceiling-lg.webp",
+      "caption": {
+        "ar": "أهرامات الجيزة · سقف البهو الكبير المتدرّج، من جوه الهرم الأكبر",
+        "en": "Giza Pyramids · The stepped (corbelled) ceiling of the Grand Gallery, inside the Great Pyramid",
+        "fr": "Pyramides de Gizeh · Le plafond en encorbellement de la Grande Galerie, dans la Grande Pyramide",
+        "de": "Pyramiden von Gizeh · Die abgetreppte Kragsteindecke der Großen Galerie in der Cheops-Pyramide",
+        "it": "Piramidi di Giza · Il soffitto a mensole sovrapposte della Grande Galleria, nella Grande Piramide"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-giza-kings-chamber",
+      "category": "giza",
+      "place": "giza-pyramids",
+      "src": "/media/giza/kings-chamber.webp",
+      "full": "/media/giza/kings-chamber-lg.webp",
+      "caption": {
+        "ar": "أهرامات الجيزة · حجرة الملك جوه الهرم الأكبر: جدران من الجرانيت وجنبها التابوت الحجري",
+        "en": "Giza Pyramids · The King's Chamber inside the Great Pyramid: granite walls beside the stone sarcophagus",
+        "fr": "Pyramides de Gizeh · La Chambre du Roi dans la Grande Pyramide : murs de granit près du sarcophage de pierre",
+        "de": "Pyramiden von Gizeh · Die Königskammer in der Cheops-Pyramide: Granitwände neben dem Steinsarkophag",
+        "it": "Piramidi di Giza · La Camera del Re nella Grande Piramide: pareti di granito accanto al sarcofago di pietra"
+      },
+      "strip": false
+    },
+    {
       "slug": "bibliotheca-alexandrina-reading-hall",
       "category": "alexandria",
       "caption": {
@@ -1519,6 +1579,36 @@
         "fr": "Palais de Manial · Depuis un balcon : l'allée du jardin et les palmiers",
         "de": "Manial-Palast · Vom Balkon: der Gartenweg und die Palmen",
         "it": "Palazzo Manial · Da un balcone: il viale del giardino e le palme"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-throne-hall",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/throne-hall.webp",
+      "full": "/media/manial/throne-hall-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · قاعة طويلة بسقف على شكل شمس مذهّبة وكراسي قطيفة حمرا ولوحات",
+        "en": "Manial Palace · A long hall with a gilded sunburst ceiling, red velvet chairs and portraits",
+        "fr": "Palais de Manial · Une longue salle au plafond en soleil doré, fauteuils de velours rouge et portraits",
+        "de": "Manial-Palast · Ein langer Saal mit vergoldeter Sonnendecke, roten Samtsesseln und Porträts",
+        "it": "Palazzo Manial · Una lunga sala con soffitto a raggiera dorata, poltrone di velluto rosso e ritratti"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-manial-portrait-mirror",
+      "category": "cairo",
+      "place": "manial-palace",
+      "src": "/media/manial/portrait-mirror.webp",
+      "full": "/media/manial/portrait-mirror-lg.webp",
+      "caption": {
+        "ar": "قصر الأمير محمد علي بالمنيل · لوحة كبيرة في برواز مذهّب، باينة في مراية من مرايات القصر",
+        "en": "Manial Palace · A large portrait in a gilded frame, seen in one of the palace mirrors",
+        "fr": "Palais de Manial · Un grand portrait dans un cadre doré, vu dans l'un des miroirs du palais",
+        "de": "Manial-Palast · Ein großes Porträt im vergoldeten Rahmen, gespiegelt in einem der Palastspiegel",
+        "it": "Palazzo Manial · Un grande ritratto in cornice dorata, visto in uno degli specchi del palazzo"
       },
       "strip": false
     },

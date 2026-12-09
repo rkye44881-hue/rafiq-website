@@ -172,7 +172,41 @@
             "L'altopiano è grande e piramidi, punto panoramico e Sfinge sono lontani tra loro: l'auto risparmia molto cammino sotto il sole."
           ]
         ]
-      }
+      },
+      "gallery": [
+        {
+          "src": "/media/giza/grand-gallery.webp",
+          "ar": "البهو الكبير جوه الهرم الأكبر، والزوار طالعين لحجرة الملك",
+          "en": "The Grand Gallery inside the Great Pyramid, with visitors climbing to the King's Chamber",
+          "fr": "La Grande Galerie à l'intérieur de la Grande Pyramide, avec des visiteurs montant vers la Chambre du Roi",
+          "de": "Die Große Galerie in der Cheops-Pyramide, Besucher auf dem Weg zur Königskammer",
+          "it": "La Grande Galleria dentro la Grande Piramide, con i visitatori che salgono alla Camera del Re"
+        },
+        {
+          "src": "/media/giza/grand-gallery-2.webp",
+          "ar": "جدران البهو الكبير الحجرية العالية جوه الهرم الأكبر",
+          "en": "The tall stone walls of the Grand Gallery inside the Great Pyramid",
+          "fr": "Les hauts murs de pierre de la Grande Galerie, dans la Grande Pyramide",
+          "de": "Die hohen Steinwände der Großen Galerie in der Cheops-Pyramide",
+          "it": "Le alte pareti di pietra della Grande Galleria nella Grande Piramide"
+        },
+        {
+          "src": "/media/giza/grand-gallery-ceiling.webp",
+          "ar": "سقف البهو الكبير المتدرّج، من جوه الهرم الأكبر",
+          "en": "The stepped (corbelled) ceiling of the Grand Gallery, inside the Great Pyramid",
+          "fr": "Le plafond en encorbellement de la Grande Galerie, dans la Grande Pyramide",
+          "de": "Die abgetreppte Kragsteindecke der Großen Galerie in der Cheops-Pyramide",
+          "it": "Il soffitto a mensole sovrapposte della Grande Galleria, nella Grande Piramide"
+        },
+        {
+          "src": "/media/giza/kings-chamber.webp",
+          "ar": "حجرة الملك جوه الهرم الأكبر: جدران من الجرانيت وجنبها التابوت الحجري",
+          "en": "The King's Chamber inside the Great Pyramid: granite walls beside the stone sarcophagus",
+          "fr": "La Chambre du Roi dans la Grande Pyramide : murs de granit près du sarcophage de pierre",
+          "de": "Die Königskammer in der Cheops-Pyramide: Granitwände neben dem Steinsarkophag",
+          "it": "La Camera del Re nella Grande Piramide: pareti di granito accanto al sarcofago di pietra"
+        }
+      ]
     },
     {
       "slug": "grand-egyptian-museum",
@@ -4342,6 +4376,22 @@
           "fr": "Depuis un balcon : l'allée du jardin et les palmiers",
           "de": "Vom Balkon: der Gartenweg und die Palmen",
           "it": "Da un balcone: il viale del giardino e le palme"
+        },
+        {
+          "src": "/media/manial/throne-hall.webp",
+          "ar": "قاعة طويلة بسقف على شكل شمس مذهّبة وكراسي قطيفة حمرا ولوحات",
+          "en": "A long hall with a gilded sunburst ceiling, red velvet chairs and portraits",
+          "fr": "Une longue salle au plafond en soleil doré, fauteuils de velours rouge et portraits",
+          "de": "Ein langer Saal mit vergoldeter Sonnendecke, roten Samtsesseln und Porträts",
+          "it": "Una lunga sala con soffitto a raggiera dorata, poltrone di velluto rosso e ritratti"
+        },
+        {
+          "src": "/media/manial/portrait-mirror.webp",
+          "ar": "لوحة كبيرة في برواز مذهّب، باينة في مراية من مرايات القصر",
+          "en": "A large portrait in a gilded frame, seen in one of the palace mirrors",
+          "fr": "Un grand portrait dans un cadre doré, vu dans l'un des miroirs du palais",
+          "de": "Ein großes Porträt im vergoldeten Rahmen, gespiegelt in einem der Palastspiegel",
+          "it": "Un grande ritratto in cornice dorata, visto in uno degli specchi del palazzo"
         }
       ],
       "videos": [
