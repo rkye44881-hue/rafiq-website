@@ -85,6 +85,34 @@
       }
     },
     {
+      "slug": "gem-ramesses-video",
+      "category": "museums",
+      "type": "video",
+      "caption": {
+        "ar": "فيديو: تمثال رمسيس الثاني في المتحف المصري الكبير",
+        "en": "Video: Ramesses II at the Grand Egyptian Museum",
+        "fr": "Vidéo : Ramsès II au Grand Musée égyptien",
+        "de": "Video: Ramses II. im Großen Ägyptischen Museum",
+        "it": "Video: Ramses II al Grande Museo Egizio"
+      },
+      "date": "2026-12-09",
+      "seconds": 15,
+      "title": {
+        "ar": "تمثال رمسيس الثاني في البهو العظيم بالمتحف المصري الكبير",
+        "en": "Ramesses II in the Grand Hall of the Grand Egyptian Museum",
+        "fr": "Ramsès II dans le grand hall du Grand Musée égyptien",
+        "de": "Ramses II. in der großen Halle des Großen Ägyptischen Museums",
+        "it": "Ramses II nel grande atrio del Grande Museo Egizio"
+      },
+      "desc": {
+        "ar": "جولة قصيرة في البهو العظيم بالمتحف المصري الكبير: المدخل والسقف الزجاجي، ثم تمثال رمسيس الثاني العملاق والزوار حواليه. زور المتحف مع سواق خاص من رحلة القاهرة.",
+        "en": "A short walk through the Grand Hall of the Grand Egyptian Museum: the entrance and glass roof, then the giant statue of Ramesses II with visitors around it. Visit the museum with a private driver from Cairo Voyage.",
+        "fr": "Une courte promenade dans le grand hall du Grand Musée égyptien : l'entrée et le toit vitré, puis la statue géante de Ramsès II entourée de visiteurs. Visitez le musée avec un chauffeur privé de Cairo Voyage.",
+        "de": "Ein kurzer Gang durch die große Halle des Großen Ägyptischen Museums: Eingang und Glasdach, dann die riesige Statue von Ramses II. mit Besuchern ringsum. Besuchen Sie das Museum mit einem Privatfahrer von Cairo Voyage.",
+        "it": "Una breve passeggiata nel grande atrio del Grande Museo Egizio: l'ingresso e il tetto di vetro, poi la statua gigante di Ramses II circondata dai visitatori. Visita il museo con un autista privato di Cairo Voyage."
+      }
+    },
+    {
       "slug": "jetour-t2-cairo-tower-front",
       "category": "cars",
       "caption": {
