@@ -206,7 +206,8 @@
           "de": "Die Königskammer in der Cheops-Pyramide: Granitwände neben dem Steinsarkophag",
           "it": "La Camera del Re nella Grande Piramide: pareti di granito accanto al sarcofago di pietra"
         }
-      ]
+      ],
+      "top": true
     },
     {
       "slug": "grand-egyptian-museum",
@@ -449,7 +450,8 @@
           ]
         ],
         "imageAlt": "La statua di Ramses II nella Grande Sala del Grande Museo Egizio"
-      }
+      },
+      "top": true
     },
     {
       "slug": "egyptian-museum-tahrir",
@@ -461,7 +463,8 @@
       "near": [
         "nmec",
         "museum-of-islamic-art",
-        "khan-el-khalili"
+        "khan-el-khalili",
+        "cairo-tower"
       ],
       "ar": {
         "name": "المتحف المصري بالتحرير",
@@ -624,7 +627,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Museo Egizio, Tahrir» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "top": true
     },
     {
       "slug": "nmec",
@@ -947,7 +951,8 @@
           ]
         ],
         "imageAlt": "Una statua reale seduta in pietra nera nella sala principale del NMEC"
-      }
+      },
+      "top": true
     },
     {
       "slug": "saqqara",
@@ -1179,7 +1184,8 @@
           ]
         ],
         "imageAlt": "Una statua in pietra dipinta di un uomo seduto a gambe incrociate, dalla nostra visita a Saqqara"
-      }
+      },
+      "top": true
     },
     {
       "slug": "dahshur",
@@ -1344,7 +1350,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Dahshur: Piramide Romboidale e Piramide Rossa» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "top": true
     },
     {
       "slug": "memphis",
@@ -1521,7 +1528,8 @@
       "near": [
         "muhammad-ali-mosque",
         "sultan-hassan-mosque",
-        "al-rifai-mosque"
+        "al-rifai-mosque",
+        "cave-church"
       ],
       "ar": {
         "name": "قلعة صلاح الدين",
@@ -1677,7 +1685,8 @@
             "Il Sultano Hassan e al-Rifa'i proprio sotto, poi Ibn Tulun o Khan el-Khalili."
           ]
         ]
-      }
+      },
+      "top": true
     },
     {
       "slug": "muhammad-ali-mosque",
@@ -1845,7 +1854,8 @@
             "La torre dell'orologio nel cortile fu un dono del re di Francia Luigi Filippo a Muhammad Ali."
           ]
         ]
-      }
+      },
+      "top": true
     },
     {
       "slug": "sultan-hassan-mosque",
@@ -2010,7 +2020,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Moschea-madrasa del Sultano Hassan» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "top": true
     },
     {
       "slug": "al-rifai-mosque",
@@ -2175,7 +2186,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Moschea al-Rifa'i» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "top": true
     },
     {
       "slug": "ibn-tulun-mosque",
@@ -2187,7 +2199,8 @@
       "near": [
         "sultan-hassan-mosque",
         "cairo-citadel",
-        "al-rifai-mosque"
+        "al-rifai-mosque",
+        "gayer-anderson-museum"
       ],
       "ar": {
         "name": "جامع أحمد بن طولون",
@@ -2345,7 +2358,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Moschea di Ibn Tulun» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "top": true
     },
     {
       "slug": "al-azhar-mosque",
@@ -2515,7 +2529,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Moschea di al-Azhar» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "top": true
     },
     {
       "slug": "khan-el-khalili",
@@ -2683,7 +2698,8 @@
             "Via al-Muizz e al-Azhar, tutto raggiungibile a piedi."
           ]
         ]
-      }
+      },
+      "top": true
     },
     {
       "slug": "al-muizz-street",
@@ -3200,7 +3216,8 @@
             "A Bab al-Futuh, poi vi aspetta vicino ad al-Azhar o a Bab Zuweila, così non rifate mai la stessa strada."
           ]
         ]
-      }
+      },
+      "top": true
     },
     {
       "slug": "bab-zuweila",
@@ -3370,7 +3387,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Bab Zuweila» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "top": true
     },
     {
       "slug": "hanging-church",
@@ -3382,7 +3400,9 @@
       "near": [
         "amr-ibn-al-as-mosque",
         "nmec",
-        "egyptian-museum-tahrir"
+        "egyptian-museum-tahrir",
+        "ben-ezra-synagogue",
+        "abu-serga-church"
       ],
       "ar": {
         "name": "الكنيسة المعلقة",
@@ -3592,7 +3612,8 @@
       ],
       "videos": [
         "hanging-church-video"
-      ]
+      ],
+      "top": true
     },
     {
       "slug": "amr-ibn-al-as-mosque",
@@ -3954,7 +3975,8 @@
           "de": "Figuren und Schnitzereien an der Fassade",
           "it": "Statue e decorazioni scolpite sulla facciata"
         }
-      ]
+      ],
+      "top": true
     },
     {
       "slug": "museum-of-islamic-art",
@@ -4136,7 +4158,8 @@
       "near": [
         "amr-ibn-al-as-mosque",
         "hanging-church",
-        "nmec"
+        "nmec",
+        "roda-nilometer"
       ],
       "ar": {
         "name": "قصر الأمير محمد علي بالمنيل",
@@ -4579,7 +4602,9 @@
       "near": [
         "hanging-church",
         "amr-ibn-al-as-mosque",
-        "nmec"
+        "nmec",
+        "abu-serga-church",
+        "ben-ezra-synagogue"
       ],
       "ar": {
         "name": "المتحف القبطي",
@@ -4742,7 +4767,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Il Museo Copto» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "top": true
     },
     {
       "slug": "al-azhar-park",
@@ -4917,7 +4943,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Parco al-Azhar» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "top": true
     },
     {
       "slug": "egypt-grand-mosque",
@@ -5727,6 +5754,1409 @@
         30.1097,
         30.8944
       ]
+    },
+    {
+      "slug": "cairo-tower",
+      "match": "",
+      "type": "landmark",
+      "image": "/media/place-cairo-tower.webp",
+      "official": "",
+      "maps": "Cairo Tower",
+      "near": [
+        "egyptian-museum-tahrir",
+        "abdeen-palace",
+        "manial-palace"
+      ],
+      "ar": {
+        "name": "برج القاهرة",
+        "area": "الجزيرة، الزمالك",
+        "duration": "حوالي ساعة",
+        "intro": [
+          "برج القاهرة في جزيرة الزمالك على النيل، طوله حوالي 187 متر، واتبنى بين 1956 و1961. شكله مستوحى من زهرة اللوتس، وجسمه الخرساني عليه شبكة زي نقشة المشربية.",
+          "فوق فيه منصة مشاهدة بتشوف منها القاهرة كلها: النيل والكباري ووسط البلد والقلعة، وفي الأيام الصافية بتبان الأهرامات من بعيد. وفيه مطعم بيلف ببطء علشان تشوف المنظر من كل الجهات."
+        ],
+        "highlights": [
+          "منظر 360 درجة للقاهرة والنيل",
+          "الأهرامات من بعيد في الأيام الصافية",
+          "غروب الشمس على النيل",
+          "المطعم اللي بيلف"
+        ],
+        "tips": [
+          "أحلى وقت قبل الغروب بشوية، تشوف المدينة بالنهار وبعدين وهي منورة",
+          "الطابور على الأسانسير بيطوّل في الإجازات بالليل",
+          "اجمعه مع المتحف المصري في التحرير أو تمشية على كورنيش الزمالك"
+        ],
+        "faq": [
+          [
+            "الأهرامات بتبان من فوق؟",
+            "في الأيام الصافية أيوه، بتبان من بعيد ناحية الغرب. في أيام الشبورة أو التراب مش بتبان."
+          ],
+          [
+            "محتاج أحجز قبلها؟",
+            "لمنصة المشاهدة غالباً لأ. للمطعم اللي بيلف الأفضل تسأل قبلها."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لبرج القاهرة بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Cairo Tower",
+        "area": "Gezira Island, Zamalek",
+        "duration": "About 1 hour",
+        "intro": [
+          "Cairo Tower stands on Gezira Island in the Nile, about 187 metres tall, built between 1956 and 1961. Its shape is inspired by the lotus flower, and its concrete shaft is wrapped in a lattice that recalls mashrabiya screens.",
+          "At the top, an observation deck shows you the whole city: the Nile, the bridges, downtown and the Citadel, and on clear days the Pyramids in the distance. There is also a slowly revolving restaurant, so you see the view from every side."
+        ],
+        "highlights": [
+          "A 360° view of Cairo and the Nile",
+          "The Pyramids far away on clear days",
+          "Sunset over the Nile",
+          "The revolving restaurant"
+        ],
+        "tips": [
+          "Go a little before sunset to see the city by day and then lit up",
+          "The lift queue gets long on holiday evenings",
+          "Pair it with the Egyptian Museum in Tahrir or a walk along the Zamalek Corniche"
+        ],
+        "faq": [
+          [
+            "Can you see the Pyramids from the top?",
+            "On clear days, yes, far to the west. On hazy or dusty days you will not."
+          ],
+          [
+            "Do I need to book?",
+            "Usually not for the observation deck. For the revolving restaurant it is better to ask in advance."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Cairo Tower (until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-cairo-tower-card.webp",
+      "geo": [
+        30.0459,
+        31.2243
+      ],
+      "fr": {
+        "name": "Tour du Caire",
+        "area": "Île de Gezira, Zamalek",
+        "duration": "Environ 1 heure",
+        "intro": [
+          "La tour du Caire se dresse sur l'île de Gezira, au milieu du Nil. Haute d'environ 187 mètres, elle a été construite entre 1956 et 1961. Sa forme s'inspire de la fleur de lotus et son fût en béton est enveloppé d'un treillis qui rappelle les moucharabiehs.",
+          "Au sommet, une plateforme d'observation offre toute la ville : le Nil, les ponts, le centre-ville et la Citadelle, et par temps clair les pyramides au loin. Un restaurant tournant permet de voir la vue de tous les côtés."
+        ],
+        "highlights": [
+          "Une vue à 360° sur Le Caire et le Nil",
+          "Les pyramides au loin par temps clair",
+          "Le coucher de soleil sur le Nil",
+          "Le restaurant tournant"
+        ],
+        "tips": [
+          "Venez un peu avant le coucher du soleil pour voir la ville de jour puis illuminée",
+          "La file pour l'ascenseur s'allonge les soirs de fête",
+          "Combinez-la avec le Musée égyptien de Tahrir ou une promenade sur la corniche de Zamalek"
+        ],
+        "faq": [
+          [
+            "Voit-on les pyramides depuis le sommet ?",
+            "Par temps clair, oui, loin vers l'ouest. Par temps brumeux ou poussiéreux, non."
+          ],
+          [
+            "Faut-il réserver ?",
+            "En général non pour la plateforme. Pour le restaurant tournant, mieux vaut se renseigner à l'avance."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage de la tour du Caire (en attendant de la photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Kairoer Fernsehturm (Cairo Tower)",
+        "area": "Insel Gezira, Zamalek",
+        "duration": "Etwa 1 Stunde",
+        "intro": [
+          "Der Cairo Tower steht auf der Nilinsel Gezira, ist rund 187 Meter hoch und wurde zwischen 1956 und 1961 gebaut. Seine Form ist von der Lotosblüte inspiriert, und der Betonschaft trägt ein Gitter, das an Maschrabiya-Fenster erinnert.",
+          "Oben zeigt eine Aussichtsplattform die ganze Stadt: den Nil, die Brücken, die Innenstadt und die Zitadelle, an klaren Tagen auch die Pyramiden in der Ferne. Ein langsam drehendes Restaurant bietet den Blick in alle Richtungen."
+        ],
+        "highlights": [
+          "360°-Blick über Kairo und den Nil",
+          "Die Pyramiden in der Ferne an klaren Tagen",
+          "Sonnenuntergang über dem Nil",
+          "Das Drehrestaurant"
+        ],
+        "tips": [
+          "Kommen Sie kurz vor Sonnenuntergang: erst die Stadt bei Tag, dann beleuchtet",
+          "An Feiertagsabenden wird die Schlange am Aufzug lang",
+          "Gut kombinierbar mit dem Ägyptischen Museum am Tahrir oder einem Spaziergang an der Corniche von Zamalek"
+        ],
+        "faq": [
+          [
+            "Sieht man oben die Pyramiden?",
+            "An klaren Tagen ja, weit im Westen. Bei Dunst oder Staub nicht."
+          ],
+          [
+            "Muss ich reservieren?",
+            "Für die Aussichtsplattform meist nicht. Für das Drehrestaurant fragen Sie besser vorher nach."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild vom Cairo Tower (bis wir ihn selbst fotografieren)"
+      },
+      "it": {
+        "name": "Torre del Cairo",
+        "area": "Isola di Gezira, Zamalek",
+        "duration": "Circa 1 ora",
+        "intro": [
+          "La Torre del Cairo si trova sull'isola di Gezira, nel Nilo: è alta circa 187 metri ed è stata costruita tra il 1956 e il 1961. La forma si ispira al fiore di loto e il fusto in cemento è avvolto da un reticolo che ricorda le mashrabiya.",
+          "In cima, una terrazza panoramica mostra tutta la città: il Nilo, i ponti, il centro e la Cittadella, e nelle giornate limpide le piramidi in lontananza. C'è anche un ristorante girevole che ruota lentamente."
+        ],
+        "highlights": [
+          "Vista a 360° sul Cairo e sul Nilo",
+          "Le piramidi in lontananza nelle giornate limpide",
+          "Il tramonto sul Nilo",
+          "Il ristorante girevole"
+        ],
+        "tips": [
+          "Andateci poco prima del tramonto: la città di giorno e poi illuminata",
+          "La coda per l'ascensore si allunga nelle sere di festa",
+          "Abbinatela al Museo Egizio di Tahrir o a una passeggiata sulla Corniche di Zamalek"
+        ],
+        "faq": [
+          [
+            "Dalla cima si vedono le piramidi?",
+            "Nelle giornate limpide sì, lontano verso ovest. Con foschia o polvere no."
+          ],
+          [
+            "Serve prenotare?",
+            "Di solito no per la terrazza. Per il ristorante girevole meglio chiedere prima."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage della Torre del Cairo (finché non la fotografiamo noi)"
+      },
+      "top": true
+    },
+    {
+      "slug": "cave-church",
+      "match": "",
+      "type": "coptic",
+      "image": "/media/place-cave-church.webp",
+      "official": "",
+      "maps": "Monastery of Saint Simon the Tanner",
+      "near": [
+        "cairo-citadel",
+        "al-azhar-park",
+        "sultan-hassan-mosque"
+      ],
+      "ar": {
+        "name": "كنيسة القديس سمعان الخراز (كنيسة المغارة)",
+        "area": "جبل المقطم، منشية ناصر",
+        "duration": "من ساعة لساعتين",
+        "intro": [
+          "دير القديس سمعان الخراز في جبل المقطم فيه كنايس محفورة جوه الصخر نفسه، أكبرها مدرج ضخم مفتوح تحت سقف من الحجر، بيسع آلاف المصلين، ويعتبر من أكبر الكنايس في الشرق الأوسط.",
+          "الطريق للدير بيعدي من حي الزبالين في منشية ناصر، اللي سكانه عايشين على جمع وإعادة تدوير زبالة القاهرة. وعلى جدران الصخر حوالين الكنايس نقوش ومناظر من الكتاب المقدس محفورة في الحجر."
+        ],
+        "highlights": [
+          "الكنيسة الكبيرة المحفورة في الصخر",
+          "النقوش الضخمة على جدران الجبل",
+          "منظر القاهرة من المقطم",
+          "حكاية حي الزبالين وإعادة التدوير"
+        ],
+        "tips": [
+          "البس لبس محتشم، المكان دير وكنايس شغالة",
+          "الطريق جوه الحي ضيق وزحمة عربيات، فالأحسن تروح بعربية مع سواق يعرف السكة",
+          "يوم الأحد وقت القداس بيكون زحمة"
+        ],
+        "faq": [
+          [
+            "المكان آمن للسياح؟",
+            "أيوه، وبيزوره سياح كتير. بس الشوارع حوالينه ضيقة ومش منظمة، فالعربية مع سواق بتسهّل الموضوع."
+          ],
+          [
+            "ينفع أصوّر؟",
+            "التصوير جوه الكنايس غالباً مسموح بس من غير إزعاج للصلاة. احترم أي لافتة بتقول غير كده."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لكنيسة القديس سمعان الخراز بشعار رحلة القاهرة (لحد ما نصوّرها بنفسنا)"
+      },
+      "en": {
+        "name": "Cave Church of Saint Simon the Tanner",
+        "area": "Mokattam hills, Manshiyat Naser",
+        "duration": "1 to 2 hours",
+        "intro": [
+          "The Monastery of Saint Simon the Tanner in the Mokattam hills has churches carved into the rock itself. The largest is a huge open amphitheatre under a stone overhang that holds thousands of worshippers and is counted among the largest churches in the Middle East.",
+          "The road to the monastery passes through the Zabbaleen quarter of Manshiyat Naser, whose people live from collecting and recycling Cairo's rubbish. Around the churches, scenes from the Bible are carved into the cliff faces."
+        ],
+        "highlights": [
+          "The great church carved into the rock",
+          "The giant reliefs on the cliff walls",
+          "Views over Cairo from Mokattam",
+          "The story of the Zabbaleen and their recycling"
+        ],
+        "tips": [
+          "Dress modestly: it is a working monastery with active churches",
+          "The streets through the quarter are narrow and busy, so going by car with a driver who knows the way is easiest",
+          "Sunday mass is crowded"
+        ],
+        "faq": [
+          [
+            "Is it safe for visitors?",
+            "Yes, many tourists visit. The streets around it are narrow and chaotic, so a car with a driver makes it much easier."
+          ],
+          [
+            "Can I take photos?",
+            "Photos inside the churches are usually fine as long as you do not disturb prayers. Respect any sign that says otherwise."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for the Cave Church of Saint Simon (until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-cave-church-card.webp",
+      "geo": [
+        30.0333,
+        31.2783
+      ],
+      "fr": {
+        "name": "Église troglodyte Saint-Simon-le-Tanneur",
+        "area": "Collines du Moqattam, Manshiyat Naser",
+        "duration": "1 à 2 heures",
+        "intro": [
+          "Le monastère Saint-Simon-le-Tanneur, sur les collines du Moqattam, abrite des églises creusées dans la roche même. La plus grande est un immense amphithéâtre ouvert sous un surplomb rocheux, qui accueille des milliers de fidèles et compte parmi les plus grandes églises du Moyen-Orient.",
+          "La route traverse le quartier des Zabbalines de Manshiyat Naser, dont les habitants vivent de la collecte et du recyclage des déchets du Caire. Autour des églises, des scènes bibliques sont sculptées dans les parois de la falaise."
+        ],
+        "highlights": [
+          "La grande église creusée dans la roche",
+          "Les reliefs géants sur les falaises",
+          "La vue sur Le Caire depuis le Moqattam",
+          "L'histoire des Zabbalines et du recyclage"
+        ],
+        "tips": [
+          "Tenue correcte : c'est un monastère avec des églises en activité",
+          "Les rues du quartier sont étroites et encombrées : le plus simple est d'y aller en voiture avec un chauffeur qui connaît le chemin",
+          "La messe du dimanche attire beaucoup de monde"
+        ],
+        "faq": [
+          [
+            "Est-ce sûr pour les visiteurs ?",
+            "Oui, beaucoup de touristes y vont. Les rues autour sont étroites et chaotiques, une voiture avec chauffeur simplifie tout."
+          ],
+          [
+            "Peut-on prendre des photos ?",
+            "En général oui dans les églises, sans déranger la prière. Respectez toute indication contraire."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage de l'église troglodyte Saint-Simon (en attendant de la photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Höhlenkirche des heiligen Simon des Gerbers",
+        "area": "Mokattam-Hügel, Manschiyat Nasser",
+        "duration": "1 bis 2 Stunden",
+        "intro": [
+          "Das Kloster des heiligen Simon des Gerbers in den Mokattam-Hügeln hat Kirchen, die direkt in den Fels gehauen sind. Die größte ist ein riesiges offenes Amphitheater unter einem Felsüberhang, das Tausende Gläubige fasst und zu den größten Kirchen im Nahen Osten zählt.",
+          "Der Weg führt durch das Viertel der Zabbalin in Manschiyat Nasser, deren Bewohner vom Sammeln und Recyceln des Kairoer Mülls leben. Rund um die Kirchen sind biblische Szenen in die Felswände gemeißelt."
+        ],
+        "highlights": [
+          "Die große in den Fels gehauene Kirche",
+          "Die riesigen Reliefs an den Felswänden",
+          "Blick über Kairo vom Mokattam",
+          "Die Geschichte der Zabbalin und ihres Recyclings"
+        ],
+        "tips": [
+          "Kleiden Sie sich dezent: Es ist ein bewohntes Kloster mit aktiven Kirchen",
+          "Die Straßen im Viertel sind eng und voll, am einfachsten ist die Fahrt mit einem ortskundigen Fahrer",
+          "Die Sonntagsmesse ist sehr voll"
+        ],
+        "faq": [
+          [
+            "Ist es für Besucher sicher?",
+            "Ja, viele Touristen kommen her. Die Straßen ringsum sind eng und chaotisch, mit Auto und Fahrer ist es viel einfacher."
+          ],
+          [
+            "Darf ich fotografieren?",
+            "In den Kirchen meist ja, solange Sie das Gebet nicht stören. Beachten Sie anderslautende Schilder."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild der Höhlenkirche des heiligen Simon (bis wir sie selbst fotografieren)"
+      },
+      "it": {
+        "name": "Chiesa rupestre di San Simone il Conciatore",
+        "area": "Colline del Moqattam, Manshiyat Naser",
+        "duration": "Da 1 a 2 ore",
+        "intro": [
+          "Il monastero di San Simone il Conciatore, sulle colline del Moqattam, ha chiese scavate direttamente nella roccia. La più grande è un enorme anfiteatro aperto sotto una sporgenza di pietra, che accoglie migliaia di fedeli ed è tra le chiese più grandi del Medio Oriente.",
+          "La strada attraversa il quartiere degli Zabbaleen a Manshiyat Naser, i cui abitanti vivono della raccolta e del riciclo dei rifiuti del Cairo. Attorno alle chiese, scene bibliche sono scolpite nelle pareti della rupe."
+        ],
+        "highlights": [
+          "La grande chiesa scavata nella roccia",
+          "I rilievi giganti sulle pareti della rupe",
+          "Il panorama del Cairo dal Moqattam",
+          "La storia degli Zabbaleen e del riciclo"
+        ],
+        "tips": [
+          "Vestitevi in modo sobrio: è un monastero con chiese attive",
+          "Le strade del quartiere sono strette e trafficate: la cosa più semplice è andarci in auto con un autista che conosce la strada",
+          "La messa della domenica è molto affollata"
+        ],
+        "faq": [
+          [
+            "È sicuro per i visitatori?",
+            "Sì, ci vanno molti turisti. Le strade intorno sono strette e caotiche, con auto e autista è tutto più facile."
+          ],
+          [
+            "Si possono fare foto?",
+            "Di solito sì nelle chiese, senza disturbare la preghiera. Rispettate eventuali cartelli contrari."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage della chiesa rupestre di San Simone (finché non la fotografiamo noi)"
+      }
+    },
+    {
+      "slug": "gayer-anderson-museum",
+      "match": "",
+      "type": "museum",
+      "image": "/media/place-gayer-anderson-museum.webp",
+      "official": "https://egymonuments.gov.eg/en/museums/gayer-anderson-museum",
+      "maps": "Gayer-Anderson Museum",
+      "near": [
+        "ibn-tulun-mosque",
+        "sultan-hassan-mosque",
+        "cairo-citadel"
+      ],
+      "ar": {
+        "name": "متحف جاير أندرسون (بيت الكريتلية)",
+        "area": "السيدة زينب، جنب جامع ابن طولون",
+        "duration": "حوالي ساعة",
+        "intro": [
+          "المتحف عبارة عن بيتين من العصر العثماني لازقين في سور جامع ابن طولون: الأول اتبنى سنة 1545، والتاني سنة 1631، واتعرف باسم «بيت الكريتلية» نسبة لست من جزيرة كريت سكنت فيه.",
+          "الضابط والطبيب الإنجليزي جاير أندرسون عاش فيهم من 1935 لحد 1942، وفرشهم على الطراز العربي الإسلامي، وجمع فيهم تحف فرعونية وإسلامية وآسيوية، وسابها للشعب المصري. كل قاعة ليها طابع: القاعة الهندية والصينية والدمشقية وغيرها."
+        ],
+        "highlights": [
+          "المشربيات والحوش الداخلي",
+          "القاعات بطرزها المختلفة (الهندية، الصينية، الدمشقية)",
+          "مجموعة التحف اللي جمعها جاير أندرسون",
+          "السطح والمنظر على جامع ابن طولون"
+        ],
+        "tips": [
+          "زوره في نفس مشوار جامع ابن طولون، الباب جنب الجامع على طول",
+          "المكان صغير والممرات والسلالم ضيقة",
+          "خد وقتك في التفاصيل الخشب والمشربيات، دي أحلى حاجة فيه"
+        ],
+        "faq": [
+          [
+            "مين جاير أندرسون؟",
+            "ضابط وطبيب إنجليزي اشتغل في مصر، سكن البيتين من 1935 لـ 1942 وساب مجموعته للمصريين."
+          ],
+          [
+            "قريب من إيه؟",
+            "لازق في جامع ابن طولون، وقريب من مسجد السلطان حسن والقلعة."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لمتحف جاير أندرسون بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Gayer-Anderson Museum (Bayt al-Kritliyya)",
+        "area": "Sayeda Zeinab, next to Ibn Tulun Mosque",
+        "duration": "About 1 hour",
+        "intro": [
+          "The museum is two Ottoman-era houses built against the wall of the Ibn Tulun Mosque: the first from 1545 and the second from 1631, known as Bayt al-Kritliyya after a lady from Crete who lived there.",
+          "The English officer and doctor Gayer-Anderson lived in them from 1935 to 1942, furnished them in Arab-Islamic style and filled them with pharaonic, Islamic and Asian objects, which he left to the Egyptian people. Each hall has its own style: the Indian, Chinese and Damascene halls and more."
+        ],
+        "highlights": [
+          "The mashrabiya screens and inner courtyard",
+          "Halls in different styles (Indian, Chinese, Damascene)",
+          "Gayer-Anderson's collection",
+          "The roof and its view of Ibn Tulun Mosque"
+        ],
+        "tips": [
+          "Visit it with Ibn Tulun Mosque: the entrance is right next to the mosque",
+          "The house is small, with narrow stairs and passages",
+          "Take your time with the woodwork and mashrabiya, the best part of the visit"
+        ],
+        "faq": [
+          [
+            "Who was Gayer-Anderson?",
+            "An English officer and doctor who worked in Egypt, lived in the two houses from 1935 to 1942 and left his collection to Egypt."
+          ],
+          [
+            "What is nearby?",
+            "It adjoins Ibn Tulun Mosque and is close to Sultan Hassan Mosque and the Citadel."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for the Gayer-Anderson Museum (until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-gayer-anderson-museum-card.webp",
+      "geo": [
+        30.0284,
+        31.2503
+      ],
+      "fr": {
+        "name": "Musée Gayer-Anderson (Bayt al-Kritliyya)",
+        "area": "Sayeda Zeinab, à côté de la mosquée Ibn Touloun",
+        "duration": "Environ 1 heure",
+        "intro": [
+          "Le musée réunit deux maisons d'époque ottomane adossées au mur de la mosquée Ibn Touloun : la première date de 1545, la seconde de 1631, appelée Bayt al-Kritliyya d'après une dame crétoise qui y vécut.",
+          "L'officier et médecin anglais Gayer-Anderson y habita de 1935 à 1942. Il les meubla dans le style arabo-islamique et y rassembla des objets pharaoniques, islamiques et asiatiques qu'il légua au peuple égyptien. Chaque salle a son style : indienne, chinoise, damascène, etc."
+        ],
+        "highlights": [
+          "Les moucharabiehs et la cour intérieure",
+          "Les salles de styles différents (indienne, chinoise, damascène)",
+          "La collection de Gayer-Anderson",
+          "Le toit et sa vue sur la mosquée Ibn Touloun"
+        ],
+        "tips": [
+          "Visitez-le avec la mosquée Ibn Touloun : l'entrée est juste à côté",
+          "La maison est petite, escaliers et passages étroits",
+          "Prenez le temps d'admirer les boiseries et les moucharabiehs"
+        ],
+        "faq": [
+          [
+            "Qui était Gayer-Anderson ?",
+            "Un officier et médecin anglais en poste en Égypte, qui vécut dans ces maisons de 1935 à 1942 et légua sa collection à l'Égypte."
+          ],
+          [
+            "Qu'y a-t-il à proximité ?",
+            "Il touche la mosquée Ibn Touloun et se trouve près de la mosquée du sultan Hassan et de la Citadelle."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage du musée Gayer-Anderson (en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Gayer-Anderson-Museum (Bayt al-Kritliyya)",
+        "area": "Sayeda Zeinab, neben der Ibn-Tulun-Moschee",
+        "duration": "Etwa 1 Stunde",
+        "intro": [
+          "Das Museum besteht aus zwei osmanischen Häusern an der Mauer der Ibn-Tulun-Moschee: das erste von 1545, das zweite von 1631, genannt Bayt al-Kritliyya nach einer Frau aus Kreta, die dort lebte.",
+          "Der englische Offizier und Arzt Gayer-Anderson wohnte hier von 1935 bis 1942, richtete die Häuser im arabisch-islamischen Stil ein und sammelte pharaonische, islamische und asiatische Objekte, die er dem ägyptischen Volk hinterließ. Jeder Saal hat seinen Stil: indisch, chinesisch, damaszenisch und mehr."
+        ],
+        "highlights": [
+          "Maschrabiya-Fenster und Innenhof",
+          "Säle in verschiedenen Stilen (indisch, chinesisch, damaszenisch)",
+          "Die Sammlung von Gayer-Anderson",
+          "Das Dach mit Blick auf die Ibn-Tulun-Moschee"
+        ],
+        "tips": [
+          "Besuchen Sie es zusammen mit der Ibn-Tulun-Moschee: Der Eingang liegt direkt daneben",
+          "Das Haus ist klein, Treppen und Gänge sind eng",
+          "Nehmen Sie sich Zeit für Holzarbeiten und Maschrabiyas"
+        ],
+        "faq": [
+          [
+            "Wer war Gayer-Anderson?",
+            "Ein englischer Offizier und Arzt in Ägypten, der von 1935 bis 1942 in den beiden Häusern lebte und seine Sammlung Ägypten vermachte."
+          ],
+          [
+            "Was liegt in der Nähe?",
+            "Es grenzt an die Ibn-Tulun-Moschee, nahe Sultan-Hassan-Moschee und Zitadelle."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild des Gayer-Anderson-Museums (bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Museo Gayer-Anderson (Bayt al-Kritliyya)",
+        "area": "Sayeda Zeinab, accanto alla moschea di Ibn Tulun",
+        "duration": "Circa 1 ora",
+        "intro": [
+          "Il museo unisce due case di epoca ottomana addossate al muro della moschea di Ibn Tulun: la prima del 1545, la seconda del 1631, detta Bayt al-Kritliyya da una signora di Creta che vi abitò.",
+          "L'ufficiale e medico inglese Gayer-Anderson vi abitò dal 1935 al 1942, le arredò in stile arabo-islamico e vi raccolse oggetti faraonici, islamici e asiatici, lasciati al popolo egiziano. Ogni sala ha il suo stile: indiana, cinese, damascena e altre."
+        ],
+        "highlights": [
+          "Le mashrabiya e il cortile interno",
+          "Sale in stili diversi (indiana, cinese, damascena)",
+          "La collezione di Gayer-Anderson",
+          "Il tetto con vista sulla moschea di Ibn Tulun"
+        ],
+        "tips": [
+          "Visitatelo insieme alla moschea di Ibn Tulun: l'ingresso è proprio accanto",
+          "La casa è piccola, con scale e passaggi stretti",
+          "Prendetevi tempo per i legni intagliati e le mashrabiya"
+        ],
+        "faq": [
+          [
+            "Chi era Gayer-Anderson?",
+            "Un ufficiale e medico inglese in servizio in Egitto, che visse nelle due case dal 1935 al 1942 e lasciò la sua collezione all'Egitto."
+          ],
+          [
+            "Cosa c'è vicino?",
+            "Confina con la moschea di Ibn Tulun ed è vicino alla moschea del sultano Hassan e alla Cittadella."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage del Museo Gayer-Anderson (finché non lo fotografiamo noi)"
+      }
+    },
+    {
+      "slug": "ben-ezra-synagogue",
+      "match": "Ben Ezra Synagogue",
+      "type": "coptic",
+      "image": "/media/place-ben-ezra-synagogue.webp",
+      "official": "https://egymonuments.gov.eg/monuments/ben-ezra-synagogue/",
+      "maps": "Ben Ezra Synagogue",
+      "near": [
+        "hanging-church",
+        "abu-serga-church",
+        "coptic-museum",
+        "amr-ibn-al-as-mosque"
+      ],
+      "ar": {
+        "name": "معبد بن عزرا",
+        "area": "مجمع الأديان، مصر القديمة",
+        "duration": "حوالي نص ساعة",
+        "intro": [
+          "معبد بن عزرا أقدم معبد يهودي في مصر، في مجمع الأديان بمصر القديمة جنب الكنيسة المعلقة وكنيسة أبو سرجة. اتسمى على اسم العالم والفيلسوف اليهودي إبراهيم بن عزرا، ومبقاش بيستخدم للصلاة دلوقتي.",
+          "المعبد مشهور بـ«جنيزة القاهرة»: مخزن كانوا بيحطوا فيه الأوراق القديمة اللي فيها اسم الله ومينفعش تترمي. الأوراق دي اتجمعت على مدار حوالي 850 سنة، واتكشفت سنة 1888، ودلوقتي موزعة على مكتبات في العالم كله."
+        ],
+        "highlights": [
+          "البيما (المنبر) في النص",
+          "الهيكل المطعّم بالصدف والوصايا العشر بالعبري",
+          "حكاية جنيزة القاهرة",
+          "المكان وسط مجمع الأديان"
+        ],
+        "tips": [
+          "زوره مع الكنيسة المعلقة وكنيسة أبو سرجة والمتحف القبطي في نفس المشوار",
+          "التصوير جوه المعبد ممكن يكون ممنوع، اسأل على الباب",
+          "البس لبس محتشم"
+        ],
+        "faq": [
+          [
+            "هو لسه بيصلوا فيه؟",
+            "لأ، المعبد مبقاش بيستخدم للصلاة، وبقى مزار أثري."
+          ],
+          [
+            "يعني إيه جنيزة القاهرة؟",
+            "مخزن أوراق قديمة اتجمعت فيه وثائق على مدار حوالي 850 سنة، واتكشف سنة 1888، وبقى من أهم مصادر تاريخ مصر في العصور الوسطى."
+          ]
+        ],
+        "imageAlt": "معبد بن عزرا في مجمع الأديان بمصر القديمة"
+      },
+      "en": {
+        "name": "Ben Ezra Synagogue",
+        "area": "Religions Complex, Old Cairo",
+        "duration": "About 30 minutes",
+        "intro": [
+          "Ben Ezra is the oldest synagogue in Egypt, in the Religions Complex of Old Cairo next to the Hanging Church and Abu Serga Church. It is named after the Jewish scholar and philosopher Abraham ibn Ezra and is no longer used for prayer.",
+          "It is famous for the Cairo Geniza: a storeroom for worn-out papers bearing the name of God, which could not be thrown away. Documents piled up there for about 850 years; they were discovered in 1888 and are now held by libraries around the world."
+        ],
+        "highlights": [
+          "The bimah (reading platform) in the centre",
+          "The hekhal inlaid with mother-of-pearl, with the Ten Commandments in Hebrew",
+          "The story of the Cairo Geniza",
+          "Its setting inside the Religions Complex"
+        ],
+        "tips": [
+          "Combine it with the Hanging Church, Abu Serga Church and the Coptic Museum",
+          "Photography inside may not be allowed; ask at the door",
+          "Dress modestly"
+        ],
+        "faq": [
+          [
+            "Is it still used for prayer?",
+            "No. It is no longer in use and is visited as a historic monument."
+          ],
+          [
+            "What is the Cairo Geniza?",
+            "A storeroom where documents gathered for about 850 years. Found in 1888, it is one of the richest sources for the history of medieval Egypt."
+          ]
+        ],
+        "imageAlt": "Ben Ezra Synagogue in the Religions Complex, Old Cairo"
+      },
+      "imageTall": true,
+      "imageAi": false,
+      "card": "/media/place-ben-ezra-synagogue-card.webp",
+      "geo": [
+        30.0048,
+        31.2304
+      ],
+      "fr": {
+        "name": "Synagogue Ben Ezra",
+        "area": "Complexe des religions, Vieux Caire",
+        "duration": "Environ 30 minutes",
+        "intro": [
+          "Ben Ezra est la plus ancienne synagogue d'Égypte, dans le complexe des religions du Vieux Caire, près de l'église suspendue et de l'église Abu Serga. Elle porte le nom du savant et philosophe juif Abraham ibn Ezra et n'est plus utilisée pour la prière.",
+          "Elle est célèbre pour la Geniza du Caire : une réserve où l'on déposait les écrits usés portant le nom de Dieu, qu'on ne pouvait pas jeter. Les documents s'y sont accumulés pendant environ 850 ans ; découverts en 1888, ils sont aujourd'hui conservés dans des bibliothèques du monde entier."
+        ],
+        "highlights": [
+          "La bimah (estrade de lecture) au centre",
+          "Le hekhal incrusté de nacre, avec les Dix Commandements en hébreu",
+          "L'histoire de la Geniza du Caire",
+          "Son cadre au cœur du complexe des religions"
+        ],
+        "tips": [
+          "Combinez-la avec l'église suspendue, l'église Abu Serga et le Musée copte",
+          "Les photos à l'intérieur peuvent être interdites : demandez à l'entrée",
+          "Tenue correcte"
+        ],
+        "faq": [
+          [
+            "Est-elle encore utilisée ?",
+            "Non, elle n'est plus utilisée pour la prière et se visite comme monument historique."
+          ],
+          [
+            "Qu'est-ce que la Geniza du Caire ?",
+            "Une réserve où des documents se sont accumulés pendant environ 850 ans. Découverte en 1888, c'est l'une des plus riches sources sur l'Égypte médiévale."
+          ]
+        ],
+        "imageAlt": "Synagogue Ben Ezra dans le complexe des religions, Vieux Caire"
+      },
+      "de": {
+        "name": "Ben-Esra-Synagoge",
+        "area": "Religionskomplex, Alt-Kairo",
+        "duration": "Etwa 30 Minuten",
+        "intro": [
+          "Ben Esra ist die älteste Synagoge Ägyptens, im Religionskomplex von Alt-Kairo neben der Hängenden Kirche und der Kirche Abu Serga. Sie ist nach dem jüdischen Gelehrten und Philosophen Abraham ibn Esra benannt und wird nicht mehr für Gebete genutzt.",
+          "Berühmt ist sie für die Kairoer Geniza: einen Raum für abgenutzte Schriften mit dem Namen Gottes, die man nicht wegwerfen durfte. Rund 850 Jahre lang sammelten sich dort Dokumente; 1888 entdeckt, liegen sie heute in Bibliotheken auf der ganzen Welt."
+        ],
+        "highlights": [
+          "Die Bima (Lesepult) in der Mitte",
+          "Der mit Perlmutt eingelegte Hechal mit den Zehn Geboten auf Hebräisch",
+          "Die Geschichte der Kairoer Geniza",
+          "Die Lage im Religionskomplex"
+        ],
+        "tips": [
+          "Kombinieren Sie sie mit der Hängenden Kirche, Abu Serga und dem Koptischen Museum",
+          "Fotografieren innen ist eventuell nicht erlaubt; fragen Sie am Eingang",
+          "Dezente Kleidung"
+        ],
+        "faq": [
+          [
+            "Wird hier noch gebetet?",
+            "Nein, die Synagoge wird nicht mehr genutzt und ist als Denkmal zu besichtigen."
+          ],
+          [
+            "Was ist die Kairoer Geniza?",
+            "Ein Raum, in dem sich rund 850 Jahre lang Dokumente sammelten. 1888 entdeckt, ist sie eine der reichsten Quellen zur Geschichte des mittelalterlichen Ägypten."
+          ]
+        ],
+        "imageAlt": "Ben-Esra-Synagoge im Religionskomplex, Alt-Kairo"
+      },
+      "it": {
+        "name": "Sinagoga di Ben Ezra",
+        "area": "Complesso delle religioni, Cairo vecchia",
+        "duration": "Circa 30 minuti",
+        "intro": [
+          "Ben Ezra è la sinagoga più antica d'Egitto, nel Complesso delle religioni della Cairo vecchia, accanto alla Chiesa Sospesa e alla chiesa di Abu Serga. Porta il nome dello studioso e filosofo ebreo Abraham ibn Ezra e non è più usata per la preghiera.",
+          "È famosa per la Geniza del Cairo: un deposito per gli scritti consumati che portavano il nome di Dio e non potevano essere gettati. I documenti si sono accumulati per circa 850 anni; scoperti nel 1888, oggi sono conservati in biblioteche di tutto il mondo."
+        ],
+        "highlights": [
+          "La bimah (pedana di lettura) al centro",
+          "L'hekhal intarsiato di madreperla, con i Dieci Comandamenti in ebraico",
+          "La storia della Geniza del Cairo",
+          "La posizione nel Complesso delle religioni"
+        ],
+        "tips": [
+          "Abbinatela alla Chiesa Sospesa, alla chiesa di Abu Serga e al Museo Copto",
+          "Le foto all'interno potrebbero non essere permesse: chiedete all'ingresso",
+          "Abbigliamento sobrio"
+        ],
+        "faq": [
+          [
+            "Si prega ancora qui?",
+            "No, non è più in uso e si visita come monumento storico."
+          ],
+          [
+            "Cos'è la Geniza del Cairo?",
+            "Un deposito dove i documenti si sono accumulati per circa 850 anni. Scoperta nel 1888, è una delle fonti più ricche sulla storia dell'Egitto medievale."
+          ]
+        ],
+        "imageAlt": "Sinagoga di Ben Ezra nel Complesso delle religioni, Cairo vecchia"
+      }
+    },
+    {
+      "slug": "abu-serga-church",
+      "match": "Abu Serga Church",
+      "type": "coptic",
+      "image": "/media/place-abu-serga-church.webp",
+      "official": "https://egymonuments.gov.eg/en/monuments/church-of-saint-sergius-and-bacchus",
+      "maps": "Abu Serga Church",
+      "near": [
+        "hanging-church",
+        "ben-ezra-synagogue",
+        "coptic-museum",
+        "amr-ibn-al-as-mosque"
+      ],
+      "ar": {
+        "name": "كنيسة أبو سرجة (القديسين سرجيوس وواخس)",
+        "area": "مجمع الأديان، مصر القديمة",
+        "duration": "حوالي نص ساعة",
+        "intro": [
+          "كنيسة أبو سرجة من أقدم كنايس مصر، في قلب مصر القديمة جوه حصن بابليون. اسمها على اسم القديسين سرجيوس وواخس.",
+          "أشهر حاجة فيها المغارة اللي تحت الكنيسة، واللي بيقول التقليد إن العائلة المقدسة استريحت فيها في رحلتها لمصر، وعلشان كده هي محطة مهمة في مسار رحلة العائلة المقدسة."
+        ],
+        "highlights": [
+          "مغارة العائلة المقدسة تحت الكنيسة",
+          "الأعمدة والسقف الخشب القديم",
+          "الأيقونات والحجاب الخشبي",
+          "موقعها جوه حصن بابليون"
+        ],
+        "tips": [
+          "المغارة ساعات بتبقى مقفولة بسبب المية الجوفية",
+          "زورها مع الكنيسة المعلقة ومعبد بن عزرا، كلهم في خطوات",
+          "البس لبس محتشم"
+        ],
+        "faq": [
+          [
+            "ينفع أنزل المغارة؟",
+            "ساعات بتكون مقفولة بسبب المية الجوفية، وساعات بتتشاف من فوق بس."
+          ],
+          [
+            "هي بعيدة عن الكنيسة المعلقة؟",
+            "لأ، خطوات في نفس المنطقة."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لكنيسة أبو سرجة بشعار رحلة القاهرة (لحد ما نصوّرها بنفسنا)"
+      },
+      "en": {
+        "name": "Abu Serga Church (Saints Sergius and Bacchus)",
+        "area": "Religions Complex, Old Cairo",
+        "duration": "About 30 minutes",
+        "intro": [
+          "Abu Serga is one of the oldest churches in Egypt, in the heart of Old Cairo inside the Babylon Fortress. It is dedicated to Saints Sergius and Bacchus.",
+          "Its best-known feature is the crypt under the church where, by tradition, the Holy Family rested during their journey in Egypt, which makes it an important stop on the Holy Family route."
+        ],
+        "highlights": [
+          "The Holy Family crypt beneath the church",
+          "Ancient columns and wooden ceiling",
+          "Icons and the wooden screen",
+          "Its place inside the Babylon Fortress"
+        ],
+        "tips": [
+          "The crypt is sometimes closed because of groundwater",
+          "Combine it with the Hanging Church and Ben Ezra Synagogue, all a short walk apart",
+          "Dress modestly"
+        ],
+        "faq": [
+          [
+            "Can I go down into the crypt?",
+            "It is sometimes closed because of groundwater; at times you can only see it from above."
+          ],
+          [
+            "Is it far from the Hanging Church?",
+            "No, just a few minutes' walk in the same area."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Abu Serga Church (until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-abu-serga-church-card.webp",
+      "geo": [
+        30.0057,
+        31.2306
+      ],
+      "fr": {
+        "name": "Église Abu Serga (Saints-Serge-et-Bacchus)",
+        "area": "Complexe des religions, Vieux Caire",
+        "duration": "Environ 30 minutes",
+        "intro": [
+          "Abu Serga est l'une des plus anciennes églises d'Égypte, au cœur du Vieux Caire, dans la forteresse de Babylone. Elle est dédiée aux saints Serge et Bacchus.",
+          "Sa particularité la plus connue est la crypte sous l'église où, selon la tradition, la Sainte Famille se reposa pendant son séjour en Égypte : c'est une étape importante du chemin de la Sainte Famille."
+        ],
+        "highlights": [
+          "La crypte de la Sainte Famille",
+          "Colonnes anciennes et plafond en bois",
+          "Icônes et iconostase en bois",
+          "Son emplacement dans la forteresse de Babylone"
+        ],
+        "tips": [
+          "La crypte est parfois fermée à cause des eaux souterraines",
+          "Combinez-la avec l'église suspendue et la synagogue Ben Ezra, à quelques pas",
+          "Tenue correcte"
+        ],
+        "faq": [
+          [
+            "Peut-on descendre dans la crypte ?",
+            "Elle est parfois fermée à cause des eaux souterraines ; on la voit parfois seulement d'en haut."
+          ],
+          [
+            "Est-elle loin de l'église suspendue ?",
+            "Non, à quelques minutes à pied dans le même quartier."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage de l'église Abu Serga (en attendant de la photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Kirche Abu Serga (Sergius und Bacchus)",
+        "area": "Religionskomplex, Alt-Kairo",
+        "duration": "Etwa 30 Minuten",
+        "intro": [
+          "Abu Serga ist eine der ältesten Kirchen Ägyptens, mitten in Alt-Kairo in der Festung Babylon. Sie ist den Heiligen Sergius und Bacchus geweiht.",
+          "Bekannt ist vor allem die Krypta unter der Kirche, in der nach der Überlieferung die Heilige Familie auf ihrer Reise durch Ägypten rastete; deshalb ist sie eine wichtige Station auf dem Weg der Heiligen Familie."
+        ],
+        "highlights": [
+          "Die Krypta der Heiligen Familie",
+          "Alte Säulen und Holzdecke",
+          "Ikonen und die hölzerne Chorschranke",
+          "Die Lage in der Festung Babylon"
+        ],
+        "tips": [
+          "Die Krypta ist wegen Grundwasser manchmal geschlossen",
+          "Kombinieren Sie sie mit der Hängenden Kirche und der Ben-Esra-Synagoge, alles nur wenige Schritte entfernt",
+          "Dezente Kleidung"
+        ],
+        "faq": [
+          [
+            "Kann ich in die Krypta hinuntergehen?",
+            "Sie ist wegen Grundwasser manchmal geschlossen; zeitweise sieht man sie nur von oben."
+          ],
+          [
+            "Ist sie weit von der Hängenden Kirche?",
+            "Nein, nur wenige Gehminuten im selben Viertel."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild der Kirche Abu Serga (bis wir sie selbst fotografieren)"
+      },
+      "it": {
+        "name": "Chiesa di Abu Serga (Santi Sergio e Bacco)",
+        "area": "Complesso delle religioni, Cairo vecchia",
+        "duration": "Circa 30 minuti",
+        "intro": [
+          "Abu Serga è una delle chiese più antiche d'Egitto, nel cuore della Cairo vecchia, dentro la fortezza di Babilonia. È dedicata ai santi Sergio e Bacco.",
+          "La sua caratteristica più nota è la cripta sotto la chiesa dove, secondo la tradizione, la Sacra Famiglia si riposò durante il viaggio in Egitto: per questo è una tappa importante del percorso della Sacra Famiglia."
+        ],
+        "highlights": [
+          "La cripta della Sacra Famiglia",
+          "Colonne antiche e soffitto in legno",
+          "Icone e iconostasi in legno",
+          "La posizione nella fortezza di Babilonia"
+        ],
+        "tips": [
+          "La cripta a volte è chiusa per l'acqua di falda",
+          "Abbinatela alla Chiesa Sospesa e alla sinagoga di Ben Ezra, a pochi passi",
+          "Abbigliamento sobrio"
+        ],
+        "faq": [
+          [
+            "Si può scendere nella cripta?",
+            "A volte è chiusa per l'acqua di falda; talvolta si vede solo dall'alto."
+          ],
+          [
+            "È lontana dalla Chiesa Sospesa?",
+            "No, pochi minuti a piedi nella stessa zona."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage della chiesa di Abu Serga (finché non la fotografiamo noi)"
+      }
+    },
+    {
+      "slug": "roda-nilometer",
+      "match": "",
+      "type": "islamic",
+      "image": "/media/place-roda-nilometer.webp",
+      "official": "https://egymonuments.gov.eg/monuments/rawda-island-nilometer/",
+      "maps": "Nilometer Roda Island",
+      "near": [
+        "manial-palace",
+        "hanging-church",
+        "coptic-museum"
+      ],
+      "ar": {
+        "name": "مقياس النيل بالروضة",
+        "area": "الطرف الجنوبي لجزيرة الروضة",
+        "duration": "حوالي نص ساعة",
+        "intro": [
+          "مقياس النيل في جزيرة الروضة اتبنى سنة 861 ميلادية بأمر الخليفة العباسي المتوكل، ويعتبر من أقدم مقاييس النيل في مصر، ومن أقدم المباني اللي فاضلة بشكلها الأصلي من بعد الفتح العربي.",
+          "هو بير مبطّن بالحجر، في نصه عمود رخام مثمن عليه علامات. لما الفيضان كان بيعلى، المية بتطلع في البير، والعلامات بتبيّن ارتفاعه، وعلى أساسه كانوا بيجهزوا الجسور والترع ويحددوا الضرايب. وفي سلم حلزوني بينزل لحد القاع."
+        ],
+        "highlights": [
+          "عمود الرخام المثمن بعلاماته",
+          "السلم الحلزوني جوه البير",
+          "الآيات القرآنية المحفورة على الجدران",
+          "المنظر على النيل من طرف الجزيرة"
+        ],
+        "tips": [
+          "المكان صغير وبيتزار بسرعة، اجمعه مع قصر المنيل أو مصر القديمة",
+          "السلم للقاع ضيق ومن غير درابزين في أجزاء منه",
+          "جنبه قصر المانسترلي على النيل"
+        ],
+        "faq": [
+          [
+            "كانوا بيستخدموه في إيه؟",
+            "لقياس ارتفاع فيضان النيل كل سنة، وعلى أساسه بيستعدوا للفيضان ويحددوا الضرايب على الأرض الزراعية."
+          ],
+          [
+            "قريب من إيه؟",
+            "في جزيرة الروضة، قريب من قصر المنيل ومن مصر القديمة على الضفة التانية."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لمقياس النيل بالروضة بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Roda Island Nilometer",
+        "area": "Southern tip of Roda Island",
+        "duration": "About 30 minutes",
+        "intro": [
+          "The Nilometer on Roda Island was built in 861 AD on the orders of the Abbasid caliph al-Mutawakkil. It is one of the oldest Nilometers in Egypt and one of the oldest buildings from after the Arab conquest still in its original form.",
+          "It is a stone-lined well with an octagonal marble column marked with measures. As the flood rose, water filled the well and the marks showed its height; officials used it to prepare dykes and canals and to set taxes. A spiral stair leads down to the bottom."
+        ],
+        "highlights": [
+          "The marked octagonal marble column",
+          "The spiral stair inside the well",
+          "Qur'anic inscriptions on the walls",
+          "The Nile view from the tip of the island"
+        ],
+        "tips": [
+          "It is small and quick to see: pair it with Manial Palace or Old Cairo",
+          "The stair down is narrow, without a handrail in places",
+          "The Manasterly Palace sits right next to it on the Nile"
+        ],
+        "faq": [
+          [
+            "What was it used for?",
+            "To measure the height of the Nile flood each year, so people could prepare for it and set taxes on farmland."
+          ],
+          [
+            "What is nearby?",
+            "It is on Roda Island, near Manial Palace and across the river from Old Cairo."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for the Roda Island Nilometer (until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-roda-nilometer-card.webp",
+      "geo": [
+        30.0068,
+        31.2259
+      ],
+      "fr": {
+        "name": "Nilomètre de l'île de Roda",
+        "area": "Pointe sud de l'île de Roda",
+        "duration": "Environ 30 minutes",
+        "intro": [
+          "Le nilomètre de l'île de Roda fut construit en 861 sur ordre du calife abbasside al-Mutawakkil. C'est l'un des plus anciens nilomètres d'Égypte et l'un des plus anciens édifices postérieurs à la conquête arabe conservés dans leur forme d'origine.",
+          "C'est un puits parementé de pierre avec une colonne octogonale en marbre graduée. Quand la crue montait, l'eau remplissait le puits et les repères en donnaient la hauteur ; on s'en servait pour préparer digues et canaux et fixer les impôts. Un escalier en spirale descend jusqu'au fond."
+        ],
+        "highlights": [
+          "La colonne octogonale en marbre graduée",
+          "L'escalier en spirale dans le puits",
+          "Les inscriptions coraniques sur les murs",
+          "La vue sur le Nil depuis la pointe de l'île"
+        ],
+        "tips": [
+          "Le site est petit : combinez-le avec le palais de Manial ou le Vieux Caire",
+          "L'escalier est étroit, sans rampe par endroits",
+          "Le palais Manasterly est juste à côté, au bord du Nil"
+        ],
+        "faq": [
+          [
+            "À quoi servait-il ?",
+            "À mesurer chaque année la hauteur de la crue du Nil, pour s'y préparer et fixer l'impôt sur les terres agricoles."
+          ],
+          [
+            "Qu'y a-t-il à proximité ?",
+            "Il est sur l'île de Roda, près du palais de Manial, en face du Vieux Caire."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage du nilomètre de Roda (en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Nilometer auf der Insel Roda",
+        "area": "Südspitze der Insel Roda",
+        "duration": "Etwa 30 Minuten",
+        "intro": [
+          "Das Nilometer auf der Insel Roda wurde 861 auf Befehl des abbasidischen Kalifen al-Mutawakkil gebaut. Es ist eines der ältesten Nilometer Ägyptens und eines der ältesten Bauwerke aus der Zeit nach der arabischen Eroberung, das in seiner ursprünglichen Form erhalten ist.",
+          "Es ist ein steingefasster Schacht mit einer achteckigen Marmorsäule mit Markierungen. Stieg die Flut, füllte sich der Schacht, und die Markierungen zeigten den Wasserstand; danach plante man Deiche und Kanäle und legte die Steuern fest. Eine Wendeltreppe führt bis zum Grund."
+        ],
+        "highlights": [
+          "Die markierte achteckige Marmorsäule",
+          "Die Wendeltreppe im Schacht",
+          "Koraninschriften an den Wänden",
+          "Blick auf den Nil von der Inselspitze"
+        ],
+        "tips": [
+          "Klein und schnell besichtigt: gut mit dem Manial-Palast oder Alt-Kairo kombinierbar",
+          "Die Treppe ist eng und stellenweise ohne Geländer",
+          "Direkt daneben liegt der Manasterly-Palast am Nil"
+        ],
+        "faq": [
+          [
+            "Wofür wurde es genutzt?",
+            "Um jedes Jahr die Höhe der Nilflut zu messen, sich darauf vorzubereiten und die Steuern auf Ackerland festzulegen."
+          ],
+          [
+            "Was liegt in der Nähe?",
+            "Es liegt auf der Insel Roda, nahe dem Manial-Palast und gegenüber von Alt-Kairo."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild des Nilometers auf Roda (bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Nilometro dell'isola di Roda",
+        "area": "Punta sud dell'isola di Roda",
+        "duration": "Circa 30 minuti",
+        "intro": [
+          "Il Nilometro dell'isola di Roda fu costruito nell'861 per ordine del califfo abbaside al-Mutawakkil. È uno dei nilometri più antichi d'Egitto e uno dei più antichi edifici successivi alla conquista araba conservati nella forma originale.",
+          "È un pozzo rivestito di pietra con una colonna ottagonale di marmo graduata. Quando la piena saliva, l'acqua riempiva il pozzo e i segni ne indicavano l'altezza; serviva a preparare argini e canali e a fissare le tasse. Una scala a chiocciola scende fino al fondo."
+        ],
+        "highlights": [
+          "La colonna ottagonale di marmo graduata",
+          "La scala a chiocciola nel pozzo",
+          "Le iscrizioni coraniche sulle pareti",
+          "La vista sul Nilo dalla punta dell'isola"
+        ],
+        "tips": [
+          "È piccolo e si visita in fretta: abbinatelo al Palazzo Manial o alla Cairo vecchia",
+          "La scala è stretta, in alcuni punti senza corrimano",
+          "Accanto c'è il Palazzo Manasterly sul Nilo"
+        ],
+        "faq": [
+          [
+            "A cosa serviva?",
+            "A misurare ogni anno l'altezza della piena del Nilo, per prepararsi e fissare le tasse sui terreni agricoli."
+          ],
+          [
+            "Cosa c'è vicino?",
+            "Si trova sull'isola di Roda, vicino al Palazzo Manial e di fronte alla Cairo vecchia."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage del Nilometro di Roda (finché non lo fotografiamo noi)"
+      }
+    },
+    {
+      "slug": "fayoum-wadi-el-hitan",
+      "match": "",
+      "type": "daytrip",
+      "image": "/media/place-fayoum-wadi-el-hitan.webp",
+      "official": "https://whc.unesco.org/en/list/1186/",
+      "maps": "Wadi El Hitan",
+      "near": [
+        "dahshur",
+        "saqqara",
+        "giza-pyramids"
+      ],
+      "ar": {
+        "name": "الفيوم ووادي الحيتان",
+        "area": "محافظة الفيوم، جنوب غرب القاهرة",
+        "duration": "يوم كامل",
+        "intro": [
+          "وادي الحيتان في صحرا الفيوم موقع تراث عالمي من اليونسكو من سنة 2005. فيه هياكل حفرية لحيتان قديمة جداً كان ليها رجلين صغيرين، من زمن ما كانت المنطقة دي قاع بحر، وبتوري إزاي الحيتان اتحولت من حيوانات على الأرض لحيوانات بحرية.",
+          "الوادي جوه محمية وادي الريان، وفيه ممشى بين الهياكل الحفرية ومتحف للحفريات والتغير المناخي. وفي نفس الرحلة ممكن تشوف شلالات وادي الريان وبحيرة قارون وقرية تونس المشهورة بالفخار."
+        ],
+        "highlights": [
+          "هياكل الحيتان الحفرية في الصحرا",
+          "متحف الحفريات والتغير المناخي",
+          "شلالات وادي الريان",
+          "قرية تونس وفخارها وبحيرة قارون"
+        ],
+        "tips": [
+          "اطلع بدري، الرحلة يوم كامل والمسافة طويلة",
+          "آخر جزء من الطريق للوادي صحراوي، فاتفق معانا على العربية المناسبة قبلها",
+          "خد مية كتير وغطاء للراس، مفيش ضل في الوادي"
+        ],
+        "faq": [
+          [
+            "الرحلة دي تنفع في يوم؟",
+            "أيوه، بس يوم كامل من الصبح بدري. يوم السواق عندنا 10 ساعات أو 120 كم، والمشاوير الأبعد بنتفق عليها قبلها."
+          ],
+          [
+            "ينفع للأطفال؟",
+            "أيوه، الممشى سهل والأطفال بيحبوا الحفريات، بس الحر في الصيف شديد."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة للفيوم ووادي الحيتان بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Fayoum & Wadi El Hitan (Whale Valley)",
+        "area": "Fayoum Governorate, south-west of Cairo",
+        "duration": "Full day",
+        "intro": [
+          "Wadi El Hitan, in the Fayoum desert, has been a UNESCO World Heritage Site since 2005. It holds fossil skeletons of very early whales that still had small hind legs, from a time when this area was sea floor, showing how whales evolved from land animals into ocean mammals.",
+          "The valley lies inside the Wadi El Rayan protected area, with a trail between the fossils and a Fossils and Climate Change Museum. On the same trip you can see the Wadi El Rayan waterfalls, Lake Qarun and Tunis village, known for its pottery."
+        ],
+        "highlights": [
+          "Fossil whale skeletons in the desert",
+          "The Fossils and Climate Change Museum",
+          "Wadi El Rayan waterfalls",
+          "Tunis village pottery and Lake Qarun"
+        ],
+        "tips": [
+          "Leave early: it is a full day with a long drive",
+          "The last stretch to the valley is a desert track, so agree on the right car with us beforehand",
+          "Bring plenty of water and a hat; there is no shade in the valley"
+        ],
+        "faq": [
+          [
+            "Can it be done in one day?",
+            "Yes, as a full day starting early. Our driver day is 10 hours or 120 km; longer trips are agreed in advance."
+          ],
+          [
+            "Is it good for children?",
+            "Yes, the trail is easy and kids love the fossils, but summer heat is strong."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Fayoum and Wadi El Hitan (until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-fayoum-wadi-el-hitan-card.webp",
+      "geo": [
+        29.2706,
+        30.0436
+      ],
+      "fr": {
+        "name": "Le Fayoum et Wadi El Hitan (vallée des Baleines)",
+        "area": "Gouvernorat du Fayoum, au sud-ouest du Caire",
+        "duration": "Journée entière",
+        "intro": [
+          "Wadi El Hitan, dans le désert du Fayoum, est inscrit au patrimoine mondial de l'UNESCO depuis 2005. On y voit des squelettes fossiles de baleines très anciennes qui avaient encore de petites pattes arrière, d'une époque où la région était un fond marin : ils montrent comment les baleines sont passées de la terre à la mer.",
+          "La vallée se trouve dans l'aire protégée de Wadi El Rayan, avec un sentier entre les fossiles et un musée des fossiles et du changement climatique. Le même jour, on peut voir les cascades de Wadi El Rayan, le lac Qaroun et le village de Tunis, connu pour sa poterie."
+        ],
+        "highlights": [
+          "Les squelettes fossiles de baleines dans le désert",
+          "Le musée des fossiles et du changement climatique",
+          "Les cascades de Wadi El Rayan",
+          "La poterie du village de Tunis et le lac Qaroun"
+        ],
+        "tips": [
+          "Partez tôt : c'est une journée entière avec beaucoup de route",
+          "La dernière partie est une piste désertique : convenez avec nous du véhicule adapté",
+          "Prenez beaucoup d'eau et un chapeau : pas d'ombre dans la vallée"
+        ],
+        "faq": [
+          [
+            "Est-ce faisable en une journée ?",
+            "Oui, en journée entière avec un départ tôt. Notre journée chauffeur est de 10 heures ou 120 km ; les trajets plus longs se conviennent à l'avance."
+          ],
+          [
+            "Est-ce adapté aux enfants ?",
+            "Oui, le sentier est facile et les enfants adorent les fossiles, mais la chaleur d'été est forte."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage du Fayoum et de Wadi El Hitan (en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Fayum und Wadi al-Hitan (Tal der Wale)",
+        "area": "Gouvernement Fayum, südwestlich von Kairo",
+        "duration": "Ganzer Tag",
+        "intro": [
+          "Wadi al-Hitan in der Wüste von Fayum ist seit 2005 UNESCO-Welterbe. Hier liegen fossile Skelette sehr früher Wale, die noch kleine Hinterbeine hatten, aus einer Zeit, als die Gegend Meeresboden war; sie zeigen, wie Wale vom Land ins Meer wechselten.",
+          "Das Tal liegt im Schutzgebiet Wadi el-Rayan, mit einem Pfad zwischen den Fossilien und einem Museum für Fossilien und Klimawandel. Am selben Tag lassen sich die Wasserfälle von Wadi el-Rayan, der Qarun-See und das Töpferdorf Tunis besuchen."
+        ],
+        "highlights": [
+          "Fossile Walskelette in der Wüste",
+          "Das Museum für Fossilien und Klimawandel",
+          "Die Wasserfälle von Wadi el-Rayan",
+          "Töpferei im Dorf Tunis und der Qarun-See"
+        ],
+        "tips": [
+          "Starten Sie früh: ein ganzer Tag mit langer Fahrt",
+          "Das letzte Stück ist eine Wüstenpiste; stimmen Sie das passende Auto vorher mit uns ab",
+          "Viel Wasser und Kopfbedeckung mitnehmen; im Tal gibt es keinen Schatten"
+        ],
+        "faq": [
+          [
+            "Ist das an einem Tag machbar?",
+            "Ja, als ganzer Tag mit frühem Start. Unser Fahrertag umfasst 10 Stunden oder 120 km; längere Fahrten werden vorher vereinbart."
+          ],
+          [
+            "Ist es für Kinder geeignet?",
+            "Ja, der Pfad ist leicht und Kinder lieben die Fossilien, aber im Sommer ist es sehr heiß."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild von Fayum und Wadi al-Hitan (bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Fayyum e Wadi El Hitan (Valle delle Balene)",
+        "area": "Governatorato di Fayyum, a sud-ovest del Cairo",
+        "duration": "Giornata intera",
+        "intro": [
+          "Wadi El Hitan, nel deserto del Fayyum, è patrimonio mondiale UNESCO dal 2005. Custodisce scheletri fossili di balene antichissime che avevano ancora piccole zampe posteriori, di quando la zona era fondale marino: mostrano come le balene passarono dalla terra al mare.",
+          "La valle si trova nell'area protetta di Wadi El Rayan, con un sentiero tra i fossili e un Museo dei fossili e del cambiamento climatico. Nello stesso giro si vedono le cascate di Wadi El Rayan, il lago Qarun e il villaggio di Tunis, noto per la ceramica."
+        ],
+        "highlights": [
+          "Scheletri fossili di balene nel deserto",
+          "Il Museo dei fossili e del cambiamento climatico",
+          "Le cascate di Wadi El Rayan",
+          "La ceramica del villaggio di Tunis e il lago Qarun"
+        ],
+        "tips": [
+          "Partite presto: è una giornata intera con molta strada",
+          "L'ultimo tratto è una pista nel deserto: concordate con noi l'auto adatta",
+          "Portate molta acqua e un cappello: nella valle non c'è ombra"
+        ],
+        "faq": [
+          [
+            "Si può fare in un giorno?",
+            "Sì, come giornata intera con partenza presto. La nostra giornata con autista è di 10 ore o 120 km; i viaggi più lunghi si concordano prima."
+          ],
+          [
+            "È adatto ai bambini?",
+            "Sì, il sentiero è facile e i bambini adorano i fossili, ma d'estate fa molto caldo."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage del Fayyum e di Wadi El Hitan (finché non lo fotografiamo noi)"
+      }
+    },
+    {
+      "slug": "wadi-natrun-monasteries",
+      "match": "",
+      "type": "daytrip",
+      "image": "/media/place-wadi-natrun-monasteries.webp",
+      "official": "",
+      "maps": "Monastery of Saint Bishoy Wadi El Natrun",
+      "near": [
+        "giza-pyramids",
+        "grand-egyptian-museum",
+        "sphinx-airport"
+      ],
+      "ar": {
+        "name": "أديرة وادي النطرون",
+        "area": "طريق مصر إسكندرية الصحراوي",
+        "duration": "يوم كامل أو نص يوم",
+        "intro": [
+          "وادي النطرون على طريق مصر إسكندرية الصحراوي من أقدم أماكن الرهبنة في العالم، والرهبان عايشين فيه من القرن الرابع الميلادي. فيه أربع أديرة قديمة لسه عامرة: دير الأنبا بيشوي، ودير السريان، ودير البراموس، ودير الأنبا مقار.",
+          "كل دير ليه أسوار عالية وكنايس قديمة وحصن كان الرهبان بيستخبوا فيه وقت الغارات. الجو هادي جداً وبعيد عن زحمة القاهرة، ومناسب لو عايز يوم روحاني أو تشوف تاريخ الرهبنة القبطية."
+        ],
+        "highlights": [
+          "دير الأنبا بيشوي ودير السريان",
+          "الكنايس القديمة والأيقونات",
+          "الحصون جوه أسوار الأديرة",
+          "هدوء الصحرا"
+        ],
+        "tips": [
+          "البس لبس محتشم، دي أديرة عامرة بالرهبان",
+          "مواعيد الزيارة بتتغير، وبتقفل في الصيامات الكبيرة، فاسأل قبلها",
+          "بعض الأديرة محتاجة تصريح أو ترتيب مسبق، فاتفق معانا قبل الرحلة"
+        ],
+        "faq": [
+          [
+            "قد إيه بعيد عن القاهرة؟",
+            "حوالي ساعة ونص لساعتين بالعربية على الطريق الصحراوي، حسب مكانك والزحمة."
+          ],
+          [
+            "ينفع أزورها في طريقي لإسكندرية؟",
+            "أيوه، الوادي على نفس الطريق، وممكن تقف في دير أو اتنين وتكمل."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لأديرة وادي النطرون بشعار رحلة القاهرة (لحد ما نصوّرها بنفسنا)"
+      },
+      "en": {
+        "name": "Wadi El Natrun Monasteries",
+        "area": "Cairo–Alexandria desert road",
+        "duration": "Full or half day",
+        "intro": [
+          "Wadi El Natrun, on the Cairo–Alexandria desert road, is one of the oldest centres of monastic life in the world, with monks living here since the 4th century. Four ancient monasteries are still active: Saint Bishoy, the Syrian Monastery (El-Sourian), El-Baramous and Saint Macarius.",
+          "Each monastery has high walls, old churches and a keep where the monks sheltered during raids. It is very quiet and far from Cairo's traffic, ideal for a spiritual day or for seeing the history of Coptic monasticism."
+        ],
+        "highlights": [
+          "Saint Bishoy and the Syrian Monastery",
+          "Ancient churches and icons",
+          "The keeps inside the monastery walls",
+          "The calm of the desert"
+        ],
+        "tips": [
+          "Dress modestly: these are living monasteries",
+          "Visiting times change and monasteries close during the major fasts, so check first",
+          "Some monasteries need a permit or prior arrangement, so plan it with us before the trip"
+        ],
+        "faq": [
+          [
+            "How far is it from Cairo?",
+            "About 1.5 to 2 hours by car on the desert road, depending on where you start and traffic."
+          ],
+          [
+            "Can I stop there on the way to Alexandria?",
+            "Yes, the valley is on the same road, so you can visit one or two monasteries and continue."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for the Wadi El Natrun monasteries (until we photograph them ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-wadi-natrun-monasteries-card.webp",
+      "geo": [
+        30.3167,
+        30.3156
+      ],
+      "fr": {
+        "name": "Monastères du Wadi Natroun",
+        "area": "Route désertique Le Caire–Alexandrie",
+        "duration": "Journée ou demi-journée",
+        "intro": [
+          "Le Wadi Natroun, sur la route désertique Le Caire–Alexandrie, est l'un des plus anciens foyers de vie monastique au monde : des moines y vivent depuis le IVe siècle. Quatre monastères anciens sont toujours habités : Saint-Bichoï, le monastère des Syriens (El-Sourian), El-Baramous et Saint-Macaire.",
+          "Chaque monastère a de hauts murs, des églises anciennes et un donjon où les moines se réfugiaient lors des raids. Le lieu est très calme, loin de la circulation du Caire : idéal pour une journée spirituelle ou pour découvrir l'histoire du monachisme copte."
+        ],
+        "highlights": [
+          "Saint-Bichoï et le monastère des Syriens",
+          "Églises anciennes et icônes",
+          "Les donjons à l'intérieur des murs",
+          "Le calme du désert"
+        ],
+        "tips": [
+          "Tenue correcte : ce sont des monastères habités",
+          "Les horaires changent et les monastères ferment pendant les grands jeûnes : renseignez-vous avant",
+          "Certains monastères demandent une autorisation ou un arrangement préalable : organisez-le avec nous"
+        ],
+        "faq": [
+          [
+            "À quelle distance du Caire ?",
+            "Environ 1 h 30 à 2 h en voiture par la route désertique, selon le point de départ et la circulation."
+          ],
+          [
+            "Peut-on s'y arrêter en allant à Alexandrie ?",
+            "Oui, la vallée est sur la même route : on peut visiter un ou deux monastères et continuer."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage des monastères du Wadi Natroun (en attendant de les photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Klöster im Wadi Natrun",
+        "area": "Wüstenstraße Kairo–Alexandria",
+        "duration": "Ganzer oder halber Tag",
+        "intro": [
+          "Das Wadi Natrun an der Wüstenstraße Kairo–Alexandria ist eines der ältesten Zentren des Mönchtums der Welt; seit dem 4. Jahrhundert leben hier Mönche. Vier alte Klöster sind noch bewohnt: Anba Bischoi, das Syrerkloster (El-Suryan), El-Baramus und Makarios.",
+          "Jedes Kloster hat hohe Mauern, alte Kirchen und einen Wehrturm, in dem die Mönche bei Überfällen Schutz suchten. Es ist sehr ruhig und fern vom Kairoer Verkehr, ideal für einen besinnlichen Tag oder um die Geschichte des koptischen Mönchtums kennenzulernen."
+        ],
+        "highlights": [
+          "Anba Bischoi und das Syrerkloster",
+          "Alte Kirchen und Ikonen",
+          "Die Wehrtürme in den Klostermauern",
+          "Die Ruhe der Wüste"
+        ],
+        "tips": [
+          "Dezente Kleidung: Es sind bewohnte Klöster",
+          "Besuchszeiten ändern sich, in den großen Fastenzeiten sind die Klöster geschlossen, also vorher fragen",
+          "Manche Klöster brauchen eine Genehmigung oder Voranmeldung; planen Sie das mit uns vor der Fahrt"
+        ],
+        "faq": [
+          [
+            "Wie weit ist es von Kairo?",
+            "Etwa 1,5 bis 2 Stunden mit dem Auto über die Wüstenstraße, je nach Startpunkt und Verkehr."
+          ],
+          [
+            "Kann ich auf dem Weg nach Alexandria halten?",
+            "Ja, das Tal liegt an derselben Straße; Sie können ein oder zwei Klöster besuchen und weiterfahren."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild der Klöster im Wadi Natrun (bis wir sie selbst fotografieren)"
+      },
+      "it": {
+        "name": "Monasteri del Wadi Natrun",
+        "area": "Strada desertica Cairo–Alessandria",
+        "duration": "Giornata intera o mezza",
+        "intro": [
+          "Il Wadi Natrun, sulla strada desertica Cairo–Alessandria, è uno dei più antichi centri di vita monastica al mondo: i monaci vi vivono dal IV secolo. Quattro monasteri antichi sono ancora abitati: San Bishoy, il monastero dei Siriani (El-Sourian), El-Baramus e San Macario.",
+          "Ogni monastero ha alte mura, chiese antiche e una torre-fortezza dove i monaci si rifugiavano durante le incursioni. È un luogo molto tranquillo, lontano dal traffico del Cairo, ideale per una giornata spirituale o per conoscere la storia del monachesimo copto."
+        ],
+        "highlights": [
+          "San Bishoy e il monastero dei Siriani",
+          "Chiese antiche e icone",
+          "Le torri-fortezza dentro le mura",
+          "La calma del deserto"
+        ],
+        "tips": [
+          "Abbigliamento sobrio: sono monasteri abitati",
+          "Gli orari cambiano e i monasteri chiudono durante i grandi digiuni: informatevi prima",
+          "Alcuni monasteri richiedono un permesso o un accordo preventivo: organizzatelo con noi"
+        ],
+        "faq": [
+          [
+            "Quanto dista dal Cairo?",
+            "Circa 1,5-2 ore in auto sulla strada desertica, secondo il punto di partenza e il traffico."
+          ],
+          [
+            "Posso fermarmi andando ad Alessandria?",
+            "Sì, la valle è sulla stessa strada: potete visitare uno o due monasteri e proseguire."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage dei monasteri del Wadi Natrun (finché non li fotografiamo noi)"
+      }
     }
   ],
   "days": [
