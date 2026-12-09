@@ -1524,3 +1524,12 @@ p,li,.sub,.meta,small{color:inherit}
   .mm-more-h{color:#356660}
 }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){@media (max-width:980px){.hdr.open .nav{background:#F7F5EF}.hdr .nav .mm-card{background:#fff}}}
+/* prices / private-driver pages: 3 booking steps, terms, TripAdvisor rating */
+.trust-box{margin:28px 0;padding:22px;border:1px solid var(--line);border-radius:18px;background:#fffdf8}
+.trust-box .svc-h{margin-top:0}
+.trust-steps{margin:0 0 14px;padding-inline-start:22px;display:grid;gap:8px}
+.trust-steps li{font-weight:600;color:var(--dark)}
+.trust-terms{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px}
+.trust-terms li{display:flex;align-items:center;gap:6px}
+.trust-terms svg{width:18px;height:18px;color:#14703F;flex:none}
+.trust-ta{margin:0}.trust-ta a{color:var(--dark);font-weight:600}
