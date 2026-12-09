@@ -80,7 +80,7 @@
       "slug": "grand-egyptian-museum",
       "match": "Grand Egyptian Museum",
       "type": "museum",
-      "image": "",
+      "image": "/media/place-gem-ramesses.webp",
       "official": "https://visit-gem.com/en/home",
       "maps": "Grand Egyptian Museum",
       "near": [
@@ -116,7 +116,8 @@
             "المتحف قريب من الأهرامات قد إيه؟",
             "دقايق بالعربية، فبيتعملوا في يوم واحد بسهولة."
           ]
-        ]
+        ],
+        "imageAlt": "تمثال رمسيس الثاني في البهو العظيم بالمتحف المصري الكبير"
       },
       "en": {
         "name": "Grand Egyptian Museum",
@@ -146,8 +147,10 @@
             "How close is it to the pyramids?",
             "A few minutes by car, so both fit easily in one day."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "The statue of Ramesses II in the Grand Hall of the Grand Egyptian Museum"
+      },
+      "imageTall": true
     },
     {
       "slug": "egyptian-museum-tahrir",

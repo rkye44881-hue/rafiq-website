@@ -95,7 +95,7 @@ function renderPlacePage(lang, c, p, h) {
     + '<a class="pp-btn" target="_blank" rel="noopener" href="' + esc(mapsUrl(p.maps)) + '">' + ic("pin") + esc(U.maps) + '</a>'
     + (p.official ? '<a class="pp-btn" target="_blank" rel="noopener" href="' + esc(p.official) + '">' + ic("copy") + esc(U.official) + '</a>' : '')
     + '<a class="pp-btn pp-myday" href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></div></div>'
-    + (p.image ? '<figure class="pp-pic"><img src="' + esc(p.image) + '" alt="' + esc(T.name) + '" width="800" height="600" fetchpriority="high" decoding="async"></figure>' : '')
+    + (p.image ? '<figure class="pp-pic' + (p.imageTall ? ' tall' : '') + '"><img src="' + esc(p.image) + '" alt="' + esc(T.imageAlt || T.name) + '" width="' + (p.imageTall ? 600 : 800) + '" height="' + (p.imageTall ? 900 : 600) + '" fetchpriority="high" decoding="async">' + (T.imageAlt ? '<figcaption>' + esc(T.imageAlt) + '</figcaption>' : '') + '</figure>' : '')
     + '</div></section>'
     + '<section class="sec pp-body"><div class="wrap pp-grid"><article class="pp-main">'
     + T.intro.map(t => '<p>' + esc(t) + '</p>').join("")
