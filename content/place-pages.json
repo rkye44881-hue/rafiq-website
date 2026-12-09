@@ -372,7 +372,7 @@
       "slug": "saqqara",
       "match": "Saqqara & Djoser's Step Pyramid",
       "type": "pharaonic",
-      "image": "",
+      "image": "/media/place-saqqara-seated.webp",
       "official": "https://egymonuments.gov.eg/en/archaeological-sites/saqqara",
       "maps": "Saqqara Step Pyramid of Djoser",
       "near": [
@@ -408,7 +408,8 @@
             "أعمل سقارة ودهشور ومنف في يوم؟",
             "أيوه، ده يوم مشهور مع سواق، وكلهم جنوب الجيزة."
           ]
-        ]
+        ],
+        "imageAlt": "تمثال حجري ملون لرجل جالس متربع، من صور زيارتنا لسقارة"
       },
       "en": {
         "name": "Saqqara & the Step Pyramid of Djoser",
@@ -438,8 +439,42 @@
             "Can I do Saqqara, Dahshur and Memphis in one day?",
             "Yes, it is a classic day with a driver; all three are south of Giza."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "A painted stone statue of a man seated cross-legged, from our Saqqara visit"
+      },
+      "imageTall": true,
+      "gallery": [
+        {
+          "src": "/media/saqqara/tomb-corridor.webp",
+          "ar": "ممر داخل مقبرة منحوتة في الصخر، وعلى الحيطة نقوش وكتابة هيروغليفية",
+          "en": "A rock-cut tomb corridor with carved hieroglyphic reliefs on the wall"
+        },
+        {
+          "src": "/media/saqqara/painted-bust.webp",
+          "ar": "تمثال نصفي ملون لملك بغطاء الرأس الملكي",
+          "en": "A painted royal bust wearing the royal headdress"
+        },
+        {
+          "src": "/media/saqqara/wooden-statue.webp",
+          "ar": "تمثال خشبي لسيدة، صورة قريبة",
+          "en": "A close-up of a wooden statue of a woman"
+        },
+        {
+          "src": "/media/saqqara/statuettes.webp",
+          "ar": "تماثيل صغيرة لمعبودات مصرية قديمة معروضة على الرمل",
+          "en": "Small statuettes of ancient Egyptian deities displayed on sand"
+        },
+        {
+          "src": "/media/saqqara/painted-pair.webp",
+          "ar": "تمثالين واقفين ملونين",
+          "en": "Two painted standing statues"
+        },
+        {
+          "src": "/media/saqqara/statue-jars.webp",
+          "ar": "تمثال خشبي لسيدة بين جرتين",
+          "en": "A wooden statue of a woman between two jars"
+        }
+      ]
     },
     {
       "slug": "dahshur",
