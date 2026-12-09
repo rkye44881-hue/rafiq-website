@@ -99,6 +99,15 @@ const MBAR = { ar: { book: "احجز", wa: "واتساب" }, en: { book: "Book",
 const mobileBar = (lang, set, bookHref) => { const M = MBAR[lang]; return '<nav class="m-bar" aria-label="' + esc(M.book) + '"><a class="m-book" href="' + (bookHref || "#s-book") + '">' + esc(M.book) + '</a><a class="m-wa" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, "Hello " + (lang === "ar" ? set.brand_ar : set.brand_latin)) + '">' + esc(M.wa) + '</a></nav>'; };
 /* WhatsApp button + mobile book/WhatsApp bar for inner pages (prices, service, blog, guide...); "Book" goes to the home booking card */
 const waKit = (lang, c) => { const set = c.settings, L = c.labels[lang], brand = lang === "ar" ? set.brand_ar : set.brand_latin; return '<a class="fab" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, String(L.wa.hello).split("{B}").join(brand)) + '" aria-label="WhatsApp">' + ic("chat") + '<span>' + esc(L.whatsapp) + '</span></a>' + mobileBar(lang, set, "/" + lang + "/#s-book") + '<div class="m-bar-sp" aria-hidden="true"></div>'; };
+/* how to book in 3 steps + booking terms + TripAdvisor rating: shown on the prices and private-driver pages */
+const TRUST_UI = {
+  ar: { h: "إزاي تحجز في 3 خطوات", steps: ["ابعتلنا على واتساب: التاريخ والمكان وعدد الأفراد", "نأكدلك العربية والسعر الثابت قبل الرحلة", "السواق يستناك في الميعاد، وتدفع آخر اليوم"], ta: "تقييمنا على TripAdvisor" },
+  en: { h: "How to book in 3 steps", steps: ["Message us on WhatsApp: date, place and number of people", "We confirm the car and a fixed price before the trip", "Your driver meets you on time, and you pay at the end of the day"], ta: "Our rating on TripAdvisor" },
+  fr: { h: "Réserver en 3 étapes", steps: ["Écrivez-nous sur WhatsApp : date, lieu et nombre de personnes", "Nous confirmons la voiture et un prix fixe avant le trajet", "Votre chauffeur vous attend à l'heure, et vous payez en fin de journée"], ta: "Notre note sur TripAdvisor" },
+  de: { h: "In 3 Schritten buchen", steps: ["Schreiben Sie uns auf WhatsApp: Datum, Ort und Personenzahl", "Wir bestätigen das Auto und einen Festpreis vor der Fahrt", "Ihr Fahrer wartet pünktlich, und Sie zahlen am Ende des Tages"], ta: "Unsere Bewertung auf TripAdvisor" },
+  it: { h: "Prenota in 3 passi", steps: ["Scrivici su WhatsApp: data, luogo e numero di persone", "Confermiamo l'auto e un prezzo fisso prima del viaggio", "L'autista ti aspetta puntuale e paghi a fine giornata"], ta: "La nostra valutazione su TripAdvisor" }
+};
+const trustBox = (lang, c) => { const T = TRUST_UI[lang], set = c.settings, terms = (V2_UI[lang] || V2_UI.en).terms; return '<div class="trust-box"><h2 class="svc-h">' + esc(T.h) + '</h2><ol class="trust-steps">' + T.steps.map(t => '<li>' + esc(t) + '</li>').join("") + '</ol><ul class="trust-terms">' + terms.map(t => '<li>' + ic("check") + esc(t) + '</li>').join("") + '</ul>' + (set.tripadvisor_rating && set.tripadvisor_url ? '<p class="trust-ta"><a target="_blank" rel="noopener" href="' + esc(set.tripadvisor_url) + '">★ ' + esc(T.ta) + ': <b>' + arDigits(set.tripadvisor_rating, lang) + ' / ' + arDigits(5, lang) + '</b> (' + arDigits(set.tripadvisor_count, lang) + ')</a></p>' : '') + '</div>'; };
 /* Footer links for the social accounts that have a URL in settings (empty ones are skipped) */
 /* Photos and short clips of our Jetour T2, shown on every page just above the footer */
 const MEDIA_UI = {
@@ -255,7 +264,7 @@ function renderPage(lang, c, page) {
   };
 
 /* hero: the fixed price in one line, under the buttons */
-const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر ثابت", en: "From $70 · 10 hours or 120 km · Fixed price", fr: "Dès 70 € · 10 heures ou 120 km · Prix fixe", de: "Ab 70 € · 10 Stunden oder 120 km · Festpreis", it: "Da 70 € · 10 ore o 120 km · Prezzo fisso" };
+const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر ثابت", en: "From $70 · 10 hours or 120 km · Fixed price", fr: "Dès 70 $ · 10 heures ou 120 km · Prix fixe", de: "Ab 70 $ · 10 Stunden oder 120 km · Festpreis", it: "Da 70 $ · 10 ore o 120 km · Prezzo fisso" };
   const pills = '<div class="hero-pills">' + X.highlights.map((t, i) => '<span>' + ic(TRUST_ICONS[i % 4]) + esc(t) + '</span>').join("") + '</div>';
   const ctas = '<div class="ctas"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(X.hero.button_1) + '</a><a class="btn btn-ghost" href="#s-services">' + esc(X.hero.button_2) + '</a></div>';
   const heroText = '<div><p class="eyebrow">' + esc(X.hero.eyebrow) + '</p><h1>' + kinetic(md(X.hero.title)) + '</h1><p class="sub">' + esc(X.hero.subtitle) + '</p>' + ctas + '<p class="hero-price">' + esc(HERO_PRICE[lang]) + '</p>' + pills + '</div>';
@@ -600,7 +609,7 @@ function renderGuide(lang, c) {
   const base = (set.site_url || "").replace(/\/$/, "");
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(U.title + " | " + brand) + '</title><meta name="description" content="' + esc(U.seoDesc) + '">'
-    + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/guide/">').join("") + '<link rel="canonical" href="' + base + '/' + lang + '/guide/">'
+    + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/guide/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/guide/"><link rel="canonical" href="' + base + '/' + lang + '/guide/">'
     + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
     
     + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
@@ -672,6 +681,7 @@ function renderDriverPage(lang, c) {
     + T.rows.map(r => '<tr>' + r.slice(0, 3).map((v, i) => i === 1 ? '<td class="pt-price">' + esc(v) + '</td>' : '<td>' + esc(v) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div><p class="pt-offer">' + esc(T.offer) + ' <a href="/' + lang + '/offers/">' + esc(T.offer_link) + '</a></p>';
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(T.h1) + '</h1><p class="sub">' + esc(T.intro) + '</p></div></section>'
     + '<section class="sec"><div class="wrap">' + table + '<h2 class="svc-h">' + esc(T.includes_title) + '</h2><ul class="svc-list">' + T.includes.map(x => '<li>' + esc(x) + '</li>').join("") + '</ul>'
+    + trustBox(lang, c)
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(T.msg) + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>'
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.faq_title) + '</h2>' + T.faq.map(f => '<details class="gcity"><summary><span>' + esc(f[0]) + '</span></summary><p class="gp-h" style="padding:14px 18px">' + esc(f[1]) + '</p></details>').join("") + '</div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
@@ -857,7 +867,7 @@ function renderPost(lang, c, post) {
     + blogFoot(lang, c) + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
-/* ---------- prices page: hourly and airport tables, notes (euro prices for French, German and Italian) ---------- */
+/* ---------- prices page: hourly and airport tables, notes (all prices in US dollars) ---------- */
 const PRICE_LINK = { ar: "الأسعار", en: "Prices", fr: "Tarifs", de: "Preise", it: "Prezzi" };
 function renderPrices(lang, c) {
   const ar = lang === "ar", P = c.prices[lang], set = c.settings;
@@ -880,6 +890,7 @@ function renderPrices(lang, c) {
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(P.h_hourly) + '</h2>' + table(P.headers_hourly, P.rows_hourly)
     + '<h2 class="svc-h">' + esc(P.h_air) + '</h2>' + table(P.headers_air, P.rows_air)
     + '<ul class="svc-list">' + P.notes.map(n => '<li>' + esc(n) + '</li>').join("") + '</ul>'
+    + trustBox(lang, c)
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa("Hello {B}") + '">' + ic("chat") + esc(P.cta) + '</a> <a class="svc-more" href="/' + lang + '/offers/">' + esc(P.offer_link) + '</a></p></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + longCopy(lang, "prices")
@@ -922,7 +933,7 @@ function renderEncyclopedia(lang, c) {
   const cta = '<div class="enc-cta"><p>' + esc(U.cta) + '</p><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.btn) + '</a></div>';
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(U.title + " | " + brand) + '</title><meta name="description" content="' + esc(U.desc) + '">'
-    + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/guide/">').join("") + '<link rel="canonical" href="' + base + '/' + lang + '/guide/">'
+    + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/guide/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/guide/"><link rel="canonical" href="' + base + '/' + lang + '/guide/">'
     + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
     + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
     + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + analytics(lang, set).head + '</head><body>';
