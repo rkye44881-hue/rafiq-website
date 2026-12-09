@@ -728,7 +728,7 @@ SEC|17.2|Wetter und Kleidung
 P|Besuche im Freien sind meist in den milden Jahreszeiten angenehmer. Die Sommermonate erfordern einen frühen Beginn, Wasser, einen Hut, Sonnencreme und Schattenpausen. Im Winter kann es abends kalt werden. Verfolgen Sie die Wettervorhersage vor der Reise.
 SEC|17.3|Fotografie
 P|Persönliche und kommerzielle Fotografie kann an archäologischen Stätten und in Museen unterschiedlichen Regeln unterliegen.
-P|Schwangere, Beleuchtung, Blitz oder Fotografie in einigen Sälen können verboten sein.
+P|Stative, Beleuchtung, Blitz oder Fotografie in einigen Sälen können verboten sein.
 H|Das Fotografieren von Einheimischen, Angestellten und Kindern erfordert eine klare Erlaubnis.
 P|Drohnen unterliegen besonderen Regeln und Genehmigungen; versprechen Sie also nicht deren Einsatz.
 P|Berühren Sie keine Altertümer und klettern Sie nicht auf ein Gebäude oder eine Mauer, die dafür nicht vorgesehen sind, nur um ein Foto zu machen.
@@ -740,6 +740,13 @@ P|Betreten Sie keine Tunnel, Gräber, geschlossenen Gebäude oder nicht genehmig
 P|Befolgen Sie die Anweisungen des Sicherheitspersonals und der Mitarbeiter an archäologischen und religiösen Stätten.
 SEC|17.5|Barrierefreiheit
 P|Einige archäologische Stätten haben unebene Böden, Treppen und enge Gänge; nehmen Sie daher nicht an, dass jede Stätte für Rollstühle oder Kinderwagen geeignet ist. Fragen Sie den Betreiber nach alternativen Eingängen, Toiletten, Sitzgelegenheiten, schattigen Bereichen und Aufzügen und legen Sie den erforderlichen Gehgrad fest, bevor Sie das Programm bestätigen.
+SEC|17.6|Flughäfen und Ankunft in Kairo
+H|Internationaler Flughafen Kairo (CAI)
+P|Der wichtigste Flughafen Ägyptens, in Heliopolis im Nordosten Kairos, etwa 15 km vom Zentrum. Er wurde 1963 eröffnet und hat drei Passagierterminals: Terminal 1 (das älteste), Terminal 2 (2016 nach Renovierung wiedereröffnet) und Terminal 3 (das größte, 2009 eröffnet und von EgyptAir und den Star-Alliance-Gesellschaften genutzt), dazu ein Terminal für Saisonflüge zu Pilgerreisen. Ein kleiner interner Zug, die MiniMetro, verbindet die Terminals.
+H|Internationaler Flughafen Sphinx (SPX)
+P|Ein kleinerer Flughafen im Westen von Gizeh an der Wüstenstraße Kairo–Alexandria, etwa 12 km von den Pyramiden und dem Großen Ägyptischen Museum. Testflüge begannen 2019, der erste internationale Flug landete im Januar 2020; es gibt ein einziges Terminal für Inlands- und Auslandsflüge.
+H|Tipps zur Ankunft
+P|Prüfen Sie den Flughafencode auf Ihrem Ticket (CAI oder SPX): Die beiden Flughäfen liegen etwa 50 km auseinander. Schicken Sie Ihre Flugnummer an den Fahrer, damit er Ihre Ankunft verfolgen kann, und planen Sie für den Abflug genug Zeit für den Verkehr ein. Wenn Sie in Sphinx landen, kann ein Hotel in Gizeh eine lange Fahrt ersparen.
 CH|18|Verzeichnis der Orte nach Besuchertyp
 P|Besuchertyp
 P|Vorrangige Orte

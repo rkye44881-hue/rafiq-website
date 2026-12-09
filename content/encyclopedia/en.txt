@@ -728,7 +728,7 @@ SEC|17.2|Weather and clothing
 P|Outdoor visits are usually more comfortable in the mild periods of the year. Summer months need an early start, water, a hat, sunscreen and shaded breaks. In winter it can get cold in the evening. Follow the weather forecast before the trip.
 SEC|17.3|Photography
 P|Personal and commercial photography may be subject to different rules at archaeological sites and museums.
-P|Pregnant women, lighting, flash or photography inside some halls may be prohibited.
+P|Tripods, lighting, flash or photography inside some halls may be prohibited.
 H|Photographing residents, workers and children needs clear permission.
 P|Drones are subject to special rules and permits, so do not promise their use.
 P|Do not touch antiquities or climb onto a building or wall that is not designated for that, in order to get a photo.
@@ -740,6 +740,13 @@ P|Do not enter tunnels, tombs, closed buildings or areas that are not authorised
 P|Follow the instructions of the security staff and employees at archaeological and religious sites.
 SEC|17.5|Accessibility
 P|Some archaeological sites have uneven floors, stairs and narrow passages, so do not assume that every site suits wheelchairs or pushchairs. Ask the operator about alternative entrances, toilets, seating, shaded areas and lifts, and specify the level of walking required before confirming the programme.
+SEC|17.6|Airports and arriving in Cairo
+H|Cairo International Airport (CAI)
+P|Egypt's main airport, in Heliopolis, northeast of Cairo, about 15 km from the city centre. It opened in 1963 and has three passenger terminals: Terminal 1 (the oldest), Terminal 2 (reopened in 2016 after renovation) and Terminal 3 (the largest, opened in 2009 and used by EgyptAir and Star Alliance airlines), plus a Seasonal Flights Terminal for pilgrimage flights. A small internal train, the MiniMetro, links the terminals.
+H|Sphinx International Airport (SPX)
+P|A smaller airport in west Giza on the Cairo–Alexandria desert road, about 12 km from the Pyramids and the Grand Egyptian Museum. It began test flights in 2019, received its first international flight in January 2020, and has one passenger terminal for domestic and international flights.
+H|Arrival tips
+P|Check the airport code on your ticket (CAI or SPX): the two airports are about 50 km apart. Send your flight number to your driver so they can follow your arrival, and for departures allow enough time for traffic. If you land at Sphinx, a hotel in Giza can save you a long drive.
 CH|18|Index of places by type of visitor
 P|Type of visitor
 P|Priority places
