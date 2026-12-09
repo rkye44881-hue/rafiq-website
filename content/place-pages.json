@@ -695,6 +695,126 @@
           "fr": "Un sarcophage doré",
           "de": "Ein vergoldeter Sarg",
           "it": "Un sarcofago dorato"
+        },
+        {
+          "src": "/media/nmec/jesham-afet-portrait.webp",
+          "ar": "لوحة زيتية للأميرة جشم آفت هانم، زوجة الخديوي إسماعيل",
+          "en": "An oil portrait of Princess Jesham Afet Hanem, wife of Khedive Ismail",
+          "fr": "Un portrait à l'huile de la princesse Jesham Afet Hanem, épouse du khédive Ismaïl",
+          "de": "Ein Ölporträt der Prinzessin Jesham Afet Hanem, Ehefrau des Khediven Ismail",
+          "it": "Un ritratto a olio della principessa Jesham Afet Hanem, moglie del chedivè Ismail"
+        },
+        {
+          "src": "/media/nmec/red-gown-portrait.webp",
+          "ar": "لوحة زيتية لسيدة بفستان أحمر في قسم أسرة محمد علي",
+          "en": "An oil portrait of a lady in a red gown, in the Mohamed Ali dynasty section",
+          "fr": "Un portrait à l'huile d'une dame en robe rouge, section de la dynastie de Méhémet Ali",
+          "de": "Ein Ölporträt einer Dame im roten Kleid, Abteilung der Muhammad-Ali-Dynastie",
+          "it": "Un ritratto a olio di una dama in abito rosso, sezione della dinastia di Mohamed Ali"
+        },
+        {
+          "src": "/media/nmec/boat-models.webp",
+          "ar": "نماذج مراكب خشب قديمة بمجدفين",
+          "en": "Ancient wooden boat models with rowers",
+          "fr": "Des maquettes de bateaux anciens en bois avec rameurs",
+          "de": "Antike Holzbootsmodelle mit Ruderern",
+          "it": "Modellini antichi di barche in legno con rematori"
+        },
+        {
+          "src": "/media/nmec/ptolemaic-sphinx.webp",
+          "ar": "تمثال صغير لأبو الهول من الحجر الرملي من العصر البطلمي (كوم أمبو)",
+          "en": "A small sandstone sphinx from the Ptolemaic period (Kom Ombo)",
+          "fr": "Un petit sphinx en grès de l'époque ptolémaïque (Kom Ombo)",
+          "de": "Eine kleine Sandstein-Sphinx aus der Ptolemäerzeit (Kom Ombo)",
+          "it": "Una piccola sfinge in arenaria di epoca tolemaica (Kom Ombo)"
+        },
+        {
+          "src": "/media/nmec/masks-jars.webp",
+          "ar": "أقنعة جنائزية ملوّنة وأواني فخار مرسومة",
+          "en": "Painted funerary masks and decorated pottery jars",
+          "fr": "Des masques funéraires peints et des jarres décorées",
+          "de": "Bemalte Totenmasken und verzierte Tonkrüge",
+          "it": "Maschere funerarie dipinte e vasi di terracotta decorati"
+        },
+        {
+          "src": "/media/nmec/coffin-linen.webp",
+          "ar": "غطاء تابوت ملوّن وقطع كتان قديمة",
+          "en": "A painted coffin lid and ancient linen",
+          "fr": "Un couvercle de cercueil peint et des lins anciens",
+          "de": "Ein bemalter Sargdeckel und antikes Leinen",
+          "it": "Un coperchio di sarcofago dipinto e lino antico"
+        },
+        {
+          "src": "/media/nmec/stone-tools.webp",
+          "ar": "أدوات حجرية من عصور ما قبل التاريخ وهيكل عظمي قديم",
+          "en": "Prehistoric stone tools and an ancient skeleton",
+          "fr": "Des outils préhistoriques en pierre et un squelette ancien",
+          "de": "Prähistorische Steinwerkzeuge und ein altes Skelett",
+          "it": "Strumenti preistorici in pietra e uno scheletro antico"
+        },
+        {
+          "src": "/media/nmec/king-fouad-bust.webp",
+          "ar": "تمثال نصفي للملك فؤاد الأول",
+          "en": "A bust of King Fouad I",
+          "fr": "Un buste du roi Fouad Ier",
+          "de": "Eine Büste von König Fuad I.",
+          "it": "Un busto del re Fuad I"
+        },
+        {
+          "src": "/media/nmec/sennedjem-coffin.webp",
+          "ar": "تابوت سن نجم الملوّن وغطاؤه، وجنبهم عصيان خشب",
+          "en": "The painted coffin of Sennedjem and its lid",
+          "fr": "Le cercueil peint de Sennedjem et son couvercle",
+          "de": "Der bemalte Sarg des Sennedjem und sein Deckel",
+          "it": "Il sarcofago dipinto di Sennedjem e il suo coperchio"
+        },
+        {
+          "src": "/media/nmec/hair-beauty.webp",
+          "ar": "ركن الشعر والجمال في مصر القديمة: باروكة ومجوهرات",
+          "en": "Hair and beauty in ancient Egypt: a wig and jewellery",
+          "fr": "Coiffure et beauté dans l'Égypte ancienne : une perruque et des bijoux",
+          "de": "Haar und Schönheit im alten Ägypten: eine Perücke und Schmuck",
+          "it": "Capelli e bellezza nell'antico Egitto: una parrucca e gioielli"
+        },
+        {
+          "src": "/media/nmec/muhammad-ali-portrait.webp",
+          "ar": "لوحة محمد علي باشا وقدامها مجسم للقناطر",
+          "en": "A portrait of Muhammad Ali Pasha above a model of the Nile barrages",
+          "fr": "Un portrait de Méhémet Ali Pacha au-dessus d’une maquette des barrages du Nil",
+          "de": "Ein Porträt von Muhammad Ali Pascha über einem Modell der Nil-Stauwehre",
+          "it": "Un ritratto di Mohamed Ali Pascià sopra un modellino degli sbarramenti del Nilo"
+        },
+        {
+          "src": "/media/nmec/god-statue.webp",
+          "ar": "تمثال من الحجر الداكن لإله ماسك صولجان",
+          "en": "A dark stone statue of a god holding a sceptre",
+          "fr": "Une statue en pierre sombre d’un dieu tenant un sceptre",
+          "de": "Eine dunkle Steinstatue eines Gottes mit Zepter",
+          "it": "Una statua in pietra scura di un dio con uno scettro"
+        },
+        {
+          "src": "/media/nmec/wooden-statue.webp",
+          "ar": "تماثيل خشب صغيرة لأشخاص واقفين",
+          "en": "Small wooden statues of standing figures",
+          "fr": "De petites statues en bois de personnages debout",
+          "de": "Kleine Holzstatuen stehender Figuren",
+          "it": "Piccole statue in legno di figure in piedi"
+        },
+        {
+          "src": "/media/nmec/bronze-bust.webp",
+          "ar": "تمثال نصفي من البرونز في قسم العصر الحديث",
+          "en": "A bronze bust in the modern era section",
+          "fr": "Un buste en bronze dans la section de l'époque moderne",
+          "de": "Eine Bronzebüste in der Abteilung der Neuzeit",
+          "it": "Un busto in bronzo nella sezione dell'età moderna"
+        },
+        {
+          "src": "/media/nmec/royal-portrait.webp",
+          "ar": "لوحة ملكية لملك وملكة في إطار مذهّب",
+          "en": "A royal portrait of a king and queen in a gilded frame",
+          "fr": "Un portrait royal d'un roi et d'une reine dans un cadre doré",
+          "de": "Ein königliches Porträt eines Königspaars im vergoldeten Rahmen",
+          "it": "Un ritratto reale di un re e una regina in una cornice dorata"
         }
       ],
       "videos": [
@@ -3765,7 +3885,41 @@
             "Sì, Heliopolis è accanto all'aeroporto del Cairo, quindi è facile visitarlo il giorno di arrivo o di partenza."
           ]
         ]
-      }
+      },
+      "gallery": [
+        {
+          "src": "/media/baron/front.webp",
+          "ar": "واجهة قصر البارون والنخل قدامه",
+          "en": "The Baron Palace façade with palm trees in front",
+          "fr": "La façade du palais du Baron et ses palmiers",
+          "de": "Die Fassade des Baron-Palastes mit Palmen davor",
+          "it": "La facciata del Palazzo del Barone con le palme davanti"
+        },
+        {
+          "src": "/media/baron/terrace.webp",
+          "ar": "القصر والبرج من التراس",
+          "en": "The palace and its tower seen from the terrace",
+          "fr": "Le palais et sa tour vus de la terrasse",
+          "de": "Der Palast und sein Turm von der Terrasse aus",
+          "it": "Il palazzo e la sua torre visti dalla terrazza"
+        },
+        {
+          "src": "/media/baron/tower.webp",
+          "ar": "البرج بأدواره المزخرفة",
+          "en": "The tower with its carved storeys",
+          "fr": "La tour et ses étages sculptés",
+          "de": "Der Turm mit seinen verzierten Stockwerken",
+          "it": "La torre con i suoi piani scolpiti"
+        },
+        {
+          "src": "/media/baron/carvings.webp",
+          "ar": "تماثيل وزخارف محفورة على الواجهة",
+          "en": "Statues and carvings on the façade",
+          "fr": "Statues et sculptures sur la façade",
+          "de": "Figuren und Schnitzereien an der Fassade",
+          "it": "Statue e decorazioni scolpite sulla facciata"
+        }
+      ]
     },
     {
       "slug": "museum-of-islamic-art",
@@ -4190,7 +4344,8 @@
         }
       ],
       "videos": [
-        "manial-palace-video"
+        "manial-palace-video",
+        "manial-portrait-video"
       ]
     },
     {
