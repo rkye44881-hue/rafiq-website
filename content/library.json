@@ -429,6 +429,21 @@
       "strip": false
     },
     {
+      "slug": "place-saqqara-guide",
+      "category": "giza",
+      "place": "saqqara",
+      "src": "/media/saqqara/guide.webp",
+      "full": "/media/saqqara/guide-lg.webp",
+      "caption": {
+        "ar": "سقارة · مرشد بيشرح قدام مدخل مقبرة منحوتة في الصخر",
+        "en": "Saqqara · A local guide explaining at the entrance of a rock-cut tomb",
+        "fr": "Saqqarah · Un guide local explique à l'entrée d'une tombe taillée dans la roche",
+        "de": "Sakkara · Ein örtlicher Führer erklärt am Eingang eines Felsengrabs",
+        "it": "Saqqara · Una guida locale spiega all'ingresso di una tomba scavata nella roccia"
+      },
+      "strip": false
+    },
+    {
       "slug": "place-egypt-grand-mosque",
       "category": "new-capital",
       "place": "egypt-grand-mosque",

@@ -1646,3 +1646,6 @@ p,li,.sub,.meta,small{color:inherit}
 .lb-p{left:10px;top:50%;transform:translateY(-50%)}
 .lb-n{right:10px;top:50%;transform:translateY(-50%)}
 @media (max-width:700px){.lb-p,.lb-n{top:auto;bottom:14px;transform:none}}
+.pp-card.has-img{padding:0 0 14px;overflow:hidden;border-top-width:1px}
+.pp-card.has-img>:not(img){padding:0 16px}
+.pp-card.has-img img{display:block;width:100%;margin:0 0 8px;height:auto;aspect-ratio:4/3;object-fit:cover;border-bottom:4px solid #9A4C26}
