@@ -192,6 +192,9 @@
           "ar": "غطاء تابوت بوجه مذهّب",
           "en": "A coffin lid with a gilded face"
         }
+      ],
+      "videos": [
+        "gem-ramesses-video"
       ]
     },
     {
@@ -271,7 +274,7 @@
       "slug": "nmec",
       "match": "National Museum of Egyptian Civilization",
       "type": "museum",
-      "image": "",
+      "image": "/media/place-nmec-statue.webp",
       "official": "https://egymonuments.gov.eg/en/museums/national-museum-of-egyptian-civilization-nmec",
       "maps": "National Museum of Egyptian Civilization",
       "near": [
@@ -305,7 +308,8 @@
             "أجمعه مع إيه؟",
             "الكنيسة المعلقة ومسجد عمرو بن العاص في مصر القديمة، كلهم قريبين."
           ]
-        ]
+        ],
+        "imageAlt": "تمثال ملكي جالس من الحجر الأسود في قاعة العرض بمتحف الحضارة"
       },
       "en": {
         "name": "National Museum of Egyptian Civilization",
@@ -333,8 +337,36 @@
             "What can I combine it with?",
             "The Hanging Church and the Mosque of Amr ibn al-As in Old Cairo, all close by."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "A seated royal statue in black stone in the NMEC main hall"
+      },
+      "imageTall": true,
+      "gallery": [
+        {
+          "src": "/media/nmec/seated-statue.webp",
+          "ar": "تمثال ملكي جالس من الحجر الأسود",
+          "en": "A seated royal statue in black stone"
+        },
+        {
+          "src": "/media/nmec/granite-pair.webp",
+          "ar": "تمثال مزدوج من الجرانيت",
+          "en": "A double statue carved in granite"
+        },
+        {
+          "src": "/media/nmec/coffins.webp",
+          "ar": "توابيت خشبية ملوّنة",
+          "en": "Painted wooden coffins"
+        },
+        {
+          "src": "/media/nmec/gilded-coffin.webp",
+          "ar": "تابوت مذهّب",
+          "en": "A gilded coffin"
+        }
+      ],
+      "videos": [
+        "nmec-statues-video",
+        "nmec-coffins-video"
+      ]
     },
     {
       "slug": "saqqara",

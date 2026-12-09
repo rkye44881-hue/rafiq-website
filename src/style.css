@@ -1613,3 +1613,5 @@ p,li,.sub,.meta,small{color:inherit}
 .pp-gal img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
 .pp-gal span{display:block;font-size:.78rem;line-height:1.35;padding:7px 9px}
 @media (max-width:700px){.pp-gal{grid-template-columns:repeat(2,1fr)}}
+.pp-vids{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 18px}
+.pp-vids video{width:200px;max-width:46%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#103F49;object-fit:cover}
