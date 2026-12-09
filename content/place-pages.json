@@ -1,0 +1,1431 @@
+{
+  "_note": "Phase 1 of the guide: one page per top place, Arabic + English only. Owner rule 2026-12-09: no ticket prices and no opening hours on these pages; link to the official site instead. Facts must be well established; nothing invented.",
+  "places": [
+    {
+      "slug": "giza-pyramids",
+      "match": "Giza Pyramids & the Sphinx",
+      "type": "pharaonic",
+      "image": "/media/place-giza-khafre.webp",
+      "official": "https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau",
+      "maps": "Giza Pyramids",
+      "near": [
+        "grand-egyptian-museum",
+        "saqqara",
+        "memphis"
+      ],
+      "ar": {
+        "name": "أهرامات الجيزة وأبو الهول",
+        "area": "هضبة الأهرام، الجيزة",
+        "duration": "من ساعتين لـ 3 ساعات",
+        "intro": [
+          "هضبة الجيزة فيها أشهر آثار مصر: هرم خوفو الأكبر، وهرم خفرع، وهرم منكاورع، وتمثال أبو الهول. اتبنوا في عصر الأسرة الرابعة من حوالي 4,500 سنة، والهرم الأكبر هو الوحيد اللي لسه موجود من عجائب الدنيا السبع القديمة.",
+          "الزيارة بتتعمل بالعربية بين أكتر من نقطة على الهضبة: جنب الهرم الأكبر، ونقطة البانوراما اللي بتشوف منها الأهرامات التلاتة مع بعض، وبعدين أبو الهول ومعبد الوادي تحت."
+        ],
+        "highlights": [
+          "هرم خوفو الأكبر",
+          "هرم خفرع، وفوقه لسه جزء من الكسوة الأصلية",
+          "نقطة البانوراما للصور",
+          "أبو الهول ومعبد الوادي"
+        ],
+        "tips": [
+          "ابدأ بدري قبل الزحمة والحر",
+          "البس جزمة مريحة، الأرض رمل وحجارة",
+          "اتفق على أي ركوب جمل أو حصان قبل ما تبدأ",
+          "خد معاك مية وغطاء للراس"
+        ],
+        "faq": [
+          [
+            "أزور الأهرامات والمتحف المصري الكبير في نفس اليوم؟",
+            "أيوه، المتحف جنب الهضبة. أغلب الناس بتعمل الأهرامات الصبح والمتحف بعدها، وده بياخد يوم كامل مع السواق."
+          ],
+          [
+            "محتاج عربية جوه الهضبة؟",
+            "الهضبة كبيرة والمسافة بين الأهرامات والبانوراما وأبو الهول طويلة، فالعربية بتوفر عليك مشي كتير في الشمس."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Giza Pyramids & the Sphinx",
+        "area": "Pyramids Plateau, Giza",
+        "duration": "2 to 3 hours",
+        "intro": [
+          "The Giza Plateau holds Egypt's most famous monuments: the Great Pyramid of Khufu, the pyramids of Khafre and Menkaure, and the Great Sphinx. They were built in the Fourth Dynasty, about 4,500 years ago, and the Great Pyramid is the only one of the Seven Wonders of the Ancient World still standing.",
+          "A visit works best by car between a few stops on the plateau: beside the Great Pyramid, the panorama point where all three pyramids line up, then down to the Sphinx and the Valley Temple."
+        ],
+        "highlights": [
+          "The Great Pyramid of Khufu",
+          "Khafre's pyramid, with some of its original casing near the top",
+          "The panorama point for photos",
+          "The Sphinx and the Valley Temple"
+        ],
+        "tips": [
+          "Start early, before the crowds and the heat",
+          "Wear comfortable shoes: the ground is sand and stone",
+          "Agree on any camel or horse ride before you start",
+          "Bring water and a hat"
+        ],
+        "faq": [
+          [
+            "Can I see the pyramids and the Grand Egyptian Museum in one day?",
+            "Yes. The museum is right next to the plateau. Most people do the pyramids in the morning and the museum after, which makes a full day with a driver."
+          ],
+          [
+            "Do I need a car inside the plateau?",
+            "The plateau is large and the pyramids, the panorama point and the Sphinx are far apart, so a car saves a lot of walking in the sun."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "grand-egyptian-museum",
+      "match": "Grand Egyptian Museum",
+      "type": "museum",
+      "image": "",
+      "official": "https://visit-gem.com/en/home",
+      "maps": "Grand Egyptian Museum",
+      "near": [
+        "giza-pyramids",
+        "saqqara",
+        "egyptian-museum-tahrir"
+      ],
+      "ar": {
+        "name": "المتحف المصري الكبير",
+        "area": "جنب هضبة الأهرام، الجيزة",
+        "duration": "من 3 لـ 4 ساعات",
+        "intro": [
+          "المتحف المصري الكبير أكبر متحف في العالم لحضارة واحدة، وهو جنب الأهرامات على طول. أشهر حاجة فيه مجموعة توت عنخ آمون كاملة، معروضة مع بعض لأول مرة.",
+          "أول ما تدخل هتلاقي تمثال رمسيس التاني الضخم في البهو، وبعده الدرج العظيم وعليه تماثيل ملوك من عصور مختلفة. ومن آخر الدرج بتشوف الأهرامات من الشباك."
+        ],
+        "highlights": [
+          "تمثال رمسيس التاني في البهو",
+          "الدرج العظيم",
+          "قاعات توت عنخ آمون",
+          "منظر الأهرامات من جوه المتحف"
+        ],
+        "tips": [
+          "احجز تذكرتك من الموقع الرسمي قبلها",
+          "ابدأ بقاعات توت عنخ آمون قبل الزحمة",
+          "المتحف كبير، فخطط تمشي كتير وخد راحة في الكافيهات اللي جوه"
+        ],
+        "faq": [
+          [
+            "أزور المتحف الكبير ولا المتحف المصري في التحرير؟",
+            "الاتنين مختلفين. الكبير فيه توت عنخ آمون والعرض الحديث، والتحرير فيه مجموعة قديمة ضخمة في مبنى تاريخي. لو وقتك قليل ابدأ بالكبير."
+          ],
+          [
+            "المتحف قريب من الأهرامات قد إيه؟",
+            "دقايق بالعربية، فبيتعملوا في يوم واحد بسهولة."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Grand Egyptian Museum",
+        "area": "Next to the Pyramids Plateau, Giza",
+        "duration": "3 to 4 hours",
+        "intro": [
+          "The Grand Egyptian Museum is the largest museum in the world devoted to a single civilization, and it sits right beside the pyramids. Its star is the complete Tutankhamun collection, shown together for the first time.",
+          "You enter to the colossal statue of Ramesses II in the atrium, then climb the Grand Staircase lined with royal statues from many eras. From the top of the staircase you look out at the pyramids."
+        ],
+        "highlights": [
+          "The Ramesses II statue in the atrium",
+          "The Grand Staircase",
+          "The Tutankhamun galleries",
+          "The view of the pyramids from inside"
+        ],
+        "tips": [
+          "Book your ticket on the official website in advance",
+          "See the Tutankhamun galleries first, before the crowds",
+          "It is a big museum: plan to walk a lot and rest at the cafés inside"
+        ],
+        "faq": [
+          [
+            "Grand Egyptian Museum or the Egyptian Museum in Tahrir?",
+            "They are different. GEM has Tutankhamun and a modern display; Tahrir has a huge older collection in a historic building. If time is short, start with GEM."
+          ],
+          [
+            "How close is it to the pyramids?",
+            "A few minutes by car, so both fit easily in one day."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "egyptian-museum-tahrir",
+      "match": "Egyptian Museum, Tahrir",
+      "type": "museum",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/museums/egyptian-museum",
+      "maps": "Egyptian Museum Tahrir Cairo",
+      "near": [
+        "nmec",
+        "museum-of-islamic-art",
+        "khan-el-khalili"
+      ],
+      "ar": {
+        "name": "المتحف المصري بالتحرير",
+        "area": "ميدان التحرير، وسط البلد",
+        "duration": "من ساعتين لـ 3 ساعات",
+        "intro": [
+          "المتحف المصري في التحرير من أقدم متاحف الآثار في الشرق الأوسط، وافتتح سنة 1902 في مبناه الوردي المشهور. فيه واحدة من أكبر مجموعات الآثار المصرية القديمة في العالم.",
+          "قطع كتير اتنقلت للمتحف الكبير ومتحف الحضارة، لكن لسه فيه كنوز من كل العصور: تماثيل الدولة القديمة، والتوابيت، والبرديات، والحُلي."
+        ],
+        "highlights": [
+          "المبنى التاريخي نفسه",
+          "تماثيل الدولة القديمة",
+          "التوابيت والبرديات",
+          "قاعات الحُلي"
+        ],
+        "tips": [
+          "خد مرشد أو دليل صوتي، القطع كتير والشرح قليل",
+          "روح في يوم عادي وبدري عشان الزحمة",
+          "سهل تجمعه مع خان الخليلي أو متحف الفن الإسلامي"
+        ],
+        "faq": [
+          [
+            "لسه فيه حاجة تستاهل بعد ما قطع اتنقلت؟",
+            "أيوه. المجموعة لسه ضخمة، والمبنى نفسه جزء من التاريخ."
+          ],
+          [
+            "أجمعه مع إيه في نفس اليوم؟",
+            "خان الخليلي وشارع المعز، أو متحف الحضارة في الفسطاط."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Egyptian Museum, Tahrir",
+        "area": "Tahrir Square, Downtown",
+        "duration": "2 to 3 hours",
+        "intro": [
+          "The Egyptian Museum in Tahrir is one of the oldest archaeological museums in the Middle East, opened in 1902 in its famous pink building. It holds one of the world's largest collections of ancient Egyptian antiquities.",
+          "Many pieces have moved to the Grand Egyptian Museum and the Museum of Civilization, but treasures from every era remain: Old Kingdom statues, coffins, papyri and jewellery."
+        ],
+        "highlights": [
+          "The historic building itself",
+          "Old Kingdom statues",
+          "Coffins and papyri",
+          "The jewellery rooms"
+        ],
+        "tips": [
+          "Take a guide or an audio guide: there are many pieces and few labels",
+          "Go early on a weekday to avoid crowds",
+          "Easy to pair with Khan el-Khalili or the Museum of Islamic Art"
+        ],
+        "faq": [
+          [
+            "Is it still worth it after pieces moved to GEM?",
+            "Yes. The collection is still huge, and the building is part of history."
+          ],
+          [
+            "What can I combine it with?",
+            "Khan el-Khalili and Al-Muizz Street, or the Museum of Civilization in Fustat."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "nmec",
+      "match": "National Museum of Egyptian Civilization",
+      "type": "museum",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/museums/national-museum-of-egyptian-civilization-nmec",
+      "maps": "National Museum of Egyptian Civilization",
+      "near": [
+        "hanging-church",
+        "amr-ibn-al-as-mosque",
+        "egyptian-museum-tahrir"
+      ],
+      "ar": {
+        "name": "المتحف القومي للحضارة المصرية",
+        "area": "الفسطاط، مصر القديمة",
+        "duration": "من ساعة ونص لساعتين",
+        "intro": [
+          "متحف الحضارة في الفسطاط بيحكي قصة مصر من أقدم العصور لحد النهارده في قاعة عرض واحدة كبيرة.",
+          "أشهر جزء فيه قاعة المومياوات الملكية، اللي اتنقلت له من التحرير في موكب المومياوات الملكية سنة 2021. والمتحف بيطل على بحيرة عين الصيرة."
+        ],
+        "highlights": [
+          "قاعة المومياوات الملكية",
+          "القاعة الرئيسية لتاريخ مصر",
+          "منظر بحيرة عين الصيرة"
+        ],
+        "tips": [
+          "التصوير جوه قاعة المومياوات له قواعد، اسأل عند الدخول",
+          "قريب من مجمع الأديان في مصر القديمة، فاجمعهم في يوم واحد"
+        ],
+        "faq": [
+          [
+            "فين المومياوات الملكية دلوقتي؟",
+            "في قاعة المومياوات في متحف الحضارة بالفسطاط."
+          ],
+          [
+            "أجمعه مع إيه؟",
+            "الكنيسة المعلقة ومسجد عمرو بن العاص في مصر القديمة، كلهم قريبين."
+          ]
+        ]
+      },
+      "en": {
+        "name": "National Museum of Egyptian Civilization",
+        "area": "Fustat, Old Cairo",
+        "duration": "1.5 to 2 hours",
+        "intro": [
+          "The Museum of Civilization in Fustat tells the story of Egypt from prehistory to today in one large main hall.",
+          "Its best-known part is the Royal Mummies Hall, which received the kings and queens moved from Tahrir in the Pharaohs' Golden Parade in 2021. The museum overlooks Ain el-Sira lake."
+        ],
+        "highlights": [
+          "The Royal Mummies Hall",
+          "The main hall of Egyptian history",
+          "The view over Ain el-Sira lake"
+        ],
+        "tips": [
+          "Photo rules apply in the mummies hall: ask at the entrance",
+          "It is close to the religious complex of Old Cairo, so pair them in one day"
+        ],
+        "faq": [
+          [
+            "Where are the royal mummies now?",
+            "In the Royal Mummies Hall at the Museum of Civilization in Fustat."
+          ],
+          [
+            "What can I combine it with?",
+            "The Hanging Church and the Mosque of Amr ibn al-As in Old Cairo, all close by."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "saqqara",
+      "match": "Saqqara & Djoser's Step Pyramid",
+      "type": "pharaonic",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/archaeological-sites/saqqara",
+      "maps": "Saqqara Step Pyramid of Djoser",
+      "near": [
+        "memphis",
+        "dahshur",
+        "giza-pyramids"
+      ],
+      "ar": {
+        "name": "سقارة وهرم زوسر المدرج",
+        "area": "سقارة، جنوب الجيزة",
+        "duration": "من ساعتين لـ 3 ساعات",
+        "intro": [
+          "سقارة كانت جبانة منف العاصمة القديمة. أشهر حاجة فيها هرم الملك زوسر المدرج، اللي صممه المهندس إمحوتب، وبيعتبر أقدم بناء ضخم من الحجر في العالم.",
+          "حوالين الهرم مقابر نبلاء نقوشها ملونة ومحفوظة كويس، وفيه كمان السرابيوم ومتحف إمحوتب. والمكان أهدى بكتير من الجيزة."
+        ],
+        "highlights": [
+          "هرم زوسر المدرج ومجموعته",
+          "مقابر النبلاء بالنقوش الملونة",
+          "متحف إمحوتب",
+          "السرابيوم"
+        ],
+        "tips": [
+          "اجمعها مع منف ودهشور في يوم واحد",
+          "المسافات جوه الموقع كبيرة، فالعربية مهمة",
+          "خد مية، مفيش ضل كتير"
+        ],
+        "faq": [
+          [
+            "سقارة تستاهل لو شفت الجيزة؟",
+            "أيوه، هي أقدم وأهدى، ونقوش المقابر حاجة مش هتشوفها في الجيزة."
+          ],
+          [
+            "أعمل سقارة ودهشور ومنف في يوم؟",
+            "أيوه، ده يوم مشهور مع سواق، وكلهم جنوب الجيزة."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Saqqara & the Step Pyramid of Djoser",
+        "area": "Saqqara, south of Giza",
+        "duration": "2 to 3 hours",
+        "intro": [
+          "Saqqara was the necropolis of Memphis, Egypt's ancient capital. Its landmark is the Step Pyramid of King Djoser, designed by the architect Imhotep and regarded as the oldest large stone building in the world.",
+          "Around it are nobles' tombs with well-preserved coloured reliefs, the Serapeum and the Imhotep Museum. The site is far quieter than Giza."
+        ],
+        "highlights": [
+          "Djoser's Step Pyramid complex",
+          "Nobles' tombs with coloured reliefs",
+          "The Imhotep Museum",
+          "The Serapeum"
+        ],
+        "tips": [
+          "Combine it with Memphis and Dahshur in one day",
+          "Distances inside the site are long, so a car helps",
+          "Bring water: there is little shade"
+        ],
+        "faq": [
+          [
+            "Is Saqqara worth it if I have seen Giza?",
+            "Yes. It is older and calmer, and the tomb reliefs are something Giza does not show."
+          ],
+          [
+            "Can I do Saqqara, Dahshur and Memphis in one day?",
+            "Yes, it is a classic day with a driver; all three are south of Giza."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "dahshur",
+      "match": "Dahshur: Bent & Red Pyramids",
+      "type": "pharaonic",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/archaeological-sites/dahshur",
+      "maps": "Dahshur Red Pyramid",
+      "near": [
+        "saqqara",
+        "memphis",
+        "giza-pyramids"
+      ],
+      "ar": {
+        "name": "دهشور: الهرم المنحني والهرم الأحمر",
+        "area": "دهشور، جنوب سقارة",
+        "duration": "من ساعة لساعة ونص",
+        "intro": [
+          "في دهشور هرمين بناهم الملك سنفرو، أبو خوفو: الهرم المنحني اللي زاويته اتغيرت في النص، والهرم الأحمر اللي يعتبر أول هرم كامل ناعم الجوانب.",
+          "الهرم الأحمر ممكن تدخله، والمكان هادي جداً، وغالباً هتلاقي نفسك شبه لوحدك قدام الأهرامات."
+        ],
+        "highlights": [
+          "الهرم المنحني",
+          "الهرم الأحمر والدخول جواه",
+          "الهدوء والصحرا المفتوحة"
+        ],
+        "tips": [
+          "النزول للهرم الأحمر ممر ضيق وواطي، مش مناسب لو بتتعب من الأماكن المقفولة",
+          "اجمعه مع سقارة ومنف"
+        ],
+        "faq": [
+          [
+            "أدخل جوه هرم فين؟",
+            "الهرم الأحمر في دهشور من أشهر الأهرامات اللي ينفع تدخلها، والممر ضيق ومنحدر."
+          ],
+          [
+            "دهشور بعيدة؟",
+            "جنوب سقارة، وبتتعمل في نفس يوم سقارة ومنف."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Dahshur: the Bent & Red Pyramids",
+        "area": "Dahshur, south of Saqqara",
+        "duration": "1 to 1.5 hours",
+        "intro": [
+          "Dahshur has two pyramids built by King Sneferu, Khufu's father: the Bent Pyramid, whose angle changes halfway up, and the Red Pyramid, considered the first true smooth-sided pyramid.",
+          "You can go inside the Red Pyramid, and the site is very quiet; you often have the pyramids almost to yourself."
+        ],
+        "highlights": [
+          "The Bent Pyramid",
+          "The Red Pyramid and its interior",
+          "Open desert and calm"
+        ],
+        "tips": [
+          "The way into the Red Pyramid is a low, narrow passage: skip it if you dislike tight spaces",
+          "Combine it with Saqqara and Memphis"
+        ],
+        "faq": [
+          [
+            "Where can I go inside a pyramid?",
+            "The Red Pyramid at Dahshur is one of the best known you can enter; the passage is narrow and steep."
+          ],
+          [
+            "Is Dahshur far?",
+            "It is south of Saqqara and fits in the same day as Saqqara and Memphis."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "memphis",
+      "match": "Memphis (Mit Rahina)",
+      "type": "pharaonic",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis",
+      "maps": "Memphis Open Air Museum Mit Rahina",
+      "near": [
+        "saqqara",
+        "dahshur",
+        "giza-pyramids"
+      ],
+      "ar": {
+        "name": "منف (ميت رهينة)",
+        "area": "ميت رهينة، البدرشين",
+        "duration": "من 45 دقيقة لساعة",
+        "intro": [
+          "منف كانت أول عاصمة لمصر الموحدة. النهارده فيها متحف مفتوح صغير، وأشهر حاجة فيه تمثال ضخم لرمسيس التاني نايم جوه مبنى بتتفرج عليه من فوق.",
+          "وفي الجنينة تمثال أبو الهول من الألباستر وقطع تانية. الزيارة قصيرة وبتكمّل يوم سقارة ودهشور."
+        ],
+        "highlights": [
+          "تمثال رمسيس التاني النايم",
+          "أبو الهول الألباستر",
+          "جنينة المتحف المفتوح"
+        ],
+        "tips": [
+          "خليها في يوم سقارة ودهشور",
+          "الزيارة قصيرة، فمش محتاجة يوم لوحدها"
+        ],
+        "faq": [
+          [
+            "منف تستاهل؟",
+            "زيارة قصيرة بس مميزة، وتمثال رمسيس من فوق منظر مش هتنساه."
+          ],
+          [
+            "فين بالظبط؟",
+            "في ميت رهينة، بين الجيزة وسقارة."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Memphis (Mit Rahina)",
+        "area": "Mit Rahina, Badrashin",
+        "duration": "45 minutes to 1 hour",
+        "intro": [
+          "Memphis was the first capital of unified Egypt. Today it is a small open-air museum whose highlight is a colossal statue of Ramesses II lying inside a hall that you view from above.",
+          "The garden also holds an alabaster sphinx and other pieces. It is a short stop that completes a Saqqara and Dahshur day."
+        ],
+        "highlights": [
+          "The lying colossus of Ramesses II",
+          "The alabaster sphinx",
+          "The open-air garden"
+        ],
+        "tips": [
+          "Add it to a Saqqara and Dahshur day",
+          "It is short, so it does not need a day of its own"
+        ],
+        "faq": [
+          [
+            "Is Memphis worth it?",
+            "It is a short stop, but seeing the Ramesses colossus from above is memorable."
+          ],
+          [
+            "Where exactly is it?",
+            "In Mit Rahina, between Giza and Saqqara."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "cairo-citadel",
+      "match": "Saladin Citadel",
+      "type": "islamic",
+      "image": "/media/library/cairo-citadel-gate.webp",
+      "official": "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel",
+      "maps": "Cairo Citadel",
+      "near": [
+        "muhammad-ali-mosque",
+        "sultan-hassan-mosque",
+        "al-rifai-mosque"
+      ],
+      "ar": {
+        "name": "قلعة صلاح الدين",
+        "area": "القلعة، جنوب شرق القاهرة",
+        "duration": "حوالي ساعتين",
+        "intro": [
+          "صلاح الدين الأيوبي بدأ بناء القلعة في القرن الـ 12 على تل المقطم، عشان تحمي القاهرة. وفضلت مقر الحكم في مصر حوالي 700 سنة.",
+          "جوه القلعة مسجد محمد علي، ومسجد الناصر محمد بن قلاوون، والمتحف الحربي، ومن أسوارها بتشوف القاهرة كلها، وفي الأيام الصافية بتبان الأهرامات."
+        ],
+        "highlights": [
+          "مسجد محمد علي",
+          "مسجد الناصر محمد",
+          "المتحف الحربي",
+          "منظر القاهرة من فوق الأسوار"
+        ],
+        "tips": [
+          "خليها مع مسجد السلطان حسن والرفاعي اللي تحت القلعة",
+          "المسافات جوه القلعة كبيرة، البس جزمة مريحة",
+          "لبس محتشم عشان المساجد"
+        ],
+        "faq": [
+          [
+            "أشوف إيه جوه القلعة؟",
+            "مسجد محمد علي أشهر حاجة، ومعاه مسجد الناصر محمد والمتحف الحربي والمنظر من الأسوار."
+          ],
+          [
+            "أجمعها مع إيه؟",
+            "السلطان حسن والرفاعي تحت القلعة على طول، وبعدهم ابن طولون أو خان الخليلي."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Saladin Citadel",
+        "area": "Citadel, south-east Cairo",
+        "duration": "About 2 hours",
+        "intro": [
+          "Saladin began the Citadel in the 12th century on a spur of the Muqattam hills to defend Cairo. It stayed the seat of government in Egypt for around 700 years.",
+          "Inside are the Mosque of Muhammad Ali, the Mosque of al-Nasir Muhammad and the Military Museum, and its walls look over all of Cairo; on clear days you can see the pyramids."
+        ],
+        "highlights": [
+          "The Mosque of Muhammad Ali",
+          "The Mosque of al-Nasir Muhammad",
+          "The Military Museum",
+          "The view of Cairo from the walls"
+        ],
+        "tips": [
+          "Pair it with Sultan Hassan and al-Rifa'i just below",
+          "Distances inside are long: wear comfortable shoes",
+          "Dress modestly for the mosques"
+        ],
+        "faq": [
+          [
+            "What is there to see inside the Citadel?",
+            "The Mosque of Muhammad Ali first, then the Mosque of al-Nasir Muhammad, the Military Museum and the view from the walls."
+          ],
+          [
+            "What can I combine it with?",
+            "Sultan Hassan and al-Rifa'i right below, then Ibn Tulun or Khan el-Khalili."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "muhammad-ali-mosque",
+      "match": "Muhammad Ali Mosque (Alabaster)",
+      "type": "islamic",
+      "image": "/media/library/jetour-t2-muhammad-ali-mosque.webp",
+      "official": "https://egymonuments.gov.eg/en/monuments/muhammad-ali-mosque",
+      "maps": "Mosque of Muhammad Ali Citadel",
+      "near": [
+        "cairo-citadel",
+        "sultan-hassan-mosque",
+        "al-rifai-mosque"
+      ],
+      "ar": {
+        "name": "مسجد محمد علي (مسجد المرمر)",
+        "area": "جوه قلعة صلاح الدين",
+        "duration": "من 45 دقيقة لساعة",
+        "intro": [
+          "مسجد محمد علي هو أشهر صورة في سما القاهرة، بقبابه الكبيرة ومئذنتيه الرفيعتين فوق القلعة. اتبنى على الطراز العثماني في النص الأول من القرن الـ 19، ومحمد علي باشا مدفون جواه.",
+          "الحيطان من جوه متغطية بالألباستر، وعشان كده اسمه مسجد المرمر. وفي الصحن برج ساعة كان هدية من ملك فرنسا لويس فيليب."
+        ],
+        "highlights": [
+          "القبة الكبيرة والنجف من جوه",
+          "ضريح محمد علي",
+          "برج الساعة في الصحن",
+          "منظر القاهرة من الساحة"
+        ],
+        "tips": [
+          "اقلع الجزمة قبل ما تدخل",
+          "الستات يغطوا شعرهم والكل يلبس لبس طويل",
+          "متاح تدخله غير أوقات الصلاة"
+        ],
+        "faq": [
+          [
+            "لازم أدخل القلعة عشان أوصل للمسجد؟",
+            "أيوه، المسجد جوه القلعة، وتذكرة القلعة بتشمله."
+          ],
+          [
+            "إيه حكاية الساعة؟",
+            "برج الساعة في الصحن هدية من لويس فيليب ملك فرنسا لمحمد علي."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Mosque of Muhammad Ali (Alabaster Mosque)",
+        "area": "Inside Saladin Citadel",
+        "duration": "45 minutes to 1 hour",
+        "intro": [
+          "The Mosque of Muhammad Ali is the defining image of Cairo's skyline, with its great domes and two slender minarets above the Citadel. It was built in Ottoman style in the first half of the 19th century, and Muhammad Ali Pasha is buried inside.",
+          "The inner walls are clad in alabaster, which gives it its nickname. In the courtyard stands a clock tower given by King Louis-Philippe of France."
+        ],
+        "highlights": [
+          "The great dome and lamps inside",
+          "Muhammad Ali's tomb",
+          "The courtyard clock tower",
+          "The view of Cairo from the terrace"
+        ],
+        "tips": [
+          "Take your shoes off before entering",
+          "Women cover their hair and everyone wears long clothing",
+          "Visits are outside prayer times"
+        ],
+        "faq": [
+          [
+            "Do I need to enter the Citadel to reach the mosque?",
+            "Yes, the mosque stands inside the Citadel and is covered by the Citadel visit."
+          ],
+          [
+            "What is the story of the clock?",
+            "The courtyard clock tower was a gift from King Louis-Philippe of France to Muhammad Ali."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "sultan-hassan-mosque",
+      "match": "Sultan Hassan Mosque",
+      "type": "islamic",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan",
+      "maps": "Mosque-Madrasa of Sultan Hassan",
+      "near": [
+        "al-rifai-mosque",
+        "cairo-citadel",
+        "ibn-tulun-mosque"
+      ],
+      "ar": {
+        "name": "مسجد ومدرسة السلطان حسن",
+        "area": "ميدان القلعة",
+        "duration": "من 45 دقيقة لساعة",
+        "intro": [
+          "مسجد ومدرسة السلطان حسن من أعظم مباني العصر المملوكي، واتبنى في القرن الـ 14. بوابته عالية جداً، والصحن حواليه أربع إيوانات كبيرة كانت لتدريس المذاهب الأربعة.",
+          "المسجد قصاد مسجد الرفاعي، وتحت القلعة على طول، فالتلاتة بيتعملوا مع بعض."
+        ],
+        "highlights": [
+          "البوابة الضخمة",
+          "الصحن والإيوانات الأربعة",
+          "القبة والضريح"
+        ],
+        "tips": [
+          "لبس محتشم واقلع الجزمة جوه",
+          "زوره مع الرفاعي اللي قصاده"
+        ],
+        "faq": [
+          [
+            "السلطان حسن والرفاعي نفس المكان؟",
+            "لأ، مسجدين قصاد بعض في ميدان القلعة، بينهم شارع صغير."
+          ],
+          [
+            "مناسب للتصوير؟",
+            "جداً، خصوصاً الصحن والإيوانات."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Mosque-Madrasa of Sultan Hassan",
+        "area": "Citadel Square",
+        "duration": "45 minutes to 1 hour",
+        "intro": [
+          "The Mosque-Madrasa of Sultan Hassan is one of the greatest Mamluk buildings, built in the 14th century. Its portal is enormous, and the courtyard is framed by four great iwans once used to teach the four schools of Islamic law.",
+          "It faces the al-Rifa'i Mosque, right below the Citadel, so the three are usually visited together."
+        ],
+        "highlights": [
+          "The towering portal",
+          "The courtyard and four iwans",
+          "The dome and mausoleum"
+        ],
+        "tips": [
+          "Dress modestly and take your shoes off inside",
+          "Visit with al-Rifa'i opposite"
+        ],
+        "faq": [
+          [
+            "Are Sultan Hassan and al-Rifa'i the same place?",
+            "No, they are two mosques facing each other on Citadel Square, across a narrow street."
+          ],
+          [
+            "Is it good for photos?",
+            "Very, especially the courtyard and the iwans."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "al-rifai-mosque",
+      "match": "Al-Rifai Mosque",
+      "type": "islamic",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque",
+      "maps": "Al-Rifa'i Mosque Cairo",
+      "near": [
+        "sultan-hassan-mosque",
+        "cairo-citadel",
+        "muhammad-ali-mosque"
+      ],
+      "ar": {
+        "name": "مسجد الرفاعي",
+        "area": "ميدان القلعة",
+        "duration": "من 30 لـ 45 دقيقة",
+        "intro": [
+          "مسجد الرفاعي اتبنى على مراحل وخلص سنة 1912، وصممه المعماريين عشان يكمل شكل السلطان حسن اللي قصاده.",
+          "فيه مدافن أسرة محمد علي، ومنهم الملك فاروق والخديوي إسماعيل، وكمان مدفون فيه آخر شاه لإيران."
+        ],
+        "highlights": [
+          "المدافن الملكية",
+          "الزخارف والسقف المذهب",
+          "الواجهة قصاد السلطان حسن"
+        ],
+        "tips": [
+          "زوره في نفس الزيارة مع السلطان حسن",
+          "لبس محتشم"
+        ],
+        "faq": [
+          [
+            "مين مدفون في الرفاعي؟",
+            "أفراد من أسرة محمد علي، منهم الملك فاروق والخديوي إسماعيل، وآخر شاه لإيران."
+          ],
+          [
+            "قديم زي السلطان حسن؟",
+            "لأ، الرفاعي من أوائل القرن الـ 20، والسلطان حسن من القرن الـ 14."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Al-Rifa'i Mosque",
+        "area": "Citadel Square",
+        "duration": "30 to 45 minutes",
+        "intro": [
+          "The al-Rifa'i Mosque was built in stages and completed in 1912, designed to complement Sultan Hassan across the street.",
+          "It holds the tombs of Muhammad Ali's family, including King Farouk and Khedive Ismail, as well as the last Shah of Iran."
+        ],
+        "highlights": [
+          "The royal tombs",
+          "The decoration and gilded ceilings",
+          "The façade facing Sultan Hassan"
+        ],
+        "tips": [
+          "See it in the same visit as Sultan Hassan",
+          "Dress modestly"
+        ],
+        "faq": [
+          [
+            "Who is buried in al-Rifa'i?",
+            "Members of Muhammad Ali's dynasty, including King Farouk and Khedive Ismail, and the last Shah of Iran."
+          ],
+          [
+            "Is it as old as Sultan Hassan?",
+            "No. Al-Rifa'i is early 20th century; Sultan Hassan is 14th century."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "ibn-tulun-mosque",
+      "match": "Ibn Tulun Mosque",
+      "type": "islamic",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque",
+      "maps": "Mosque of Ibn Tulun",
+      "near": [
+        "sultan-hassan-mosque",
+        "cairo-citadel",
+        "al-rifai-mosque"
+      ],
+      "ar": {
+        "name": "جامع أحمد بن طولون",
+        "area": "السيدة زينب",
+        "duration": "حوالي 45 دقيقة",
+        "intro": [
+          "جامع ابن طولون اتبنى في القرن الـ 9، وهو أقدم مسجد في القاهرة لسه محتفظ بشكله الأصلي. صحنه واسع جداً وهادي، وحواليه أروقة بعقود من الطوب.",
+          "أشهر حاجة فيه المئذنة اللي سلمها لولبي من بره، وتقدر تطلعها وتشوف المنظر. وجنبه على طول متحف جاير أندرسون."
+        ],
+        "highlights": [
+          "الصحن الواسع",
+          "المئذنة الحلزونية",
+          "الأروقة والعقود",
+          "متحف جاير أندرسون جنبه"
+        ],
+        "tips": [
+          "اطلع المئذنة لو مفيش عندك مشكلة مع السلالم",
+          "المكان هادي ومناسب للتصوير"
+        ],
+        "faq": [
+          [
+            "ابن طولون أقدم مسجد في القاهرة؟",
+            "هو أقدم مسجد في القاهرة لسه بشكله الأصلي. مسجد عمرو بن العاص أقدم، بس اتجدد كتير."
+          ],
+          [
+            "إيه اللي جنبه؟",
+            "متحف جاير أندرسون، بيتين قديمين ملزوقين في الجامع."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Mosque of Ibn Tulun",
+        "area": "Sayeda Zeinab",
+        "duration": "About 45 minutes",
+        "intro": [
+          "The Mosque of Ibn Tulun was built in the 9th century and is the oldest mosque in Cairo that keeps its original form. Its courtyard is vast and calm, surrounded by brick arcades.",
+          "Its landmark is the minaret with an outside spiral staircase, which you can climb for the view. The Gayer-Anderson Museum is right next door."
+        ],
+        "highlights": [
+          "The vast courtyard",
+          "The spiral minaret",
+          "The arcades",
+          "The Gayer-Anderson Museum next door"
+        ],
+        "tips": [
+          "Climb the minaret if stairs are fine for you",
+          "Quiet and great for photos"
+        ],
+        "faq": [
+          [
+            "Is Ibn Tulun the oldest mosque in Cairo?",
+            "It is the oldest in Cairo still in its original form. The Mosque of Amr ibn al-As is older but has been rebuilt many times."
+          ],
+          [
+            "What is next to it?",
+            "The Gayer-Anderson Museum, two old houses joined to the mosque wall."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "al-azhar-mosque",
+      "match": "Al-Azhar Mosque",
+      "type": "islamic",
+      "image": "",
+      "official": "",
+      "maps": "Al-Azhar Mosque Cairo",
+      "near": [
+        "khan-el-khalili",
+        "al-muizz-street",
+        "bab-zuweila"
+      ],
+      "ar": {
+        "name": "الجامع الأزهر",
+        "area": "الأزهر، القاهرة الإسلامية",
+        "duration": "من 30 لـ 45 دقيقة",
+        "intro": [
+          "الجامع الأزهر اتأسس على إيد الفاطميين في القرن الـ 10، وبقى من أقدم الجامعات في العالم ومركز للعلم في العالم الإسلامي.",
+          "مآذنه من عصور مختلفة، وصحنه الرخامي الأبيض من أجمل الأماكن في القاهرة القديمة. وهو قصاد خان الخليلي وجامع الحسين."
+        ],
+        "highlights": [
+          "الصحن الرخامي",
+          "المآذن من عصور مختلفة",
+          "قاعة الصلاة القديمة"
+        ],
+        "tips": [
+          "لبس محتشم، والستات يغطوا شعرهم",
+          "اقلع الجزمة عند الباب",
+          "زوره قبل خان الخليلي، هما جنب بعض"
+        ],
+        "faq": [
+          [
+            "الأزهر جامع ولا جامعة؟",
+            "الاتنين. الجامع هو الأصل، والجامعة اتفرعت منه وبقت من أقدم جامعات العالم."
+          ],
+          [
+            "قريب من خان الخليلي؟",
+            "أيوه، تعدي الشارع بس."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Al-Azhar Mosque",
+        "area": "Al-Azhar, Islamic Cairo",
+        "duration": "30 to 45 minutes",
+        "intro": [
+          "Al-Azhar Mosque was founded by the Fatimids in the 10th century and grew into one of the oldest universities in the world and a centre of learning for the Islamic world.",
+          "Its minarets come from different eras, and its white marble courtyard is one of the loveliest spaces in old Cairo. It faces Khan el-Khalili and the Al-Hussein Mosque."
+        ],
+        "highlights": [
+          "The marble courtyard",
+          "Minarets from different eras",
+          "The old prayer hall"
+        ],
+        "tips": [
+          "Dress modestly; women cover their hair",
+          "Take your shoes off at the door",
+          "Visit before Khan el-Khalili: they are side by side"
+        ],
+        "faq": [
+          [
+            "Is Al-Azhar a mosque or a university?",
+            "Both. The mosque came first, and the university grew from it into one of the oldest in the world."
+          ],
+          [
+            "Is it close to Khan el-Khalili?",
+            "Yes, just across the street."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "khan-el-khalili",
+      "match": "Khan el-Khalili",
+      "type": "market",
+      "image": "/media/place-khan-el-khalili.webp",
+      "official": "",
+      "maps": "Khan el-Khalili",
+      "near": [
+        "al-muizz-street",
+        "al-azhar-mosque",
+        "bab-zuweila"
+      ],
+      "ar": {
+        "name": "خان الخليلي",
+        "area": "الحسين، القاهرة الإسلامية",
+        "duration": "من ساعة ونص لساعتين",
+        "intro": [
+          "خان الخليلي أشهر سوق في القاهرة، وبدأ كخان للتجار في القرن الـ 14. حواري ضيقة مليانة محلات نحاس وفضة وفوانيس وتوابل وهدايا.",
+          "وسط السوق قهوة الفيشاوي التاريخية، وجنبه جامع الحسين والجامع الأزهر، وبيوصلك لشارع المعز."
+        ],
+        "highlights": [
+          "حواري السوق القديمة",
+          "قهوة الفيشاوي",
+          "الفوانيس والنحاس والفضة",
+          "باب البادستان"
+        ],
+        "tips": [
+          "الفصال عادي هنا، اتفق على السعر قبل ما تشتري",
+          "الليل أحلى وأبرد، والسوق منوّر",
+          "خلي بالك من حاجتك في الزحمة"
+        ],
+        "faq": [
+          [
+            "أروح خان الخليلي إمتى؟",
+            "العصر أو بالليل أحلى، الجو أبرد والسوق مليان حياة."
+          ],
+          [
+            "أجمعه مع إيه؟",
+            "شارع المعز والأزهر، كلهم ماشي من بعض."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Khan el-Khalili",
+        "area": "Al-Hussein, Islamic Cairo",
+        "duration": "1.5 to 2 hours",
+        "intro": [
+          "Khan el-Khalili is Cairo's most famous bazaar, which began as a merchants' khan in the 14th century. Its narrow lanes are packed with copper, silver, lanterns, spices and gifts.",
+          "In the middle is the historic El Fishawy café, with the Al-Hussein and Al-Azhar mosques next door, and the lanes lead into Al-Muizz Street."
+        ],
+        "highlights": [
+          "The old bazaar lanes",
+          "El Fishawy café",
+          "Lanterns, copper and silver",
+          "The Badestan gate"
+        ],
+        "tips": [
+          "Bargaining is normal: agree the price before you buy",
+          "Evenings are cooler and the market is lit up",
+          "Watch your belongings in the crowds"
+        ],
+        "faq": [
+          [
+            "When is the best time to go?",
+            "Late afternoon or evening: it is cooler and the bazaar is lively."
+          ],
+          [
+            "What can I combine it with?",
+            "Al-Muizz Street and Al-Azhar, all within walking distance."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "al-muizz-street",
+      "match": "Al-Muizz Street",
+      "type": "islamic",
+      "image": "/media/place-al-aqmar-mosque.webp",
+      "official": "https://egymonuments.gov.eg/en/archaeological-sites/al-muizz-street",
+      "maps": "Al-Muizz Street Cairo",
+      "near": [
+        "khan-el-khalili",
+        "bab-zuweila",
+        "al-azhar-mosque"
+      ],
+      "ar": {
+        "name": "شارع المعز لدين الله",
+        "area": "الجمالية، القاهرة الفاطمية",
+        "duration": "من ساعة ونص لساعتين",
+        "intro": [
+          "شارع المعز كان الشارع الرئيسي للقاهرة الفاطمية، من باب الفتوح في الشمال لحد باب زويلة في الجنوب. ويعتبر من أغنى شوارع العالم بآثار العصور الإسلامية.",
+          "على الشارع مجموعة السلطان قلاوون، ومسجد الأقمر، وبيت السحيمي، وغيرهم كتير. وجزء كبير منه للمشي بس."
+        ],
+        "highlights": [
+          "مجموعة السلطان قلاوون",
+          "مسجد الأقمر",
+          "بيت السحيمي",
+          "باب الفتوح وباب النصر"
+        ],
+        "tips": [
+          "امشي من الشمال للجنوب وخلّص عند خان الخليلي",
+          "بالليل الشارع منوّر وجميل",
+          "البس جزمة مريحة"
+        ],
+        "faq": [
+          [
+            "الشارع طوله قد إيه؟",
+            "حوالي كيلو، من باب الفتوح لباب زويلة، وبيتمشي بسهولة."
+          ],
+          [
+            "السواق بيوصلني لفين؟",
+            "بينزلك عند باب الفتوح وبيستناك عند الأزهر أو باب زويلة، فمتمشيش الطريق مرتين."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Al-Muizz Street",
+        "area": "Gamaleya, Fatimid Cairo",
+        "duration": "1.5 to 2 hours",
+        "intro": [
+          "Al-Muizz Street was the main avenue of Fatimid Cairo, running from Bab al-Futuh in the north to Bab Zuweila in the south. It is considered one of the richest streets in the world for medieval Islamic monuments.",
+          "Along it stand the Qalawun Complex, the al-Aqmar Mosque, Bayt al-Suhaymi and many more. A large part is pedestrian."
+        ],
+        "highlights": [
+          "The Qalawun Complex",
+          "The al-Aqmar Mosque",
+          "Bayt al-Suhaymi",
+          "Bab al-Futuh and Bab al-Nasr"
+        ],
+        "tips": [
+          "Walk north to south and finish at Khan el-Khalili",
+          "In the evening the street is beautifully lit",
+          "Wear comfortable shoes"
+        ],
+        "faq": [
+          [
+            "How long is the street?",
+            "About one kilometre from Bab al-Futuh to Bab Zuweila, easy to walk."
+          ],
+          [
+            "Where does the driver drop me?",
+            "At Bab al-Futuh, then waits near Al-Azhar or Bab Zuweila so you never walk the same way twice."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "bab-zuweila",
+      "match": "Bab Zuweila",
+      "type": "islamic",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/monuments/bab-zuwayla",
+      "maps": "Bab Zuweila Cairo",
+      "near": [
+        "al-muizz-street",
+        "khan-el-khalili",
+        "al-azhar-mosque"
+      ],
+      "ar": {
+        "name": "باب زويلة",
+        "area": "الدرب الأحمر",
+        "duration": "من 30 لـ 45 دقيقة",
+        "intro": [
+          "باب زويلة واحد من آخر بوابات سور القاهرة الفاطمية اللي لسه موجودة، واتبنى في القرن الـ 11 في الطرف الجنوبي لشارع المعز.",
+          "فوق البوابة مئذنتين لجامع المؤيد شيخ اللي جنبها، وتقدر تطلع فوق وتشوف منظر من أحلى مناظر القاهرة القديمة."
+        ],
+        "highlights": [
+          "البوابة الفاطمية",
+          "الطلوع فوق المآذن",
+          "المنظر على القاهرة القديمة",
+          "جامع المؤيد شيخ جنبها"
+        ],
+        "tips": [
+          "السلالم كتير وضيقة",
+          "خليها آخر محطة في شارع المعز"
+        ],
+        "faq": [
+          [
+            "ينفع أطلع فوق باب زويلة؟",
+            "أيوه، والمنظر من فوق المآذن يستاهل الطلعة."
+          ],
+          [
+            "فين بالنسبة لخان الخليلي؟",
+            "جنوب خان الخليلي، في آخر شارع المعز، مشي قصير."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Bab Zuweila",
+        "area": "Darb al-Ahmar",
+        "duration": "30 to 45 minutes",
+        "intro": [
+          "Bab Zuweila is one of the last surviving gates of the Fatimid city wall, built in the 11th century at the southern end of Al-Muizz Street.",
+          "Above the gate rise the two minarets of the Mosque of al-Mu'ayyad next door, and you can climb up for one of the best views of old Cairo."
+        ],
+        "highlights": [
+          "The Fatimid gate",
+          "Climbing the minarets",
+          "The view over old Cairo",
+          "The Mosque of al-Mu'ayyad next door"
+        ],
+        "tips": [
+          "The stairs are many and narrow",
+          "Make it the last stop of Al-Muizz Street"
+        ],
+        "faq": [
+          [
+            "Can I climb Bab Zuweila?",
+            "Yes, and the view from the minarets is worth the climb."
+          ],
+          [
+            "Where is it from Khan el-Khalili?",
+            "South of the bazaar, at the end of Al-Muizz Street, a short walk."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "hanging-church",
+      "match": "The Hanging Church",
+      "type": "coptic",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/monuments/the-hanging-church",
+      "maps": "The Hanging Church Cairo",
+      "near": [
+        "amr-ibn-al-as-mosque",
+        "nmec",
+        "egyptian-museum-tahrir"
+      ],
+      "ar": {
+        "name": "الكنيسة المعلقة",
+        "area": "مصر القديمة",
+        "duration": "من 30 لـ 45 دقيقة",
+        "intro": [
+          "الكنيسة المعلقة من أقدم كنايس مصر، واسمها جاي من إنها مبنية فوق بوابة حصن بابليون الروماني، فصحنها معلق فوق الممر.",
+          "جواها سقف خشب شكله زي سفينة نوح، ومنبر رخام، وأيقونات قديمة. وهي جزء من مجمع الأديان في مصر القديمة، جنب المتحف القبطي وكنيسة أبو سرجة ومعبد بن عزرا."
+        ],
+        "highlights": [
+          "السلم والمدخل",
+          "السقف الخشب",
+          "المنبر الرخام والأيقونات",
+          "مجمع الأديان حواليها"
+        ],
+        "tips": [
+          "لبس محتشم",
+          "اجمعها مع المتحف القبطي ومسجد عمرو بن العاص في نفس المشوار"
+        ],
+        "faq": [
+          [
+            "ليه اسمها المعلقة؟",
+            "لأنها متبنية فوق بوابة حصن بابليون، فكانت باينة معلقة فوق الممر."
+          ],
+          [
+            "إيه اللي جنبها؟",
+            "المتحف القبطي، وكنيسة أبو سرجة، ومعبد بن عزرا، ومسجد عمرو بن العاص."
+          ]
+        ]
+      },
+      "en": {
+        "name": "The Hanging Church",
+        "area": "Old Cairo",
+        "duration": "30 to 45 minutes",
+        "intro": [
+          "The Hanging Church is one of the oldest churches in Egypt. Its name comes from being built on top of a gatehouse of the Roman Babylon Fortress, so its nave seems suspended over the passage.",
+          "Inside are a wooden ceiling shaped like Noah's Ark, a marble pulpit and old icons. It is part of the religious complex of Old Cairo, near the Coptic Museum, the Church of St. Sergius and the Ben Ezra Synagogue."
+        ],
+        "highlights": [
+          "The stairway and entrance",
+          "The wooden ceiling",
+          "The marble pulpit and icons",
+          "The religious complex around it"
+        ],
+        "tips": [
+          "Dress modestly",
+          "Pair it with the Coptic Museum and the Mosque of Amr ibn al-As in the same outing"
+        ],
+        "faq": [
+          [
+            "Why is it called the Hanging Church?",
+            "Because it was built over a gatehouse of the Babylon Fortress, so it seemed to hang above the passage."
+          ],
+          [
+            "What is next to it?",
+            "The Coptic Museum, the Church of St. Sergius, the Ben Ezra Synagogue and the Mosque of Amr ibn al-As."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "amr-ibn-al-as-mosque",
+      "match": "Mosque of Amr ibn al-As",
+      "type": "islamic",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/monuments/the-mosque-of-amr-ibn-al-as",
+      "maps": "Mosque of Amr ibn al-As",
+      "near": [
+        "hanging-church",
+        "nmec",
+        "ibn-tulun-mosque"
+      ],
+      "ar": {
+        "name": "جامع عمرو بن العاص",
+        "area": "مصر القديمة",
+        "duration": "حوالي 30 دقيقة",
+        "intro": [
+          "جامع عمرو بن العاص أول مسجد اتبنى في مصر وفي أفريقيا، في القرن الـ 7 بعد الفتح الإسلامي، في مدينة الفسطاط.",
+          "المسجد اتجدد ووسعوه كتير على مر القرون، فشكله النهارده مش الأصلي، بس مكانه وتاريخه هما المهمين. وهو جنب مجمع الأديان في مصر القديمة."
+        ],
+        "highlights": [
+          "الصحن الواسع والأعمدة",
+          "تاريخه كأول مسجد في أفريقيا",
+          "قربه من مجمع الأديان"
+        ],
+        "tips": [
+          "لبس محتشم واقلع الجزمة",
+          "خليه في نفس مشوار الكنيسة المعلقة ومتحف الحضارة"
+        ],
+        "faq": [
+          [
+            "ده أقدم مسجد في مصر؟",
+            "أيوه، أول مسجد اتبنى في مصر، بس المبنى الحالي اتجدد كتير."
+          ],
+          [
+            "قريب من الكنيسة المعلقة؟",
+            "أيوه، الاتنين في مصر القديمة ومسافة قصيرة."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Mosque of Amr ibn al-As",
+        "area": "Old Cairo",
+        "duration": "About 30 minutes",
+        "intro": [
+          "The Mosque of Amr ibn al-As was the first mosque built in Egypt and in Africa, in the 7th century after the Islamic conquest, in the city of Fustat.",
+          "It has been rebuilt and enlarged many times over the centuries, so what you see is not the original building, but its place and history are what matter. It sits beside the religious complex of Old Cairo."
+        ],
+        "highlights": [
+          "The wide courtyard and columns",
+          "Its history as Africa's first mosque",
+          "Its closeness to the religious complex"
+        ],
+        "tips": [
+          "Dress modestly and take your shoes off",
+          "Visit on the same outing as the Hanging Church and the Museum of Civilization"
+        ],
+        "faq": [
+          [
+            "Is this the oldest mosque in Egypt?",
+            "Yes, it was the first mosque built in Egypt, but the present building has been rebuilt many times."
+          ],
+          [
+            "Is it close to the Hanging Church?",
+            "Yes, both are in Old Cairo, a short distance apart."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "baron-empain-palace",
+      "match": "Baron Empain Palace",
+      "type": "museum",
+      "image": "/media/place-baron-palace.webp",
+      "official": "https://egymonuments.gov.eg/monuments/baron-empain-palace/",
+      "maps": "Baron Empain Palace",
+      "near": [
+        "egyptian-museum-tahrir",
+        "khan-el-khalili",
+        "nmec"
+      ],
+      "ar": {
+        "name": "قصر البارون إمبان",
+        "area": "مصر الجديدة",
+        "duration": "حوالي ساعة",
+        "intro": [
+          "قصر البارون اتبنى في أوائل القرن الـ 20 للبارون البلجيكي إدوار إمبان، اللي أسس حي مصر الجديدة. تصميمه مستوحى من المعابد الهندية والكمبودية، ومختلف عن أي مبنى تاني في القاهرة.",
+          "القصر اترمم وفتح كمتحف بيحكي تاريخ مصر الجديدة، وحواليه جنينة واسعة."
+        ],
+        "highlights": [
+          "الواجهة المنحوتة",
+          "البرج والسطح",
+          "معرض تاريخ مصر الجديدة",
+          "الجنينة"
+        ],
+        "tips": [
+          "قريب من المطار، فينفع يبقى أول أو آخر محطة في رحلتك",
+          "نور الصبح أحلى للصور"
+        ],
+        "faq": [
+          [
+            "القصر مفتوح للزيارة؟",
+            "أيوه، اترمم وفتح كمتحف. راجع الموقع الرسمي قبل ما تروح."
+          ],
+          [
+            "قريب من المطار؟",
+            "أيوه، مصر الجديدة جنب مطار القاهرة، فسهل تزوره يوم الوصول أو السفر."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Baron Empain Palace",
+        "area": "Heliopolis",
+        "duration": "About 1 hour",
+        "intro": [
+          "The Baron Empain Palace was built in the early 20th century for the Belgian Baron Édouard Empain, founder of the Heliopolis district. Its design draws on Hindu and Cambodian temples and looks like nothing else in Cairo.",
+          "The palace has been restored and opened as a museum on the history of Heliopolis, set in wide gardens."
+        ],
+        "highlights": [
+          "The carved façade",
+          "The tower and roof terrace",
+          "The Heliopolis history exhibition",
+          "The gardens"
+        ],
+        "tips": [
+          "It is near the airport, so it works as a first or last stop of your trip",
+          "Morning light is best for photos"
+        ],
+        "faq": [
+          [
+            "Is the palace open to visitors?",
+            "Yes, it was restored and opened as a museum. Check the official website before you go."
+          ],
+          [
+            "Is it close to the airport?",
+            "Yes, Heliopolis is next to Cairo Airport, so it is easy to visit on arrival or departure day."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "museum-of-islamic-art",
+      "match": "Museum of Islamic Art",
+      "type": "museum",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art",
+      "maps": "Museum of Islamic Art Cairo",
+      "near": [
+        "bab-zuweila",
+        "al-muizz-street",
+        "egyptian-museum-tahrir"
+      ],
+      "ar": {
+        "name": "متحف الفن الإسلامي",
+        "area": "باب الخلق",
+        "duration": "من ساعة ونص لساعتين",
+        "intro": [
+          "متحف الفن الإسلامي في باب الخلق من أكبر متاحف الفن الإسلامي في العالم، وافتتح أوائل القرن الـ 20.",
+          "فيه قطع من مصر وبلاد تانية كتير: مشكاوات زجاج، وسجاد، وخشب مطعم، ومخطوطات، وأدوات علمية. واترمم وفتح من جديد بعد ما اتضرر في 2014."
+        ],
+        "highlights": [
+          "المشكاوات الزجاج المملوكية",
+          "الخشب والأبواب المطعمة",
+          "المخطوطات والمصاحف",
+          "الأدوات العلمية"
+        ],
+        "tips": [
+          "مناسب جداً لو الجو حر برا",
+          "قريب من باب زويلة، فاجمعهم"
+        ],
+        "faq": [
+          [
+            "المتحف مناسب للأطفال؟",
+            "أيوه، القاعات منظمة والقطع ملونة ومتنوعة."
+          ],
+          [
+            "أجمعه مع إيه؟",
+            "باب زويلة وشارع المعز، أو المتحف المصري في التحرير."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Museum of Islamic Art",
+        "area": "Bab al-Khalq",
+        "duration": "1.5 to 2 hours",
+        "intro": [
+          "The Museum of Islamic Art in Bab al-Khalq is one of the largest museums of Islamic art in the world, opened in the early 20th century.",
+          "It holds pieces from Egypt and many other lands: glass mosque lamps, carpets, inlaid woodwork, manuscripts and scientific instruments. It was restored and reopened after damage in 2014."
+        ],
+        "highlights": [
+          "Mamluk glass mosque lamps",
+          "Inlaid wood and doors",
+          "Manuscripts and Qurans",
+          "Scientific instruments"
+        ],
+        "tips": [
+          "A great choice when it is hot outside",
+          "Close to Bab Zuweila, so combine them"
+        ],
+        "faq": [
+          [
+            "Is it good for children?",
+            "Yes, the galleries are well organised and the pieces are colourful and varied."
+          ],
+          [
+            "What can I combine it with?",
+            "Bab Zuweila and Al-Muizz Street, or the Egyptian Museum in Tahrir."
+          ]
+        ]
+      }
+    }
+  ]
+}
