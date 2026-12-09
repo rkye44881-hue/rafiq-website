@@ -1527,7 +1527,7 @@ p,li,.sub,.meta,small{color:inherit}
   .hdr .nav .mm-card{background:linear-gradient(145deg,rgba(16,63,73,.86),rgba(66,118,111,.78));border:1px solid rgba(220,203,178,.55);box-shadow:0 10px 24px rgba(11,47,55,.22),inset 0 1px 0 rgba(255,255,255,.18)}
   .mm-card:active{background:rgba(11,47,55,.92)}
   .mm-card b{color:#F7F5EF;font-size:1rem;font-weight:700}
-  .mm-card small{color:#E9DCC8;font-size:.84rem;font-weight:500;line-height:1.45}
+  .mm-card small{color:#F7F5EF;font-size:.84rem;font-weight:500;line-height:1.45}
   .mm-ic{background:rgba(247,245,239,.14);color:#F1D48A;box-shadow:inset 0 0 0 1px rgba(220,203,178,.45)}
   .mm-more-h{color:#103F49;font-weight:700}
   .hdr.open .nav{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
