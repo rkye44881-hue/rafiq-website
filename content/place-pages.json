@@ -4114,7 +4114,84 @@
           ]
         ],
         "imageAlt": "Il viale del giardino fiancheggiato da palme del Palazzo del Principe Mohamed Ali a Manial"
-      }
+      },
+      "gallery": [
+        {
+          "src": "/media/manial/ceiling.webp",
+          "ar": "سقف خشب مزخرف ومذهّب في قاعة من قاعات القصر",
+          "en": "A carved and gilded wooden ceiling in one of the halls",
+          "fr": "Un plafond en bois sculpté et doré dans l'une des salles",
+          "de": "Eine geschnitzte, vergoldete Holzdecke in einem der Säle",
+          "it": "Un soffitto in legno intagliato e dorato in una delle sale"
+        },
+        {
+          "src": "/media/manial/inlay.webp",
+          "ar": "نجمة هندسية مطعّمة بالصدف على باب خشب",
+          "en": "A geometric star inlaid with mother-of-pearl on a wooden door",
+          "fr": "Une étoile géométrique incrustée de nacre sur une porte en bois",
+          "de": "Ein geometrischer Stern mit Perlmutt-Intarsien auf einer Holztür",
+          "it": "Una stella geometrica intarsiata di madreperla su una porta di legno"
+        },
+        {
+          "src": "/media/manial/inlaid-table.webp",
+          "ar": "ترابيزة مطعّمة وأرضية خشب بأشكال هندسية",
+          "en": "An inlaid side table on a geometric wooden floor",
+          "fr": "Une table incrustée sur un parquet géométrique",
+          "de": "Ein Beistelltisch mit Intarsien auf geometrischem Holzboden",
+          "it": "Un tavolino intarsiato su un pavimento in legno geometrico"
+        },
+        {
+          "src": "/media/manial/hall-carpet.webp",
+          "ar": "قاعة بسجادة وقعدة عربي وحيطان قيشاني أزرق",
+          "en": "A hall with a carpet, floor cushions and blue tiled walls",
+          "fr": "Une salle avec tapis, coussins au sol et murs de faïence bleue",
+          "de": "Ein Saal mit Teppich, Sitzkissen und blau gefliesten Wänden",
+          "it": "Una sala con tappeto, cuscini a terra e pareti di piastrelle blu"
+        },
+        {
+          "src": "/media/manial/marble-bust.webp",
+          "ar": "تمثال نصفي من الرخام وسط حيطان قيشاني ورخام ملوّن",
+          "en": "A marble bust framed by tiles and coloured marble",
+          "fr": "Un buste en marbre entouré de faïences et de marbres colorés",
+          "de": "Eine Marmorbüste zwischen Fliesen und farbigem Marmor",
+          "it": "Un busto in marmo tra piastrelle e marmi colorati"
+        },
+        {
+          "src": "/media/manial/salon.webp",
+          "ar": "صالون بكراسي جلد ولوحات زيتية تحت سقف مزخرف",
+          "en": "A salon with leather chairs and oil paintings under a decorated ceiling",
+          "fr": "Un salon avec fauteuils en cuir et tableaux sous un plafond décoré",
+          "de": "Ein Salon mit Ledersesseln und Ölgemälden unter einer verzierten Decke",
+          "it": "Un salotto con poltrone in pelle e dipinti a olio sotto un soffitto decorato"
+        },
+        {
+          "src": "/media/manial/carved-chair.webp",
+          "ar": "كرسي خشب مشغول جنب الحيطة القيشاني",
+          "en": "A carved wooden chair beside a tiled wall",
+          "fr": "Un fauteuil en bois sculpté près d’un mur de faïence",
+          "de": "Ein geschnitzter Holzstuhl an einer gefliesten Wand",
+          "it": "Una sedia in legno intagliato accanto a una parete piastrellata"
+        },
+        {
+          "src": "/media/manial/guest-staircase.webp",
+          "ar": "السلم الخشب المشغول في مبنى الاستقبال",
+          "en": "The carved wooden staircase in the reception building",
+          "fr": "L'escalier en bois sculpté du bâtiment de réception",
+          "de": "Die geschnitzte Holztreppe im Empfangsgebäude",
+          "it": "La scala in legno intagliato dell'edificio di ricevimento"
+        },
+        {
+          "src": "/media/manial/guest-balcony.webp",
+          "ar": "من البلكونة: ممشى الحديقة والنخل",
+          "en": "From a balcony: the garden path and palm trees",
+          "fr": "Depuis un balcon : l'allée du jardin et les palmiers",
+          "de": "Vom Balkon: der Gartenweg und die Palmen",
+          "it": "Da un balcone: il viale del giardino e le palme"
+        }
+      ],
+      "videos": [
+        "manial-palace-video"
+      ]
     },
     {
       "slug": "abdeen-palace",
