@@ -1695,3 +1695,5 @@ p,li,.sub,.meta,small{color:inherit}
 .map-near a{text-decoration:none;color:#103F49;display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline}
 .map-near small{color:#5b6b70}.map-near .err{list-style:none;margin-inline-start:-22px;color:#9A4C26}
 @media (max-width:700px){.day-cards{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.day-card{scroll-snap-align:start}}
+.map-near{margin:0 0 10px}.map-near .wait{list-style:none;margin-inline-start:-22px;color:#5b6b70}
+.map-near,.cv-map{scroll-margin-top:84px}
