@@ -1522,14 +1522,13 @@ p,li,.sub,.meta,small{color:inherit}
   .mm-more-h{color:#356660}
 }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){@media (max-width:980px){.hdr.open .nav{background:#F7F5EF}.hdr .nav .mm-card{background:#fff}}}
-/* mobile menu v5: clearer text — denser glass panel, near-solid cards, darker and larger captions, room above the browser bar */
+/* mobile menu v5: keep the glass panel; cards become dark petrol glass with cream text so they read on any background */
 @media (max-width:980px){
-  .hdr.open .nav{background:linear-gradient(160deg,rgba(247,245,239,.94),rgba(247,245,239,.88)),radial-gradient(circle at 100% 0,rgba(154,76,38,.14),transparent 45%),radial-gradient(circle at 0 100%,rgba(66,118,111,.16),transparent 50%);padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
-  .hdr .nav .mm-card{background:rgba(255,255,255,.96);border:1px solid #DCCBB2;box-shadow:0 6px 16px rgba(11,47,55,.08)}
-  .mm-card b{color:#103F49;font-size:1rem;font-weight:700}
-  .mm-card small{color:#3E4F55;font-size:.84rem;font-weight:500;line-height:1.45}
-  .mm-book small{color:#F1E7D8;font-size:.86rem}
-  .mm-more-h{color:#103F49;font-size:.92rem;font-weight:700}
-  .hdr .nav .mm-more a{background:#fff;border:1px solid #DCCBB2;color:#103F49;font-size:.88rem}
-  .hdr .nav .mm-call{background:#fff}
+  .hdr .nav .mm-card{background:linear-gradient(145deg,rgba(16,63,73,.86),rgba(66,118,111,.78));border:1px solid rgba(220,203,178,.55);box-shadow:0 10px 24px rgba(11,47,55,.22),inset 0 1px 0 rgba(255,255,255,.18)}
+  .mm-card:active{background:rgba(11,47,55,.92)}
+  .mm-card b{color:#F7F5EF;font-size:1rem;font-weight:700}
+  .mm-card small{color:#E9DCC8;font-size:.84rem;font-weight:500;line-height:1.45}
+  .mm-ic{background:rgba(247,245,239,.14);color:#F1D48A;box-shadow:inset 0 0 0 1px rgba(220,203,178,.45)}
+  .mm-more-h{color:#103F49;font-weight:700}
+  .hdr.open .nav{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 }
