@@ -1,6 +1,137 @@
 {
   "photos": [
     {
+      "slug": "manial-palace-garden",
+      "category": "cairo",
+      "caption": {
+        "ar": "قصر المنيل · ممشى الحديقة بين النخيل لحد مبنى القصر",
+        "en": "Manial Palace · The garden path between palms up to the palace",
+        "fr": "Palais de Manial · L'allée du jardin entre les palmiers jusqu'au palais",
+        "de": "Manial-Palast · Der Gartenweg zwischen Palmen zum Palast",
+        "it": "Palazzo Manial · Il viale del giardino tra le palme fino al palazzo"
+      },
+      "place": "manial-palace"
+    },
+    {
+      "slug": "muhammad-ali-mosque-citadel",
+      "category": "cairo",
+      "caption": {
+        "ar": "مسجد محمد علي فوق القلعة",
+        "en": "Muhammad Ali Mosque on the Citadel",
+        "fr": "La mosquée de Mohamed Ali sur la Citadelle",
+        "de": "Die Muhammad-Ali-Moschee auf der Zitadelle",
+        "it": "La moschea di Muhammad Ali sulla Cittadella"
+      },
+      "place": "muhammad-ali-mosque"
+    },
+    {
+      "slug": "great-sphinx-giza",
+      "category": "giza",
+      "caption": {
+        "ar": "أبو الهول وجنبه الهرم في الجيزة",
+        "en": "The Great Sphinx with a pyramid behind, Giza",
+        "fr": "Le Grand Sphinx devant une pyramide, Gizeh",
+        "de": "Die Große Sphinx vor einer Pyramide, Gizeh",
+        "it": "La Grande Sfinge con una piramide dietro, Giza"
+      },
+      "place": "giza-pyramids"
+    },
+    {
+      "slug": "khafre-pyramid-giza",
+      "category": "giza",
+      "caption": {
+        "ar": "هرم خفرع في الجيزة",
+        "en": "The Pyramid of Khafre, Giza",
+        "fr": "La pyramide de Khéphren, Gizeh",
+        "de": "Die Chephren-Pyramide, Gizeh",
+        "it": "La piramide di Chefren, Giza"
+      },
+      "place": "giza-pyramids",
+      "strip": false
+    },
+    {
+      "slug": "kom-el-dikka-roman-theatre",
+      "category": "alexandria",
+      "caption": {
+        "ar": "مدرجات المسرح الروماني في كوم الدكة، الإسكندرية",
+        "en": "Roman theatre seats at Kom el-Dikka, Alexandria",
+        "fr": "Les gradins du théâtre romain de Kom el-Dikka, Alexandrie",
+        "de": "Sitzreihen des römischen Theaters in Kom el-Dikka, Alexandria",
+        "it": "Le gradinate del teatro romano di Kom el-Dikka, Alessandria"
+      }
+    },
+    {
+      "slug": "kom-el-dikka-columns",
+      "category": "alexandria",
+      "caption": {
+        "ar": "أعمدة وآثار رومانية في كوم الدكة، الإسكندرية",
+        "en": "Roman columns and ruins at Kom el-Dikka, Alexandria",
+        "fr": "Colonnes et ruines romaines à Kom el-Dikka, Alexandrie",
+        "de": "Römische Säulen und Ruinen in Kom el-Dikka, Alexandria",
+        "it": "Colonne e rovine romane a Kom el-Dikka, Alessandria"
+      },
+      "strip": false
+    },
+    {
+      "slug": "kom-el-dikka-baths",
+      "category": "alexandria",
+      "caption": {
+        "ar": "بقايا الحمامات الرومانية في كوم الدكة",
+        "en": "Remains of the Roman baths at Kom el-Dikka",
+        "fr": "Vestiges des thermes romains de Kom el-Dikka",
+        "de": "Reste der römischen Bäder in Kom el-Dikka",
+        "it": "Resti delle terme romane di Kom el-Dikka"
+      },
+      "strip": false
+    },
+    {
+      "slug": "kom-el-dikka-granite-sphinx",
+      "category": "alexandria",
+      "caption": {
+        "ar": "تمثال أبو الهول من الجرانيت في كوم الدكة، الإسكندرية",
+        "en": "A granite sphinx at Kom el-Dikka, Alexandria",
+        "fr": "Un sphinx en granit à Kom el-Dikka, Alexandrie",
+        "de": "Eine Granitsphinx in Kom el-Dikka, Alexandria",
+        "it": "Una sfinge di granito a Kom el-Dikka, Alessandria"
+      }
+    },
+    {
+      "slug": "kom-el-dikka-limestone-sphinx",
+      "category": "alexandria",
+      "caption": {
+        "ar": "تمثال أبو الهول من الحجر الجيري عن قرب، كوم الدكة",
+        "en": "A limestone sphinx up close, Kom el-Dikka",
+        "fr": "Un sphinx en calcaire de près, Kom el-Dikka",
+        "de": "Eine Kalksteinsphinx aus der Nähe, Kom el-Dikka",
+        "it": "Una sfinge in calcare da vicino, Kom el-Dikka"
+      },
+      "strip": false
+    },
+    {
+      "slug": "kom-el-dikka-obelisk",
+      "category": "alexandria",
+      "caption": {
+        "ar": "جزء من مسلة في المتحف المفتوح بكوم الدكة",
+        "en": "Part of an obelisk in the open-air museum at Kom el-Dikka",
+        "fr": "Fragment d'obélisque au musée en plein air de Kom el-Dikka",
+        "de": "Teil eines Obelisken im Freilichtmuseum von Kom el-Dikka",
+        "it": "Frammento di obelisco nel museo all'aperto di Kom el-Dikka"
+      },
+      "strip": false
+    },
+    {
+      "slug": "kom-el-dikka-sphinx-row",
+      "category": "alexandria",
+      "caption": {
+        "ar": "صف تماثيل في المتحف المفتوح بكوم الدكة",
+        "en": "A row of statues in the open-air museum at Kom el-Dikka",
+        "fr": "Une rangée de statues au musée en plein air de Kom el-Dikka",
+        "de": "Eine Reihe von Statuen im Freilichtmuseum von Kom el-Dikka",
+        "it": "Una fila di statue nel museo all'aperto di Kom el-Dikka"
+      },
+      "strip": false
+    },
+    {
       "slug": "place-grand-egyptian-museum",
       "category": "museums",
       "place": "grand-egyptian-museum",

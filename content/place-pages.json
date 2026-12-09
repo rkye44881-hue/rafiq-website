@@ -1703,7 +1703,7 @@
       "slug": "manial-palace",
       "match": "Manial Palace Museum",
       "type": "museum",
-      "image": "",
+      "image": "/media/place-manial.webp",
       "official": "https://egymonuments.gov.eg/en/museums/manial-palace-museum",
       "maps": "Manial Palace Museum Cairo",
       "near": [
@@ -1740,7 +1740,8 @@
             "أجمعه مع إيه؟",
             "المنيل قريب من مصر القديمة ومتحف الحضارة، فينفع تعملهم مع بعض في يوم واحد مع السواق."
           ]
-        ]
+        ],
+        "imageAlt": "ممشى حديقة قصر الأمير محمد علي بالمنيل بين النخيل"
       },
       "en": {
         "name": "Manial Palace (Prince Mohamed Ali Palace)",
@@ -1771,8 +1772,10 @@
             "What can I combine it with?",
             "Manial is close to Old Cairo and the NMEC, so they make an easy day together with a driver."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "The palm-lined garden path of Prince Mohamed Ali Palace in Manial"
+      },
+      "imageTall": true
     },
     {
       "slug": "abdeen-palace",
