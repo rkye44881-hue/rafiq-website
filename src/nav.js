@@ -14,3 +14,12 @@
   var tick = function () { el.querySelector("b").textContent = f.format(new Date()); };
   tick(); el.hidden = false; setInterval(tick, 20000);
 })();
+
+/* owner rule 2026-12-09: no download option on site videos (hides the browser's download button and the right-click menu on videos) */
+(function () {
+  var fix = function (v) { if (v.dataset.nodl) return; v.dataset.nodl = "1"; v.setAttribute("controlsList", "nodownload noplaybackrate"); v.setAttribute("disablePictureInPicture", ""); v.setAttribute("disableRemotePlayback", ""); };
+  var all = function () { Array.prototype.forEach.call(document.querySelectorAll("video"), fix); };
+  all();
+  document.addEventListener("contextmenu", function (e) { if (e.target && e.target.closest && e.target.closest("video")) e.preventDefault(); });
+  if (window.MutationObserver) new MutationObserver(all).observe(document.documentElement, { childList: true, subtree: true });
+})();

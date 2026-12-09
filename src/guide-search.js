@@ -69,4 +69,7 @@
   }
   box.addEventListener("input", run);
   box.addEventListener("search", run);
+  /* /guide/?q=… (from the home page search) opens the guide already searched */
+  var q0 = ""; try { q0 = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
+  if (q0) { box.value = q0; run(); var hit = document.querySelector(".gplace:not([hidden]), .pp-card:not([hidden]), .enc-ch:not([hidden])"); (hit || box).scrollIntoView({ block: "start" }); }
 })();
