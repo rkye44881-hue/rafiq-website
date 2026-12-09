@@ -5008,5 +5008,180 @@
         "imageAlt": "La Cattedrale della Natività di Cristo e il suo campanile"
       }
     }
+  ],
+  "days": [
+    {
+      "id": "pyramids-gem",
+      "stops": [
+        "giza-pyramids",
+        "grand-egyptian-museum"
+      ],
+      "ar": [
+        "الأهرامات والمتحف المصري الكبير",
+        "الأهرامات وأبو الهول الصبح قبل الزحمة والحر، وبعدها المتحف الكبير اللي جنب الهضبة على طول."
+      ],
+      "en": [
+        "Pyramids & the Grand Egyptian Museum",
+        "The pyramids and the Sphinx in the morning, before the crowds and the heat, then the Grand Egyptian Museum right next to the plateau."
+      ],
+      "fr": [
+        "Pyramides et Grand Musée égyptien",
+        "Les pyramides et le Sphinx le matin, avant la foule et la chaleur, puis le Grand Musée égyptien juste à côté du plateau."
+      ],
+      "de": [
+        "Pyramiden und Großes Ägyptisches Museum",
+        "Morgens die Pyramiden und die Sphinx, vor dem Andrang und der Hitze, danach das Große Ägyptische Museum direkt neben dem Plateau."
+      ],
+      "it": [
+        "Piramidi e Grande Museo Egizio",
+        "Le piramidi e la Sfinge al mattino, prima della folla e del caldo, poi il Grande Museo Egizio proprio accanto all'altopiano."
+      ]
+    },
+    {
+      "id": "saqqara-dahshur-memphis",
+      "stops": [
+        "memphis",
+        "saqqara",
+        "dahshur"
+      ],
+      "ar": [
+        "ممفيس وسقارة ودهشور",
+        "يوم كلاسيكي جنوب الجيزة: تمثال رمسيس في ممفيس، وهرم زوسر ومقابر سقارة، وبعدها الهرم المنحني والأحمر في دهشور."
+      ],
+      "en": [
+        "Memphis, Saqqara & Dahshur",
+        "A classic day south of Giza: the Ramesses colossus at Memphis, Djoser's pyramid and the tombs of Saqqara, then the Bent and Red Pyramids at Dahshur."
+      ],
+      "fr": [
+        "Memphis, Saqqarah et Dahchour",
+        "Une journée classique au sud de Gizeh : le colosse de Ramsès à Memphis, la pyramide de Djéser et les tombeaux de Saqqarah, puis les pyramides rhomboïdale et rouge de Dahchour."
+      ],
+      "de": [
+        "Memphis, Sakkara und Dahschur",
+        "Ein klassischer Tag südlich von Gizeh: der Ramses-Koloss in Memphis, die Djoser-Pyramide und die Gräber von Sakkara, dann die Knick- und die Rote Pyramide in Dahschur."
+      ],
+      "it": [
+        "Menfi, Saqqara e Dahshur",
+        "Una giornata classica a sud di Giza: il colosso di Ramses a Menfi, la piramide di Djoser e le tombe di Saqqara, poi la Piramide Romboidale e la Piramide Rossa a Dahshur."
+      ]
+    },
+    {
+      "id": "islamic-cairo",
+      "stops": [
+        "cairo-citadel",
+        "muhammad-ali-mosque",
+        "sultan-hassan-mosque",
+        "al-rifai-mosque",
+        "al-azhar-mosque",
+        "al-muizz-street",
+        "khan-el-khalili"
+      ],
+      "ar": [
+        "القاهرة الإسلامية",
+        "القلعة وجامع محمد علي الصبح، وبعدها السلطان حسن والرفاعي تحتها، وبعدين الأزهر وشارع المعز، وتختم بالليل في خان الخليلي."
+      ],
+      "en": [
+        "Islamic Cairo",
+        "The Citadel and the Mosque of Muhammad Ali in the morning, Sultan Hassan and al-Rifa'i just below, then Al-Azhar and Al-Muizz Street, ending in Khan el-Khalili in the evening."
+      ],
+      "fr": [
+        "Le Caire islamique",
+        "La Citadelle et la mosquée de Méhémet Ali le matin, Sultan Hassan et al-Rifa'i juste en contrebas, puis al-Azhar et la rue al-Muizz, pour finir le soir à Khan el-Khalili."
+      ],
+      "de": [
+        "Islamisches Kairo",
+        "Morgens die Zitadelle und die Muhammad-Ali-Moschee, Sultan Hassan und al-Rifai direkt darunter, dann al-Azhar und die al-Muizz-Straße, und abends zum Abschluss Khan el-Khalili."
+      ],
+      "it": [
+        "Cairo islamica",
+        "La Cittadella e la Moschea di Muhammad Ali al mattino, il Sultano Hassan e al-Rifa'i proprio sotto, poi al-Azhar e Via al-Muizz, per finire la sera a Khan el-Khalili."
+      ]
+    },
+    {
+      "id": "old-cairo",
+      "stops": [
+        "nmec",
+        "hanging-church",
+        "coptic-museum",
+        "amr-ibn-al-as-mosque",
+        "manial-palace"
+      ],
+      "ar": [
+        "مصر القديمة والمتحف القومي للحضارة",
+        "قاعة المومياوات الملكية في متحف الحضارة، وبعدها مجمع الأديان: الكنيسة المعلقة والمتحف القبطي وجامع عمرو بن العاص، وتختم بقصر المنيل."
+      ],
+      "en": [
+        "Old Cairo & the Museum of Civilization",
+        "The Royal Mummies Hall at the NMEC, then the religious complex: the Hanging Church, the Coptic Museum and the Mosque of Amr ibn al-As, ending at Manial Palace."
+      ],
+      "fr": [
+        "Vieux Caire et Musée de la Civilisation",
+        "La salle des Momies royales au NMEC, puis le complexe religieux : l'Église suspendue, le Musée copte et la mosquée d'Amr ibn al-As, pour finir au palais de Manial."
+      ],
+      "de": [
+        "Alt-Kairo und Museum der Zivilisation",
+        "Die Halle der Königsmumien im NMEC, dann das religiöse Viertel: die Hängende Kirche, das Koptische Museum und die Amr-ibn-al-As-Moschee, zum Abschluss der Manial-Palast."
+      ],
+      "it": [
+        "Vecchio Cairo e Museo della Civiltà",
+        "La Sala delle Mummie Reali al NMEC, poi il complesso religioso: la Chiesa Sospesa, il Museo Copto e la Moschea di Amr ibn al-As, per finire al Palazzo di Manial."
+      ]
+    },
+    {
+      "id": "downtown-museums",
+      "stops": [
+        "egyptian-museum-tahrir",
+        "abdeen-palace",
+        "museum-of-islamic-art",
+        "bab-zuweila"
+      ],
+      "ar": [
+        "متاحف وسط البلد",
+        "المتحف المصري في التحرير، وقصر عابدين بمتاحفه، ومتحف الفن الإسلامي، وتطلع فوق باب زويلة تشوف القاهرة القديمة."
+      ],
+      "en": [
+        "Downtown museums",
+        "The Egyptian Museum in Tahrir, Abdeen Palace and its museums, the Museum of Islamic Art, then climb Bab Zuweila for the view over old Cairo."
+      ],
+      "fr": [
+        "Les musées du centre-ville",
+        "Le Musée égyptien de Tahrir, le palais d'Abdine et ses musées, le Musée d'art islamique, puis la montée à Bab Zuweila pour la vue sur le vieux Caire."
+      ],
+      "de": [
+        "Museen in der Innenstadt",
+        "Das Ägyptische Museum am Tahrir, der Abdeen-Palast mit seinen Museen, das Museum für Islamische Kunst und dann hinauf aufs Bab Zuweila für den Blick über das alte Kairo."
+      ],
+      "it": [
+        "I musei del centro",
+        "Il Museo Egizio di Piazza Tahrir, il Palazzo di Abdeen con i suoi musei, il Museo d'Arte Islamica, poi la salita su Bab Zuweila per la vista sul vecchio Cairo."
+      ]
+    },
+    {
+      "id": "new-capital",
+      "stops": [
+        "egypt-grand-mosque",
+        "nativity-cathedral"
+      ],
+      "ar": [
+        "العاصمة الإدارية الجديدة",
+        "مسجد مصر الكبير ومئذنتيه والنجفة الكبيرة، وكاتدرائية ميلاد المسيح وقبتها الملونة، في مشوار واحد شرق القاهرة."
+      ],
+      "en": [
+        "The New Administrative Capital",
+        "Egypt's Grand Mosque with its two minarets and great chandelier, and the Cathedral of the Nativity with its painted dome, on one trip east of Cairo."
+      ],
+      "fr": [
+        "La Nouvelle Capitale administrative",
+        "La Grande Mosquée d'Égypte, ses deux minarets et son grand lustre, et la cathédrale de la Nativité avec sa coupole peinte, en une seule sortie à l'est du Caire."
+      ],
+      "de": [
+        "Die Neue Verwaltungshauptstadt",
+        "Die Große Moschee Ägyptens mit ihren zwei Minaretten und dem großen Kronleuchter und die Christi-Geburt-Kathedrale mit ihrer bemalten Kuppel, in einem Ausflug östlich von Kairo."
+      ],
+      "it": [
+        "La Nuova Capitale Amministrativa",
+        "La Grande Moschea d'Egitto con i due minareti e il grande lampadario, e la Cattedrale della Natività con la cupola dipinta, in un'unica gita a est del Cairo."
+      ]
+    }
   ]
 }
