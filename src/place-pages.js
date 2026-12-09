@@ -1,9 +1,9 @@
-/* Guide phase 1: one page per top place (Arabic + English), a "My day" planner page, and the PWA files.
+/* Guide phase 1: one page per top place (all five site languages), a "My day" planner page, and the PWA files.
    Owner rule 2026-12-09: no ticket prices and no opening hours here; every page links to the official website instead. */
 "use strict";
 const { esc, ic, waLink } = require("./shared.js");
 
-const PP_LANGS = ["ar", "en"];
+const PP_LANGS = ["ar", "en", "fr", "de", "it"];
 const PP_UI = {
   ar: {
     guide: "دليل القاهرة والجيزة", home: "الرئيسية", duration: "مدة الزيارة", area: "المكان",
@@ -21,6 +21,7 @@ const PP_UI = {
     mdMsg: "مرحبًا {B}، دي الأماكن اللي عايز أزورها مع سواق خاص:", mdSaved: "متخزن على جهازك بس، من غير حساب.",
     install: "ثبّت الدليل على موبايلك", installHow: "من قايمة المتصفح اختار «إضافة إلى الشاشة الرئيسية».",
     mapTitle: "خريطة مزارات القاهرة والجيزة", mapIntro: "كل المزارات اللي في الدليل على خريطة واحدة. دوس على أي نقطة تشوف المكان وتفتح صفحته.", mapAll: "الكل", mapOpen: "صفحة المكان", mapLink: "شوف كل المزارات على الخريطة", mapOn: "شوفه على الخريطة", mapList: "كل الأماكن اللي على الخريطة", mapDesc: "خريطة تفاعلية لأهم {n} مزار في القاهرة والجيزة والعاصمة الإدارية، ولكل مكان صفحة فيها اللي تشوفه ونصايح الزيارة.",
+    sitesH: "المزارات اللي في الشارع", sitesSub: "بالترتيب من الشمال (باب الفتوح) للجنوب (باب زويلة)", galH: "صور من المكان", vidH: "فيديو من المكان", fullPage: "صفحة المكان كاملة",
     types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "مصر القديمة", museum: "متحف", market: "سوق" }
   },
   en: {
@@ -39,13 +40,71 @@ const PP_UI = {
     mdMsg: "Hello {B}, these are the places I'd like to visit with a private driver:", mdSaved: "Saved on your device only, no account needed.",
     install: "Install the guide on your phone", installHow: "From your browser menu choose \u201cAdd to Home screen\u201d.",
     mapTitle: "Map of Cairo & Giza sights", mapIntro: "Every place in the guide on one map. Tap any pin to see the place and open its page.", mapAll: "All", mapOpen: "Place page", mapLink: "See all places on the map", mapOn: "See it on the map", mapList: "All places on the map", mapDesc: "Interactive map of the top {n} sights in Cairo, Giza and the New Capital, each with its own page: what to see and visiting tips.",
+    sitesH: "Sites along the street", sitesSub: "In order from north (Bab al-Futuh) to south (Bab Zuweila)", galH: "Photos from the visit", vidH: "Video from the visit", fullPage: "Full place page",
     types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Old Cairo", museum: "Museum", market: "Bazaar" }
+  },
+  fr: {
+    guide: "Guide du Caire et de Gizeh", home: "Accueil", duration: "Durée de visite", area: "Où",
+    highlights: "À voir", tips: "Conseils pour la visite", faq: "Questions fréquentes", near: "Lieux proches à combiner",
+    add: "Ajouter à ma journée", added: "Dans ma journée ✓", myday: "Ma journée", maps: "Ouvrir dans Google Maps", official: "Site officiel",
+    note: "Les horaires et les prix des billets changent : vérifiez-les sur le site officiel avant d'y aller.",
+    noteNoOfficial: "Les horaires peuvent changer selon la saison et les fêtes : demandez à votre chauffeur ou vérifiez sur Google Maps avant d'y aller.",
+    ctaT: "Visiter {p} avec un chauffeur privé ?", ctaP: "Une voiture propre et climatisée, un chauffeur qui vous attend jusqu'à la fin de la visite, et un prix fixe convenu à l'avance.", ctaB: "Réserver sur WhatsApp",
+    msg: "Bonjour {B}, je souhaite réserver un chauffeur privé pour visiter {p}",
+    titleSfx: "Guide de visite", descTpl: "{p} ({a}) : que voir, durée de visite, conseils et lieux proches. Visitez avec un chauffeur privé de {B}.",
+    top: "Les {n} sites incontournables du Caire et de Gizeh", topSub: "Une page par lieu : que voir, combien de temps prévoir, conseils, et ajoutez-le à votre journée.",
+    mdTitle: "Ma journée au Caire", mdIntro: "Les lieux que vous avez ajoutés depuis le guide. Mettez-les dans l'ordre et envoyez-les à votre chauffeur sur WhatsApp.",
+    mdEmpty: "Vous n'avez encore ajouté aucun lieu. Ouvrez un lieu du guide et touchez « Ajouter à ma journée ».", mdBrowse: "Parcourir les lieux",
+    mdSend: "Envoyer ma journée sur WhatsApp", mdUp: "Monter", mdDown: "Descendre", mdRemove: "Retirer", mdClear: "Tout effacer",
+    mdMsg: "Bonjour {B}, voici les lieux que je souhaite visiter avec un chauffeur privé :", mdSaved: "Enregistré uniquement sur votre appareil, sans compte.",
+    install: "Installez le guide sur votre téléphone", installHow: "Dans le menu du navigateur, choisissez « Ajouter à l'écran d'accueil ».",
+    mapTitle: "Carte des sites du Caire et de Gizeh", mapIntro: "Tous les lieux du guide sur une seule carte. Touchez un repère pour voir le lieu et ouvrir sa page.", mapAll: "Tous", mapOpen: "Page du lieu", mapLink: "Voir tous les lieux sur la carte", mapOn: "Voir sur la carte", mapList: "Tous les lieux de la carte", mapDesc: "Carte interactive des {n} principaux sites du Caire, de Gizeh et de la Nouvelle Capitale, chacun avec sa page : que voir et conseils de visite.",
+    sitesH: "Les monuments de la rue", sitesSub: "Du nord (Bab al-Futuh) au sud (Bab Zuweila)", galH: "Photos de la visite", vidH: "Vidéo de la visite", fullPage: "Page complète du lieu",
+    types: { pharaonic: "Égypte ancienne", islamic: "Le Caire islamique", coptic: "Vieux Caire", museum: "Musée", market: "Bazar" }
+  },
+  de: {
+    guide: "Kairo- und Gizeh-Reiseführer", home: "Startseite", duration: "Besuchsdauer", area: "Wo",
+    highlights: "Sehenswert", tips: "Tipps für den Besuch", faq: "Häufige Fragen", near: "In der Nähe, gut zu kombinieren",
+    add: "Zu meinem Tag", added: "In meinem Tag ✓", myday: "Mein Tag", maps: "In Google Maps öffnen", official: "Offizielle Website",
+    note: "Öffnungszeiten und Eintrittspreise ändern sich. Prüfen Sie sie vor dem Besuch auf der offiziellen Website.",
+    noteNoOfficial: "Die Zeiten können sich je nach Saison und an Feiertagen ändern. Fragen Sie Ihren Fahrer oder schauen Sie vorher in Google Maps nach.",
+    ctaT: "{p} mit privatem Fahrer besuchen?", ctaP: "Ein sauberes, klimatisiertes Auto und ein Fahrer, der wartet, bis Sie fertig sind, zu einem vorab vereinbarten Festpreis.", ctaB: "Über WhatsApp buchen",
+    msg: "Hallo {B}, ich möchte einen privaten Fahrer für einen Besuch von {p} buchen",
+    titleSfx: "Besucherführer", descTpl: "{p} ({a}): Sehenswertes, Besuchsdauer, Tipps und Orte in der Nähe. Besuchen Sie es mit einem privaten Fahrer von {B}.",
+    top: "Die {n} wichtigsten Sehenswürdigkeiten in Kairo und Gizeh", topSub: "Eine Seite pro Ort: was Sie sehen, wie lange Sie bleiben, Tipps, und fügen Sie ihn Ihrem Tag hinzu.",
+    mdTitle: "Mein Tag in Kairo", mdIntro: "Die Orte, die Sie aus dem Reiseführer hinzugefügt haben. Bringen Sie sie in eine Reihenfolge und schicken Sie sie Ihrem Fahrer per WhatsApp.",
+    mdEmpty: "Sie haben noch keinen Ort hinzugefügt. Öffnen Sie einen Ort im Reiseführer und tippen Sie auf „Zu meinem Tag“.", mdBrowse: "Orte ansehen",
+    mdSend: "Meinen Tag per WhatsApp senden", mdUp: "Nach oben", mdDown: "Nach unten", mdRemove: "Entfernen", mdClear: "Alle löschen",
+    mdMsg: "Hallo {B}, diese Orte möchte ich mit einem privaten Fahrer besuchen:", mdSaved: "Nur auf Ihrem Gerät gespeichert, kein Konto nötig.",
+    install: "Reiseführer auf dem Handy installieren", installHow: "Wählen Sie im Browsermenü „Zum Startbildschirm hinzufügen“.",
+    mapTitle: "Karte der Sehenswürdigkeiten in Kairo und Gizeh", mapIntro: "Alle Orte des Reiseführers auf einer Karte. Tippen Sie auf eine Markierung, um den Ort zu sehen und seine Seite zu öffnen.", mapAll: "Alle", mapOpen: "Zur Ortsseite", mapLink: "Alle Orte auf der Karte ansehen", mapOn: "Auf der Karte ansehen", mapList: "Alle Orte auf der Karte", mapDesc: "Interaktive Karte der {n} wichtigsten Sehenswürdigkeiten in Kairo, Gizeh und der Neuen Hauptstadt, jede mit eigener Seite: Sehenswertes und Besuchstipps.",
+    sitesH: "Die Bauwerke entlang der Straße", sitesSub: "Von Norden (Bab al-Futuh) nach Süden (Bab Zuweila)", galH: "Fotos vom Besuch", vidH: "Video vom Besuch", fullPage: "Ganze Ortsseite",
+    types: { pharaonic: "Altes Ägypten", islamic: "Islamisches Kairo", coptic: "Alt-Kairo", museum: "Museum", market: "Basar" }
+  },
+  it: {
+    guide: "Guida del Cairo e di Giza", home: "Home", duration: "Durata della visita", area: "Dove",
+    highlights: "Da vedere", tips: "Consigli per la visita", faq: "Domande frequenti", near: "Luoghi vicini da abbinare",
+    add: "Aggiungi alla mia giornata", added: "Nella mia giornata ✓", myday: "La mia giornata", maps: "Apri in Google Maps", official: "Sito ufficiale",
+    note: "Orari e prezzi dei biglietti cambiano: controllali sul sito ufficiale prima di andare.",
+    noteNoOfficial: "Gli orari possono cambiare a seconda della stagione e delle feste: chiedi al tuo autista o controlla Google Maps prima di andare.",
+    ctaT: "Vuoi visitare {p} con un autista privato?", ctaP: "Un'auto pulita e climatizzata e un autista che ti aspetta fino alla fine della visita, a un prezzo fisso concordato in anticipo.", ctaB: "Prenota su WhatsApp",
+    msg: "Buongiorno {B}, vorrei prenotare un autista privato per visitare {p}",
+    titleSfx: "Guida alla visita", descTpl: "{p} ({a}): cosa vedere, quanto tempo serve, consigli e luoghi vicini. Visitalo con un autista privato di {B}.",
+    top: "I {n} luoghi da non perdere al Cairo e a Giza", topSub: "Una pagina per ogni luogo: cosa vedere, quanto tempo serve, consigli, e aggiungilo alla tua giornata.",
+    mdTitle: "La mia giornata al Cairo", mdIntro: "I luoghi che hai aggiunto dalla guida. Mettili in ordine e mandali al tuo autista su WhatsApp.",
+    mdEmpty: "Non hai ancora aggiunto nessun luogo. Apri un luogo della guida e tocca «Aggiungi alla mia giornata».", mdBrowse: "Sfoglia i luoghi",
+    mdSend: "Invia la mia giornata su WhatsApp", mdUp: "Su", mdDown: "Giù", mdRemove: "Rimuovi", mdClear: "Cancella tutto",
+    mdMsg: "Buongiorno {B}, questi sono i luoghi che vorrei visitare con un autista privato:", mdSaved: "Salvato solo sul tuo dispositivo, senza account.",
+    install: "Installa la guida sul telefono", installHow: "Dal menu del browser scegli «Aggiungi a schermata Home».",
+    mapTitle: "Mappa dei luoghi del Cairo e di Giza", mapIntro: "Tutti i luoghi della guida su un'unica mappa. Tocca un segnaposto per vedere il luogo e aprire la sua pagina.", mapAll: "Tutti", mapOpen: "Pagina del luogo", mapLink: "Vedi tutti i luoghi sulla mappa", mapOn: "Vedi sulla mappa", mapList: "Tutti i luoghi sulla mappa", mapDesc: "Mappa interattiva dei {n} luoghi principali del Cairo, di Giza e della Nuova Capitale, ognuno con la sua pagina: cosa vedere e consigli per la visita.",
+    sitesH: "I monumenti lungo la strada", sitesSub: "Da nord (Bab al-Futuh) a sud (Bab Zuweila)", galH: "Foto della visita", vidH: "Video della visita", fullPage: "Pagina completa del luogo",
+    types: { pharaonic: "Antico Egitto", islamic: "Cairo islamica", coptic: "Vecchio Cairo", museum: "Museo", market: "Bazar" }
   }
 };
 
 const ppUrl = (lang, slug) => "/" + lang + "/guide/" + slug + "/";
-/* place pages exist only in ar + en: the fr/de/it language buttons go to that language's guide index */
-const otherLangs = html => html.replace(/href="\/(fr|de|it)\/guide\/[^"]+"/g, 'href="/$1/guide/"');
+/* place pages exist in all five site languages, so the header language buttons keep the same page */
+const otherLangs = html => html;
 const mapsUrl = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q + ", Egypt");
 
 /* small shared script: "add to my day" (localStorage), service worker registration */
@@ -101,10 +160,10 @@ function renderPlacePage(lang, c, p, h) {
     + '</div></section>'
     + '<section class="sec pp-body"><div class="wrap pp-grid"><article class="pp-main">'
     + T.intro.map(t => '<p>' + esc(t) + '</p>').join("")
-    + (p.sites && p.sites.length ? '<h2>' + esc((lang === "ar" ? "المزارات اللي في الشارع" : "Sites along the street") + " (" + p.sites.length + ")") + '</h2><p class="pp-sites-sub">' + esc(lang === "ar" ? "بالترتيب من الشمال (باب الفتوح) للجنوب (باب زويلة)" : "In order from north (Bab al-Futuh) to south (Bab Zuweila)") + '</p><ol class="pp-sites">' + p.sites.map(x => '<li><b>' + esc(x[lang][0]) + '</b><span>' + esc(x[lang][1]) + '</span></li>').join("") + '</ol>' : '')
+    + (p.sites && p.sites.length ? '<h2>' + esc(U.sitesH + " (" + p.sites.length + ")") + '</h2><p class="pp-sites-sub">' + esc(U.sitesSub) + '</p><ol class="pp-sites">' + p.sites.map(x => '<li><b>' + esc(x[lang][0]) + '</b><span>' + esc(x[lang][1]) + '</span></li>').join("") + '</ol>' : '')
     + '<h2>' + esc(U.highlights) + '</h2><ul class="pp-list">' + T.highlights.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
-    + (p.gallery && p.gallery.length ? '<h2>' + esc(lang === "ar" ? "صور من المكان" : "Photos from the visit") + '</h2><div class="pp-gal">' + p.gallery.map(g => '<a href="' + esc(g.src.replace(".webp", "-lg.webp")) + '" target="_blank" rel="noopener"><img src="' + esc(g.src) + '" alt="' + esc(g[lang]) + '" width="420" height="560" loading="lazy" decoding="async"><span>' + esc(g[lang]) + '</span></a>').join("") + '</div>' : '')
-    + (p.videos && p.videos.length ? '<h2>' + esc(lang === "ar" ? "فيديو من المكان" : "Video from the visit") + '</h2><div class="pp-vids">' + p.videos.map(v => '<video controls playsinline muted preload="none" width="360" height="640" poster="/media/' + esc(v) + '-poster-sm.webp" src="/media/' + esc(v) + '.mp4"></video>').join("") + '</div>' : '')
+    + (p.gallery && p.gallery.length ? '<h2>' + esc(U.galH) + '</h2><div class="pp-gal">' + p.gallery.map(g => '<a href="' + esc(g.src.replace(".webp", "-lg.webp")) + '" target="_blank" rel="noopener"><img src="' + esc(g.src) + '" alt="' + esc(g[lang]) + '" width="420" height="560" loading="lazy" decoding="async"><span>' + esc(g[lang]) + '</span></a>').join("") + '</div>' : '')
+    + (p.videos && p.videos.length ? '<h2>' + esc(U.vidH) + '</h2><div class="pp-vids">' + p.videos.map(v => '<video controls playsinline muted preload="none" width="360" height="640" poster="/media/' + esc(v) + '-poster-sm.webp" src="/media/' + esc(v) + '.mp4"></video>').join("") + '</div>' : '')
     + '<h2>' + esc(U.tips) + '</h2><ul class="pp-list pp-tips">' + T.tips.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
     + '<p class="pp-note">' + esc(p.official ? U.note : U.noteNoOfficial) + (p.official ? ' <a target="_blank" rel="noopener" href="' + esc(p.official) + '">' + esc(U.official) + '</a>' : '') + '</p>'
     + '<h2>' + esc(U.faq) + '</h2>' + T.faq.map(q => '<details class="pp-faq"><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>').join("")
@@ -174,7 +233,7 @@ function topPlacesSection(lang, c) {
 function placePageFor(lang, c, nameEn) {
   if (!PP_LANGS.includes(lang) || !c.placePages) return null;
   const p = c.placePages.places.find(x => x.match === nameEn);
-  return p ? { url: ppUrl(lang, p.slug), label: lang === "ar" ? "صفحة المكان كاملة" : "Full place page" } : null;
+  return p ? { url: ppUrl(lang, p.slug), label: PP_UI[lang].fullPage } : null;
 }
 
 function pwaFiles(c) {
@@ -187,7 +246,7 @@ function pwaFiles(c) {
     + "self.addEventListener('install',e=>{self.skipWaiting()});\n"
     + "self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});\n"
     + "self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.origin!==location.origin)return;\n"
-    + " const page=r.mode==='navigate'&&/^\\/(ar|en)\\/guide\\//.test(u.pathname);const asset=/^\\/(assets|media\\/fonts|media\\/pwa)\\//.test(u.pathname);\n"
+    + " const page=r.mode==='navigate'&&/^\\/(ar|en|fr|de|it)\\/guide\\//.test(u.pathname);const asset=/^\\/(assets|media\\/fonts|media\\/pwa)\\//.test(u.pathname);\n"
     + " if(page){e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(V).then(c=>c.put(r,cp));return res}).catch(()=>caches.match(r)));return}\n"
     + " if(asset){e.respondWith(caches.match(r).then(hit=>hit||fetch(r).then(res=>{const cp=res.clone();caches.open(V).then(c=>c.put(r,cp));return res})))}});\n";
   return { manifest: JSON.stringify(manifest, null, 2), sw };
