@@ -137,7 +137,7 @@ function topPlacesSection(lang, c) {
   if (!PP_LANGS.includes(lang) || !c.placePages) return "";
   const U = PP_UI[lang];
   return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", c.placePages.places.length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><div class="pp-cards">'
-    + c.placePages.places.map(p => '<a class="pp-card" href="' + ppUrl(lang, p.slug) + '"><small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>').join("")
+    + c.placePages.places.map(p => '<a class="pp-card' + (p.card ? ' has-img' : '') + '" href="' + ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>').join("")
     + '</div></div></section>';
 }
 

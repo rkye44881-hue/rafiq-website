@@ -74,7 +74,8 @@
             "The plateau is large and the pyramids, the panorama point and the Sphinx are far apart, so a car saves a lot of walking in the sun."
           ]
         ]
-      }
+      },
+      "card": "/media/place-giza-khafre-card.webp"
     },
     {
       "slug": "grand-egyptian-museum",
@@ -195,13 +196,14 @@
       ],
       "videos": [
         "gem-ramesses-video"
-      ]
+      ],
+      "card": "/media/place-gem-ramesses-card.webp"
     },
     {
       "slug": "egyptian-museum-tahrir",
       "match": "Egyptian Museum, Tahrir",
       "type": "museum",
-      "image": "",
+      "image": "/media/place-egyptian-museum-tahrir.webp",
       "official": "https://egymonuments.gov.eg/en/museums/egyptian-museum",
       "maps": "Egyptian Museum Tahrir Cairo",
       "near": [
@@ -237,7 +239,8 @@
             "أجمعه مع إيه في نفس اليوم؟",
             "خان الخليلي وشارع المعز، أو متحف الحضارة في الفسطاط."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـالمتحف المصري بالتحرير (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Egyptian Museum, Tahrir",
@@ -267,8 +270,12 @@
             "What can I combine it with?",
             "Khan el-Khalili and Al-Muizz Street, or the Museum of Civilization in Fustat."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Egyptian Museum, Tahrir (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-egyptian-museum-tahrir-card.webp"
     },
     {
       "slug": "nmec",
@@ -366,7 +373,8 @@
       "videos": [
         "nmec-statues-video",
         "nmec-coffins-video"
-      ]
+      ],
+      "card": "/media/place-nmec-statue-card.webp"
     },
     {
       "slug": "saqqara",
@@ -473,14 +481,20 @@
           "src": "/media/saqqara/statue-jars.webp",
           "ar": "تمثال خشبي لسيدة بين جرتين",
           "en": "A wooden statue of a woman between two jars"
+        },
+        {
+          "src": "/media/saqqara/guide.webp",
+          "ar": "مرشد بيشرح قدام مدخل مقبرة منحوتة في الصخر",
+          "en": "A local guide explaining at the entrance of a rock-cut tomb"
         }
-      ]
+      ],
+      "card": "/media/place-saqqara-seated-card.webp"
     },
     {
       "slug": "dahshur",
       "match": "Dahshur: Bent & Red Pyramids",
       "type": "pharaonic",
-      "image": "",
+      "image": "/media/place-dahshur.webp",
       "official": "https://egymonuments.gov.eg/en/archaeological-sites/dahshur",
       "maps": "Dahshur Red Pyramid",
       "near": [
@@ -514,7 +528,8 @@
             "دهشور بعيدة؟",
             "جنوب سقارة، وبتتعمل في نفس يوم سقارة ومنف."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـدهشور: الهرم المنحني والهرم الأحمر (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Dahshur: the Bent & Red Pyramids",
@@ -542,14 +557,18 @@
             "Is Dahshur far?",
             "It is south of Saqqara and fits in the same day as Saqqara and Memphis."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Dahshur: the Bent & Red Pyramids (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-dahshur-card.webp"
     },
     {
       "slug": "memphis",
       "match": "Memphis (Mit Rahina)",
       "type": "pharaonic",
-      "image": "",
+      "image": "/media/place-memphis.webp",
       "official": "https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis",
       "maps": "Memphis Open Air Museum Mit Rahina",
       "near": [
@@ -583,7 +602,8 @@
             "فين بالظبط؟",
             "في ميت رهينة، بين الجيزة وسقارة."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـمنف (ميت رهينة) (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Memphis (Mit Rahina)",
@@ -611,8 +631,12 @@
             "Where exactly is it?",
             "In Mit Rahina, between Giza and Saqqara."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Memphis (Mit Rahina) (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-memphis-card.webp"
     },
     {
       "slug": "cairo-citadel",
@@ -685,7 +709,8 @@
             "Sultan Hassan and al-Rifa'i right below, then Ibn Tulun or Khan el-Khalili."
           ]
         ]
-      }
+      },
+      "card": "/media/library/cairo-citadel-gate-card.webp"
     },
     {
       "slug": "muhammad-ali-mosque",
@@ -758,13 +783,14 @@
             "The courtyard clock tower was a gift from King Louis-Philippe of France to Muhammad Ali."
           ]
         ]
-      }
+      },
+      "card": "/media/library/jetour-t2-muhammad-ali-mosque-card.webp"
     },
     {
       "slug": "sultan-hassan-mosque",
       "match": "Sultan Hassan Mosque",
       "type": "islamic",
-      "image": "",
+      "image": "/media/place-sultan-hassan-mosque.webp",
       "official": "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan",
       "maps": "Mosque-Madrasa of Sultan Hassan",
       "near": [
@@ -798,7 +824,8 @@
             "مناسب للتصوير؟",
             "جداً، خصوصاً الصحن والإيوانات."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـمسجد ومدرسة السلطان حسن (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Mosque-Madrasa of Sultan Hassan",
@@ -826,14 +853,18 @@
             "Is it good for photos?",
             "Very, especially the courtyard and the iwans."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Mosque-Madrasa of Sultan Hassan (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-sultan-hassan-mosque-card.webp"
     },
     {
       "slug": "al-rifai-mosque",
       "match": "Al-Rifai Mosque",
       "type": "islamic",
-      "image": "",
+      "image": "/media/place-al-rifai-mosque.webp",
       "official": "https://egymonuments.gov.eg/en/monuments/al-rifa-i-mosque",
       "maps": "Al-Rifa'i Mosque Cairo",
       "near": [
@@ -867,7 +898,8 @@
             "قديم زي السلطان حسن؟",
             "لأ، الرفاعي من أوائل القرن الـ 20، والسلطان حسن من القرن الـ 14."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـمسجد الرفاعي (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Al-Rifa'i Mosque",
@@ -895,14 +927,18 @@
             "Is it as old as Sultan Hassan?",
             "No. Al-Rifa'i is early 20th century; Sultan Hassan is 14th century."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Al-Rifa'i Mosque (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-al-rifai-mosque-card.webp"
     },
     {
       "slug": "ibn-tulun-mosque",
       "match": "Ibn Tulun Mosque",
       "type": "islamic",
-      "image": "",
+      "image": "/media/place-ibn-tulun-mosque.webp",
       "official": "https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque",
       "maps": "Mosque of Ibn Tulun",
       "near": [
@@ -937,7 +973,8 @@
             "إيه اللي جنبه؟",
             "متحف جاير أندرسون، بيتين قديمين ملزوقين في الجامع."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـجامع أحمد بن طولون (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Mosque of Ibn Tulun",
@@ -966,14 +1003,18 @@
             "What is next to it?",
             "The Gayer-Anderson Museum, two old houses joined to the mosque wall."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Mosque of Ibn Tulun (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-ibn-tulun-mosque-card.webp"
     },
     {
       "slug": "al-azhar-mosque",
       "match": "Al-Azhar Mosque",
       "type": "islamic",
-      "image": "",
+      "image": "/media/place-al-azhar-mosque.webp",
       "official": "",
       "maps": "Al-Azhar Mosque Cairo",
       "near": [
@@ -1008,7 +1049,8 @@
             "قريب من خان الخليلي؟",
             "أيوه، تعدي الشارع بس."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـالجامع الأزهر (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Al-Azhar Mosque",
@@ -1037,8 +1079,12 @@
             "Is it close to Khan el-Khalili?",
             "Yes, just across the street."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Al-Azhar Mosque (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-al-azhar-mosque-card.webp"
     },
     {
       "slug": "khan-el-khalili",
@@ -1111,7 +1157,8 @@
             "Al-Muizz Street and Al-Azhar, all within walking distance."
           ]
         ]
-      }
+      },
+      "card": "/media/place-khan-el-khalili-card.webp"
     },
     {
       "slug": "al-muizz-street",
@@ -1344,13 +1391,14 @@
             "The southern gate of Fatimid Cairo; you can climb its minarets for a view over the city."
           ]
         }
-      ]
+      ],
+      "card": "/media/place-al-aqmar-mosque-card.webp"
     },
     {
       "slug": "bab-zuweila",
       "match": "Bab Zuweila",
       "type": "islamic",
-      "image": "",
+      "image": "/media/place-bab-zuweila.webp",
       "official": "https://egymonuments.gov.eg/en/monuments/bab-zuwayla",
       "maps": "Bab Zuweila Cairo",
       "near": [
@@ -1385,7 +1433,8 @@
             "فين بالنسبة لخان الخليلي؟",
             "جنوب خان الخليلي، في آخر شارع المعز، مشي قصير."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـباب زويلة (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Bab Zuweila",
@@ -1414,14 +1463,18 @@
             "Where is it from Khan el-Khalili?",
             "South of the bazaar, at the end of Al-Muizz Street, a short walk."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Bab Zuweila (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-bab-zuweila-card.webp"
     },
     {
       "slug": "hanging-church",
       "match": "The Hanging Church",
       "type": "coptic",
-      "image": "",
+      "image": "/media/place-hanging-church.webp",
       "official": "https://egymonuments.gov.eg/en/monuments/the-hanging-church",
       "maps": "The Hanging Church Cairo",
       "near": [
@@ -1456,7 +1509,8 @@
             "إيه اللي جنبها؟",
             "المتحف القبطي، وكنيسة أبو سرجة، ومعبد بن عزرا، ومسجد عمرو بن العاص."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـالكنيسة المعلقة (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "The Hanging Church",
@@ -1485,14 +1539,18 @@
             "What is next to it?",
             "The Coptic Museum, the Church of St. Sergius, the Ben Ezra Synagogue and the Mosque of Amr ibn al-As."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of The Hanging Church (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-hanging-church-card.webp"
     },
     {
       "slug": "amr-ibn-al-as-mosque",
       "match": "Mosque of Amr ibn al-As",
       "type": "islamic",
-      "image": "",
+      "image": "/media/place-amr-ibn-al-as-mosque.webp",
       "official": "https://egymonuments.gov.eg/monuments/the-mosque-of-amr-ibn-al-as/",
       "maps": "Mosque of Amr ibn al-As",
       "near": [
@@ -1526,7 +1584,8 @@
             "قريب من الكنيسة المعلقة؟",
             "أيوه، الاتنين في مصر القديمة ومسافة قصيرة."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـجامع عمرو بن العاص (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Mosque of Amr ibn al-As",
@@ -1554,8 +1613,12 @@
             "Is it close to the Hanging Church?",
             "Yes, both are in Old Cairo, a short distance apart."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Mosque of Amr ibn al-As (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-amr-ibn-al-as-mosque-card.webp"
     },
     {
       "slug": "baron-empain-palace",
@@ -1626,13 +1689,14 @@
             "Yes, Heliopolis is next to Cairo Airport, so it is easy to visit on arrival or departure day."
           ]
         ]
-      }
+      },
+      "card": "/media/place-baron-palace-card.webp"
     },
     {
       "slug": "museum-of-islamic-art",
       "match": "Museum of Islamic Art",
       "type": "museum",
-      "image": "",
+      "image": "/media/place-museum-of-islamic-art.webp",
       "official": "https://egymonuments.gov.eg/en/museums/museum-of-islamic-art",
       "maps": "Museum of Islamic Art Cairo",
       "near": [
@@ -1667,7 +1731,8 @@
             "أجمعه مع إيه؟",
             "باب زويلة وشارع المعز، أو المتحف المصري في التحرير."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـمتحف الفن الإسلامي (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Museum of Islamic Art",
@@ -1696,8 +1761,12 @@
             "What can I combine it with?",
             "Bab Zuweila and Al-Muizz Street, or the Egyptian Museum in Tahrir."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Museum of Islamic Art (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-museum-of-islamic-art-card.webp"
     },
     {
       "slug": "manial-palace",
@@ -1775,13 +1844,14 @@
         ],
         "imageAlt": "The palm-lined garden path of Prince Mohamed Ali Palace in Manial"
       },
-      "imageTall": true
+      "imageTall": true,
+      "card": "/media/place-manial-card.webp"
     },
     {
       "slug": "abdeen-palace",
       "match": "Abdeen Palace Museum",
       "type": "museum",
-      "image": "",
+      "image": "/media/place-abdeen-palace.webp",
       "official": "",
       "maps": "Abdeen Palace Museum",
       "near": [
@@ -1816,7 +1886,8 @@
             "إيه اللي أشوفه جوه؟",
             "خمس متاحف: الأسلحة، وهدايا الرؤساء، والمتحف الملكي، والوثائق التاريخية، والفضيات."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـقصر عابدين (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Abdeen Palace",
@@ -1845,14 +1916,18 @@
             "What can I see inside?",
             "Five museums: arms, presidential gifts, the Royal Museum, historical documents and silverware."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Abdeen Palace (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-abdeen-palace-card.webp"
     },
     {
       "slug": "coptic-museum",
       "match": "Coptic Museum",
       "type": "museum",
-      "image": "",
+      "image": "/media/place-coptic-museum.webp",
       "official": "https://egymonuments.gov.eg/en/museums/the-coptic-museum",
       "maps": "Coptic Museum Cairo",
       "near": [
@@ -1888,7 +1963,8 @@
             "أجمعه مع إيه؟",
             "الكنيسة المعلقة وجامع عمرو بن العاص جنبه في مصر القديمة، ومتحف الحضارة قريب منهم."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـالمتحف القبطي (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "The Coptic Museum",
@@ -1918,14 +1994,18 @@
             "What can I combine it with?",
             "The Hanging Church and Amr ibn al-As Mosque are next to it in Old Cairo, and the NMEC is nearby."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of The Coptic Museum (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-coptic-museum-card.webp"
     },
     {
       "slug": "al-azhar-park",
       "match": "Al-Azhar Park",
       "type": "islamic",
-      "image": "",
+      "image": "/media/place-al-azhar-park.webp",
       "official": "",
       "maps": "Al-Azhar Park Cairo",
       "near": [
@@ -1961,7 +2041,8 @@
             "فيها آثار؟",
             "أيوه، جزء من السور الأيوبي من القرن الـ 12 ظهر أثناء إنشاء الحديقة واترمم."
           ]
-        ]
+        ],
+        "imageAlt": "رسم فني توضيحي لـحديقة الأزهر (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Al-Azhar Park",
@@ -1991,8 +2072,12 @@
             "Are there monuments in the park?",
             "Yes, a stretch of the 12th-century Ayyubid wall was uncovered while the park was built and has been restored."
           ]
-        ]
-      }
+        ],
+        "imageAlt": "Artistic illustration of Al-Azhar Park (temporary, until we photograph it ourselves)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-al-azhar-park-card.webp"
     },
     {
       "slug": "egypt-grand-mosque",
@@ -2095,7 +2180,8 @@
             "Yes, the New Capital lies east of Cairo; the drive is about an hour depending on traffic."
           ]
         ]
-      }
+      },
+      "card": "/media/place-grand-mosque-card.webp"
     },
     {
       "slug": "nativity-cathedral",
@@ -2193,7 +2279,8 @@
             "Egypt's Grand Mosque is also in the New Capital, so you can see both on one trip with your driver."
           ]
         ]
-      }
+      },
+      "card": "/media/place-cathedral-card.webp"
     }
   ]
 }
