@@ -57,8 +57,10 @@
       var hit = !words.length || words.every(function (w) { return t.indexOf(w) > -1 || (w.indexOf("ال") === 0 && w.length > 4 && t.indexOf(w.slice(2)) > -1); });
       a.hidden = !hit; if (hit && words.length) { topHit++; count++; }
     });
-    var topSec = document.getElementById("top-places");
-    if (topSec) topSec.hidden = words.length > 0 && !topHit;
+    /* a section (or a group inside "more places") with no matching card steps aside while searching */
+    Array.prototype.slice.call(document.querySelectorAll(".pp-top,.pp-group")).forEach(function (sec) {
+      sec.hidden = words.length > 0 && !sec.querySelector(".pp-card:not([hidden])");
+    });
     /* while searching, the contents list and the intro step aside so the results start right under the search box */
     var toc = document.querySelector(".enc-toc"), intro = document.querySelector(".enc-front");
     if (toc) toc.hidden = words.length > 0;

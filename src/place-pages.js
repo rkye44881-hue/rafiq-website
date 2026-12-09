@@ -24,7 +24,9 @@ const PP_UI = {
     sitesH: "المزارات اللي في الشارع", sitesSub: "بالترتيب من الشمال (باب الفتوح) للجنوب (باب زويلة)", galH: "صور من المكان", vidH: "فيديو من المكان", fullPage: "صفحة المكان كاملة",
     nearDenied: "المتصفح مش مسموحله يعرف مكانك. افتح إعدادات الموقع في المتصفح (علامة القفل جنب العنوان) واسمح بـ«الموقع الجغرافي»، وبعدين دوس تاني.", nearOff: "مقدرناش نحدد مكانك. اتأكد إن خدمة الموقع (GPS) شغالة على الموبايل، ولو فاتح اللينك من جوه تطبيق، افتحه في كروم أو سفاري ودوس تاني.",
     daysH: "أيام جاهزة", daysSub: "اختار يوم، تشوف مشواره على الخريطة بالترتيب، وتحجزه بضغطة واحدة.", dayFull: "يوم كامل مع سواق خاص: 10 ساعات أو 120 كم", dayBook: "احجز اليوم ده على واتساب", dayAdd: "حطه في يومي", dayAdded: "اتحط في يومي ✓", dayLine: "الخط بيبيّن ترتيب الأماكن، مش الطريق بالظبط.", dayMsg: "مرحبًا {B}، عايز أحجز اليوم ده مع سواق خاص: {d}", showAll: "كل الأماكن", nearBtn: "أقرب الأماكن ليا", nearBusy: "بنحدد مكانك…", nearErr: "مقدرناش نعرف مكانك. اسمح للمتصفح بالموقع وجرّب تاني.", nearH: "أقرب الأماكن لمكانك", nearKm: "حوالي {k} كم (خط مستقيم)", nearYou: "إنت هنا", mydayMap: "يومي على الخريطة", mydayNone: "لسه مضفتش أماكن ليومك. دوس «حطه في يومي» على أي يوم جاهز، أو «ضيف ليومي» في صفحة أي مزار.", mdOnMap: "شوف يومي على الخريطة", stops: "{n} أماكن",
-    types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "مصر القديمة", museum: "متحف", market: "سوق", airport: "مطار" }
+    moreH: "أماكن ممكن تعجبك", moreSub: "أماكن تانية حلوة، مقسمة حسب نوعها. اختار القسم اللي يهمك.", all: "الكل",
+    groups: {"pharaonic": "آثار فرعونية", "islamic": "القاهرة الإسلامية", "coptic": "قبطي ومجمع الأديان", "museum": "قصور ومتاحف", "market": "أسواق", "landmark": "معالم ومناظر", "daytrip": "رحلات يوم برا القاهرة", "airport": "المطارات"},
+    types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "قبطي ومجمع الأديان", museum: "متحف", market: "سوق", airport: "مطار", landmark: "معلم", daytrip: "رحلة يوم" }
   },
   en: {
     guide: "Cairo & Giza guide", home: "Home", duration: "Visit time", area: "Where",
@@ -45,7 +47,9 @@ const PP_UI = {
     sitesH: "Sites along the street", sitesSub: "In order from north (Bab al-Futuh) to south (Bab Zuweila)", galH: "Photos from the visit", vidH: "Video from the visit", fullPage: "Full place page",
     nearDenied: "Your browser is not allowed to know your location. Open the site settings (the lock next to the address), allow “Location”, then tap again.", nearOff: "We couldn't find your location. Make sure location (GPS) is on, and if you opened this link inside an app, open it in Chrome or Safari and tap again.",
     daysH: "Ready-made days", daysSub: "Pick a day, see its route on the map in order, and book it in one tap.", dayFull: "A full day with a private driver: 10 hours or 120 km", dayBook: "Book this day on WhatsApp", dayAdd: "Use as my day", dayAdded: "Set as my day ✓", dayLine: "The line shows the order of the places, not the exact road.", dayMsg: "Hello {B}, I'd like to book this day with a private driver: {d}", showAll: "All places", nearBtn: "Places near me", nearBusy: "Finding your location…", nearErr: "We couldn't get your location. Allow location in your browser and try again.", nearH: "Closest places to you", nearKm: "About {k} km (straight line)", nearYou: "You are here", mydayMap: "My day on the map", mydayNone: "You have not added places to your day yet. Tap “Use as my day” on a ready-made day, or “Add to my day” on any place page.", mdOnMap: "See my day on the map", stops: "{n} places",
-    types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Old Cairo", museum: "Museum", market: "Bazaar", airport: "Airport" }
+    moreH: "More places you may like", moreSub: "Other great places, sorted by kind. Pick the section that interests you.", all: "All",
+    groups: {"pharaonic": "Ancient Egypt", "islamic": "Islamic Cairo", "coptic": "Coptic & Religions Complex", "museum": "Palaces & museums", "market": "Bazaars", "landmark": "Landmarks & views", "daytrip": "Day trips from Cairo", "airport": "Airports"},
+    types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Coptic & Religions Complex", museum: "Museum", market: "Bazaar", airport: "Airport", landmark: "Landmark", daytrip: "Day trip" }
   },
   fr: {
     guide: "Guide du Caire et de Gizeh", home: "Accueil", duration: "Durée de visite", area: "Où",
@@ -66,7 +70,9 @@ const PP_UI = {
     sitesH: "Les monuments de la rue", sitesSub: "Du nord (Bab al-Futuh) au sud (Bab Zuweila)", galH: "Photos de la visite", vidH: "Vidéo de la visite", fullPage: "Page complète du lieu",
     nearDenied: "Votre navigateur n'a pas le droit de connaître votre position. Ouvrez les paramètres du site (le cadenas à côté de l'adresse), autorisez « Position », puis touchez à nouveau.", nearOff: "Impossible de trouver votre position. Vérifiez que la localisation (GPS) est activée, et si vous avez ouvert ce lien dans une application, ouvrez-le dans Chrome ou Safari et touchez à nouveau.",
     daysH: "Journées toutes prêtes", daysSub: "Choisissez une journée, voyez son itinéraire dans l'ordre sur la carte et réservez-la en un geste.", dayFull: "Une journée complète avec chauffeur privé : 10 heures ou 120 km", dayBook: "Réserver cette journée sur WhatsApp", dayAdd: "En faire ma journée", dayAdded: "C'est ma journée ✓", dayLine: "La ligne montre l'ordre des lieux, pas la route exacte.", dayMsg: "Bonjour {B}, je souhaite réserver cette journée avec un chauffeur privé : {d}", showAll: "Tous les lieux", nearBtn: "Lieux près de moi", nearBusy: "Recherche de votre position…", nearErr: "Impossible d'obtenir votre position. Autorisez la localisation dans le navigateur et réessayez.", nearH: "Les lieux les plus proches de vous", nearKm: "Environ {k} km (à vol d'oiseau)", nearYou: "Vous êtes ici", mydayMap: "Ma journée sur la carte", mydayNone: "Vous n'avez pas encore ajouté de lieux. Touchez « En faire ma journée » sur une journée toute prête, ou « Ajouter à ma journée » sur la page d'un lieu.", mdOnMap: "Voir ma journée sur la carte", stops: "{n} lieux",
-    types: { pharaonic: "Égypte ancienne", islamic: "Le Caire islamique", coptic: "Vieux Caire", museum: "Musée", market: "Bazar", airport: "Aéroport" }
+    moreH: "D'autres lieux qui pourraient vous plaire", moreSub: "D'autres beaux endroits, classés par type. Choisissez la rubrique qui vous intéresse.", all: "Tous",
+    groups: {"pharaonic": "Égypte ancienne", "islamic": "Le Caire islamique", "coptic": "Copte et complexe des religions", "museum": "Palais et musées", "market": "Bazars", "landmark": "Monuments et points de vue", "daytrip": "Excursions d'une journée", "airport": "Aéroports"},
+    types: { pharaonic: "Égypte ancienne", islamic: "Le Caire islamique", coptic: "Copte et complexe des religions", museum: "Musée", market: "Bazar", airport: "Aéroport", landmark: "Point de vue", daytrip: "Excursion" }
   },
   de: {
     guide: "Kairo- und Gizeh-Reiseführer", home: "Startseite", duration: "Besuchsdauer", area: "Wo",
@@ -87,7 +93,9 @@ const PP_UI = {
     sitesH: "Die Bauwerke entlang der Straße", sitesSub: "Von Norden (Bab al-Futuh) nach Süden (Bab Zuweila)", galH: "Fotos vom Besuch", vidH: "Video vom Besuch", fullPage: "Ganze Ortsseite",
     nearDenied: "Ihr Browser darf Ihren Standort nicht abrufen. Öffnen Sie die Website-Einstellungen (das Schloss neben der Adresse), erlauben Sie „Standort“ und tippen Sie erneut.", nearOff: "Ihr Standort wurde nicht gefunden. Prüfen Sie, ob die Standortermittlung (GPS) eingeschaltet ist. Wenn Sie den Link in einer App geöffnet haben, öffnen Sie ihn in Chrome oder Safari und tippen Sie erneut.",
     daysH: "Fertige Tagestouren", daysSub: "Wählen Sie einen Tag, sehen Sie die Route der Reihe nach auf der Karte und buchen Sie ihn mit einem Tipp.", dayFull: "Ein ganzer Tag mit privatem Fahrer: 10 Stunden oder 120 km", dayBook: "Diesen Tag per WhatsApp buchen", dayAdd: "Als meinen Tag nehmen", dayAdded: "Ist mein Tag ✓", dayLine: "Die Linie zeigt die Reihenfolge der Orte, nicht die genaue Straße.", dayMsg: "Hallo {B}, ich möchte diesen Tag mit einem privaten Fahrer buchen: {d}", showAll: "Alle Orte", nearBtn: "Orte in meiner Nähe", nearBusy: "Standort wird gesucht…", nearErr: "Ihr Standort konnte nicht ermittelt werden. Erlauben Sie den Standort im Browser und versuchen Sie es erneut.", nearH: "Die nächsten Orte zu Ihnen", nearKm: "Etwa {k} km (Luftlinie)", nearYou: "Sie sind hier", mydayMap: "Mein Tag auf der Karte", mydayNone: "Sie haben Ihrem Tag noch keine Orte hinzugefügt. Tippen Sie bei einer fertigen Tagestour auf „Als meinen Tag nehmen“ oder auf einer Ortsseite auf „Zu meinem Tag“.", mdOnMap: "Meinen Tag auf der Karte ansehen", stops: "{n} Orte",
-    types: { pharaonic: "Altes Ägypten", islamic: "Islamisches Kairo", coptic: "Alt-Kairo", museum: "Museum", market: "Basar", airport: "Flughafen" }
+    moreH: "Weitere Orte, die Ihnen gefallen könnten", moreSub: "Weitere schöne Orte, nach Art sortiert. Wählen Sie den Bereich, der Sie interessiert.", all: "Alle",
+    groups: {"pharaonic": "Altes Ägypten", "islamic": "Islamisches Kairo", "coptic": "Koptisch & Religionskomplex", "museum": "Paläste & Museen", "market": "Basare", "landmark": "Wahrzeichen & Aussicht", "daytrip": "Tagesausflüge ab Kairo", "airport": "Flughäfen"},
+    types: { pharaonic: "Altes Ägypten", islamic: "Islamisches Kairo", coptic: "Koptisch & Religionskomplex", museum: "Museum", market: "Basar", airport: "Flughafen", landmark: "Wahrzeichen", daytrip: "Tagesausflug" }
   },
   it: {
     guide: "Guida del Cairo e di Giza", home: "Home", duration: "Durata della visita", area: "Dove",
@@ -108,7 +116,9 @@ const PP_UI = {
     sitesH: "I monumenti lungo la strada", sitesSub: "Da nord (Bab al-Futuh) a sud (Bab Zuweila)", galH: "Foto della visita", vidH: "Video della visita", fullPage: "Pagina completa del luogo",
     nearDenied: "Il browser non ha il permesso di conoscere la tua posizione. Apri le impostazioni del sito (il lucchetto accanto all'indirizzo), consenti «Posizione» e tocca di nuovo.", nearOff: "Non siamo riusciti a trovare la tua posizione. Controlla che la localizzazione (GPS) sia attiva e, se hai aperto il link dentro un'app, aprilo in Chrome o Safari e tocca di nuovo.",
     daysH: "Giornate pronte", daysSub: "Scegli una giornata, vedi il percorso in ordine sulla mappa e prenotala con un tocco.", dayFull: "Una giornata intera con autista privato: 10 ore o 120 km", dayBook: "Prenota questa giornata su WhatsApp", dayAdd: "Usala come mia giornata", dayAdded: "È la mia giornata ✓", dayLine: "La linea mostra l'ordine dei luoghi, non la strada esatta.", dayMsg: "Buongiorno {B}, vorrei prenotare questa giornata con un autista privato: {d}", showAll: "Tutti i luoghi", nearBtn: "Luoghi vicino a me", nearBusy: "Ricerca della tua posizione…", nearErr: "Non siamo riusciti a trovare la tua posizione. Consenti la posizione nel browser e riprova.", nearH: "I luoghi più vicini a te", nearKm: "Circa {k} km (in linea d'aria)", nearYou: "Sei qui", mydayMap: "La mia giornata sulla mappa", mydayNone: "Non hai ancora aggiunto luoghi alla tua giornata. Tocca «Usala come mia giornata» su una giornata pronta, o «Aggiungi alla mia giornata» nella pagina di un luogo.", mdOnMap: "Vedi la mia giornata sulla mappa", stops: "{n} luoghi",
-    types: { pharaonic: "Antico Egitto", islamic: "Cairo islamica", coptic: "Vecchio Cairo", museum: "Museo", market: "Bazar", airport: "Aeroporto" }
+    moreH: "Altri luoghi che potrebbero piacerti", moreSub: "Altri bei posti, divisi per tipo. Scegli la sezione che ti interessa.", all: "Tutti",
+    groups: {"pharaonic": "Antico Egitto", "islamic": "Cairo islamica", "coptic": "Copto e Complesso delle religioni", "museum": "Palazzi e musei", "market": "Bazar", "landmark": "Simboli e panorami", "daytrip": "Gite di un giorno dal Cairo", "airport": "Aeroporti"},
+    types: { pharaonic: "Antico Egitto", islamic: "Cairo islamica", coptic: "Copto e Complesso delle religioni", museum: "Museo", market: "Bazar", airport: "Aeroporto", landmark: "Simbolo", daytrip: "Gita" }
   }
 };
 
@@ -203,7 +213,7 @@ function renderMyDayPage(lang, c, h) {
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide md-page">' + otherLangs(h.header("guide/my-day/")) + body + h.footer + h.waKit + '</div>' + h.analytics.body + js + '</body></html>';
 }
 
-const TYPE_COLORS = { pharaonic: "#9A4C26", islamic: "#103F49", coptic: "#7A5C99", museum: "#42766F", market: "#C9A04A", airport: "#3F6C8C" };
+const TYPE_COLORS = { pharaonic: "#9A4C26", islamic: "#103F49", coptic: "#7A5C99", museum: "#42766F", market: "#C9A04A", airport: "#3F6C8C", landmark: "#B0662E", daytrip: "#5E7D3A" };
 function renderMapPage(lang, c, h) {
   const U = PP_UI[lang], set = c.settings, ar = lang === "ar", brand = ar ? set.brand_ar : set.brand_latin;
   const path = "/" + lang + "/guide/map/", places = c.placePages.places.filter(p => p.geo);
@@ -276,10 +286,22 @@ function renderMapPage(lang, c, h) {
 /* the top-places grid shown at the top of /ar/guide/ and /en/guide/ */
 function topPlacesSection(lang, c) {
   if (!PP_LANGS.includes(lang) || !c.placePages) return "";
-  const U = PP_UI[lang];
-  return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", c.placePages.places.filter(p => p.type !== "airport").length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><p><a class="pp-btn pp-maplink" href="/' + lang + '/guide/map/">' + esc(U.mapLink) + '</a></p><div class="pp-cards">'
-    + c.placePages.places.map(p => '<a class="pp-card' + (p.card ? ' has-img' : '') + '" href="' + ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>').join("")
-    + '</div></div></section>';
+  const U = PP_UI[lang], all = c.placePages.places;
+  const card = p => '<a class="pp-card' + (p.card ? ' has-img' : '') + '" data-g="' + p.type + '" href="' + ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>';
+  const top = all.filter(p => p.top), more = all.filter(p => !p.top);
+  /* owner 2026-12-10: the 20 must-sees first, then "more places you may like" grouped by kind (tabs) */
+  const groups = Object.keys(U.groups).filter(g => more.some(p => p.type === g));
+  const moreSec = more.length ? '<section class="sec pp-top pp-more" id="more-places"><div class="wrap"><h2>' + esc(U.moreH) + '</h2><p class="sub">' + esc(U.moreSub) + '</p>'
+    + '<div class="pp-tabs" role="tablist"><button type="button" class="on" data-g="">' + esc(U.all) + ' <span>' + more.length + '</span></button>'
+    + groups.map(g => '<button type="button" data-g="' + g + '"><i style="background:' + TYPE_COLORS[g] + '"></i>' + esc(U.groups[g]) + ' <span>' + more.filter(p => p.type === g).length + '</span></button>').join("") + '</div>'
+    + groups.map(g => '<div class="pp-group" data-g="' + g + '"><h3>' + esc(U.groups[g]) + '</h3><div class="pp-cards">' + more.filter(p => p.type === g).map(card).join("") + '</div></div>').join("")
+    + '</div></section>'
+    + '<script>(function(){var s=document.getElementById("more-places");if(!s)return;var bs=s.querySelectorAll(".pp-tabs button"),gs=s.querySelectorAll(".pp-group");'
+    + 'for(var i=0;i<bs.length;i++)bs[i].addEventListener("click",function(){var g=this.getAttribute("data-g");for(var j=0;j<bs.length;j++)bs[j].classList.toggle("on",bs[j]===this);'
+    + 'for(var k=0;k<gs.length;k++)gs[k].classList.toggle("off",!!g&&gs[k].getAttribute("data-g")!==g)})})();</script>' : '';
+  return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", top.length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><p><a class="pp-btn pp-maplink" href="/' + lang + '/guide/map/">' + esc(U.mapLink) + '</a></p><div class="pp-cards">'
+    + top.map(card).join("")
+    + '</div></div></section>' + moreSec;
 }
 
 /* link from a place in the long guide list to its own page (matched by the English name in guide.json) */
