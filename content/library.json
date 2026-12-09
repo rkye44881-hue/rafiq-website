@@ -963,12 +963,13 @@
       "slug": "jetour-t2-airport-front",
       "category": "cars",
       "caption": {
-        "ar": "جيتور T2 قدام مطار القاهرة وقت الغروب",
-        "en": "Jetour T2 at Cairo Airport at sunset",
-        "fr": "Jetour T2 devant l'aéroport du Caire au coucher du soleil",
-        "de": "Jetour T2 am Flughafen Kairo bei Sonnenuntergang",
-        "it": "Jetour T2 all'aeroporto del Cairo al tramonto"
-      }
+        "ar": "جيتور T2 في جراج المتحف المصري الكبير وقت الغروب",
+        "en": "Jetour T2 in the Grand Egyptian Museum car park at sunset",
+        "fr": "Jetour T2 sur le parking du Grand Musée égyptien au coucher du soleil",
+        "de": "Jetour T2 auf dem Parkplatz des Großen Ägyptischen Museums bei Sonnenuntergang",
+        "it": "Jetour T2 nel parcheggio del Grande Museo Egizio al tramonto"
+      },
+      "place": "grand-egyptian-museum"
     },
     {
       "slug": "jetour-t2-black-side",
