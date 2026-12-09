@@ -3,6 +3,7 @@
 /* headline words that rise in one after another (each word wrapped at build time, CSS does the motion) */
 const kinetic = html => { let i = 0; return html.split(/(<[^>]+>)/).map(part => part.startsWith("<") ? part : part.split(/(\s+)/).map(w => w && !/^\s+$/.test(w) ? '<span class="kw" style="--i:' + (i++) + '">' + w + '</span>' : w).join("")).join(""); };
 const { esc, md, arDigits, waLink, prettyPhone, ic, scene, carSvg, skyline, rMark } = require("./shared.js");
+const PP = require("./place-pages.js");
 
 const LANGS = ["ar", "en", "fr", "de", "it"];
 const LANG_BTN = { ar: "ع", en: "EN", fr: "FR", de: "DE", it: "IT" };
@@ -600,6 +601,7 @@ function renderGuide(lang, c) {
     + '<p class="gp-t"><b>' + esc(U.tip) + ':</b> ' + esc(pick(it.tip)) + '</p>'
     + '<div class="gp-l"><a target="_blank" rel="noopener" href="' + esc(it.map || ("https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(pick(it.name) + " " + cityName))) + '">' + ic("pin") + esc(U.map) + '</a>'
     + (it.official ? '<a target="_blank" rel="noopener" href="' + esc(it.official) + '">' + ic("chat") + esc(U.official) + '</a>' : '') + '</div>'
+    + (PP.placePageFor(lang, c, it.name && it.name.en) ? '<a class="gp-page" href="' + PP.placePageFor(lang, c, it.name.en).url + '">' + esc(PP.placePageFor(lang, c, it.name.en).label) + ' ›</a>' : '')
     + '<a class="btn btn-acc gp-book" target="_blank" rel="noopener" href="' + wa(U.bookMsg.replace("{p}", pick(it.name))) + '">' + ic("car") + esc(U.book) + '</a></div></details>';
   const city = (cat, cityName, first) => '<details class="gcity"' + (first ? " open" : "") + '><summary><span>' + esc(pick(cat.title)) + '</span></summary>'
     + cat.groups.map(g => '<details class="ggroup"><summary><span>' + esc(pick(g.title)) + '</span><small>' + num(count(g)) + ' ' + esc(U.places) + '</small></summary><div class="gp-list">' + g.items.map(it => place(it, cityName)).join("") + '</div></details>').join("")
@@ -935,16 +937,18 @@ function renderEncyclopedia(lang, c) {
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(U.title + " | " + brand) + '</title><meta name="description" content="' + esc(U.desc) + '">'
     + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/guide/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/guide/"><link rel="canonical" href="' + base + '/' + lang + '/guide/">'
-    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
+    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/media/pwa/apple-touch-icon.png"><meta name="theme-color" content="#103F49">'
     + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
     + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + analytics(lang, set).head + '</head><body>';
   const hdr = siteHeader(lang, c, "guide/", '<a class="btn btn-acc btn-wa-h" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.wa) + '</a>');
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide enc-page">' + hdr
     + '<section class="sec guide-hero enc-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(U.title) + '</h1><p class="sub">' + esc(E.subtitle) + '</p></div></section>'
-    + '<section class="sec enc-sec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p></div>' + toc + front + body + cta + '</div></section>'
+    + '<section class="sec enc-sec enc-qsec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p></div></div></section>'
+    + PP.topPlacesSection(lang, c)
+    + '<section class="sec enc-sec enc-main"><div class="wrap">' + toc + front + body + cta + '</div></section>'
     + guideListOnly(lang, c)
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '<script src="/assets/guide-search.js?v=' + c.version + '" defer></script></body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '<script src="/assets/guide-search.js?v=' + c.version + '" defer></script>' + (PP.PP_LANGS.includes(lang) ? PP.PP_SCRIPT : '') + '</body></html>';
 }
 
 /* ---------- booking & cancellation terms (content/terms.json): only facts the owner gave ---------- */
@@ -1011,4 +1015,13 @@ function renderVideos(lang, c) {
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + play + '</body></html>';
 }
 
-module.exports = { renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
+/* ---------- guide phase 1: place pages + my day (ar + en), see src/place-pages.js ---------- */
+function ppHelpers(lang, c) {
+  const set = c.settings, brand = lang === "ar" ? set.brand_ar : set.brand_latin;
+  return { header: p => siteHeader(lang, c, p), waKit: waKit(lang, c), analytics: analytics(lang, set),
+    footer: '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>' };
+}
+const renderPlace = (lang, c, p) => PP.renderPlacePage(lang, c, p, ppHelpers(lang, c));
+const renderMyDay = (lang, c) => PP.renderMyDayPage(lang, c, ppHelpers(lang, c));
+
+module.exports = { renderPlace, renderMyDay, renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };

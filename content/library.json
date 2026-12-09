@@ -113,6 +113,62 @@
       }
     },
     {
+      "slug": "nmec-statues-video",
+      "category": "museums",
+      "type": "video",
+      "date": "2026-12-09",
+      "seconds": 11,
+      "caption": {
+        "ar": "فيديو: تماثيل في متحف الحضارة",
+        "en": "Video: statues at NMEC",
+        "fr": "Vidéo : statues au musée NMEC",
+        "de": "Video: Statuen im NMEC",
+        "it": "Video: statue al NMEC"
+      },
+      "title": {
+        "ar": "تماثيل ملكية في المتحف القومي للحضارة المصرية",
+        "en": "Royal statues at the National Museum of Egyptian Civilization",
+        "fr": "Statues royales au Musée national de la civilisation égyptienne",
+        "de": "Königsstatuen im Nationalmuseum der Ägyptischen Zivilisation",
+        "it": "Statue reali al Museo Nazionale della Civiltà Egizia"
+      },
+      "desc": {
+        "ar": "لقطات قصيرة من قاعة العرض في متحف الحضارة بالفسطاط: تمثال ملكي جالس من الحجر الأسود وتمثال مزدوج من الجرانيت. زور المتحف مع سواق خاص من رحلة القاهرة.",
+        "en": "Short clips from the main hall of NMEC in Fustat: a seated royal statue in black stone and a double statue in granite. Visit the museum with a private driver from Cairo Voyage.",
+        "fr": "Courtes séquences de la grande salle du NMEC à Fustat : une statue royale assise en pierre noire et une statue double en granit. Visitez le musée avec un chauffeur privé de Cairo Voyage.",
+        "de": "Kurze Aufnahmen aus der Haupthalle des NMEC in Fustat: eine sitzende Königsstatue aus schwarzem Stein und eine Doppelstatue aus Granit. Besuchen Sie das Museum mit einem Privatfahrer von Cairo Voyage.",
+        "it": "Brevi riprese dalla sala principale del NMEC a Fustat: una statua reale seduta in pietra nera e una statua doppia in granito. Visita il museo con un autista privato di Cairo Voyage."
+      }
+    },
+    {
+      "slug": "nmec-coffins-video",
+      "category": "museums",
+      "type": "video",
+      "date": "2026-12-09",
+      "seconds": 12,
+      "caption": {
+        "ar": "فيديو: توابيت في متحف الحضارة",
+        "en": "Video: coffins at NMEC",
+        "fr": "Vidéo : cercueils au musée NMEC",
+        "de": "Video: Särge im NMEC",
+        "it": "Video: sarcofagi al NMEC"
+      },
+      "title": {
+        "ar": "توابيت ملوّنة ومذهّبة في متحف الحضارة",
+        "en": "Painted and gilded coffins at NMEC",
+        "fr": "Cercueils peints et dorés au NMEC",
+        "de": "Bemalte und vergoldete Särge im NMEC",
+        "it": "Sarcofagi dipinti e dorati al NMEC"
+      },
+      "desc": {
+        "ar": "لقطات قصيرة لتوابيت خشبية ملوّنة وتابوت مذهّب معروضين في المتحف القومي للحضارة المصرية بالفسطاط. زور المتحف مع سواق خاص من رحلة القاهرة.",
+        "en": "Short clips of painted wooden coffins and a gilded coffin on display at the National Museum of Egyptian Civilization in Fustat. Visit the museum with a private driver from Cairo Voyage.",
+        "fr": "Courtes séquences de cercueils en bois peints et d'un cercueil doré exposés au Musée national de la civilisation égyptienne à Fustat. Visitez le musée avec un chauffeur privé de Cairo Voyage.",
+        "de": "Kurze Aufnahmen bemalter Holzsärge und eines vergoldeten Sarges im Nationalmuseum der Ägyptischen Zivilisation in Fustat. Besuchen Sie das Museum mit einem Privatfahrer von Cairo Voyage.",
+        "it": "Brevi riprese di sarcofagi in legno dipinti e di un sarcofago dorato esposti al Museo Nazionale della Civiltà Egizia a Fustat. Visita il museo con un autista privato di Cairo Voyage."
+      }
+    },
+    {
       "slug": "jetour-t2-cairo-tower-front",
       "category": "cars",
       "caption": {
