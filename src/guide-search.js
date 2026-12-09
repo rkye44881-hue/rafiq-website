@@ -69,6 +69,9 @@
   }
   box.addEventListener("input", run);
   box.addEventListener("search", run);
+  /* /guide/#ch-N opens that chapter */
+  var h0 = location.hash.slice(1), ch0 = h0 && document.getElementById(h0);
+  if (ch0 && ch0.tagName === "DETAILS") { ch0.open = true; var go = function () { ch0.scrollIntoView({ block: "start" }); }; setTimeout(go, 60); window.addEventListener("load", function () { setTimeout(go, 60); }); }
   /* /guide/?q=… (from the home page search) opens the guide already searched */
   var q0 = ""; try { q0 = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
   if (q0) { box.value = q0; run(); var hit = document.querySelector(".gplace:not([hidden]), .pp-card:not([hidden]), .enc-ch:not([hidden])"); (hit || box).scrollIntoView({ block: "start" }); }

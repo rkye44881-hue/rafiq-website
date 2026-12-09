@@ -8,8 +8,13 @@ const PP = require("./place-pages.js");
 const LANGS = ["ar", "en", "fr", "de", "it"];
 const LANG_BTN = { ar: "ع", en: "EN", fr: "FR", de: "DE", it: "IT" };
 const HTML_LANG = { ar: "ar", en: "en", fr: "fr", de: "de", it: "it" };
+/* hero search: the service words and day trips open guide pages too (owner 2026-12-09: every result leads into the guide, not WhatsApp) */
+const heroWhereUrls = lang => ["/" + lang + "/guide/#ch-17", PP.ppUrl(lang, "giza-pyramids"), "/" + lang + "/north-coast/", "/" + lang + "/guide/map/#days"];
+const HERO_TOUR_URL = { giza: l => PP.ppUrl(l, "giza-pyramids"), gem: l => PP.ppUrl(l, "grand-egyptian-museum"), old: l => "/" + l + "/guide/map/#day-islamic-cairo", alex: l => "/" + l + "/guide/#ch-15", sahel: l => "/" + l + "/north-coast/", fayoum: l => "/" + l + "/guide/#ch-15" };
+const heroTourUrl = (lang, id) => (HERO_TOUR_URL[id] || (l => "/" + l + "/guide/map/#days"))(lang);
 /* hero search: a place opens its own guide page when it has one, otherwise the guide searched for its name */
 const ppSlugByName = c => { const m = {}; ((c.placePages && c.placePages.places) || []).forEach(p => { m[p.match] = p.slug; m[p.en.name] = p.slug; }); return m; };
+const ppPageFor = (c, p) => { const s = ppSlugByName(c)[p.name_en]; return s ? c.placePages.places.find(x => x.slug === s) : null; };
 const placeUrl = (lang, c, p) => { const s = ppSlugByName(c)[p.name_en]; return s ? PP.ppUrl(lang, s) : "/" + lang + "/guide/?q=" + encodeURIComponent(lang === "ar" ? p.name_ar : p.name_en); };
 const guidePagesNotInPlaces = (lang, c) => { const m = ppSlugByName(c), used = new Set(Object.values(c.places).flat().filter(p => p.visible).map(p => m[p.name_en]).filter(Boolean));
   return ((c.placePages && c.placePages.places) || []).filter(p => !used.has(p.slug)).map(p => ({ n: p[lang].name, a: lang === "ar" ? "" : p.ar.name, area: p[lang].area, u: PP.ppUrl(lang, p.slug) })); };
@@ -543,9 +548,10 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
   } : {
     lang, brand, whatsapp: set.whatsapp, labels: L,
     categories: X.categories,
-    places: Object.fromEntries(Object.entries(c.places).map(([k, list]) => [k, list.filter(p => p.visible).map(p => ({ n: ar ? p.name_ar : p.name_en, a: ar ? "" : p.name_ar, area: ar ? p.area_ar : p.area_en, g: p.governorate, t: p.type || "", img: p.image || "", u: placeUrl(lang, c, p) }))])),
+    places: Object.fromEntries(Object.entries(c.places).map(([k, list]) => [k, list.filter(p => p.visible).map(p => { const pg = ppPageFor(c, p); return { n: pg ? pg[lang].name : ar ? p.name_ar : p.name_en, a: ar ? "" : p.name_ar, area: pg ? pg[lang].area : ar ? p.area_ar : p.area_en, g: p.governorate, t: p.type || "", img: p.image || "", u: placeUrl(lang, c, p) }; })])),
     pages: guidePagesNotInPlaces(lang, c),
-    tours: c.tours.filter(t => t.visible).map(t => ({ n: t["title_" + lang], d: t["desc_" + lang], h: t.hours, price: t.price || "", city: (X.cities.find(x => x.id === t.city) || {}).name || "", img: t.image || "" }))
+    whereU: heroWhereUrls(lang),
+    tours: c.tours.filter(t => t.visible).map(t => ({ u: heroTourUrl(lang, t.id), n: t["title_" + lang], d: t["desc_" + lang], h: t.hours, price: t.price || "", city: (X.cities.find(x => x.id === t.city) || {}).name || "", img: t.image || "" }))
   };
 
   const base = (set.site_url || "").replace(/\/$/, "");

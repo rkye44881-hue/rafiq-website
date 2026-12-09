@@ -190,10 +190,10 @@
   if (q && qr) {
     const norm = s => String(s || "").toLowerCase().normalize("NFKD").replace(/[ً-ْـ̀-ͯ]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه");
     const list = [];
-    ((L.where && L.where.items) || []).forEach(([, t, msg]) => list.push({ n: t, area: "", msg: L.wa.service.replace("{t}", msg) }));
+    ((L.where && L.where.items) || []).forEach(([, t, msg], i) => list.push({ n: t, area: "", u: (D.whereU || [])[i], msg: L.wa.service.replace("{t}", msg) }));
     Object.values(D.places || {}).forEach(arr => arr.forEach(p => list.push({ n: p.n, a: p.a, area: p.area, u: p.u, msg: L.wa.place.replace("{p}", p.n) })));
     (D.pages || []).forEach(p => list.push({ n: p.n, a: p.a, area: p.area, u: p.u }));
-    (D.tours || []).forEach(t => list.push({ n: t.n, area: t.city, msg: L.wa.tour.replace("{t}", t.n) }));
+    (D.tours || []).forEach(t => list.push({ n: t.n, area: t.city, u: t.u, msg: L.wa.tour.replace("{t}", t.n) }));
     list.forEach(x => { x.k = norm([x.n, x.a, x.area].join(" ")); });
     const render = () => {
       const v = norm(q.value.trim());
