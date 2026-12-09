@@ -1,6 +1,466 @@
 {
   "photos": [
     {
+      "slug": "place-grand-egyptian-museum",
+      "category": "museums",
+      "place": "grand-egyptian-museum",
+      "src": "/media/place-gem-ramesses.webp",
+      "full": "/media/place-gem-ramesses.webp",
+      "caption": {
+        "ar": "تمثال رمسيس الثاني في البهو العظيم بالمتحف المصري الكبير",
+        "en": "The statue of Ramesses II in the Grand Hall of the Grand Egyptian Museum",
+        "fr": "Grand Musée égyptien · La statue de Ramsès II dans le Grand Hall",
+        "de": "Großes Ägyptisches Museum · Die Statue Ramses' II. in der Großen Halle",
+        "it": "Grande Museo Egizio · La statua di Ramses II nel Grande Atrio"
+      }
+    },
+    {
+      "slug": "place-grand-egyptian-museum-hall",
+      "category": "museums",
+      "place": "grand-egyptian-museum",
+      "src": "/media/gem/hall.webp",
+      "full": "/media/gem/hall-lg.webp",
+      "caption": {
+        "ar": "المتحف المصري الكبير · تمثال رمسيس الثاني والسقف الشبكي في البهو العظيم",
+        "en": "Grand Egyptian Museum · Ramesses II and the lattice roof of the Grand Hall",
+        "fr": "Grand Musée égyptien · Ramsès II et la toiture en treillis du Grand Hall",
+        "de": "Großes Ägyptisches Museum · Ramses II. und das Gitterdach der Großen Halle",
+        "it": "Grande Museo Egizio · Ramses II e il tetto a reticolo del Grande Atrio"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-grand-egyptian-museum-seated-colossus",
+      "category": "museums",
+      "place": "grand-egyptian-museum",
+      "src": "/media/gem/seated-colossus.webp",
+      "full": "/media/gem/seated-colossus-lg.webp",
+      "caption": {
+        "ar": "المتحف المصري الكبير · تمثال ملكي جالس ضخم من الجرانيت",
+        "en": "Grand Egyptian Museum · A huge seated royal statue in granite",
+        "fr": "Grand Musée égyptien · Une immense statue royale assise en granit",
+        "de": "Großes Ägyptisches Museum · Eine riesige sitzende Königsstatue aus Granit",
+        "it": "Grande Museo Egizio · Un'enorme statua reale seduta in granito"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-grand-egyptian-museum-black-sphinx",
+      "category": "museums",
+      "place": "grand-egyptian-museum",
+      "src": "/media/gem/black-sphinx.webp",
+      "full": "/media/gem/black-sphinx-lg.webp",
+      "caption": {
+        "ar": "المتحف المصري الكبير · تمثال أبو الهول من الحجر الأسود",
+        "en": "Grand Egyptian Museum · A sphinx carved in black stone",
+        "fr": "Grand Musée égyptien · Un sphinx sculpté dans la pierre noire",
+        "de": "Großes Ägyptisches Museum · Eine Sphinx aus schwarzem Stein",
+        "it": "Grande Museo Egizio · Una sfinge scolpita nella pietra nera"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-grand-egyptian-museum-triad",
+      "category": "museums",
+      "place": "grand-egyptian-museum",
+      "src": "/media/gem/triad.webp",
+      "full": "/media/gem/triad-lg.webp",
+      "caption": {
+        "ar": "المتحف المصري الكبير · تمثال ثلاثي من الجرانيت",
+        "en": "Grand Egyptian Museum · A granite group statue of three figures",
+        "fr": "Grand Musée égyptien · Un groupe de trois figures en granit",
+        "de": "Großes Ägyptisches Museum · Eine Dreiergruppe aus Granit",
+        "it": "Grande Museo Egizio · Un gruppo di tre figure in granito"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-grand-egyptian-museum-painted-statue",
+      "category": "museums",
+      "place": "grand-egyptian-museum",
+      "src": "/media/gem/painted-statue.webp",
+      "full": "/media/gem/painted-statue-lg.webp",
+      "caption": {
+        "ar": "المتحف المصري الكبير · تمثال ملوّن لا تزال ألوانه ظاهرة",
+        "en": "Grand Egyptian Museum · A painted statue that keeps its colours",
+        "fr": "Grand Musée égyptien · Une statue peinte qui garde ses couleurs",
+        "de": "Großes Ägyptisches Museum · Eine bemalte Statue mit erhaltenen Farben",
+        "it": "Grande Museo Egizio · Una statua dipinta che conserva i colori"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-grand-egyptian-museum-bronze-cat",
+      "category": "museums",
+      "place": "grand-egyptian-museum",
+      "src": "/media/gem/bronze-cat.webp",
+      "full": "/media/gem/bronze-cat-lg.webp",
+      "caption": {
+        "ar": "المتحف المصري الكبير · تمثال قطة من البرونز",
+        "en": "Grand Egyptian Museum · A bronze cat statue",
+        "fr": "Grand Musée égyptien · Une statue de chat en bronze",
+        "de": "Großes Ägyptisches Museum · Eine Katzenstatue aus Bronze",
+        "it": "Grande Museo Egizio · Una statua di gatto in bronzo"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-grand-egyptian-museum-royal-head",
+      "category": "museums",
+      "place": "grand-egyptian-museum",
+      "src": "/media/gem/royal-head.webp",
+      "full": "/media/gem/royal-head-lg.webp",
+      "caption": {
+        "ar": "المتحف المصري الكبير · رأس ملكي من الحجر الرملي",
+        "en": "Grand Egyptian Museum · A royal head in sandstone",
+        "fr": "Grand Musée égyptien · Une tête royale en grès",
+        "de": "Großes Ägyptisches Museum · Ein Königskopf aus Sandstein",
+        "it": "Grande Museo Egizio · Una testa reale in arenaria"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-grand-egyptian-museum-gilded-mask",
+      "category": "museums",
+      "place": "grand-egyptian-museum",
+      "src": "/media/gem/gilded-mask.webp",
+      "full": "/media/gem/gilded-mask-lg.webp",
+      "caption": {
+        "ar": "المتحف المصري الكبير · غطاء تابوت بوجه مذهّب",
+        "en": "Grand Egyptian Museum · A coffin lid with a gilded face",
+        "fr": "Grand Musée égyptien · Un couvercle de sarcophage au visage doré",
+        "de": "Großes Ägyptisches Museum · Ein Sargdeckel mit vergoldetem Gesicht",
+        "it": "Grande Museo Egizio · Un coperchio di sarcofago con volto dorato"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nmec",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/place-nmec-statue.webp",
+      "full": "/media/place-nmec-statue.webp",
+      "caption": {
+        "ar": "تمثال ملكي جالس من الحجر الأسود في قاعة العرض بمتحف الحضارة",
+        "en": "A seated royal statue in black stone in the NMEC main hall",
+        "fr": "Musée national de la civilisation égyptienne · Une statue royale assise en pierre noire dans la salle principale",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Eine sitzende Königsstatue aus schwarzem Stein in der Haupthalle",
+        "it": "Museo nazionale della civiltà egizia · Una statua reale seduta in pietra nera nella sala principale"
+      }
+    },
+    {
+      "slug": "place-nmec-granite-pair",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/granite-pair.webp",
+      "full": "/media/nmec/granite-pair-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · تمثال مزدوج من الجرانيت",
+        "en": "National Museum of Egyptian Civilization · A double statue carved in granite",
+        "fr": "Musée national de la civilisation égyptienne · Une statue double en granit",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Eine Doppelstatue aus Granit",
+        "it": "Museo nazionale della civiltà egizia · Una statua doppia in granito"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nmec-coffins",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/coffins.webp",
+      "full": "/media/nmec/coffins-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · توابيت خشبية ملوّنة",
+        "en": "National Museum of Egyptian Civilization · Painted wooden coffins",
+        "fr": "Musée national de la civilisation égyptienne · Des sarcophages en bois peints",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Bemalte Holzsärge",
+        "it": "Museo nazionale della civiltà egizia · Sarcofagi in legno dipinti"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nmec-gilded-coffin",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/gilded-coffin.webp",
+      "full": "/media/nmec/gilded-coffin-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · تابوت مذهّب",
+        "en": "National Museum of Egyptian Civilization · A gilded coffin",
+        "fr": "Musée national de la civilisation égyptienne · Un sarcophage doré",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Ein vergoldeter Sarg",
+        "it": "Museo nazionale della civiltà egizia · Un sarcofago dorato"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-saqqara",
+      "category": "giza",
+      "place": "saqqara",
+      "src": "/media/place-saqqara-seated.webp",
+      "full": "/media/place-saqqara-seated.webp",
+      "caption": {
+        "ar": "تمثال حجري ملون لرجل جالس متربع، من صور زيارتنا لسقارة",
+        "en": "A painted stone statue of a man seated cross-legged, from our Saqqara visit",
+        "fr": "Saqqarah · Une statue peinte d'un homme assis en tailleur",
+        "de": "Sakkara · Eine bemalte Statue eines im Schneidersitz sitzenden Mannes",
+        "it": "Saqqara · Una statua dipinta di un uomo seduto a gambe incrociate"
+      }
+    },
+    {
+      "slug": "place-saqqara-tomb-corridor",
+      "category": "giza",
+      "place": "saqqara",
+      "src": "/media/saqqara/tomb-corridor.webp",
+      "full": "/media/saqqara/tomb-corridor-lg.webp",
+      "caption": {
+        "ar": "سقارة · ممر داخل مقبرة منحوتة في الصخر، وعلى الحيطة نقوش وكتابة هيروغليفية",
+        "en": "Saqqara · A rock-cut tomb corridor with carved hieroglyphic reliefs on the wall",
+        "fr": "Saqqarah · Un couloir de tombe taillé dans la roche, aux reliefs hiéroglyphiques",
+        "de": "Sakkara · Ein in den Fels gehauener Grabgang mit Hieroglyphenreliefs",
+        "it": "Saqqara · Un corridoio di tomba scavato nella roccia con rilievi geroglifici"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-saqqara-painted-bust",
+      "category": "giza",
+      "place": "saqqara",
+      "src": "/media/saqqara/painted-bust.webp",
+      "full": "/media/saqqara/painted-bust-lg.webp",
+      "caption": {
+        "ar": "سقارة · تمثال نصفي ملون لملك بغطاء الرأس الملكي",
+        "en": "Saqqara · A painted royal bust wearing the royal headdress",
+        "fr": "Saqqarah · Un buste royal peint portant la coiffe royale",
+        "de": "Sakkara · Eine bemalte Königsbüste mit königlichem Kopftuch",
+        "it": "Saqqara · Un busto reale dipinto con il copricapo reale"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-saqqara-wooden-statue",
+      "category": "giza",
+      "place": "saqqara",
+      "src": "/media/saqqara/wooden-statue.webp",
+      "full": "/media/saqqara/wooden-statue-lg.webp",
+      "caption": {
+        "ar": "سقارة · تمثال خشبي لسيدة، صورة قريبة",
+        "en": "Saqqara · A close-up of a wooden statue of a woman",
+        "fr": "Saqqarah · Gros plan sur une statue de femme en bois",
+        "de": "Sakkara · Nahaufnahme einer hölzernen Frauenstatue",
+        "it": "Saqqara · Primo piano di una statua femminile in legno"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-saqqara-statuettes",
+      "category": "giza",
+      "place": "saqqara",
+      "src": "/media/saqqara/statuettes.webp",
+      "full": "/media/saqqara/statuettes-lg.webp",
+      "caption": {
+        "ar": "سقارة · تماثيل صغيرة لمعبودات مصرية قديمة معروضة على الرمل",
+        "en": "Saqqara · Small statuettes of ancient Egyptian deities displayed on sand",
+        "fr": "Saqqarah · De petites statuettes de divinités égyptiennes sur le sable",
+        "de": "Sakkara · Kleine Statuetten ägyptischer Gottheiten auf Sand",
+        "it": "Saqqara · Piccole statuette di divinità egizie sulla sabbia"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-saqqara-painted-pair",
+      "category": "giza",
+      "place": "saqqara",
+      "src": "/media/saqqara/painted-pair.webp",
+      "full": "/media/saqqara/painted-pair-lg.webp",
+      "caption": {
+        "ar": "سقارة · تمثالين واقفين ملونين",
+        "en": "Saqqara · Two painted standing statues",
+        "fr": "Saqqarah · Deux statues debout peintes",
+        "de": "Sakkara · Zwei bemalte stehende Statuen",
+        "it": "Saqqara · Due statue in piedi dipinte"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-saqqara-statue-jars",
+      "category": "giza",
+      "place": "saqqara",
+      "src": "/media/saqqara/statue-jars.webp",
+      "full": "/media/saqqara/statue-jars-lg.webp",
+      "caption": {
+        "ar": "سقارة · تمثال خشبي لسيدة بين جرتين",
+        "en": "Saqqara · A wooden statue of a woman between two jars",
+        "fr": "Saqqarah · Une statue de femme en bois entre deux jarres",
+        "de": "Sakkara · Eine hölzerne Frauenstatue zwischen zwei Krügen",
+        "it": "Saqqara · Una statua femminile in legno tra due giare"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/place-grand-mosque.webp",
+      "full": "/media/place-grand-mosque.webp",
+      "caption": {
+        "ar": "مئذنتين مسجد مصر الكبير والقبة الرئيسية من الساحة",
+        "en": "The two minarets and main dome of Egypt's Grand Mosque from the plaza",
+        "fr": "Grande Mosquée d'Égypte · Les deux minarets et la grande coupole depuis l'esplanade",
+        "de": "Große Moschee Ägyptens · Die zwei Minarette und die Hauptkuppel vom Vorplatz",
+        "it": "Grande Moschea d'Egitto · I due minareti e la cupola principale dalla piazza"
+      }
+    },
+    {
+      "slug": "place-egypt-grand-mosque-minarets-plaza",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/minarets-plaza.webp",
+      "full": "/media/grand-mosque/minarets-plaza-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · المئذنتين عن قرب من أرضية الساحة",
+        "en": "Egypt's Grand Mosque · The two minarets up close from the plaza floor",
+        "fr": "Grande Mosquée d'Égypte · Les deux minarets de près depuis l'esplanade",
+        "de": "Große Moschee Ägyptens · Die zwei Minarette aus der Nähe vom Vorplatz",
+        "it": "Grande Moschea d'Egitto · I due minareti da vicino dalla piazza"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque-chandelier",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/chandelier.webp",
+      "full": "/media/grand-mosque/chandelier-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · الثريا الكبيرة على شكل نجمة تحت القبة",
+        "en": "Egypt's Grand Mosque · The large star-shaped chandelier under the dome",
+        "fr": "Grande Mosquée d'Égypte · Le grand lustre en forme d'étoile sous la coupole",
+        "de": "Große Moschee Ägyptens · Der große sternförmige Kronleuchter unter der Kuppel",
+        "it": "Grande Moschea d'Egitto · Il grande lampadario a stella sotto la cupola"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque-mihrab",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/mihrab.webp",
+      "full": "/media/grand-mosque/mihrab-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · المحراب بزخارفه ونقوشه",
+        "en": "Egypt's Grand Mosque · The decorated mihrab",
+        "fr": "Grande Mosquée d'Égypte · Le mihrab décoré",
+        "de": "Große Moschee Ägyptens · Der verzierte Mihrab",
+        "it": "Grande Moschea d'Egitto · Il mihrab decorato"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque-minarets-low",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/minarets-low.webp",
+      "full": "/media/grand-mosque/minarets-low-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · المئذنتين من مستوى الأرض",
+        "en": "Egypt's Grand Mosque · The two minarets seen from ground level",
+        "fr": "Grande Mosquée d'Égypte · Les deux minarets vus du sol",
+        "de": "Große Moschee Ägyptens · Die zwei Minarette vom Boden aus",
+        "it": "Grande Moschea d'Egitto · I due minareti visti dal basso"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque-from-road",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/from-road.webp",
+      "full": "/media/grand-mosque/from-road-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · المسجد من الطريق",
+        "en": "Egypt's Grand Mosque · The mosque seen from the road",
+        "fr": "Grande Mosquée d'Égypte · La mosquée vue de la route",
+        "de": "Große Moschee Ägyptens · Die Moschee von der Straße aus",
+        "it": "Grande Moschea d'Egitto · La moschea vista dalla strada"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nativity-cathedral",
+      "category": "new-capital",
+      "place": "nativity-cathedral",
+      "src": "/media/place-cathedral.webp",
+      "full": "/media/place-cathedral.webp",
+      "caption": {
+        "ar": "كاتدرائية ميلاد المسيح وبرج الأجراس",
+        "en": "The Cathedral of the Nativity of Christ and its bell tower",
+        "fr": "Cathédrale de la Nativité · La cathédrale et son clocher",
+        "de": "Kathedrale der Geburt Christi · Die Kathedrale und ihr Glockenturm",
+        "it": "Cattedrale della Natività · La cattedrale e il suo campanile"
+      }
+    },
+    {
+      "slug": "place-nativity-cathedral-entrance",
+      "category": "new-capital",
+      "place": "nativity-cathedral",
+      "src": "/media/cathedral/entrance.webp",
+      "full": "/media/cathedral/entrance-lg.webp",
+      "caption": {
+        "ar": "كاتدرائية ميلاد المسيح · واجهة الكاتدرائية والمدخل بالأعمدة",
+        "en": "Cathedral of the Nativity · The cathedral front and colonnaded entrance",
+        "fr": "Cathédrale de la Nativité · La façade et l'entrée à colonnes",
+        "de": "Kathedrale der Geburt Christi · Die Fassade und der Säuleneingang",
+        "it": "Cattedrale della Natività · La facciata e l'ingresso a colonne"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nativity-cathedral-dome",
+      "category": "new-capital",
+      "place": "nativity-cathedral",
+      "src": "/media/cathedral/dome.webp",
+      "full": "/media/cathedral/dome-lg.webp",
+      "caption": {
+        "ar": "كاتدرائية ميلاد المسيح · رسومات القبة الرئيسية من جوه",
+        "en": "Cathedral of the Nativity · The painted main dome from inside",
+        "fr": "Cathédrale de la Nativité · La coupole principale peinte vue de l'intérieur",
+        "de": "Kathedrale der Geburt Christi · Die bemalte Hauptkuppel von innen",
+        "it": "Cattedrale della Natività · La cupola principale dipinta vista dall'interno"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nativity-cathedral-apse",
+      "category": "new-capital",
+      "place": "nativity-cathedral",
+      "src": "/media/cathedral/apse.webp",
+      "full": "/media/cathedral/apse-lg.webp",
+      "caption": {
+        "ar": "كاتدرائية ميلاد المسيح · تفاصيل الرسومات والزخارف تحت القبة",
+        "en": "Cathedral of the Nativity · Painted details and carved arches under the dome",
+        "fr": "Cathédrale de la Nativité · Peintures et arcs sculptés sous la coupole",
+        "de": "Kathedrale der Geburt Christi · Malereien und geschnitzte Bögen unter der Kuppel",
+        "it": "Cattedrale della Natività · Dipinti e archi scolpiti sotto la cupola"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nativity-cathedral-icon",
+      "category": "new-capital",
+      "place": "nativity-cathedral",
+      "src": "/media/cathedral/icon.webp",
+      "full": "/media/cathedral/icon-lg.webp",
+      "caption": {
+        "ar": "كاتدرائية ميلاد المسيح · أيقونة القديسة بربارة وسط خشب محفور",
+        "en": "Cathedral of the Nativity · An icon of Saint Barbara framed in carved wood",
+        "fr": "Cathédrale de la Nativité · Une icône de sainte Barbe dans un cadre en bois sculpté",
+        "de": "Kathedrale der Geburt Christi · Eine Ikone der heiligen Barbara in geschnitztem Holz",
+        "it": "Cattedrale della Natività · Un'icona di santa Barbara in legno intagliato"
+      },
+      "strip": false
+    },
+    {
       "slug": "car-jetour-t2-video-20s",
       "category": "cars",
       "type": "video",
@@ -188,7 +648,8 @@
         "fr": "Jetour T2 devant la mosquée Mohamed Ali",
         "de": "Jetour T2 vor der Mohammed-Ali-Moschee",
         "it": "Jetour T2 davanti alla Moschea di Muhammad Ali"
-      }
+      },
+      "place": "muhammad-ali-mosque"
     },
     {
       "slug": "nile-felucca-boats-cairo",
@@ -232,7 +693,8 @@
         "fr": "Porte de la Citadelle et mosquée",
         "de": "Zitadellentor und Moschee in Kairo",
         "it": "Porta della Cittadella e moschea al Cairo"
-      }
+      },
+      "place": "cairo-citadel"
     },
     {
       "slug": "marina-north-coast-pool",
@@ -254,7 +716,8 @@
         "fr": "Les Pyramides de Gizeh",
         "de": "Die Pyramiden von Gizeh",
         "it": "Le Piramidi di Giza"
-      }
+      },
+      "place": "giza-pyramids"
     },
     {
       "slug": "north-coast-palm-walkway",
@@ -287,7 +750,8 @@
         "fr": "Statue du Sphinx",
         "de": "Sphinx-Statue",
         "it": "Statua della Sfinge"
-      }
+      },
+      "place": "giza-pyramids"
     },
     {
       "slug": "bibliotheca-alexandrina-reading-hall",

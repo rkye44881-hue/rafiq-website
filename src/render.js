@@ -130,12 +130,12 @@ const photoCaption = (p, lang) => (p.caption && (p.caption[lang] || p.caption.en
 function libraryStrip(lang, c) {
   const u = MEDIA_UI[lang], G = GALLERY_UI[lang];
   // a video shows its poster in the strip (no video loads there); the gallery page plays it
-  const tile = (p, hidden) => '<img src="' + (p.type === "video" ? "/media/" + p.slug + "-poster-sm.webp" : "/media/library/" + p.slug + "-sm.webp") + '" alt="' + (hidden ? "" : esc(photoCaption(p, lang))) + '" loading="lazy"' + (hidden ? ' aria-hidden="true"' : '') + '>';
+  const tile = (p, hidden) => '<img src="' + (p.type === "video" ? "/media/" + p.slug + "-poster-sm.webp" : p.src || "/media/library/" + p.slug + "-sm.webp") + '" alt="' + (hidden ? "" : esc(photoCaption(p, lang))) + '" loading="lazy"' + (hidden ? ' aria-hidden="true"' : '') + '>';
   const eager = (t, i) => t;
-  const pics = c.library.filter(p => p.type !== "video");
+  const pics = c.library.filter(p => p.type !== "video" && p.strip !== false); /* extra place photos stay on the gallery page only, to keep every page light */
   const once = pics.map((p, i) => eager(tile(p, false), i)).join(""), twice = pics.map((p, i) => eager(tile(p, true), i)).join("");
   return '<section class="sec media-strip" aria-label="' + esc(G.title) + '"><div class="wrap ms-head"><h2 class="ms-title">' + esc(G.title) + '</h2><a class="ms-link" href="/' + lang + '/gallery/">' + esc(G.link) + '</a></div>'
-    + '<div class="ms-marquee"><div class="ms-track" style="--n:' + c.library.length + '">' + once + twice + '</div></div></section>';
+    + '<div class="ms-marquee"><div class="ms-track" style="--n:' + pics.length + '">' + once + twice + '</div></div></section>';
 }
 
 const MAP_LINK = { ar: "موقعنا على الخريطة", en: "Find us on the map", fr: "Nous trouver sur la carte", de: "Auf der Karte finden", it: "Trovaci sulla mappa" };
@@ -628,18 +628,44 @@ function renderGuide(lang, c) {
     + '</body></html>';
 }
 
+const GAL_CATS = ["museums", "giza", "cairo", "new-capital", "alexandria", "north-coast", "cars"];
+const GAL_X = {
+  ar: { all: "الكل", filter: "تصفية الصور", place: "صفحة المزار ←", close: "إغلاق", prev: "السابقة", next: "التالية", stats: "{n} صورة حقيقية من رحلاتنا وزياراتنا، دوس على أي صورة تكبر", cats: { museums: "المتاحف", giza: "الجيزة وسقارة", cairo: "القاهرة", "new-capital": "العاصمة الإدارية", alexandria: "الإسكندرية", "north-coast": "الساحل الشمالي", cars: "العربيات" } },
+  en: { all: "All", filter: "Filter photos", place: "Place page →", close: "Close", prev: "Previous", next: "Next", stats: "{n} real photos from our trips and visits. Tap any photo to enlarge", cats: { museums: "Museums", giza: "Giza & Saqqara", cairo: "Cairo", "new-capital": "New Capital", alexandria: "Alexandria", "north-coast": "North Coast", cars: "Our cars" } },
+  fr: { all: "Tout", filter: "Filtrer les photos", place: "", close: "Fermer", prev: "Précédente", next: "Suivante", stats: "{n} vraies photos de nos trajets et visites. Touchez une photo pour l'agrandir", cats: { museums: "Musées", giza: "Gizeh et Saqqarah", cairo: "Le Caire", "new-capital": "Nouvelle capitale", alexandria: "Alexandrie", "north-coast": "Côte Nord", cars: "Nos voitures" } },
+  de: { all: "Alle", filter: "Fotos filtern", place: "", close: "Schließen", prev: "Zurück", next: "Weiter", stats: "{n} echte Fotos von unseren Fahrten und Besuchen. Tippen Sie auf ein Foto zum Vergrößern", cats: { museums: "Museen", giza: "Gizeh & Sakkara", cairo: "Kairo", "new-capital": "Neue Hauptstadt", alexandria: "Alexandria", "north-coast": "Nordküste", cars: "Unsere Autos" } },
+  it: { all: "Tutte", filter: "Filtra le foto", place: "", close: "Chiudi", prev: "Precedente", next: "Successiva", stats: "{n} foto reali dei nostri viaggi e visite. Tocca una foto per ingrandirla", cats: { museums: "Musei", giza: "Giza e Saqqara", cairo: "Il Cairo", "new-capital": "Nuova capitale", alexandria: "Alessandria", "north-coast": "Costa Nord", cars: "Le nostre auto" } }
+};
 /* ---------- photo library page: every photo, with captions and structured data ---------- */
 function renderGallery(lang, c) {
   const ar = lang === "ar", G = GALLERY_UI[lang], set = c.settings;
   const brand = ar ? set.brand_ar : set.brand_latin;
   const base = (set.site_url || "").replace(/\/$/, "");
   const photos = c.library.filter(p => p.type !== "video"); /* videos live on the videos page */
-  const figs = photos.map(p => { const t = esc(photoCaption(p, lang)); const media = p.type === "video"
-    ? '<video src="/media/' + p.slug + '.mp4" poster="/media/' + p.slug + '-poster.webp" controls playsinline preload="metadata" aria-label="' + t + '"></video>'
-    : '<img src="/media/library/' + p.slug + '.webp" alt="' + t + '" loading="lazy">';
-    return '<figure class="gal-item">' + media + '<figcaption>' + t + '</figcaption></figure>'; }).join("");
+  const imgOf = p => p.src || "/media/library/" + p.slug + ".webp", fullOf = p => p.full || imgOf(p);
+  const placeLink = p => p.place && (lang === "ar" || lang === "en") && (c.placePages.places || []).some(x => x.slug === p.place)
+    ? ' <a class="gal-place" href="/' + lang + '/guide/' + p.place + '/">' + esc(GAL_X[lang].place) + '</a>' : "";
+  const cats = GAL_CATS.filter(k => photos.some(p => p.category === k));
+  const chips = '<div class="gal-chips" role="group" aria-label="' + esc(GAL_X[lang].filter) + '"><button type="button" class="on" data-cat="">' + esc(GAL_X[lang].all) + ' <span>' + photos.length + '</span></button>'
+    + cats.map(k => '<button type="button" data-cat="' + k + '">' + esc(GAL_X[lang].cats[k]) + ' <span>' + photos.filter(p => p.category === k).length + '</span></button>').join("") + '</div>';
+  const figs = photos.map((p, i) => { const t = esc(photoCaption(p, lang));
+    return '<figure class="gal-item" data-cat="' + esc(p.category || "") + '"><a class="gal-open" href="' + fullOf(p) + '" data-i="' + i + '"><img src="' + imgOf(p) + '" alt="' + t + '" loading="lazy" decoding="async"></a><figcaption>' + t + placeLink(p) + '</figcaption></figure>'; }).join("");
+  const nPlaces = new Set(photos.filter(p => p.place).map(p => p.place)).size;
+  const stats = '<p class="gal-stats">' + esc(GAL_X[lang].stats.replace("{n}", photos.length).replace("{m}", nPlaces)) + '</p>';
+  const lightbox = '<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="' + esc(G.title) + '"><button type="button" class="lb-x" aria-label="' + esc(GAL_X[lang].close) + '">×</button><button type="button" class="lb-p" aria-label="' + esc(GAL_X[lang][ar ? "next" : "prev"]) + '">‹</button><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="lb-n" aria-label="' + esc(GAL_X[lang][ar ? "prev" : "next"]) + '">›</button></div>'
+    + '<script>(function(){var g=document.querySelector(".gal"),lb=document.getElementById("lb"),im=lb.querySelector("img"),cp=lb.querySelector("figcaption"),cur=0;'
+    + 'function vis(){return [].slice.call(g.querySelectorAll(".gal-item")).filter(function(f){return !f.hidden})}'
+    + 'function show(f){var a=f.querySelector(".gal-open"),i=f.querySelector("img");im.src=a.href;im.alt=i.alt;cp.innerHTML=f.querySelector("figcaption").innerHTML;cur=vis().indexOf(f);lb.hidden=false;document.body.style.overflow="hidden"}'
+    + 'function step(d){var v=vis();if(v.length)show(v[(cur+d+v.length)%v.length])}'
+    + 'function close(){lb.hidden=true;im.removeAttribute("src");document.body.style.overflow=""}'
+    + 'g.addEventListener("click",function(e){var a=e.target.closest(".gal-open");if(!a)return;e.preventDefault();show(a.parentNode)});'
+    + 'lb.addEventListener("click",function(e){if(e.target===lb||e.target.closest(".lb-x"))close();else if(e.target.closest(".lb-n"))step(' + (ar ? -1 : 1) + ');else if(e.target.closest(".lb-p"))step(' + (ar ? 1 : -1) + ')});'
+    + 'document.addEventListener("keydown",function(e){if(lb.hidden)return;if(e.key==="Escape")close();if(e.key==="ArrowRight")step(' + (ar ? -1 : 1) + ');if(e.key==="ArrowLeft")step(' + (ar ? 1 : -1) + ')});'
+    + 'var sx=0;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)step((dx<0?1:-1)*' + (ar ? -1 : 1) + ')});'
+    + 'document.querySelector(".gal-chips").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle("on",x===b)});var k=b.getAttribute("data-cat");[].forEach.call(g.children,function(f){f.hidden=!!k&&f.getAttribute("data-cat")!==k})});'
+    + '})();</script>';
   const ld = { "@context": "https://schema.org", "@type": "ImageGallery", name: G.title, inLanguage: lang, url: base + "/" + lang + "/gallery/",
-    image: photos.filter(p => p.type !== "video").map(p => ({ "@type": "ImageObject", contentUrl: base + "/media/library/" + p.slug + ".webp", url: base + "/media/library/" + p.slug + ".webp", name: photoCaption(p, lang), description: photoCaption(p, lang), creditText: brand, copyrightNotice: "© " + new Date().getFullYear() + " " + brand, creator: { "@type": "Organization", name: brand, url: base + "/" + lang + "/" }, license: base + "/" + lang + "/#contact", acquireLicensePage: "https://wa.me/" + set.whatsapp })) };
+    image: photos.filter(p => p.type !== "video").map(p => ({ "@type": "ImageObject", contentUrl: base + fullOf(p), thumbnailUrl: base + imgOf(p), name: photoCaption(p, lang), description: photoCaption(p, lang), creditText: brand, copyrightNotice: "© " + new Date().getFullYear() + " " + brand, creator: { "@type": "Organization", name: brand, url: base + "/" + lang + "/" }, license: base + "/" + lang + "/#contact", acquireLicensePage: "https://wa.me/" + set.whatsapp })) };
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(G.seoTitle) + '</title><meta name="description" content="' + esc(G.seoDesc) + '">'
     + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/gallery/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/gallery/"><link rel="canonical" href="' + base + '/' + lang + '/gallery/">'
@@ -652,7 +678,7 @@ function renderGallery(lang, c) {
   const hdr = siteHeader(lang, c, "gallery/");
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(G.title) + '</h1><p class="sub">' + esc(G.intro) + '</p><p class="sub">' + esc(G.more) + '</p></div></section>'
-    + '<section class="sec gal-sec"><div class="wrap"><div class="gal">' + figs + '</div></div></section>'
+    + '<section class="sec gal-sec"><div class="wrap">' + stats + chips + '<div class="gal">' + figs + '</div></div></section>' + lightbox
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }

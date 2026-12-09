@@ -1621,3 +1621,28 @@ p,li,.sub,.meta,small{color:inherit}
 .pp-sites li::before{content:counter(s);position:absolute;inset-inline-start:14px;top:12px;width:30px;height:30px;border-radius:50%;background:#103F49;color:#F7F5EF;display:grid;place-items:center;font-weight:700;font-size:.9em}
 .pp-sites b{color:#103F49}
 .pp-sites span{color:#24343A;font-size:.95em;line-height:1.6}
+/* gallery v2: filter chips, bigger grid, lightbox */
+.gal-stats{font-weight:600;color:#103F49;margin:0 0 12px}
+.gal-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.gal-chips button{font:inherit;font-size:.92rem;border:1px solid #DCCBB2;background:#fff;color:#3b352d;border-radius:999px;padding:8px 14px;cursor:pointer}
+.gal-chips button span{font-size:.78rem;opacity:.65}
+.gal-chips button.on{background:#103F49;border-color:#103F49;color:#fff}
+.gal{columns:2 150px}
+@media (min-width:760px){.gal{columns:3 220px}}
+@media (min-width:1100px){.gal{columns:4 220px}}
+.gal-item[hidden]{display:none}
+.gal-open{display:block;border-radius:16px;overflow:hidden;cursor:zoom-in}
+.gal-open img{transition:transform .35s ease}
+.gal-open:hover img,.gal-open:focus-visible img{transform:scale(1.04)}
+.gal-place{color:#103F49;font-weight:600;white-space:nowrap;text-decoration:none}
+.lb{position:fixed;inset:0;z-index:9999;background:rgba(10,14,20,.94);display:flex;align-items:center;justify-content:center;padding:16px}
+.lb[hidden]{display:none}
+.lb figure{margin:0;max-width:min(1000px,100%);text-align:center}
+.lb img{max-width:100%;max-height:80vh;width:auto;height:auto;border-radius:12px;display:block;margin:0 auto}
+.lb figcaption{color:#eee;font-size:.95rem;padding:12px 8px 0;line-height:1.5}
+.lb figcaption a{color:#C9A04A}
+.lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;width:46px;height:46px;font-size:30px;line-height:1;cursor:pointer}
+.lb-x{top:14px;right:14px}
+.lb-p{left:10px;top:50%;transform:translateY(-50%)}
+.lb-n{right:10px;top:50%;transform:translateY(-50%)}
+@media (max-width:700px){.lb-p,.lb-n{top:auto;bottom:14px;transform:none}}
