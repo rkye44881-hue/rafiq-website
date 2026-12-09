@@ -1697,6 +1697,171 @@
         "de": "Ein kurzer Clip eines vergoldeten Stuhls und eines großen Porträts von Abbas Pascha I. neben seinem weißen Pferd im vergoldeten Rahmen, im Palast von Prinz Mohamed Ali in Manial. Besuchen Sie ihn mit einem Privatfahrer von Cairo Voyage.",
         "it": "Una breve clip di una sedia dorata e di un grande ritratto di Abbas Pascià I accanto al suo cavallo bianco, in una cornice dorata, nel palazzo del principe Mohamed Ali a Manial. Visitalo con un autista privato di Cairo Voyage."
       }
+    },
+    {
+      "slug": "place-nmec-sennedjem-coffin",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/sennedjem-coffin.webp",
+      "full": "/media/nmec/sennedjem-coffin-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · تابوت سن نجم الملوّن وغطاؤه، وجنبهم عصيان خشب",
+        "en": "National Museum of Egyptian Civilization · The painted coffin of Sennedjem and its lid",
+        "fr": "Musée national de la civilisation égyptienne · Le cercueil peint de Sennedjem et son couvercle",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Der bemalte Sarg des Sennedjem und sein Deckel",
+        "it": "Museo nazionale della civiltà egizia · Il sarcofago dipinto di Sennedjem e il suo coperchio"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nmec-hair-beauty",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/hair-beauty.webp",
+      "full": "/media/nmec/hair-beauty-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · ركن الشعر والجمال في مصر القديمة: باروكة ومجوهرات",
+        "en": "National Museum of Egyptian Civilization · Hair and beauty in ancient Egypt: a wig and jewellery",
+        "fr": "Musée national de la civilisation égyptienne · Coiffure et beauté dans l'Égypte ancienne : une perruque et des bijoux",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Haar und Schönheit im alten Ägypten: eine Perücke und Schmuck",
+        "it": "Museo nazionale della civiltà egizia · Capelli e bellezza nell'antico Egitto: una parrucca e gioielli"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nmec-muhammad-ali-portrait",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/muhammad-ali-portrait.webp",
+      "full": "/media/nmec/muhammad-ali-portrait-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · لوحة محمد علي باشا وقدامها مجسم للقناطر",
+        "en": "National Museum of Egyptian Civilization · A portrait of Muhammad Ali Pasha above a model of the Nile barrages",
+        "fr": "Musée national de la civilisation égyptienne · Un portrait de Méhémet Ali Pacha au-dessus d’une maquette des barrages du Nil",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Ein Porträt von Muhammad Ali Pascha über einem Modell der Nil-Stauwehre",
+        "it": "Museo nazionale della civiltà egizia · Un ritratto di Mohamed Ali Pascià sopra un modellino degli sbarramenti del Nilo"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nmec-god-statue",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/god-statue.webp",
+      "full": "/media/nmec/god-statue-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · تمثال من الحجر الداكن لإله ماسك صولجان",
+        "en": "National Museum of Egyptian Civilization · A dark stone statue of a god holding a sceptre",
+        "fr": "Musée national de la civilisation égyptienne · Une statue en pierre sombre d’un dieu tenant un sceptre",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Eine dunkle Steinstatue eines Gottes mit Zepter",
+        "it": "Museo nazionale della civiltà egizia · Una statua in pietra scura di un dio con uno scettro"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nmec-wooden-statue",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/wooden-statue.webp",
+      "full": "/media/nmec/wooden-statue-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · تماثيل خشب صغيرة لأشخاص واقفين",
+        "en": "National Museum of Egyptian Civilization · Small wooden statues of standing figures",
+        "fr": "Musée national de la civilisation égyptienne · De petites statues en bois de personnages debout",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Kleine Holzstatuen stehender Figuren",
+        "it": "Museo nazionale della civiltà egizia · Piccole statue in legno di figure in piedi"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nmec-bronze-bust",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/bronze-bust.webp",
+      "full": "/media/nmec/bronze-bust-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · تمثال نصفي من البرونز في قسم العصر الحديث",
+        "en": "National Museum of Egyptian Civilization · A bronze bust in the modern era section",
+        "fr": "Musée national de la civilisation égyptienne · Un buste en bronze dans la section de l'époque moderne",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Eine Bronzebüste in der Abteilung der Neuzeit",
+        "it": "Museo nazionale della civiltà egizia · Un busto in bronzo nella sezione dell'età moderna"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-nmec-royal-portrait",
+      "category": "museums",
+      "place": "nmec",
+      "src": "/media/nmec/royal-portrait.webp",
+      "full": "/media/nmec/royal-portrait-lg.webp",
+      "caption": {
+        "ar": "متحف الحضارة · لوحة ملكية لملك وملكة في إطار مذهّب",
+        "en": "National Museum of Egyptian Civilization · A royal portrait of a king and queen in a gilded frame",
+        "fr": "Musée national de la civilisation égyptienne · Un portrait royal d'un roi et d'une reine dans un cadre doré",
+        "de": "Nationalmuseum der ägyptischen Zivilisation · Ein königliches Porträt eines Königspaars im vergoldeten Rahmen",
+        "it": "Museo nazionale della civiltà egizia · Un ritratto reale di un re e una regina in una cornice dorata"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-baron-front",
+      "category": "cairo",
+      "place": "baron-empain-palace",
+      "src": "/media/baron/front.webp",
+      "full": "/media/baron/front-lg.webp",
+      "caption": {
+        "ar": "قصر البارون · واجهة قصر البارون والنخل قدامه",
+        "en": "Baron Empain Palace · The Baron Palace façade with palm trees in front",
+        "fr": "Palais du baron Empain · La façade du palais du Baron et ses palmiers",
+        "de": "Baron-Empain-Palast · Die Fassade des Baron-Palastes mit Palmen davor",
+        "it": "Palazzo del Barone Empain · La facciata del Palazzo del Barone con le palme davanti"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-baron-terrace",
+      "category": "cairo",
+      "place": "baron-empain-palace",
+      "src": "/media/baron/terrace.webp",
+      "full": "/media/baron/terrace-lg.webp",
+      "caption": {
+        "ar": "قصر البارون · القصر والبرج من التراس",
+        "en": "Baron Empain Palace · The palace and its tower seen from the terrace",
+        "fr": "Palais du baron Empain · Le palais et sa tour vus de la terrasse",
+        "de": "Baron-Empain-Palast · Der Palast und sein Turm von der Terrasse aus",
+        "it": "Palazzo del Barone Empain · Il palazzo e la sua torre visti dalla terrazza"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-baron-tower",
+      "category": "cairo",
+      "place": "baron-empain-palace",
+      "src": "/media/baron/tower.webp",
+      "full": "/media/baron/tower-lg.webp",
+      "caption": {
+        "ar": "قصر البارون · البرج بأدواره المزخرفة",
+        "en": "Baron Empain Palace · The tower with its carved storeys",
+        "fr": "Palais du baron Empain · La tour et ses étages sculptés",
+        "de": "Baron-Empain-Palast · Der Turm mit seinen verzierten Stockwerken",
+        "it": "Palazzo del Barone Empain · La torre con i suoi piani scolpiti"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-baron-carvings",
+      "category": "cairo",
+      "place": "baron-empain-palace",
+      "src": "/media/baron/carvings.webp",
+      "full": "/media/baron/carvings-lg.webp",
+      "caption": {
+        "ar": "قصر البارون · تماثيل وزخارف محفورة على الواجهة",
+        "en": "Baron Empain Palace · Statues and carvings on the façade",
+        "fr": "Palais du baron Empain · Statues et sculptures sur la façade",
+        "de": "Baron-Empain-Palast · Figuren und Schnitzereien an der Fassade",
+        "it": "Palazzo del Barone Empain · Statue e decorazioni scolpite sulla facciata"
+      },
+      "strip": false
     }
   ]
 }
