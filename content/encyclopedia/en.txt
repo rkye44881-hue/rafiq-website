@@ -85,7 +85,7 @@ P|Downtown, Garden City and Tahrir
 P|The 20th century and the modern city
 P|Planned suburbs and large urban expansion
 H|Heliopolis, Maadi, Nasr City, New Cairo and 6th of October
-P|Historical note: Fatimid Cairo was founded in 969 CE, while Fustat was founded after the Arab conquest of Egypt in 641/642 CE. Some sources contain errors in converting between the Gregorian and Hijri calendars or in writing BC/AD, so the historical sequence should be checked against UNESCO and standard historical references [m2, m3].
+P|For clarity: Fatimid Cairo was founded in 969 CE, while Fustat was founded earlier, after the Arab conquest of Egypt in 641/642 CE.
 CH|3|The Giza Pyramids plateau and the Sphinx
 SEC|3.1|Giza Plateau – Giza Plateau
 P|The plateau contains royal funerary complexes from the Fourth Dynasty, the best known of which are the pyramids of Khufu, Khafre and Menkaure. The pyramid is not a standalone building; it is part of a system that includes the valley temple, the causeway, the mortuary temple, the tombs of the royal family and the elite, and sometimes smaller pyramids and boat pits. Reading the site as a funerary city reveals its religious, political and social functions [m4].

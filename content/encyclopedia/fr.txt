@@ -85,7 +85,7 @@ P|Centre-ville, Garden City et Tahrir
 P|Le XXe siècle et la ville moderne
 P|Banlieues planifiées et vaste expansion urbaine
 H|Héliopolis, Maadi, Nasr City, Nouveau Caire et 6 Octobre
-P|Note historique : le Caire fatimide a été fondé en 969 apr. J.-C., tandis que Fustat a été fondée après la conquête arabe de l'Égypte en 641/642 apr. J.-C. Certaines sources contiennent des erreurs de conversion entre les calendriers grégorien et hégirien, ou dans l'usage de av./ap. J.-C. ; la chronologie doit donc être vérifiée auprès de l'UNESCO et des références historiques [m2, m3].
+P|À noter : le Caire fatimide a été fondé en 969 apr. J.-C., tandis que Fustat a été fondée plus tôt, après la conquête arabe de l'Égypte en 641/642 apr. J.-C.
 CH|3|Le plateau des pyramides de Gizeh et le Sphinx
 SEC|3.1|Plateau de Gizeh – Giza Plateau
 P|Le plateau abrite des complexes funéraires royaux de la IVe dynastie, dont les plus connus sont les pyramides de Khéops, Khéphren et Mykérinos. La pyramide n'est pas un bâtiment isolé ; elle fait partie d'un système qui comprend le temple de la vallée, la chaussée, le temple funéraire, les tombes de la famille royale et de l'élite, et parfois de petites pyramides et des fosses à barques. Lire le site comme une cité funéraire révèle ses fonctions religieuses, politiques et sociales [m4].

@@ -85,7 +85,7 @@ P|Innenstadt, Garden City und Tahrir
 P|Das 20. Jahrhundert und die moderne Stadt
 P|Geplante Vororte und große städtische Ausdehnung
 H|Heliopolis, Maadi, Nasr City, Neu-Kairo und 6. Oktober
-P|Historischer Hinweis: Das fatimidische Kairo wurde 969 n. Chr. gegründet, während Fustat nach der arabischen Eroberung Ägyptens 641/642 n. Chr. gegründet wurde. Manche Quellen enthalten Fehler bei der Umrechnung zwischen gregorianischem und islamischem Kalender oder bei der Schreibweise v. Chr./n. Chr.; die zeitliche Abfolge sollte daher mit der UNESCO und standardmäßigen historischen Referenzen geprüft werden [m2, m3].
+P|Zur Einordnung: Das fatimidische Kairo wurde 969 n. Chr. gegründet, Fustat dagegen früher, nach der arabischen Eroberung Ägyptens 641/642 n. Chr.
 CH|3|Das Pyramidenplateau von Giza und die Sphinx
 SEC|3.1|Gizeh-Plateau – Giza Plateau
 P|Das Plateau umfasst königliche Grabkomplexe der 4. Dynastie, von denen die bekanntesten die Pyramiden des Cheops, des Chephren und des Mykerinos sind. Die Pyramide ist kein Einzelbau, sondern Teil eines Systems, zu dem der Taltempel, der Aufweg, der Totentempel, die Gräber der königlichen Familie und der Elite sowie gelegentlich kleinere Pyramiden und Bootsgruben gehören. Den Ort als Totenstadt zu lesen, offenbart seine religiöse, politische und soziale Funktion [m4].
