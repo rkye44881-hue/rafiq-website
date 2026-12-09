@@ -1529,6 +1529,10 @@ p,li,.sub,.meta,small{color:inherit}
   .mm-ic{width:48px;height:48px;border-radius:50%;background:#9A4C26;color:#fff;box-shadow:0 6px 14px rgba(154,76,38,.35)}
   .mm-card b{color:#103F49;font-size:1rem;font-weight:700}
   .mm-card small{color:#7E3D1E;font-size:.84rem;font-weight:600;line-height:1.45}
+  .hdr .nav .mm-book{color:#103F49;background:linear-gradient(150deg,rgba(247,245,239,.9),rgba(220,203,178,.6));border:1px solid rgba(255,255,255,.9);box-shadow:0 10px 24px rgba(11,47,55,.14)}
+  .mm-book::after{border-color:rgba(154,76,38,.35)}
+  .mm-book b{color:#103F49}.mm-book small{color:#7E3D1E;font-weight:600}
+  .mm-book-go{color:#fff;box-shadow:0 6px 14px rgba(154,76,38,.35)}
   .mm-more-h{color:#103F49;font-weight:700}
   .hdr.open .nav{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 }
