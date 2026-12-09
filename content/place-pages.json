@@ -1131,12 +1131,20 @@
         "duration": "من ساعة ونص لساعتين",
         "intro": [
           "شارع المعز كان الشارع الرئيسي للقاهرة الفاطمية، من باب الفتوح في الشمال لحد باب زويلة في الجنوب. ويعتبر من أغنى شوارع العالم بآثار العصور الإسلامية.",
-          "على الشارع مجموعة السلطان قلاوون، ومسجد الأقمر، وبيت السحيمي، وغيرهم كتير. وجزء كبير منه للمشي بس."
+          "الشارع متحف مفتوح، وفيه حوالي 29 أثر حسب وزارة السياحة والآثار، من العصر الفاطمي لحد عصر أسرة محمد علي. اتسمى شارع المعز سنة 1937، وهو جزء من القاهرة التاريخية المسجلة في اليونسكو من 1979. وجزء كبير منه للمشي بس."
         ],
         "highlights": [
           "مجموعة السلطان قلاوون",
-          "مسجد الأقمر",
+          "مسجد ومدرسة الناصر محمد بن قلاوون",
+          "مسجد السلطان برقوق",
+          "المدرسة الكاملية",
+          "مسجد وسبيل سليمان أغا السلحدار",
+          "قصر الأمير بشتاك",
+          "حمام إينال",
+          "معبد موسى بن ميمون",
           "بيت السحيمي",
+          "وكالة بازرعة",
+          "مسجد الأقمر",
           "باب الفتوح وباب النصر"
         ],
         "tips": [
@@ -1161,12 +1169,20 @@
         "duration": "1.5 to 2 hours",
         "intro": [
           "Al-Muizz Street was the main avenue of Fatimid Cairo, running from Bab al-Futuh in the north to Bab Zuweila in the south. It is considered one of the richest streets in the world for medieval Islamic monuments.",
-          "Along it stand the Qalawun Complex, the al-Aqmar Mosque, Bayt al-Suhaymi and many more. A large part is pedestrian."
+          "The street is an open-air museum with about 29 monuments according to the Ministry of Tourism and Antiquities, from the Fatimid era to the Muhammad Ali dynasty. It was named al-Muizz in 1937 and is part of Historic Cairo, on the UNESCO list since 1979. Much of it is pedestrian only."
         ],
         "highlights": [
-          "The Qalawun Complex",
-          "The al-Aqmar Mosque",
+          "The Qalawun complex",
+          "The mosque and madrasa of al-Nasir Muhammad ibn Qalawun",
+          "The mosque of Sultan Barquq",
+          "The Kamiliya madrasa",
+          "The mosque and sabil of Suleyman Agha al-Silahdar",
+          "The palace of Amir Bashtak",
+          "The bath of Inal",
+          "The Musa bin Maimun (Maimonides) synagogue",
           "Bayt al-Suhaymi",
+          "Wikalat Bazaraa",
+          "Al-Aqmar Mosque",
           "Bab al-Futuh and Bab al-Nasr"
         ],
         "tips": [
@@ -1754,6 +1770,79 @@
           [
             "What can I combine it with?",
             "The Hanging Church and Amr ibn al-As Mosque are next to it in Old Cairo, and the NMEC is nearby."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "al-azhar-park",
+      "match": "Al-Azhar Park",
+      "type": "islamic",
+      "image": "",
+      "official": "",
+      "maps": "Al-Azhar Park Cairo",
+      "near": [
+        "khan-el-khalili",
+        "cairo-citadel",
+        "al-azhar-mosque"
+      ],
+      "ar": {
+        "name": "حديقة الأزهر",
+        "area": "الدراسة، القاهرة الإسلامية",
+        "duration": "من ساعة لساعتين",
+        "intro": [
+          "حديقة الأزهر مساحتها حوالي 30 هكتار، واتعملت مكان تلال ردم فضلت تتراكم حوالي 500 سنة. اتشال منها حوالي مليون ونص متر مكعب ردم، واتزرع فيها مئات الآلاف من الشجر والنباتات، فبقت رئة خضرا في قلب القاهرة القديمة.",
+          "وهما بيشتغلوا فيها ظهر السور الأيوبي من القرن الـ 12، واتكشف منه حوالي 1.5 كيلو بأبراجه. ومن جوه الحديقة بتشوف منظر حلو على القاهرة الإسلامية والقلعة."
+        ],
+        "highlights": [
+          "منظر القلعة والقاهرة القديمة من فوق",
+          "السور الأيوبي",
+          "الجناين والممرات",
+          "وقت الغروب"
+        ],
+        "tips": [
+          "خان الخليلي وجامع الأزهر جنبها، وقلعة صلاح الدين قريبة، فاعملهم مع بعض في يوم",
+          "آخر النهار والغروب أحلى وقت للصور",
+          "مواعيد الدخول ممكن تتغير، فاسأل السواق أو راجع خرائط جوجل قبل ما تروح"
+        ],
+        "faq": [
+          [
+            "أجمع حديقة الأزهر مع إيه؟",
+            "خان الخليلي وجامع الأزهر جنبها، والقلعة قريبة. ينفع تبدأ بالقلعة الصبح وتختم بالحديقة وقت الغروب."
+          ],
+          [
+            "فيها آثار؟",
+            "أيوه، جزء من السور الأيوبي من القرن الـ 12 ظهر أثناء إنشاء الحديقة واترمم."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Al-Azhar Park",
+        "area": "Darrasa, Islamic Cairo",
+        "duration": "1 to 2 hours",
+        "intro": [
+          "Al-Azhar Park covers about 30 hectares on land that had been a mound of debris for some 500 years. About 1.5 million cubic metres of rubble were cleared and hundreds of thousands of trees and plants were set, creating a green lung in the heart of old Cairo.",
+          "The works uncovered the 12th-century Ayyubid city wall, with about 1.5 km now exposed along with its towers. The park looks out over Islamic Cairo and the Citadel."
+        ],
+        "highlights": [
+          "Views of the Citadel and old Cairo",
+          "The Ayyubid wall",
+          "Gardens and walkways",
+          "Sunset"
+        ],
+        "tips": [
+          "Khan el-Khalili and al-Azhar Mosque are next door and the Citadel is close, so do them together",
+          "Late afternoon and sunset are best for photos",
+          "Opening times can change, so ask your driver or check Google Maps before you go"
+        ],
+        "faq": [
+          [
+            "What can I combine it with?",
+            "Khan el-Khalili and al-Azhar Mosque are next to it and the Citadel is nearby: start at the Citadel in the morning and end in the park at sunset."
+          ],
+          [
+            "Are there monuments in the park?",
+            "Yes, a stretch of the 12th-century Ayyubid wall was uncovered while the park was built and has been restored."
           ]
         ]
       }
