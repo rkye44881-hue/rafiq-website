@@ -1862,6 +1862,34 @@
         "it": "Palazzo del Barone Empain · Statue e decorazioni scolpite sulla facciata"
       },
       "strip": false
+    },
+    {
+      "slug": "nmec-offering-bearers-video",
+      "category": "museums",
+      "type": "video",
+      "date": "2026-12-10",
+      "seconds": 9,
+      "caption": {
+        "ar": "فيديو: تماثيل حاملات القرابين في متحف الحضارة",
+        "en": "Video: offering bearers at NMEC",
+        "fr": "Vidéo : porteuses d’offrandes au musée NMEC",
+        "de": "Video: Opferträgerinnen im NMEC",
+        "it": "Video: portatrici di offerte al NMEC"
+      },
+      "title": {
+        "ar": "تماثيل حاملات القرابين في المتحف القومي للحضارة المصرية",
+        "en": "Offering bearer statues at the National Museum of Egyptian Civilization",
+        "fr": "Statues de porteuses d’offrandes au Musée national de la civilisation égyptienne",
+        "de": "Statuen von Opferträgerinnen im Nationalmuseum der Ägyptischen Zivilisation",
+        "it": "Statue di portatrici di offerte al Museo Nazionale della Civiltà Egizia"
+      },
+      "desc": {
+        "ar": "لقطة قصيرة لتماثيل خشب ملوّنة لسيدات بفساتين بيضا شايلين القرابين على راسهم، في المتحف القومي للحضارة المصرية بالفسطاط. زور المتحف مع سواق خاص من رحلة القاهرة.",
+        "en": "A short clip of painted wooden statues of women in white dresses carrying offerings on their heads, at the National Museum of Egyptian Civilization in Fustat. Visit the museum with a private driver from Cairo Voyage.",
+        "fr": "Un court extrait de statues en bois peint de femmes en robe blanche portant des offrandes sur la tête, au Musée national de la civilisation égyptienne à Fustat. Visitez le musée avec un chauffeur privé de Cairo Voyage.",
+        "de": "Ein kurzer Clip bemalter Holzstatuen von Frauen in weißen Kleidern, die Opfergaben auf dem Kopf tragen, im Nationalmuseum der Ägyptischen Zivilisation in Fustat. Besuchen Sie das Museum mit einem Privatfahrer von Cairo Voyage.",
+        "it": "Una breve clip di statue in legno dipinto di donne in abito bianco che portano offerte sul capo, al Museo Nazionale della Civiltà Egizia a Fustat. Visita il museo con un autista privato di Cairo Voyage."
+      }
     }
   ]
 }
