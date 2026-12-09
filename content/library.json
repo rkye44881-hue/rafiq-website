@@ -1,6 +1,90 @@
 {
   "photos": [
     {
+      "slug": "car-jetour-t2-video-20s",
+      "category": "cars",
+      "type": "video",
+      "caption": {
+        "ar": "فيديو: جيتور T2 من عربياتنا",
+        "en": "Video: our Jetour T2",
+        "fr": "Vidéo : notre Jetour T2",
+        "de": "Video: unser Jetour T2",
+        "it": "Video: la nostra Jetour T2"
+      },
+      "date": "2026-12-09",
+      "seconds": 20,
+      "title": {
+        "ar": "جيتور T2 مع سواق خاص في القاهرة",
+        "en": "Jetour T2 with a private driver in Cairo",
+        "fr": "Jetour T2 avec chauffeur privé au Caire",
+        "de": "Jetour T2 mit Privatfahrer in Kairo",
+        "it": "Jetour T2 con autista privato al Cairo"
+      },
+      "desc": {
+        "ar": "فيديو 20 ثانية لعربياتنا جيتور T2، الأسود والرمادي، من قدام ومن ورا. SUV واسعة ومكيّفة لاستقبال المطار ورحلات اليوم الكامل مع سواق خاص في القاهرة.",
+        "en": "A 20-second look at our own Jetour T2 SUVs, black and grey, front and back. Spacious, air-conditioned cars for airport pick-ups and full-day trips with a private driver in Cairo.",
+        "fr": "20 secondes sur nos propres SUV Jetour T2, noir et gris, de face et de dos. Des voitures spacieuses et climatisées pour l'aéroport et les journées avec chauffeur privé au Caire.",
+        "de": "20 Sekunden mit unseren eigenen Jetour T2 SUVs in Schwarz und Grau, von vorne und hinten. Geräumige, klimatisierte Autos für Flughafentransfers und Tagesausflüge mit Privatfahrer in Kairo.",
+        "it": "20 secondi con i nostri SUV Jetour T2, nero e grigio, davanti e dietro. Auto spaziose e climatizzate per transfer aeroportuali e giornate con autista privato al Cairo."
+      }
+    },
+    {
+      "slug": "car-fleet-video-20s",
+      "category": "cars",
+      "type": "video",
+      "caption": {
+        "ar": "فيديو: جيلي أوكافانجو وجيتور X90 Plus عند المتحف المصري الكبير",
+        "en": "Video: Geely Okavango and Jetour X90 Plus at the Grand Egyptian Museum",
+        "fr": "Vidéo : Geely Okavango et Jetour X90 Plus au Grand Musée égyptien",
+        "de": "Video: Geely Okavango und Jetour X90 Plus am Großen Ägyptischen Museum",
+        "it": "Video: Geely Okavango e Jetour X90 Plus al Grande Museo Egizio"
+      },
+      "date": "2026-12-09",
+      "seconds": 20,
+      "title": {
+        "ar": "جيلي أوكافانجو وجيتور X90 Plus عند المتحف المصري الكبير",
+        "en": "Geely Okavango and Jetour X90 Plus at the Grand Egyptian Museum",
+        "fr": "Geely Okavango et Jetour X90 Plus au Grand Musée égyptien",
+        "de": "Geely Okavango und Jetour X90 Plus am Großen Ägyptischen Museum",
+        "it": "Geely Okavango e Jetour X90 Plus al Grande Museo Egizio"
+      },
+      "desc": {
+        "ar": "جيلي أوكافانجو السوداء، وجيتور X90 Plus قدام المتحف المصري الكبير من قدام ومن ورا. عربيات 7 ركاب للعيلات والمجموعات مع سواق خاص.",
+        "en": "Our black Geely Okavango, and our Jetour X90 Plus in front of the Grand Egyptian Museum, seen from the front and the back. 7-seat cars for families and groups with a private driver.",
+        "fr": "Notre Geely Okavango noire et notre Jetour X90 Plus devant le Grand Musée égyptien, de face et de dos. Des voitures 7 places pour familles et groupes avec chauffeur privé.",
+        "de": "Unser schwarzer Geely Okavango und unser Jetour X90 Plus vor dem Großen Ägyptischen Museum, von vorne und hinten. 7-Sitzer für Familien und Gruppen mit Privatfahrer.",
+        "it": "La nostra Geely Okavango nera e la nostra Jetour X90 Plus davanti al Grande Museo Egizio, davanti e dietro. Auto a 7 posti per famiglie e gruppi con autista privato."
+      }
+    },
+    {
+      "slug": "car-highlights-video-20s",
+      "category": "cars",
+      "type": "video",
+      "caption": {
+        "ar": "فيديو: عربياتنا في 20 ثانية",
+        "en": "Video: our cars in 20 seconds",
+        "fr": "Vidéo : nos voitures en 20 secondes",
+        "de": "Video: unsere Autos in 20 Sekunden",
+        "it": "Video: le nostre auto in 20 secondi"
+      },
+      "date": "2026-12-09",
+      "seconds": 19,
+      "title": {
+        "ar": "عربياتنا في 20 ثانية",
+        "en": "Our cars in 20 seconds",
+        "fr": "Nos voitures en 20 secondes",
+        "de": "Unsere Autos in 20 Sekunden",
+        "it": "Le nostre auto in 20 secondi"
+      },
+      "desc": {
+        "ar": "جولة سريعة على عربياتنا الحقيقية: جيتور T2، وجيلي أوكافانجو، وجيتور X90 Plus عند المتحف المصري الكبير. اختار العربية المناسبة لرحلتك في القاهرة.",
+        "en": "A quick tour of our real cars: Jetour T2, Geely Okavango and Jetour X90 Plus at the Grand Egyptian Museum. Pick the right car for your trip in Cairo.",
+        "fr": "Un tour rapide de nos vraies voitures : Jetour T2, Geely Okavango et Jetour X90 Plus au Grand Musée égyptien. Choisissez la voiture qui convient à votre voyage au Caire.",
+        "de": "Ein kurzer Blick auf unsere echten Autos: Jetour T2, Geely Okavango und Jetour X90 Plus am Großen Ägyptischen Museum. Wählen Sie das passende Auto für Ihre Reise in Kairo.",
+        "it": "Un breve giro tra le nostre auto reali: Jetour T2, Geely Okavango e Jetour X90 Plus al Grande Museo Egizio. Scegli l'auto giusta per il tuo viaggio al Cairo."
+      }
+    },
+    {
       "slug": "jetour-t2-cairo-tower-front",
       "category": "cars",
       "caption": {
@@ -197,6 +281,22 @@
         "fr": "Vidéo : Jetour T2",
         "de": "Video: Jetour T2",
         "it": "Video: Jetour T2"
+      },
+      "date": "2026-11-14",
+      "seconds": 1,
+      "title": {
+        "ar": "قلعة صلاح الدين ومسجد محمد علي",
+        "en": "The Citadel and the Muhammad Ali Mosque",
+        "fr": "La Citadelle et la mosquée Mohamed Ali",
+        "de": "Die Zitadelle und die Muhammad-Ali-Moschee",
+        "it": "La Cittadella e la Moschea di Muhammad Ali"
+      },
+      "desc": {
+        "ar": "لقطة قصيرة لمسجد محمد علي فوق قلعة صلاح الدين في القاهرة، من محطات رحلات اليوم مع سواق خاص.",
+        "en": "A short clip of the Muhammad Ali Mosque on the Cairo Citadel, a stop on our day trips with a private driver.",
+        "fr": "Un court extrait de la mosquée Mohamed Ali sur la Citadelle du Caire, une étape de nos journées avec chauffeur privé.",
+        "de": "Ein kurzer Clip der Muhammad-Ali-Moschee auf der Zitadelle von Kairo, ein Halt auf unseren Tagesausflügen mit Privatfahrer.",
+        "it": "Un breve video della Moschea di Muhammad Ali sulla Cittadella del Cairo, una tappa delle nostre giornate con autista privato."
       }
     },
     {
@@ -209,6 +309,22 @@
         "fr": "Vidéo : Jetour T2 sur la route",
         "de": "Video: Jetour T2 unterwegs",
         "it": "Video: Jetour T2 in viaggio"
+      },
+      "date": "2026-11-14",
+      "seconds": 3,
+      "title": {
+        "ar": "جيتور T2 من جوه: الكراسي الخلفية",
+        "en": "Inside the Jetour T2: the rear seats",
+        "fr": "À l'intérieur du Jetour T2 : les sièges arrière",
+        "de": "Im Jetour T2: die Rücksitze",
+        "it": "Dentro la Jetour T2: i sedili posteriori"
+      },
+      "desc": {
+        "ar": "لقطة من جوه جيتور T2 تبيّن الكراسي الخلفية الواسعة وفتحة السقف، للراحة في المشاوير الطويلة.",
+        "en": "A look inside the Jetour T2 showing the roomy rear seats and the sunroof, for comfort on long rides.",
+        "fr": "Un aperçu de l'intérieur du Jetour T2 : sièges arrière spacieux et toit ouvrant, pour le confort sur les longs trajets.",
+        "de": "Ein Blick in den Jetour T2 mit den geräumigen Rücksitzen und dem Schiebedach, für Komfort auf langen Fahrten.",
+        "it": "Uno sguardo dentro la Jetour T2 con i sedili posteriori spaziosi e il tetto apribile, per il comfort nei viaggi lunghi."
       }
     },
     {
@@ -221,6 +337,22 @@
         "fr": "Vidéo : Jetour T2 devant la Citadelle",
         "de": "Video: Jetour T2 an der Zitadelle",
         "it": "Video: Jetour T2 alla Cittadella"
+      },
+      "date": "2026-11-14",
+      "seconds": 2,
+      "title": {
+        "ar": "جيتور T2 قدام قلعة صلاح الدين",
+        "en": "Jetour T2 at the Cairo Citadel",
+        "fr": "Jetour T2 devant la Citadelle du Caire",
+        "de": "Jetour T2 an der Zitadelle von Kairo",
+        "it": "Jetour T2 alla Cittadella del Cairo"
+      },
+      "desc": {
+        "ar": "عربيتنا جيتور T2 في ساحة قلعة صلاح الدين في القاهرة، ووراها المآذن. من رحلات القاهرة الإسلامية مع سواق خاص.",
+        "en": "Our Jetour T2 on the square of the Cairo Citadel with minarets behind it, on an Islamic Cairo day trip with a private driver.",
+        "fr": "Notre Jetour T2 sur l'esplanade de la Citadelle du Caire, minarets en arrière-plan, lors d'une journée au Caire islamique avec chauffeur privé.",
+        "de": "Unser Jetour T2 auf dem Platz der Zitadelle von Kairo mit Minaretten im Hintergrund, bei einem Tagesausflug ins islamische Kairo mit Privatfahrer.",
+        "it": "La nostra Jetour T2 sul piazzale della Cittadella del Cairo con i minareti sullo sfondo, in una giornata al Cairo islamico con autista privato."
       }
     },
     {
@@ -233,6 +365,22 @@
         "fr": "Vidéo : Jetour T2 dans la rue",
         "de": "Video: Jetour T2 auf der Straße",
         "it": "Video: Jetour T2 in strada"
+      },
+      "date": "2026-11-14",
+      "seconds": 2,
+      "title": {
+        "ar": "جيتور T2 من جوه وهي ماشية في القاهرة",
+        "en": "Inside the Jetour T2 on the streets of Cairo",
+        "fr": "Dans le Jetour T2 dans les rues du Caire",
+        "de": "Im Jetour T2 auf den Straßen Kairos",
+        "it": "Dentro la Jetour T2 per le strade del Cairo"
+      },
+      "desc": {
+        "ar": "لقطة من جوه جيتور T2 وهي ماشية في شوارع القاهرة: الكابينة الأمامية وفتحة السقف البانوراما.",
+        "en": "Riding through Cairo inside the Jetour T2: the front cabin and the panoramic sunroof.",
+        "fr": "En route dans les rues du Caire à bord du Jetour T2 : l'habitacle avant et le toit panoramique.",
+        "de": "Unterwegs durch Kairo im Jetour T2: das vordere Cockpit und das Panoramadach.",
+        "it": "In viaggio per il Cairo a bordo della Jetour T2: l'abitacolo anteriore e il tetto panoramico."
       }
     },
     {
@@ -245,6 +393,22 @@
         "fr": "Vidéo : Jetour T2 de nuit",
         "de": "Video: Jetour T2 bei Nacht",
         "it": "Video: Jetour T2 di notte"
+      },
+      "date": "2026-11-14",
+      "seconds": 4,
+      "title": {
+        "ar": "جيتور T2 على الطريق في القاهرة",
+        "en": "Jetour T2 on the road in Cairo",
+        "fr": "Jetour T2 sur la route au Caire",
+        "de": "Jetour T2 unterwegs in Kairo",
+        "it": "Jetour T2 in strada al Cairo"
+      },
+      "desc": {
+        "ar": "جيتور T2 السودا ماشية على الطريق في القاهرة وسط الزحمة، من رحلاتنا مع سواق خاص.",
+        "en": "Our black Jetour T2 driving through Cairo traffic, on one of our trips with a private driver.",
+        "fr": "Notre Jetour T2 noir dans la circulation du Caire, lors d'un de nos trajets avec chauffeur privé.",
+        "de": "Unser schwarzer Jetour T2 im Verkehr von Kairo, auf einer unserer Fahrten mit Privatfahrer.",
+        "it": "La nostra Jetour T2 nera nel traffico del Cairo, durante uno dei nostri viaggi con autista privato."
       }
     },
     {
@@ -312,6 +476,22 @@
         "fr": "Vidéo : à l'intérieur de la Jetour T2",
         "de": "Video: im Jetour T2",
         "it": "Video: dentro la Jetour T2"
+      },
+      "date": "2026-11-14",
+      "seconds": 3,
+      "title": {
+        "ar": "كراسي جيتور T2 الخلفية الواسعة",
+        "en": "The roomy back seats of the Jetour T2",
+        "fr": "Les sièges arrière spacieux du Jetour T2",
+        "de": "Die geräumigen Rücksitze des Jetour T2",
+        "it": "I sedili posteriori spaziosi della Jetour T2"
+      },
+      "desc": {
+        "ar": "الكراسي الخلفية في جيتور T2: مكان واسع للرجلين وفتحة سقف، مريحة للعيلات والرحلات الطويلة.",
+        "en": "The Jetour T2 back seats: plenty of legroom and a sunroof, comfortable for families and long trips.",
+        "fr": "Les sièges arrière du Jetour T2 : beaucoup d'espace pour les jambes et un toit ouvrant, confortables pour les familles et les longs trajets.",
+        "de": "Die Rücksitze des Jetour T2: viel Beinfreiheit und ein Schiebedach, bequem für Familien und lange Fahrten.",
+        "it": "I sedili posteriori della Jetour T2: tanto spazio per le gambe e tetto apribile, comodi per famiglie e viaggi lunghi."
       }
     },
     {
