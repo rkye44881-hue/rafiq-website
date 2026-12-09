@@ -75,7 +75,11 @@
           ]
         ]
       },
-      "card": "/media/place-giza-khafre-card.webp"
+      "card": "/media/place-giza-khafre-card.webp",
+      "geo": [
+        29.9792,
+        31.1342
+      ]
     },
     {
       "slug": "grand-egyptian-museum",
@@ -197,7 +201,11 @@
       "videos": [
         "gem-ramesses-video"
       ],
-      "card": "/media/place-gem-ramesses-card.webp"
+      "card": "/media/place-gem-ramesses-card.webp",
+      "geo": [
+        29.9946,
+        31.1186
+      ]
     },
     {
       "slug": "egyptian-museum-tahrir",
@@ -275,7 +283,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-egyptian-museum-tahrir-card.webp"
+      "card": "/media/place-egyptian-museum-tahrir-card.webp",
+      "geo": [
+        30.0478,
+        31.2336
+      ]
     },
     {
       "slug": "nmec",
@@ -374,7 +386,11 @@
         "nmec-statues-video",
         "nmec-coffins-video"
       ],
-      "card": "/media/place-nmec-statue-card.webp"
+      "card": "/media/place-nmec-statue-card.webp",
+      "geo": [
+        30.0081,
+        31.2483
+      ]
     },
     {
       "slug": "saqqara",
@@ -488,7 +504,11 @@
           "en": "A local guide explaining at the entrance of a rock-cut tomb"
         }
       ],
-      "card": "/media/place-saqqara-seated-card.webp"
+      "card": "/media/place-saqqara-seated-card.webp",
+      "geo": [
+        29.8713,
+        31.2165
+      ]
     },
     {
       "slug": "dahshur",
@@ -562,7 +582,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-dahshur-card.webp"
+      "card": "/media/place-dahshur-card.webp",
+      "geo": [
+        29.7903,
+        31.2093
+      ]
     },
     {
       "slug": "memphis",
@@ -636,7 +660,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-memphis-card.webp"
+      "card": "/media/place-memphis-card.webp",
+      "geo": [
+        29.8494,
+        31.2547
+      ]
     },
     {
       "slug": "cairo-citadel",
@@ -710,7 +738,11 @@
           ]
         ]
       },
-      "card": "/media/library/cairo-citadel-gate-card.webp"
+      "card": "/media/library/cairo-citadel-gate-card.webp",
+      "geo": [
+        30.0299,
+        31.2611
+      ]
     },
     {
       "slug": "muhammad-ali-mosque",
@@ -784,7 +816,11 @@
           ]
         ]
       },
-      "card": "/media/library/jetour-t2-muhammad-ali-mosque-card.webp"
+      "card": "/media/library/jetour-t2-muhammad-ali-mosque-card.webp",
+      "geo": [
+        30.0287,
+        31.2599
+      ]
     },
     {
       "slug": "sultan-hassan-mosque",
@@ -858,7 +894,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-sultan-hassan-mosque-card.webp"
+      "card": "/media/place-sultan-hassan-mosque-card.webp",
+      "geo": [
+        30.0322,
+        31.2564
+      ]
     },
     {
       "slug": "al-rifai-mosque",
@@ -932,7 +972,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-al-rifai-mosque-card.webp"
+      "card": "/media/place-al-rifai-mosque-card.webp",
+      "geo": [
+        30.0332,
+        31.2571
+      ]
     },
     {
       "slug": "ibn-tulun-mosque",
@@ -1008,7 +1052,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-ibn-tulun-mosque-card.webp"
+      "card": "/media/place-ibn-tulun-mosque-card.webp",
+      "geo": [
+        30.0288,
+        31.2495
+      ]
     },
     {
       "slug": "al-azhar-mosque",
@@ -1084,7 +1132,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-al-azhar-mosque-card.webp"
+      "card": "/media/place-al-azhar-mosque-card.webp",
+      "geo": [
+        30.0457,
+        31.2627
+      ]
     },
     {
       "slug": "khan-el-khalili",
@@ -1158,7 +1210,11 @@
           ]
         ]
       },
-      "card": "/media/place-khan-el-khalili-card.webp"
+      "card": "/media/place-khan-el-khalili-card.webp",
+      "geo": [
+        30.0477,
+        31.2622
+      ]
     },
     {
       "slug": "al-muizz-street",
@@ -1392,7 +1448,11 @@
           ]
         }
       ],
-      "card": "/media/place-al-aqmar-mosque-card.webp"
+      "card": "/media/place-al-aqmar-mosque-card.webp",
+      "geo": [
+        30.0505,
+        31.2611
+      ]
     },
     {
       "slug": "bab-zuweila",
@@ -1468,7 +1528,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-bab-zuweila-card.webp"
+      "card": "/media/place-bab-zuweila-card.webp",
+      "geo": [
+        30.0428,
+        31.2578
+      ]
     },
     {
       "slug": "hanging-church",
@@ -1544,7 +1608,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-hanging-church-card.webp"
+      "card": "/media/place-hanging-church-card.webp",
+      "geo": [
+        30.0053,
+        31.2302
+      ]
     },
     {
       "slug": "amr-ibn-al-as-mosque",
@@ -1618,7 +1686,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-amr-ibn-al-as-mosque-card.webp"
+      "card": "/media/place-amr-ibn-al-as-mosque-card.webp",
+      "geo": [
+        30.0101,
+        31.2332
+      ]
     },
     {
       "slug": "baron-empain-palace",
@@ -1690,7 +1762,11 @@
           ]
         ]
       },
-      "card": "/media/place-baron-palace-card.webp"
+      "card": "/media/place-baron-palace-card.webp",
+      "geo": [
+        30.0866,
+        31.3302
+      ]
     },
     {
       "slug": "museum-of-islamic-art",
@@ -1766,7 +1842,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-museum-of-islamic-art-card.webp"
+      "card": "/media/place-museum-of-islamic-art-card.webp",
+      "geo": [
+        30.0442,
+        31.2524
+      ]
     },
     {
       "slug": "manial-palace",
@@ -1845,7 +1925,11 @@
         "imageAlt": "The palm-lined garden path of Prince Mohamed Ali Palace in Manial"
       },
       "imageTall": true,
-      "card": "/media/place-manial-card.webp"
+      "card": "/media/place-manial-card.webp",
+      "geo": [
+        30.0266,
+        31.2296
+      ]
     },
     {
       "slug": "abdeen-palace",
@@ -1921,7 +2005,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-abdeen-palace-card.webp"
+      "card": "/media/place-abdeen-palace-card.webp",
+      "geo": [
+        30.043,
+        31.2477
+      ]
     },
     {
       "slug": "coptic-museum",
@@ -1999,7 +2087,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-coptic-museum-card.webp"
+      "card": "/media/place-coptic-museum-card.webp",
+      "geo": [
+        30.006,
+        31.2298
+      ]
     },
     {
       "slug": "al-azhar-park",
@@ -2077,7 +2169,11 @@
       },
       "imageTall": false,
       "imageAi": true,
-      "card": "/media/place-al-azhar-park-card.webp"
+      "card": "/media/place-al-azhar-park-card.webp",
+      "geo": [
+        30.0409,
+        31.2647
+      ]
     },
     {
       "slug": "egypt-grand-mosque",
@@ -2181,7 +2277,11 @@
           ]
         ]
       },
-      "card": "/media/place-grand-mosque-card.webp"
+      "card": "/media/place-grand-mosque-card.webp",
+      "geo": [
+        30.0017,
+        31.7547
+      ]
     },
     {
       "slug": "nativity-cathedral",
@@ -2280,7 +2380,11 @@
           ]
         ]
       },
-      "card": "/media/place-cathedral-card.webp"
+      "card": "/media/place-cathedral-card.webp",
+      "geo": [
+        29.9812,
+        31.7209
+      ]
     }
   ]
 }

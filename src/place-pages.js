@@ -20,6 +20,7 @@ const PP_UI = {
     mdSend: "ابعت يومي على واتساب", mdUp: "لفوق", mdDown: "لتحت", mdRemove: "شيل", mdClear: "امسح الكل",
     mdMsg: "مرحبًا {B}، دي الأماكن اللي عايز أزورها مع سواق خاص:", mdSaved: "متخزن على جهازك بس، من غير حساب.",
     install: "ثبّت الدليل على موبايلك", installHow: "من قايمة المتصفح اختار «إضافة إلى الشاشة الرئيسية».",
+    mapTitle: "خريطة مزارات القاهرة والجيزة", mapIntro: "كل المزارات اللي في الدليل على خريطة واحدة. دوس على أي نقطة تشوف المكان وتفتح صفحته.", mapAll: "الكل", mapOpen: "صفحة المكان", mapLink: "شوف كل المزارات على الخريطة", mapOn: "شوفه على الخريطة", mapList: "كل الأماكن اللي على الخريطة", mapDesc: "خريطة تفاعلية لأهم {n} مزار في القاهرة والجيزة والعاصمة الإدارية، ولكل مكان صفحة فيها اللي تشوفه ونصايح الزيارة.",
     types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "مصر القديمة", museum: "متحف", market: "سوق" }
   },
   en: {
@@ -37,6 +38,7 @@ const PP_UI = {
     mdSend: "Send my day on WhatsApp", mdUp: "Up", mdDown: "Down", mdRemove: "Remove", mdClear: "Clear all",
     mdMsg: "Hello {B}, these are the places I'd like to visit with a private driver:", mdSaved: "Saved on your device only, no account needed.",
     install: "Install the guide on your phone", installHow: "From your browser menu choose \u201cAdd to Home screen\u201d.",
+    mapTitle: "Map of Cairo & Giza sights", mapIntro: "Every place in the guide on one map. Tap any pin to see the place and open its page.", mapAll: "All", mapOpen: "Place page", mapLink: "See all places on the map", mapOn: "See it on the map", mapList: "All places on the map", mapDesc: "Interactive map of the top {n} sights in Cairo, Giza and the New Capital, each with its own page: what to see and visiting tips.",
     types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Old Cairo", museum: "Museum", market: "Bazaar" }
   }
 };
@@ -94,7 +96,7 @@ function renderPlacePage(lang, c, p, h) {
     + '<div class="pp-actions"><button type="button" class="pp-add" data-myday="' + esc(p.slug) + '" data-on="' + esc(U.added) + '" data-off="' + esc(U.add) + '" aria-pressed="false">' + ic("check") + '<span class="t">' + esc(U.add) + '</span></button>'
     + '<a class="pp-btn" target="_blank" rel="noopener" href="' + esc(mapsUrl(p.maps)) + '">' + ic("pin") + esc(U.maps) + '</a>'
     + (p.official ? '<a class="pp-btn" target="_blank" rel="noopener" href="' + esc(p.official) + '">' + ic("copy") + esc(U.official) + '</a>' : '')
-    + '<a class="pp-btn pp-myday" href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></div></div>'
+    + '<a class="pp-btn pp-myday" href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a>' + (p.geo ? '<a class="pp-btn" href="/' + lang + '/guide/map/#' + p.slug + '">' + esc(U.mapOn) + '</a>' : '') + '</div></div>'
     + (p.image ? '<figure class="pp-pic' + (p.imageTall ? ' tall' : '') + '"><img src="' + esc(p.image) + '" alt="' + esc(T.imageAlt || T.name) + '" width="' + (p.imageTall ? 750 : 800) + '" height="' + (p.imageTall ? 1000 : 600) + '" fetchpriority="high" decoding="async">' + (T.imageAlt ? '<figcaption>' + esc(T.imageAlt) + '</figcaption>' : '') + '</figure>' : '')
     + '</div></section>'
     + '<section class="sec pp-body"><div class="wrap pp-grid"><article class="pp-main">'
@@ -132,11 +134,38 @@ function renderMyDayPage(lang, c, h) {
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide md-page">' + otherLangs(h.header("guide/my-day/")) + body + h.footer + h.waKit + '</div>' + h.analytics.body + js + '</body></html>';
 }
 
+const TYPE_COLORS = { pharaonic: "#9A4C26", islamic: "#103F49", coptic: "#7A5C99", museum: "#42766F", market: "#C9A04A" };
+function renderMapPage(lang, c, h) {
+  const U = PP_UI[lang], set = c.settings, ar = lang === "ar", brand = ar ? set.brand_ar : set.brand_latin;
+  const path = "/" + lang + "/guide/map/", places = c.placePages.places.filter(p => p.geo);
+  const base = (set.site_url || "").replace(/\/$/, "");
+  const ld = { "@context": "https://schema.org", "@type": "ItemList", name: U.mapTitle, itemListElement: places.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "TouristAttraction", name: p[lang].name, url: base + ppUrl(lang, p.slug), geo: { "@type": "GeoCoordinates", latitude: p.geo[0], longitude: p.geo[1] } } })) };
+  const head = ppHead(lang, c, { title: U.mapTitle + " | " + brand, desc: U.mapDesc.replace("{n}", places.length), path, alt: k => "/" + k + "/guide/map/", ld: [ld], analyticsHead: h.analytics.head })
+    .replace("</head>", '<link rel="stylesheet" href="/vendor/leaflet/leaflet.css"></head>');
+  const types = Object.keys(U.types).filter(t => places.some(p => p.type === t));
+  const data = places.map(p => ({ s: p.slug, t: p.type, n: p[lang].name, a: p[lang].area, d: p[lang].duration, u: ppUrl(lang, p.slug), i: p.card || "", g: p.geo }));
+  const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(U.guide) + '</p><h1>' + esc(U.mapTitle) + '</h1><p class="sub">' + esc(U.mapIntro) + '</p></div></section>'
+    + '<section class="sec map-sec"><div class="wrap"><div class="gal-chips map-chips"><button type="button" class="on" data-t="">' + esc(U.mapAll) + ' <span>' + places.length + '</span></button>'
+    + types.map(t => '<button type="button" data-t="' + t + '"><i style="background:' + TYPE_COLORS[t] + '"></i>' + esc(U.types[t]) + ' <span>' + places.filter(p => p.type === t).length + '</span></button>').join("") + '</div>'
+    + '<div id="cvmap" class="cv-map" dir="ltr" role="region" aria-label="' + esc(U.mapTitle) + '"></div>'
+    + '<h2 class="map-list-h">' + esc(U.mapList) + '</h2><ol class="map-list">' + places.map(p => '<li data-t="' + p.type + '"><a href="' + ppUrl(lang, p.slug) + '"><i style="background:' + TYPE_COLORS[p.type] + '"></i><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + '</small></a></li>').join("") + '</ol></div></section>';
+  const js = '<script src="/vendor/leaflet/leaflet.js"></script><script>(function(){var P=' + JSON.stringify(data).replace(/</g, "\\u003c") + ',C=' + JSON.stringify(TYPE_COLORS) + ',O=' + JSON.stringify(U.mapOpen) + ',TY=' + JSON.stringify(U.types) + ';'
+    + 'var map=L.map("cvmap",{scrollWheelZoom:false,tap:true});L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"&copy; <a href=\\"https://www.openstreetmap.org/copyright\\">OpenStreetMap</a>"}).addTo(map);'
+    + 'function esc(x){return String(x).replace(/[&<>"]/g,function(ch){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[ch]})}'
+    + 'var M={},all=[];P.forEach(function(p){var ic=L.divIcon({className:"cv-pin",html:"<span style=\\"background:"+C[p.t]+"\\"></span>",iconSize:[26,26],iconAnchor:[13,26],popupAnchor:[0,-24]});'
+    + 'var m=L.marker(p.g,{icon:ic,title:p.n,alt:p.n}).bindPopup("<a class=\\"cv-pop\\" href=\\""+p.u+"\\">"+(p.i?"<img src=\\""+p.i+"\\" alt=\\"\\" width=\\"240\\" height=\\"180\\">":"")+"<small>"+esc(TY[p.t]||"")+"</small><b>"+esc(p.n)+"</b><span>"+esc(p.a)+" · "+esc(p.d)+"</span><em>"+esc(O)+"</em></a>",{maxWidth:260,minWidth:220});m.addTo(map);m._t=p.t;M[p.s]=m;all.push(m)});'
+    + 'var core=all.filter(function(m){return m.getLatLng().lng<31.5});function fit(list){if(list.length)map.fitBounds(L.featureGroup(list).getBounds().pad(0.08))}fit(core);setTimeout(function(){map.invalidateSize();if(!M[decodeURIComponent(location.hash.slice(1))])fit(core)},300);'
+    + 'var h=decodeURIComponent(location.hash.slice(1));if(M[h]){map.setView(M[h].getLatLng(),15);M[h].openPopup()}'
+    + 'document.querySelector(".map-chips").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle("on",x===b)});var t=b.getAttribute("data-t"),vis=[];all.forEach(function(m){var on=!t||m._t===t;if(on){m.addTo(map);vis.push(m)}else map.removeLayer(m)});document.querySelectorAll(".map-list li").forEach(function(li){li.hidden=!!t&&li.getAttribute("data-t")!==t});fit(t?vis:core)});'
+    + '})();</script>';
+  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide map-page">' + otherLangs(h.header("guide/map/")) + body + h.footer + h.waKit + '</div>' + h.analytics.body + PP_SCRIPT + js + '</body></html>';
+}
+
 /* the top-places grid shown at the top of /ar/guide/ and /en/guide/ */
 function topPlacesSection(lang, c) {
   if (!PP_LANGS.includes(lang) || !c.placePages) return "";
   const U = PP_UI[lang];
-  return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", c.placePages.places.length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><div class="pp-cards">'
+  return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", c.placePages.places.length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><p><a class="pp-btn pp-maplink" href="/' + lang + '/guide/map/">' + esc(U.mapLink) + '</a></p><div class="pp-cards">'
     + c.placePages.places.map(p => '<a class="pp-card' + (p.card ? ' has-img' : '') + '" href="' + ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>').join("")
     + '</div></div></section>';
 }
@@ -164,4 +193,4 @@ function pwaFiles(c) {
   return { manifest: JSON.stringify(manifest, null, 2), sw };
 }
 
-module.exports = { PP_LANGS, renderPlacePage, renderMyDayPage, topPlacesSection, placePageFor, pwaFiles, ppUrl, PP_SCRIPT };
+module.exports = { PP_LANGS, renderPlacePage, renderMyDayPage, renderMapPage, topPlacesSection, placePageFor, pwaFiles, ppUrl, PP_SCRIPT };

@@ -3,7 +3,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderVideos, renderPlace, renderMyDay, LANGS } = require("./src/render.js");
+const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia } = require("./src/encyclopedia.js");
 const ROOT = __dirname;
@@ -97,6 +97,7 @@ for (const lang of LANGS) {
   if (lang === "ar" || lang === "en") {
     for (const p of content.placePages.places) { fs.mkdirSync(path.join(OUT, lang, "guide", p.slug), { recursive: true }); fs.writeFileSync(path.join(OUT, lang, "guide", p.slug, "index.html"), renderPlace(lang, content, p)); }
     fs.mkdirSync(path.join(OUT, lang, "guide", "my-day"), { recursive: true }); fs.writeFileSync(path.join(OUT, lang, "guide", "my-day", "index.html"), renderMyDay(lang, content));
+    fs.mkdirSync(path.join(OUT, lang, "guide", "map"), { recursive: true }); fs.writeFileSync(path.join(OUT, lang, "guide", "map", "index.html"), renderGuideMap(lang, content));
   }
 }
 // The root address shows the Arabic home page itself (no redirect), with its canonical set to /ar/
@@ -110,7 +111,7 @@ fs.writeFileSync(path.join(OUT, "sitemap.xml"),
   + "\n" + LANGS.map(l => "  <url><loc>" + base + "/" + l + "/videos/</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + '/videos/"/>').join("") + "</url>").join("\n")
   + "\n</urlset>\n");
 { const pwa = require("./src/place-pages.js").pwaFiles(content); fs.writeFileSync(path.join(OUT, "manifest.webmanifest"), pwa.manifest); fs.writeFileSync(path.join(OUT, "sw.js"), pwa.sw); }
-{ const ppLocs = content.placePages.places.map(p => ["ar", "en"].map(l => "  <url><loc>" + base + "/" + l + "/guide/" + p.slug + "/</loc><lastmod>" + TODAY + "</lastmod>" + ["ar", "en"].map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/guide/" + p.slug + '/"/>').join("") + '<xhtml:link rel="alternate" hreflang="x-default" href="' + base + "/en/guide/" + p.slug + '/"/></url>').join("\n")).join("\n");
+{ const ppLocs = content.placePages.places.concat([{ slug: "map" }]).map(p => ["ar", "en"].map(l => "  <url><loc>" + base + "/" + l + "/guide/" + p.slug + "/</loc><lastmod>" + TODAY + "</lastmod>" + ["ar", "en"].map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/guide/" + p.slug + '/"/>').join("") + '<xhtml:link rel="alternate" hreflang="x-default" href="' + base + "/en/guide/" + p.slug + '/"/></url>').join("\n")).join("\n");
   fs.writeFileSync(path.join(OUT, "sitemap.xml"), fs.readFileSync(path.join(OUT, "sitemap.xml"), "utf8").replace("\n</urlset>", "\n" + ppLocs + "\n</urlset>")); }
 fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\nDisallow: /fleet/\nSitemap: " + base + "/sitemap.xml\n");
 
