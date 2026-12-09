@@ -1668,3 +1668,30 @@ p,li,.sub,.meta,small{color:inherit}
 .map-list b{color:#103F49}
 .map-list small{flex-basis:100%;color:#5b6b70;font-size:.8rem;padding-inline-start:16px}
 .pp-maplink{display:inline-block;margin-top:4px}
+/* guide map: ready-made days, near me, my day on the map */
+.days-sec{padding-bottom:0}
+.day-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:14px}
+.day-card{background:#fff;border:1px solid #DCCBB2;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.day-card h3{margin:0;color:#103F49;font-size:1.15rem}
+.day-card>p{margin:0;color:#4a5a5f;font-size:.92rem;line-height:1.55}
+.day-stops{margin:4px 0;padding-inline-start:22px;display:flex;flex-direction:column;gap:3px;font-size:.92rem}
+.day-stops li::marker{color:#C9A04A;font-weight:700}
+.day-stops a{color:#103F49;text-decoration:none;border-bottom:1px dotted #C9A04A}
+.day-full{display:flex;align-items:center;gap:6px;font-size:.82rem!important;color:#6b5a3a!important}
+.day-full svg{width:15px;height:15px;flex:none}
+.day-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.day-btns .v2-btn{font-size:.9rem;padding:9px 14px}
+.day-use.on{background:#103F49;color:#fff;border-color:#103F49}
+.map-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.map-tools .pp-btn svg{width:16px;height:16px}
+.map-status{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:#F3ECDF;border:1px solid #DCCBB2;border-radius:14px;padding:10px 14px;margin:0 0 10px}
+.map-status[hidden],.map-near[hidden]{display:none}
+.map-status p{margin:0}.map-status b{color:#103F49}.map-status small{color:#5b6b70}
+.map-status a{color:#103F49}
+.cv-num span{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;font:700 14px/1 system-ui,sans-serif;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.map-near{margin-top:16px;background:#fff;border:1px solid #DCCBB2;border-radius:16px;padding:14px 18px}
+.map-near h2{margin:0 0 8px;font-size:1.1rem}
+.map-near ol{margin:0;padding-inline-start:22px;display:flex;flex-direction:column;gap:6px}
+.map-near a{text-decoration:none;color:#103F49;display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline}
+.map-near small{color:#5b6b70}.map-near .err{list-style:none;margin-inline-start:-22px;color:#9A4C26}
+@media (max-width:700px){.day-cards{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.day-card{scroll-snap-align:start}}

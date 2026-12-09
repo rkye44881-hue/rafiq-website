@@ -1,5 +1,5 @@
 {
-  "_note": "Phase 1 of the guide: one page per top place, Arabic + English only. Owner rule 2026-12-09: no ticket prices and no opening hours on these pages; link to the official site instead. Facts must be well established; nothing invented.",
+  "_note": "Phase 1 of the guide: one page per top place, in all five site languages (ar, en, fr, de, it). Owner rule 2026-12-09: no ticket prices and no opening hours on these pages; link to the official site instead. Facts must be well established; nothing invented.",
   "places": [
     {
       "slug": "giza-pyramids",
@@ -79,7 +79,100 @@
       "geo": [
         29.9792,
         31.1342
-      ]
+      ],
+      "fr": {
+        "name": "Pyramides de Gizeh et Sphinx",
+        "area": "Plateau des Pyramides, Gizeh",
+        "duration": "2 à 3 heures",
+        "intro": [
+          "Le plateau de Gizeh abrite les monuments les plus célèbres d'Égypte : la Grande Pyramide de Khéops, les pyramides de Khéphren et de Mykérinos, et le Grand Sphinx. Ils ont été construits sous la IVe dynastie, il y a environ 4 500 ans, et la Grande Pyramide est la seule des Sept Merveilles du monde antique encore debout.",
+          "La visite se fait au mieux en voiture, avec quelques arrêts sur le plateau : au pied de la Grande Pyramide, au point panoramique où les trois pyramides s'alignent, puis en descendant vers le Sphinx et le temple de la Vallée."
+        ],
+        "highlights": [
+          "La Grande Pyramide de Khéops",
+          "La pyramide de Khéphren, qui garde une partie de son revêtement d'origine au sommet",
+          "Le point panoramique pour les photos",
+          "Le Sphinx et le temple de la Vallée"
+        ],
+        "tips": [
+          "Partez tôt, avant la foule et la chaleur",
+          "Portez des chaussures confortables : le sol est fait de sable et de pierre",
+          "Mettez-vous d'accord sur toute balade à dos de chameau ou à cheval avant de commencer",
+          "Prenez de l'eau et un chapeau"
+        ],
+        "faq": [
+          [
+            "Peut-on voir les pyramides et le Grand Musée égyptien dans la même journée ?",
+            "Oui. Le musée est juste à côté du plateau. La plupart des visiteurs font les pyramides le matin et le musée ensuite, ce qui fait une journée complète avec un chauffeur."
+          ],
+          [
+            "Faut-il une voiture sur le plateau ?",
+            "Le plateau est grand et les pyramides, le point panoramique et le Sphinx sont éloignés les uns des autres : une voiture évite de longues marches au soleil."
+          ]
+        ]
+      },
+      "de": {
+        "name": "Pyramiden von Gizeh und Sphinx",
+        "area": "Pyramidenplateau, Gizeh",
+        "duration": "2 bis 3 Stunden",
+        "intro": [
+          "Auf dem Plateau von Gizeh stehen Ägyptens berühmteste Monumente: die Große Pyramide des Cheops, die Pyramiden des Chephren und des Mykerinos und die Große Sphinx. Sie wurden in der 4. Dynastie vor rund 4.500 Jahren erbaut, und die Große Pyramide ist das einzige der Sieben Weltwunder der Antike, das noch steht.",
+          "Am besten besucht man das Plateau mit dem Auto und mehreren Stopps: neben der Großen Pyramide, am Panoramapunkt, wo alle drei Pyramiden in einer Reihe stehen, und dann hinunter zur Sphinx und zum Taltempel."
+        ],
+        "highlights": [
+          "Die Große Pyramide des Cheops",
+          "Die Chephren-Pyramide mit Resten der originalen Verkleidung an der Spitze",
+          "Der Panoramapunkt für Fotos",
+          "Die Sphinx und der Taltempel"
+        ],
+        "tips": [
+          "Früh starten, vor den Menschenmassen und der Hitze",
+          "Bequeme Schuhe tragen: Der Boden ist aus Sand und Stein",
+          "Einen Kamel- oder Pferderitt vorher genau absprechen",
+          "Wasser und einen Hut mitnehmen"
+        ],
+        "faq": [
+          [
+            "Kann ich die Pyramiden und das Große Ägyptische Museum an einem Tag sehen?",
+            "Ja. Das Museum liegt direkt neben dem Plateau. Die meisten Besucher sehen morgens die Pyramiden und danach das Museum, das ergibt einen vollen Tag mit Fahrer."
+          ],
+          [
+            "Brauche ich auf dem Plateau ein Auto?",
+            "Das Plateau ist groß, und Pyramiden, Panoramapunkt und Sphinx liegen weit auseinander. Ein Auto erspart viel Laufen in der Sonne."
+          ]
+        ]
+      },
+      "it": {
+        "name": "Piramidi di Giza e Sfinge",
+        "area": "Altopiano delle Piramidi, Giza",
+        "duration": "Da 2 a 3 ore",
+        "intro": [
+          "L'altopiano di Giza ospita i monumenti più famosi d'Egitto: la Grande Piramide di Cheope, le piramidi di Chefren e Micerino e la Grande Sfinge. Furono costruiti durante la IV dinastia, circa 4.500 anni fa, e la Grande Piramide è l'unica delle Sette Meraviglie del mondo antico ancora in piedi.",
+          "La visita funziona meglio in auto, con alcune soste sull'altopiano: accanto alla Grande Piramide, al punto panoramico dove le tre piramidi si allineano, poi giù verso la Sfinge e il Tempio a valle."
+        ],
+        "highlights": [
+          "La Grande Piramide di Cheope",
+          "La piramide di Chefren, che conserva parte del rivestimento originale in cima",
+          "Il punto panoramico per le foto",
+          "La Sfinge e il Tempio a valle"
+        ],
+        "tips": [
+          "Partite presto, prima della folla e del caldo",
+          "Scarpe comode: il terreno è sabbia e pietra",
+          "Concordate prima qualsiasi giro in cammello o a cavallo",
+          "Portate acqua e un cappello"
+        ],
+        "faq": [
+          [
+            "Posso vedere le piramidi e il Grande Museo Egizio in un giorno?",
+            "Sì. Il museo è proprio accanto all'altopiano. Quasi tutti fanno le piramidi al mattino e il museo dopo: una giornata piena con l'autista."
+          ],
+          [
+            "Serve un'auto dentro l'altopiano?",
+            "L'altopiano è grande e piramidi, punto panoramico e Sfinge sono lontani tra loro: l'auto risparmia molto cammino sotto il sole."
+          ]
+        ]
+      }
     },
     {
       "slug": "grand-egyptian-museum",
@@ -160,42 +253,66 @@
         {
           "src": "/media/gem/hall.webp",
           "ar": "تمثال رمسيس الثاني والسقف الشبكي في البهو العظيم",
-          "en": "Ramesses II and the lattice roof of the Grand Hall"
+          "en": "Ramesses II and the lattice roof of the Grand Hall",
+          "fr": "Ramsès II et la toiture ajourée du grand hall",
+          "de": "Ramses II. und das Gitterdach der Großen Halle",
+          "it": "Ramses II e il tetto a graticcio della Grande Sala"
         },
         {
           "src": "/media/gem/seated-colossus.webp",
           "ar": "تمثال ملكي جالس ضخم من الجرانيت",
-          "en": "A huge seated royal statue in granite"
+          "en": "A huge seated royal statue in granite",
+          "fr": "Une immense statue royale assise en granit",
+          "de": "Eine riesige sitzende Königsstatue aus Granit",
+          "it": "Un'enorme statua reale seduta in granito"
         },
         {
           "src": "/media/gem/black-sphinx.webp",
           "ar": "تمثال أبو الهول من الحجر الأسود",
-          "en": "A sphinx carved in black stone"
+          "en": "A sphinx carved in black stone",
+          "fr": "Un sphinx sculpté dans la pierre noire",
+          "de": "Eine Sphinx aus schwarzem Stein",
+          "it": "Una sfinge scolpita in pietra nera"
         },
         {
           "src": "/media/gem/triad.webp",
           "ar": "تمثال ثلاثي من الجرانيت",
-          "en": "A granite group statue of three figures"
+          "en": "A granite group statue of three figures",
+          "fr": "Un groupe statuaire de trois personnages en granit",
+          "de": "Eine Gruppenstatue aus Granit mit drei Figuren",
+          "it": "Un gruppo statuario in granito di tre figure"
         },
         {
           "src": "/media/gem/painted-statue.webp",
           "ar": "تمثال ملوّن لا تزال ألوانه ظاهرة",
-          "en": "A painted statue that keeps its colours"
+          "en": "A painted statue that keeps its colours",
+          "fr": "Une statue peinte qui a gardé ses couleurs",
+          "de": "Eine bemalte Statue, die ihre Farben bewahrt hat",
+          "it": "Una statua dipinta che conserva i suoi colori"
         },
         {
           "src": "/media/gem/bronze-cat.webp",
           "ar": "تمثال قطة من البرونز",
-          "en": "A bronze cat statue"
+          "en": "A bronze cat statue",
+          "fr": "Une statue de chat en bronze",
+          "de": "Eine Katzenstatue aus Bronze",
+          "it": "Una statua di gatto in bronzo"
         },
         {
           "src": "/media/gem/royal-head.webp",
           "ar": "رأس ملكي من الحجر الرملي",
-          "en": "A royal head in sandstone"
+          "en": "A royal head in sandstone",
+          "fr": "Une tête royale en grès",
+          "de": "Ein Königskopf aus Sandstein",
+          "it": "Una testa reale in arenaria"
         },
         {
           "src": "/media/gem/gilded-mask.webp",
           "ar": "غطاء تابوت بوجه مذهّب",
-          "en": "A coffin lid with a gilded face"
+          "en": "A coffin lid with a gilded face",
+          "fr": "Un couvercle de sarcophage au visage doré",
+          "de": "Ein Sargdeckel mit vergoldetem Gesicht",
+          "it": "Un coperchio di sarcofago con il volto dorato"
         }
       ],
       "videos": [
@@ -205,7 +322,100 @@
       "geo": [
         29.9946,
         31.1186
-      ]
+      ],
+      "fr": {
+        "name": "Grand Musée égyptien",
+        "area": "À côté du plateau des Pyramides, Gizeh",
+        "duration": "3 à 4 heures",
+        "intro": [
+          "Le Grand Musée égyptien est le plus grand musée au monde consacré à une seule civilisation, et il se trouve juste à côté des pyramides. Sa vedette est la collection complète de Toutânkhamon, présentée réunie pour la première fois.",
+          "On entre face à la statue colossale de Ramsès II dans l'atrium, puis on monte le Grand Escalier bordé de statues royales de nombreuses époques. Du haut de l'escalier, la vue donne sur les pyramides."
+        ],
+        "highlights": [
+          "La statue de Ramsès II dans l'atrium",
+          "Le Grand Escalier",
+          "Les galeries de Toutânkhamon",
+          "La vue sur les pyramides depuis l'intérieur"
+        ],
+        "tips": [
+          "Réservez votre billet à l'avance sur le site officiel",
+          "Commencez par les galeries de Toutânkhamon, avant la foule",
+          "Le musée est immense : prévoyez de beaucoup marcher et de faire une pause dans les cafés à l'intérieur"
+        ],
+        "faq": [
+          [
+            "Grand Musée égyptien ou Musée égyptien de Tahrir ?",
+            "Ce sont deux musées différents. Le GEM présente Toutânkhamon dans une scénographie moderne ; Tahrir garde une immense collection plus ancienne dans un bâtiment historique. Si vous manquez de temps, commencez par le GEM."
+          ],
+          [
+            "Est-il proche des pyramides ?",
+            "À quelques minutes en voiture : les deux tiennent facilement dans une journée."
+          ]
+        ],
+        "imageAlt": "La statue de Ramsès II dans le grand hall du Grand Musée égyptien"
+      },
+      "de": {
+        "name": "Großes Ägyptisches Museum",
+        "area": "Neben dem Pyramidenplateau, Gizeh",
+        "duration": "3 bis 4 Stunden",
+        "intro": [
+          "Das Große Ägyptische Museum ist das größte Museum der Welt, das einer einzigen Zivilisation gewidmet ist, und es liegt direkt neben den Pyramiden. Sein Star ist die vollständige Sammlung des Tutanchamun, die hier erstmals komplett gezeigt wird.",
+          "Man betritt das Atrium mit der Kolossalstatue Ramses' II. und steigt dann die Große Treppe hinauf, die von Königsstatuen aus vielen Epochen gesäumt ist. Oben an der Treppe blickt man auf die Pyramiden."
+        ],
+        "highlights": [
+          "Die Statue Ramses' II. im Atrium",
+          "Die Große Treppe",
+          "Die Tutanchamun-Galerien",
+          "Der Blick auf die Pyramiden von innen"
+        ],
+        "tips": [
+          "Ticket vorab auf der offiziellen Website buchen",
+          "Zuerst die Tutanchamun-Galerien besuchen, bevor es voll wird",
+          "Das Museum ist groß: Viel Laufen einplanen und in den Cafés im Museum Pause machen"
+        ],
+        "faq": [
+          [
+            "Großes Ägyptisches Museum oder Ägyptisches Museum am Tahrir?",
+            "Das sind zwei verschiedene Museen. Das GEM zeigt Tutanchamun in einer modernen Ausstellung, das Tahrir-Museum eine riesige ältere Sammlung in einem historischen Gebäude. Wenn die Zeit knapp ist, beginnen Sie mit dem GEM."
+          ],
+          [
+            "Wie nah ist es an den Pyramiden?",
+            "Nur wenige Autominuten, beides passt also bequem in einen Tag."
+          ]
+        ],
+        "imageAlt": "Die Statue Ramses' II. in der Großen Halle des Großen Ägyptischen Museums"
+      },
+      "it": {
+        "name": "Grande Museo Egizio",
+        "area": "Accanto all'altopiano delle Piramidi, Giza",
+        "duration": "Da 3 a 4 ore",
+        "intro": [
+          "Il Grande Museo Egizio è il più grande museo al mondo dedicato a una sola civiltà e si trova proprio accanto alle piramidi. La sua star è la collezione completa di Tutankhamon, esposta tutta insieme per la prima volta.",
+          "Si entra davanti alla statua colossale di Ramses II nell'atrio, poi si sale la Grande Scalinata, fiancheggiata da statue reali di molte epoche. Dalla cima della scalinata si vedono le piramidi."
+        ],
+        "highlights": [
+          "La statua di Ramses II nell'atrio",
+          "La Grande Scalinata",
+          "Le gallerie di Tutankhamon",
+          "La vista sulle piramidi dall'interno"
+        ],
+        "tips": [
+          "Prenotate il biglietto in anticipo sul sito ufficiale",
+          "Visitate prima le gallerie di Tutankhamon, prima della folla",
+          "Il museo è grande: mettete in conto di camminare molto e fate una pausa nei caffè all'interno"
+        ],
+        "faq": [
+          [
+            "Grande Museo Egizio o Museo Egizio di Piazza Tahrir?",
+            "Sono due musei diversi. Il GEM ha Tutankhamon e un allestimento moderno; Tahrir ha un'enorme collezione più antica in un edificio storico. Se avete poco tempo, iniziate dal GEM."
+          ],
+          [
+            "Quanto è vicino alle piramidi?",
+            "Pochi minuti in auto, quindi entrambi stanno facilmente in un giorno."
+          ]
+        ],
+        "imageAlt": "La statua di Ramses II nella Grande Sala del Grande Museo Egizio"
+      }
     },
     {
       "slug": "egyptian-museum-tahrir",
@@ -287,7 +497,100 @@
       "geo": [
         30.0478,
         31.2336
-      ]
+      ],
+      "fr": {
+        "name": "Musée égyptien, Tahrir",
+        "area": "Place Tahrir, centre-ville",
+        "duration": "2 à 3 heures",
+        "intro": [
+          "Le Musée égyptien de Tahrir est l'un des plus anciens musées archéologiques du Moyen-Orient, ouvert en 1902 dans son célèbre bâtiment rose. Il abrite l'une des plus grandes collections d'antiquités égyptiennes au monde.",
+          "De nombreuses pièces sont parties au Grand Musée égyptien et au Musée de la Civilisation, mais des trésors de toutes les époques restent sur place : statues de l'Ancien Empire, sarcophages, papyrus et bijoux."
+        ],
+        "highlights": [
+          "Le bâtiment historique lui-même",
+          "Les statues de l'Ancien Empire",
+          "Sarcophages et papyrus",
+          "Les salles des bijoux"
+        ],
+        "tips": [
+          "Prenez un guide ou un audioguide : les pièces sont nombreuses et les cartels rares",
+          "Venez tôt un jour de semaine pour éviter la foule",
+          "Facile à combiner avec Khan el-Khalili ou le Musée d'art islamique"
+        ],
+        "faq": [
+          [
+            "Vaut-il encore la visite depuis le départ de pièces vers le GEM ?",
+            "Oui. La collection reste immense, et le bâtiment fait lui-même partie de l'histoire."
+          ],
+          [
+            "Avec quoi le combiner ?",
+            "Khan el-Khalili et la rue al-Muizz, ou le Musée de la Civilisation à Fustat."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Musée égyptien, Tahrir » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Ägyptisches Museum, Tahrir",
+        "area": "Tahrir-Platz, Innenstadt",
+        "duration": "2 bis 3 Stunden",
+        "intro": [
+          "Das Ägyptische Museum am Tahrir ist eines der ältesten archäologischen Museen im Nahen Osten, 1902 in seinem berühmten rosafarbenen Gebäude eröffnet. Es besitzt eine der größten Sammlungen altägyptischer Altertümer der Welt.",
+          "Viele Stücke sind in das Große Ägyptische Museum und das Museum der Zivilisation umgezogen, doch Schätze aus allen Epochen sind geblieben: Statuen aus dem Alten Reich, Särge, Papyri und Schmuck."
+        ],
+        "highlights": [
+          "Das historische Gebäude selbst",
+          "Statuen aus dem Alten Reich",
+          "Särge und Papyri",
+          "Die Schmucksäle"
+        ],
+        "tips": [
+          "Mit Führer oder Audioguide gehen: Es gibt viele Stücke und wenige Beschriftungen",
+          "Früh an einem Wochentag kommen, um Andrang zu vermeiden",
+          "Gut kombinierbar mit Khan el-Khalili oder dem Museum für Islamische Kunst"
+        ],
+        "faq": [
+          [
+            "Lohnt es sich noch, seit Stücke ins GEM gezogen sind?",
+            "Ja. Die Sammlung ist immer noch riesig, und das Gebäude selbst ist ein Stück Geschichte."
+          ],
+          [
+            "Womit kann ich es kombinieren?",
+            "Mit Khan el-Khalili und der al-Muizz-Straße oder dem Museum der Zivilisation in Fustat."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Ägyptisches Museum, Tahrir (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Museo Egizio, Tahrir",
+        "area": "Piazza Tahrir, centro",
+        "duration": "Da 2 a 3 ore",
+        "intro": [
+          "Il Museo Egizio di Piazza Tahrir è uno dei musei archeologici più antichi del Medio Oriente, aperto nel 1902 nel suo famoso edificio rosa. Custodisce una delle più grandi collezioni al mondo di antichità egizie.",
+          "Molti pezzi sono stati trasferiti al Grande Museo Egizio e al Museo della Civiltà, ma restano tesori di ogni epoca: statue dell'Antico Regno, sarcofagi, papiri e gioielli."
+        ],
+        "highlights": [
+          "L'edificio storico stesso",
+          "Le statue dell'Antico Regno",
+          "Sarcofagi e papiri",
+          "Le sale dei gioielli"
+        ],
+        "tips": [
+          "Prendete una guida o un'audioguida: i pezzi sono tanti e le didascalie poche",
+          "Andate presto in un giorno feriale per evitare la folla",
+          "Facile da abbinare a Khan el-Khalili o al Museo d'Arte Islamica"
+        ],
+        "faq": [
+          [
+            "Vale ancora la pena dopo il trasferimento di pezzi al GEM?",
+            "Sì. La collezione resta enorme e l'edificio stesso fa parte della storia."
+          ],
+          [
+            "Con cosa posso abbinarlo?",
+            "Khan el-Khalili e Via al-Muizz, oppure il Museo della Civiltà a Fustat."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Museo Egizio, Tahrir» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "nmec",
@@ -364,22 +667,34 @@
         {
           "src": "/media/nmec/seated-statue.webp",
           "ar": "تمثال ملكي جالس من الحجر الأسود",
-          "en": "A seated royal statue in black stone"
+          "en": "A seated royal statue in black stone",
+          "fr": "Une statue royale assise en pierre noire",
+          "de": "Eine sitzende Königsstatue aus schwarzem Stein",
+          "it": "Una statua reale seduta in pietra nera"
         },
         {
           "src": "/media/nmec/granite-pair.webp",
           "ar": "تمثال مزدوج من الجرانيت",
-          "en": "A double statue carved in granite"
+          "en": "A double statue carved in granite",
+          "fr": "Une statue double sculptée dans le granit",
+          "de": "Eine Doppelstatue aus Granit",
+          "it": "Una statua doppia scolpita nel granito"
         },
         {
           "src": "/media/nmec/coffins.webp",
           "ar": "توابيت خشبية ملوّنة",
-          "en": "Painted wooden coffins"
+          "en": "Painted wooden coffins",
+          "fr": "Des sarcophages en bois peint",
+          "de": "Bemalte Holzsärge",
+          "it": "Sarcofagi in legno dipinto"
         },
         {
           "src": "/media/nmec/gilded-coffin.webp",
           "ar": "تابوت مذهّب",
-          "en": "A gilded coffin"
+          "en": "A gilded coffin",
+          "fr": "Un sarcophage doré",
+          "de": "Ein vergoldeter Sarg",
+          "it": "Un sarcofago dorato"
         }
       ],
       "videos": [
@@ -390,7 +705,94 @@
       "geo": [
         30.0081,
         31.2483
-      ]
+      ],
+      "fr": {
+        "name": "Musée national de la Civilisation égyptienne",
+        "area": "Fustat, Vieux Caire",
+        "duration": "1 h 30 à 2 heures",
+        "intro": [
+          "Le Musée de la Civilisation, à Fustat, raconte l'histoire de l'Égypte de la préhistoire à nos jours dans un grand hall principal.",
+          "Sa partie la plus connue est la salle des Momies royales, qui a accueilli les rois et reines transférés depuis Tahrir lors de la Parade dorée des pharaons en 2021. Le musée domine le lac d'Aïn el-Sira."
+        ],
+        "highlights": [
+          "La salle des Momies royales",
+          "Le hall principal de l'histoire égyptienne",
+          "La vue sur le lac d'Aïn el-Sira"
+        ],
+        "tips": [
+          "Des règles de photo s'appliquent dans la salle des momies : renseignez-vous à l'entrée",
+          "Il est proche du complexe religieux du Vieux Caire : combinez-les dans la même journée"
+        ],
+        "faq": [
+          [
+            "Où sont les momies royales aujourd'hui ?",
+            "Dans la salle des Momies royales du Musée de la Civilisation, à Fustat."
+          ],
+          [
+            "Avec quoi le combiner ?",
+            "L'Église suspendue et la mosquée d'Amr ibn al-As, au Vieux Caire, toutes proches."
+          ]
+        ],
+        "imageAlt": "Une statue royale assise en pierre noire dans le hall principal du NMEC"
+      },
+      "de": {
+        "name": "Nationalmuseum der Ägyptischen Zivilisation",
+        "area": "Fustat, Alt-Kairo",
+        "duration": "1,5 bis 2 Stunden",
+        "intro": [
+          "Das Museum der Zivilisation in Fustat erzählt die Geschichte Ägyptens von der Vorgeschichte bis heute in einer großen Haupthalle.",
+          "Sein bekanntester Teil ist die Halle der Königsmumien, in die 2021 bei der Goldenen Parade der Pharaonen die Könige und Königinnen vom Tahrir überführt wurden. Das Museum blickt auf den Ain-el-Sira-See."
+        ],
+        "highlights": [
+          "Die Halle der Königsmumien",
+          "Die Haupthalle zur ägyptischen Geschichte",
+          "Der Blick auf den Ain-el-Sira-See"
+        ],
+        "tips": [
+          "In der Mumienhalle gelten Fotoregeln: Am Eingang nachfragen",
+          "Es liegt nahe am religiösen Viertel von Alt-Kairo, beides passt an einen Tag"
+        ],
+        "faq": [
+          [
+            "Wo sind die Königsmumien heute?",
+            "In der Halle der Königsmumien im Museum der Zivilisation in Fustat."
+          ],
+          [
+            "Womit kann ich es kombinieren?",
+            "Mit der Hängenden Kirche und der Amr-ibn-al-As-Moschee in Alt-Kairo, alles ganz in der Nähe."
+          ]
+        ],
+        "imageAlt": "Eine sitzende Königsstatue aus schwarzem Stein in der Haupthalle des NMEC"
+      },
+      "it": {
+        "name": "Museo Nazionale della Civiltà Egizia",
+        "area": "Fustat, Vecchio Cairo",
+        "duration": "Da 1 ora e mezza a 2 ore",
+        "intro": [
+          "Il Museo della Civiltà a Fustat racconta la storia dell'Egitto dalla preistoria a oggi in una grande sala principale.",
+          "La parte più nota è la Sala delle Mummie Reali, che ha accolto i re e le regine trasferiti da Tahrir con la Parata d'Oro dei Faraoni nel 2021. Il museo si affaccia sul lago di Ain el-Sira."
+        ],
+        "highlights": [
+          "La Sala delle Mummie Reali",
+          "La sala principale della storia egizia",
+          "La vista sul lago di Ain el-Sira"
+        ],
+        "tips": [
+          "Nella sala delle mummie valgono regole per le foto: chiedete all'ingresso",
+          "È vicino al complesso religioso del Vecchio Cairo, quindi abbinateli nello stesso giorno"
+        ],
+        "faq": [
+          [
+            "Dove sono oggi le mummie reali?",
+            "Nella Sala delle Mummie Reali del Museo della Civiltà a Fustat."
+          ],
+          [
+            "Con cosa posso abbinarlo?",
+            "La Chiesa Sospesa e la Moschea di Amr ibn al-As nel Vecchio Cairo, tutte vicine."
+          ]
+        ],
+        "imageAlt": "Una statua reale seduta in pietra nera nella sala principale del NMEC"
+      }
     },
     {
       "slug": "saqqara",
@@ -471,44 +873,158 @@
         {
           "src": "/media/saqqara/tomb-corridor.webp",
           "ar": "ممر داخل مقبرة منحوتة في الصخر، وعلى الحيطة نقوش وكتابة هيروغليفية",
-          "en": "A rock-cut tomb corridor with carved hieroglyphic reliefs on the wall"
+          "en": "A rock-cut tomb corridor with carved hieroglyphic reliefs on the wall",
+          "fr": "Un couloir de tombeau taillé dans la roche, avec des hiéroglyphes sculptés au mur",
+          "de": "Ein in den Fels gehauener Grabgang mit Hieroglyphen-Reliefs an der Wand",
+          "it": "Un corridoio di tomba scavato nella roccia, con geroglifici scolpiti sulla parete"
         },
         {
           "src": "/media/saqqara/painted-bust.webp",
           "ar": "تمثال نصفي ملون لملك بغطاء الرأس الملكي",
-          "en": "A painted royal bust wearing the royal headdress"
+          "en": "A painted royal bust wearing the royal headdress",
+          "fr": "Un buste royal peint portant la coiffe royale",
+          "de": "Eine bemalte Königsbüste mit königlichem Kopftuch",
+          "it": "Un busto reale dipinto con il copricapo regale"
         },
         {
           "src": "/media/saqqara/wooden-statue.webp",
           "ar": "تمثال خشبي لسيدة، صورة قريبة",
-          "en": "A close-up of a wooden statue of a woman"
+          "en": "A close-up of a wooden statue of a woman",
+          "fr": "Gros plan sur une statue en bois d'une femme",
+          "de": "Nahaufnahme einer Holzstatue einer Frau",
+          "it": "Primo piano di una statua in legno di una donna"
         },
         {
           "src": "/media/saqqara/statuettes.webp",
           "ar": "تماثيل صغيرة لمعبودات مصرية قديمة معروضة على الرمل",
-          "en": "Small statuettes of ancient Egyptian deities displayed on sand"
+          "en": "Small statuettes of ancient Egyptian deities displayed on sand",
+          "fr": "De petites statuettes de divinités égyptiennes posées sur le sable",
+          "de": "Kleine Statuetten altägyptischer Gottheiten, auf Sand ausgestellt",
+          "it": "Piccole statuette di divinità egizie esposte sulla sabbia"
         },
         {
           "src": "/media/saqqara/painted-pair.webp",
           "ar": "تمثالين واقفين ملونين",
-          "en": "Two painted standing statues"
+          "en": "Two painted standing statues",
+          "fr": "Deux statues debout peintes",
+          "de": "Zwei bemalte stehende Statuen",
+          "it": "Due statue in piedi dipinte"
         },
         {
           "src": "/media/saqqara/statue-jars.webp",
           "ar": "تمثال خشبي لسيدة بين جرتين",
-          "en": "A wooden statue of a woman between two jars"
+          "en": "A wooden statue of a woman between two jars",
+          "fr": "Une statue en bois d'une femme entre deux jarres",
+          "de": "Eine Holzstatue einer Frau zwischen zwei Krügen",
+          "it": "Una statua in legno di una donna tra due giare"
         },
         {
           "src": "/media/saqqara/guide.webp",
           "ar": "مرشد بيشرح قدام مدخل مقبرة منحوتة في الصخر",
-          "en": "A local guide explaining at the entrance of a rock-cut tomb"
+          "en": "A local guide explaining at the entrance of a rock-cut tomb",
+          "fr": "Un guide local donnant des explications à l'entrée d'un tombeau taillé dans la roche",
+          "de": "Ein örtlicher Führer erklärt am Eingang eines Felsengrabs",
+          "it": "Una guida locale che spiega all'ingresso di una tomba scavata nella roccia"
         }
       ],
       "card": "/media/place-saqqara-seated-card.webp",
       "geo": [
         29.8713,
         31.2165
-      ]
+      ],
+      "fr": {
+        "name": "Saqqarah et la pyramide à degrés de Djéser",
+        "area": "Saqqarah, au sud de Gizeh",
+        "duration": "2 à 3 heures",
+        "intro": [
+          "Saqqarah était la nécropole de Memphis, l'ancienne capitale de l'Égypte. Son emblème est la pyramide à degrés du roi Djéser, conçue par l'architecte Imhotep et considérée comme le plus ancien grand édifice en pierre du monde.",
+          "Autour se trouvent des tombeaux de nobles aux reliefs colorés bien conservés, le Sérapéum et le musée Imhotep. Le site est bien plus calme que Gizeh."
+        ],
+        "highlights": [
+          "Le complexe de la pyramide à degrés de Djéser",
+          "Les tombeaux de nobles aux reliefs colorés",
+          "Le musée Imhotep",
+          "Le Sérapéum"
+        ],
+        "tips": [
+          "Combinez-le avec Memphis et Dahchour dans la même journée",
+          "Les distances sur le site sont longues : une voiture aide beaucoup",
+          "Prenez de l'eau : il y a peu d'ombre"
+        ],
+        "faq": [
+          [
+            "Saqqarah vaut-il la visite si j'ai déjà vu Gizeh ?",
+            "Oui. Le site est plus ancien et plus calme, et les reliefs des tombeaux montrent ce que Gizeh ne montre pas."
+          ],
+          [
+            "Peut-on faire Saqqarah, Dahchour et Memphis en une journée ?",
+            "Oui, c'est une journée classique avec un chauffeur ; les trois sites sont au sud de Gizeh."
+          ]
+        ],
+        "imageAlt": "Une statue en pierre peinte d'un homme assis en tailleur, photographiée lors de notre visite à Saqqarah"
+      },
+      "de": {
+        "name": "Sakkara und die Stufenpyramide des Djoser",
+        "area": "Sakkara, südlich von Gizeh",
+        "duration": "2 bis 3 Stunden",
+        "intro": [
+          "Sakkara war die Totenstadt von Memphis, der alten Hauptstadt Ägyptens. Sein Wahrzeichen ist die Stufenpyramide von König Djoser, entworfen vom Baumeister Imhotep und als ältester großer Steinbau der Welt angesehen.",
+          "Rundherum liegen Beamtengräber mit gut erhaltenen farbigen Reliefs, das Serapeum und das Imhotep-Museum. Die Anlage ist viel ruhiger als Gizeh."
+        ],
+        "highlights": [
+          "Der Bezirk der Djoser-Stufenpyramide",
+          "Beamtengräber mit farbigen Reliefs",
+          "Das Imhotep-Museum",
+          "Das Serapeum"
+        ],
+        "tips": [
+          "Mit Memphis und Dahschur an einem Tag verbinden",
+          "Die Wege auf dem Gelände sind lang, ein Auto hilft",
+          "Wasser mitnehmen: Es gibt wenig Schatten"
+        ],
+        "faq": [
+          [
+            "Lohnt sich Sakkara, wenn ich Gizeh schon gesehen habe?",
+            "Ja. Es ist älter und ruhiger, und die Grabreliefs zeigen etwas, das Gizeh nicht bietet."
+          ],
+          [
+            "Schaffe ich Sakkara, Dahschur und Memphis an einem Tag?",
+            "Ja, das ist ein klassischer Tag mit Fahrer; alle drei liegen südlich von Gizeh."
+          ]
+        ],
+        "imageAlt": "Eine bemalte Steinstatue eines Mannes im Schneidersitz, fotografiert bei unserem Besuch in Sakkara"
+      },
+      "it": {
+        "name": "Saqqara e la piramide a gradoni di Djoser",
+        "area": "Saqqara, a sud di Giza",
+        "duration": "Da 2 a 3 ore",
+        "intro": [
+          "Saqqara era la necropoli di Menfi, l'antica capitale d'Egitto. Il suo simbolo è la piramide a gradoni del re Djoser, progettata dall'architetto Imhotep e considerata il più antico grande edificio in pietra del mondo.",
+          "Intorno ci sono tombe di nobili con rilievi colorati ben conservati, il Serapeo e il Museo di Imhotep. Il sito è molto più tranquillo di Giza."
+        ],
+        "highlights": [
+          "Il complesso della piramide a gradoni di Djoser",
+          "Tombe di nobili con rilievi colorati",
+          "Il Museo di Imhotep",
+          "Il Serapeo"
+        ],
+        "tips": [
+          "Abbinatelo a Menfi e Dahshur in un giorno",
+          "Le distanze nel sito sono lunghe, l'auto aiuta",
+          "Portate acqua: c'è poca ombra"
+        ],
+        "faq": [
+          [
+            "Saqqara vale la pena se ho già visto Giza?",
+            "Sì. È più antica e più tranquilla, e i rilievi delle tombe mostrano qualcosa che Giza non ha."
+          ],
+          [
+            "Posso fare Saqqara, Dahshur e Menfi in un giorno?",
+            "Sì, è una giornata classica con l'autista; sono tutti e tre a sud di Giza."
+          ]
+        ],
+        "imageAlt": "Una statua in pietra dipinta di un uomo seduto a gambe incrociate, dalla nostra visita a Saqqara"
+      }
     },
     {
       "slug": "dahshur",
@@ -586,7 +1102,94 @@
       "geo": [
         29.7903,
         31.2093
-      ]
+      ],
+      "fr": {
+        "name": "Dahchour : pyramides rhomboïdale et rouge",
+        "area": "Dahchour, au sud de Saqqarah",
+        "duration": "1 heure à 1 h 30",
+        "intro": [
+          "Dahchour possède deux pyramides construites par le roi Snéfrou, père de Khéops : la pyramide rhomboïdale, dont l'angle change à mi-hauteur, et la pyramide rouge, considérée comme la première vraie pyramide à faces lisses.",
+          "On peut entrer dans la pyramide rouge, et le site est très calme : on a souvent les pyramides presque pour soi."
+        ],
+        "highlights": [
+          "La pyramide rhomboïdale",
+          "La pyramide rouge et son intérieur",
+          "Le désert ouvert et le calme"
+        ],
+        "tips": [
+          "L'accès à la pyramide rouge se fait par un passage bas et étroit : évitez-le si vous n'aimez pas les espaces confinés",
+          "Combinez-le avec Saqqarah et Memphis"
+        ],
+        "faq": [
+          [
+            "Où peut-on entrer dans une pyramide ?",
+            "La pyramide rouge de Dahchour est l'une des plus connues où l'on peut entrer ; le passage est étroit et raide."
+          ],
+          [
+            "Dahchour est-il loin ?",
+            "Il se trouve au sud de Saqqarah et tient dans la même journée que Saqqarah et Memphis."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Dahchour : pyramides rhomboïdale et rouge » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Dahschur: Knickpyramide und Rote Pyramide",
+        "area": "Dahschur, südlich von Sakkara",
+        "duration": "1 bis 1,5 Stunden",
+        "intro": [
+          "In Dahschur stehen zwei Pyramiden von König Snofru, dem Vater des Cheops: die Knickpyramide, deren Neigung sich auf halber Höhe ändert, und die Rote Pyramide, die als erste echte Pyramide mit glatten Seiten gilt.",
+          "Die Rote Pyramide kann man betreten, und die Anlage ist sehr ruhig; oft hat man die Pyramiden fast für sich allein."
+        ],
+        "highlights": [
+          "Die Knickpyramide",
+          "Die Rote Pyramide und ihr Inneres",
+          "Weite Wüste und Ruhe"
+        ],
+        "tips": [
+          "Der Weg in die Rote Pyramide ist ein niedriger, enger Gang: Lassen Sie ihn aus, wenn Sie enge Räume nicht mögen",
+          "Mit Sakkara und Memphis kombinieren"
+        ],
+        "faq": [
+          [
+            "Wo kann ich in eine Pyramide hineingehen?",
+            "Die Rote Pyramide in Dahschur ist eine der bekanntesten, die man betreten kann; der Gang ist eng und steil."
+          ],
+          [
+            "Ist Dahschur weit weg?",
+            "Es liegt südlich von Sakkara und passt an denselben Tag wie Sakkara und Memphis."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Dahschur: Knickpyramide und Rote Pyramide (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Dahshur: Piramide Romboidale e Piramide Rossa",
+        "area": "Dahshur, a sud di Saqqara",
+        "duration": "Da 1 ora a 1 ora e mezza",
+        "intro": [
+          "A Dahshur ci sono due piramidi costruite dal re Snefru, padre di Cheope: la Piramide Romboidale, la cui inclinazione cambia a metà altezza, e la Piramide Rossa, considerata la prima vera piramide a facce lisce.",
+          "Nella Piramide Rossa si può entrare, e il sito è molto tranquillo: spesso si hanno le piramidi quasi tutte per sé."
+        ],
+        "highlights": [
+          "La Piramide Romboidale",
+          "La Piramide Rossa e il suo interno",
+          "Deserto aperto e silenzio"
+        ],
+        "tips": [
+          "L'ingresso nella Piramide Rossa è un passaggio basso e stretto: evitatelo se non amate gli spazi chiusi",
+          "Abbinatela a Saqqara e Menfi"
+        ],
+        "faq": [
+          [
+            "Dove posso entrare in una piramide?",
+            "La Piramide Rossa di Dahshur è una delle più note in cui si può entrare; il passaggio è stretto e ripido."
+          ],
+          [
+            "Dahshur è lontana?",
+            "Si trova a sud di Saqqara e sta nella stessa giornata di Saqqara e Menfi."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Dahshur: Piramide Romboidale e Piramide Rossa» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "memphis",
@@ -664,7 +1267,94 @@
       "geo": [
         29.8494,
         31.2547
-      ]
+      ],
+      "fr": {
+        "name": "Memphis (Mit Rahina)",
+        "area": "Mit Rahina, Badrashin",
+        "duration": "45 minutes à 1 heure",
+        "intro": [
+          "Memphis fut la première capitale de l'Égypte unifiée. C'est aujourd'hui un petit musée en plein air, dont le clou est une statue colossale de Ramsès II couchée dans une salle que l'on regarde d'en haut.",
+          "Le jardin abrite aussi un sphinx en albâtre et d'autres pièces. C'est un arrêt court qui complète une journée Saqqarah et Dahchour."
+        ],
+        "highlights": [
+          "Le colosse couché de Ramsès II",
+          "Le sphinx en albâtre",
+          "Le jardin en plein air"
+        ],
+        "tips": [
+          "Ajoutez-le à une journée Saqqarah et Dahchour",
+          "La visite est courte : inutile d'y consacrer une journée"
+        ],
+        "faq": [
+          [
+            "Memphis vaut-il la visite ?",
+            "C'est un arrêt court, mais voir le colosse de Ramsès d'en haut est un moment marquant."
+          ],
+          [
+            "Où se trouve-t-il exactement ?",
+            "À Mit Rahina, entre Gizeh et Saqqarah."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Memphis (Mit Rahina) » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Memphis (Mit Rahina)",
+        "area": "Mit Rahina, Badrashin",
+        "duration": "45 Minuten bis 1 Stunde",
+        "intro": [
+          "Memphis war die erste Hauptstadt des geeinten Ägypten. Heute ist es ein kleines Freilichtmuseum, dessen Höhepunkt eine liegende Kolossalstatue Ramses' II. in einer Halle ist, die man von oben betrachtet.",
+          "Im Garten stehen außerdem eine Alabaster-Sphinx und weitere Stücke. Ein kurzer Stopp, der einen Tag in Sakkara und Dahschur abrundet."
+        ],
+        "highlights": [
+          "Der liegende Koloss Ramses' II.",
+          "Die Alabaster-Sphinx",
+          "Der Freilichtgarten"
+        ],
+        "tips": [
+          "In einen Tag mit Sakkara und Dahschur einbauen",
+          "Der Besuch ist kurz und braucht keinen eigenen Tag"
+        ],
+        "faq": [
+          [
+            "Lohnt sich Memphis?",
+            "Es ist ein kurzer Stopp, aber der Ramses-Koloss von oben bleibt in Erinnerung."
+          ],
+          [
+            "Wo genau liegt es?",
+            "In Mit Rahina, zwischen Gizeh und Sakkara."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Memphis (Mit Rahina) (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Menfi (Mit Rahina)",
+        "area": "Mit Rahina, Badrashin",
+        "duration": "Da 45 minuti a 1 ora",
+        "intro": [
+          "Menfi fu la prima capitale dell'Egitto unificato. Oggi è un piccolo museo all'aperto, il cui pezzo forte è una statua colossale di Ramses II distesa in una sala che si osserva dall'alto.",
+          "Il giardino ospita anche una sfinge di alabastro e altri reperti. È una sosta breve che completa una giornata a Saqqara e Dahshur."
+        ],
+        "highlights": [
+          "Il colosso disteso di Ramses II",
+          "La sfinge di alabastro",
+          "Il giardino all'aperto"
+        ],
+        "tips": [
+          "Aggiungetela a una giornata a Saqqara e Dahshur",
+          "È breve, non serve dedicarle un giorno intero"
+        ],
+        "faq": [
+          [
+            "Menfi vale la pena?",
+            "È una sosta breve, ma vedere il colosso di Ramses dall'alto resta nella memoria."
+          ],
+          [
+            "Dove si trova esattamente?",
+            "A Mit Rahina, tra Giza e Saqqara."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Menfi (Mit Rahina)» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "cairo-citadel",
@@ -742,7 +1432,97 @@
       "geo": [
         30.0299,
         31.2611
-      ]
+      ],
+      "fr": {
+        "name": "Citadelle de Saladin",
+        "area": "La Citadelle, sud-est du Caire",
+        "duration": "Environ 2 heures",
+        "intro": [
+          "Saladin a commencé la Citadelle au XIIe siècle sur un éperon des collines du Moqattam pour défendre Le Caire. Elle est restée le siège du pouvoir en Égypte pendant environ 700 ans.",
+          "À l'intérieur se trouvent la mosquée de Méhémet Ali, la mosquée d'al-Nasir Muhammad et le Musée militaire, et ses remparts dominent tout Le Caire ; par temps clair, on aperçoit les pyramides."
+        ],
+        "highlights": [
+          "La mosquée de Méhémet Ali",
+          "La mosquée d'al-Nasir Muhammad",
+          "Le Musée militaire",
+          "La vue sur Le Caire depuis les remparts"
+        ],
+        "tips": [
+          "Combinez-la avec Sultan Hassan et al-Rifa'i, juste en contrebas",
+          "Les distances à l'intérieur sont longues : portez des chaussures confortables",
+          "Tenue correcte pour les mosquées"
+        ],
+        "faq": [
+          [
+            "Que voir à l'intérieur de la Citadelle ?",
+            "D'abord la mosquée de Méhémet Ali, puis la mosquée d'al-Nasir Muhammad, le Musée militaire et la vue depuis les remparts."
+          ],
+          [
+            "Avec quoi la combiner ?",
+            "Sultan Hassan et al-Rifa'i juste en dessous, puis Ibn Touloun ou Khan el-Khalili."
+          ]
+        ]
+      },
+      "de": {
+        "name": "Zitadelle von Saladin",
+        "area": "Zitadelle, Südosten Kairos",
+        "duration": "Etwa 2 Stunden",
+        "intro": [
+          "Saladin begann die Zitadelle im 12. Jahrhundert auf einem Ausläufer der Mokattam-Hügel, um Kairo zu verteidigen. Rund 700 Jahre lang blieb sie der Regierungssitz Ägyptens.",
+          "Innen liegen die Muhammad-Ali-Moschee, die Moschee von al-Nasir Muhammad und das Militärmuseum, und von den Mauern blickt man über ganz Kairo; an klaren Tagen sieht man die Pyramiden."
+        ],
+        "highlights": [
+          "Die Muhammad-Ali-Moschee",
+          "Die Moschee von al-Nasir Muhammad",
+          "Das Militärmuseum",
+          "Der Blick über Kairo von den Mauern"
+        ],
+        "tips": [
+          "Mit Sultan Hassan und al-Rifai direkt unterhalb verbinden",
+          "Die Wege innen sind lang: bequeme Schuhe tragen",
+          "Für die Moscheen angemessene Kleidung tragen"
+        ],
+        "faq": [
+          [
+            "Was gibt es in der Zitadelle zu sehen?",
+            "Zuerst die Muhammad-Ali-Moschee, dann die Moschee von al-Nasir Muhammad, das Militärmuseum und die Aussicht von den Mauern."
+          ],
+          [
+            "Womit kann ich sie kombinieren?",
+            "Mit Sultan Hassan und al-Rifai direkt darunter, dann Ibn Tulun oder Khan el-Khalili."
+          ]
+        ]
+      },
+      "it": {
+        "name": "Cittadella di Saladino",
+        "area": "Cittadella, sud-est del Cairo",
+        "duration": "Circa 2 ore",
+        "intro": [
+          "Saladino iniziò la Cittadella nel XII secolo su uno sperone delle colline del Muqattam per difendere il Cairo. Rimase la sede del governo d'Egitto per circa 700 anni.",
+          "All'interno ci sono la Moschea di Muhammad Ali, la Moschea di al-Nasir Muhammad e il Museo Militare, e dalle mura si vede tutto il Cairo; nelle giornate limpide si scorgono le piramidi."
+        ],
+        "highlights": [
+          "La Moschea di Muhammad Ali",
+          "La Moschea di al-Nasir Muhammad",
+          "Il Museo Militare",
+          "La vista sul Cairo dalle mura"
+        ],
+        "tips": [
+          "Abbinatela al Sultano Hassan e ad al-Rifa'i, proprio sotto",
+          "Le distanze all'interno sono lunghe: scarpe comode",
+          "Abbigliamento adeguato per le moschee"
+        ],
+        "faq": [
+          [
+            "Cosa c'è da vedere dentro la Cittadella?",
+            "Prima la Moschea di Muhammad Ali, poi la Moschea di al-Nasir Muhammad, il Museo Militare e la vista dalle mura."
+          ],
+          [
+            "Con cosa posso abbinarla?",
+            "Il Sultano Hassan e al-Rifa'i proprio sotto, poi Ibn Tulun o Khan el-Khalili."
+          ]
+        ]
+      }
     },
     {
       "slug": "muhammad-ali-mosque",
@@ -820,7 +1600,97 @@
       "geo": [
         30.0287,
         31.2599
-      ]
+      ],
+      "fr": {
+        "name": "Mosquée de Méhémet Ali (mosquée d'albâtre)",
+        "area": "Dans la Citadelle de Saladin",
+        "duration": "45 minutes à 1 heure",
+        "intro": [
+          "La mosquée de Méhémet Ali est l'image même de la silhouette du Caire, avec ses grandes coupoles et ses deux minarets élancés au-dessus de la Citadelle. Elle a été construite dans le style ottoman dans la première moitié du XIXe siècle, et Méhémet Ali Pacha y est enterré.",
+          "Les murs intérieurs sont revêtus d'albâtre, d'où son surnom. Dans la cour se dresse une tour d'horloge offerte par le roi de France Louis-Philippe."
+        ],
+        "highlights": [
+          "La grande coupole et les lustres intérieurs",
+          "Le tombeau de Méhémet Ali",
+          "La tour de l'horloge dans la cour",
+          "La vue sur Le Caire depuis la terrasse"
+        ],
+        "tips": [
+          "Retirez vos chaussures avant d'entrer",
+          "Les femmes se couvrent les cheveux et tout le monde porte des vêtements longs",
+          "Les visites se font en dehors des heures de prière"
+        ],
+        "faq": [
+          [
+            "Faut-il entrer dans la Citadelle pour accéder à la mosquée ?",
+            "Oui, la mosquée se trouve dans la Citadelle et fait partie de sa visite."
+          ],
+          [
+            "Quelle est l'histoire de l'horloge ?",
+            "La tour de l'horloge de la cour est un cadeau du roi de France Louis-Philippe à Méhémet Ali."
+          ]
+        ]
+      },
+      "de": {
+        "name": "Muhammad-Ali-Moschee (Alabastermoschee)",
+        "area": "In der Zitadelle von Saladin",
+        "duration": "45 Minuten bis 1 Stunde",
+        "intro": [
+          "Die Muhammad-Ali-Moschee prägt mit ihren großen Kuppeln und zwei schlanken Minaretten über der Zitadelle die Silhouette Kairos. Sie wurde in der ersten Hälfte des 19. Jahrhunderts im osmanischen Stil erbaut, und Muhammad Ali Pascha ist darin begraben.",
+          "Die Innenwände sind mit Alabaster verkleidet, daher ihr Beiname. Im Hof steht ein Uhrturm, ein Geschenk des französischen Königs Louis-Philippe."
+        ],
+        "highlights": [
+          "Die große Kuppel und die Lampen im Inneren",
+          "Das Grab Muhammad Alis",
+          "Der Uhrturm im Hof",
+          "Der Blick über Kairo von der Terrasse"
+        ],
+        "tips": [
+          "Vor dem Betreten die Schuhe ausziehen",
+          "Frauen bedecken das Haar, alle tragen lange Kleidung",
+          "Besuche außerhalb der Gebetszeiten"
+        ],
+        "faq": [
+          [
+            "Muss ich in die Zitadelle, um zur Moschee zu kommen?",
+            "Ja, die Moschee steht in der Zitadelle und ist im Zitadellenbesuch enthalten."
+          ],
+          [
+            "Was hat es mit der Uhr auf sich?",
+            "Der Uhrturm im Hof war ein Geschenk des französischen Königs Louis-Philippe an Muhammad Ali."
+          ]
+        ]
+      },
+      "it": {
+        "name": "Moschea di Muhammad Ali (Moschea d'Alabastro)",
+        "area": "Dentro la Cittadella di Saladino",
+        "duration": "Da 45 minuti a 1 ora",
+        "intro": [
+          "La Moschea di Muhammad Ali è l'immagine simbolo dello skyline del Cairo, con le sue grandi cupole e i due minareti slanciati sopra la Cittadella. Fu costruita in stile ottomano nella prima metà del XIX secolo, e Muhammad Ali Pascià vi è sepolto.",
+          "Le pareti interne sono rivestite di alabastro, da cui il soprannome. Nel cortile si trova una torre dell'orologio donata dal re di Francia Luigi Filippo."
+        ],
+        "highlights": [
+          "La grande cupola e le lampade all'interno",
+          "La tomba di Muhammad Ali",
+          "La torre dell'orologio nel cortile",
+          "La vista sul Cairo dalla terrazza"
+        ],
+        "tips": [
+          "Toglietevi le scarpe prima di entrare",
+          "Le donne coprono i capelli e tutti indossano abiti lunghi",
+          "Le visite si fanno fuori dagli orari di preghiera"
+        ],
+        "faq": [
+          [
+            "Devo entrare nella Cittadella per raggiungere la moschea?",
+            "Sì, la moschea si trova dentro la Cittadella ed è compresa nella sua visita."
+          ],
+          [
+            "Qual è la storia dell'orologio?",
+            "La torre dell'orologio nel cortile fu un dono del re di Francia Luigi Filippo a Muhammad Ali."
+          ]
+        ]
+      }
     },
     {
       "slug": "sultan-hassan-mosque",
@@ -898,7 +1768,94 @@
       "geo": [
         30.0322,
         31.2564
-      ]
+      ],
+      "fr": {
+        "name": "Mosquée-madrasa du sultan Hassan",
+        "area": "Place de la Citadelle",
+        "duration": "45 minutes à 1 heure",
+        "intro": [
+          "La mosquée-madrasa du sultan Hassan est l'un des plus grands édifices mamelouks, construite au XIVe siècle. Son portail est immense, et la cour est encadrée par quatre grands iwans qui servaient autrefois à enseigner les quatre écoles du droit islamique.",
+          "Elle fait face à la mosquée al-Rifa'i, juste sous la Citadelle : les trois se visitent généralement ensemble."
+        ],
+        "highlights": [
+          "Le portail monumental",
+          "La cour et ses quatre iwans",
+          "La coupole et le mausolée"
+        ],
+        "tips": [
+          "Tenue correcte et chaussures retirées à l'intérieur",
+          "Visitez-la avec al-Rifa'i, juste en face"
+        ],
+        "faq": [
+          [
+            "Sultan Hassan et al-Rifa'i, est-ce le même lieu ?",
+            "Non, ce sont deux mosquées face à face sur la place de la Citadelle, séparées par une rue étroite."
+          ],
+          [
+            "Est-ce un bon endroit pour les photos ?",
+            "Excellent, surtout la cour et les iwans."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Mosquée-madrasa du sultan Hassan » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Moschee-Madrasa des Sultans Hassan",
+        "area": "Zitadellenplatz",
+        "duration": "45 Minuten bis 1 Stunde",
+        "intro": [
+          "Die Moschee-Madrasa des Sultans Hassan ist einer der größten Mamlukenbauten, errichtet im 14. Jahrhundert. Ihr Portal ist gewaltig, und den Hof umrahmen vier große Iwane, in denen einst die vier Rechtsschulen des Islam gelehrt wurden.",
+          "Sie steht gegenüber der al-Rifai-Moschee direkt unterhalb der Zitadelle, daher besucht man die drei meist zusammen."
+        ],
+        "highlights": [
+          "Das hoch aufragende Portal",
+          "Der Hof mit den vier Iwanen",
+          "Die Kuppel und das Mausoleum"
+        ],
+        "tips": [
+          "Angemessene Kleidung, Schuhe innen ausziehen",
+          "Zusammen mit al-Rifai gegenüber besuchen"
+        ],
+        "faq": [
+          [
+            "Sind Sultan Hassan und al-Rifai derselbe Ort?",
+            "Nein, es sind zwei Moscheen, die sich am Zitadellenplatz über eine schmale Straße gegenüberstehen."
+          ],
+          [
+            "Ist sie gut für Fotos?",
+            "Sehr, vor allem der Hof und die Iwane."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Moschee-Madrasa des Sultans Hassan (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Moschea-madrasa del Sultano Hassan",
+        "area": "Piazza della Cittadella",
+        "duration": "Da 45 minuti a 1 ora",
+        "intro": [
+          "La Moschea-madrasa del Sultano Hassan è uno dei più grandi edifici mamelucchi, costruita nel XIV secolo. Il portale è enorme e il cortile è circondato da quattro grandi iwan, dove un tempo si insegnavano le quattro scuole del diritto islamico.",
+          "Si trova di fronte alla Moschea al-Rifa'i, proprio sotto la Cittadella, quindi le tre si visitano di solito insieme."
+        ],
+        "highlights": [
+          "Il portale altissimo",
+          "Il cortile e i quattro iwan",
+          "La cupola e il mausoleo"
+        ],
+        "tips": [
+          "Abbigliamento adeguato e scarpe tolte all'interno",
+          "Visitatela insieme ad al-Rifa'i, di fronte"
+        ],
+        "faq": [
+          [
+            "Sultano Hassan e al-Rifa'i sono lo stesso luogo?",
+            "No, sono due moschee una di fronte all'altra in Piazza della Cittadella, separate da una stradina."
+          ],
+          [
+            "È adatta alle foto?",
+            "Moltissimo, soprattutto il cortile e gli iwan."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Moschea-madrasa del Sultano Hassan» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "al-rifai-mosque",
@@ -976,7 +1933,94 @@
       "geo": [
         30.0332,
         31.2571
-      ]
+      ],
+      "fr": {
+        "name": "Mosquée al-Rifa'i",
+        "area": "Place de la Citadelle",
+        "duration": "30 à 45 minutes",
+        "intro": [
+          "La mosquée al-Rifa'i a été construite en plusieurs étapes et achevée en 1912, conçue pour répondre au sultan Hassan de l'autre côté de la rue.",
+          "Elle abrite les tombeaux de la famille de Méhémet Ali, dont le roi Farouk et le khédive Ismaïl, ainsi que celui du dernier shah d'Iran."
+        ],
+        "highlights": [
+          "Les tombeaux royaux",
+          "Le décor et les plafonds dorés",
+          "La façade face au sultan Hassan"
+        ],
+        "tips": [
+          "Visitez-la en même temps que Sultan Hassan",
+          "Tenue correcte"
+        ],
+        "faq": [
+          [
+            "Qui est enterré à al-Rifa'i ?",
+            "Des membres de la dynastie de Méhémet Ali, dont le roi Farouk et le khédive Ismaïl, ainsi que le dernier shah d'Iran."
+          ],
+          [
+            "Est-elle aussi ancienne que Sultan Hassan ?",
+            "Non. Al-Rifa'i date du début du XXe siècle ; Sultan Hassan du XIVe siècle."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Mosquée al-Rifa'i » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Al-Rifai-Moschee",
+        "area": "Zitadellenplatz",
+        "duration": "30 bis 45 Minuten",
+        "intro": [
+          "Die al-Rifai-Moschee wurde in Etappen erbaut und 1912 vollendet, als Gegenstück zu Sultan Hassan auf der anderen Straßenseite.",
+          "Hier liegen die Gräber der Familie Muhammad Alis, darunter König Faruk und Khedive Ismail, sowie das Grab des letzten Schahs von Iran."
+        ],
+        "highlights": [
+          "Die Königsgräber",
+          "Die Dekoration und die vergoldeten Decken",
+          "Die Fassade gegenüber Sultan Hassan"
+        ],
+        "tips": [
+          "Beim selben Besuch wie Sultan Hassan ansehen",
+          "Angemessene Kleidung"
+        ],
+        "faq": [
+          [
+            "Wer ist in al-Rifai begraben?",
+            "Mitglieder der Dynastie Muhammad Alis, darunter König Faruk und Khedive Ismail, sowie der letzte Schah von Iran."
+          ],
+          [
+            "Ist sie so alt wie Sultan Hassan?",
+            "Nein. Al-Rifai stammt aus dem frühen 20. Jahrhundert, Sultan Hassan aus dem 14. Jahrhundert."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Al-Rifai-Moschee (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Moschea al-Rifa'i",
+        "area": "Piazza della Cittadella",
+        "duration": "Da 30 a 45 minuti",
+        "intro": [
+          "La Moschea al-Rifa'i fu costruita in più fasi e completata nel 1912, pensata per fare da contrappunto al Sultano Hassan dall'altra parte della strada.",
+          "Custodisce le tombe della famiglia di Muhammad Ali, tra cui re Faruk e il khedivè Ismail, oltre a quella dell'ultimo scià di Persia."
+        ],
+        "highlights": [
+          "Le tombe reali",
+          "Le decorazioni e i soffitti dorati",
+          "La facciata di fronte al Sultano Hassan"
+        ],
+        "tips": [
+          "Vedetela nella stessa visita del Sultano Hassan",
+          "Abbigliamento adeguato"
+        ],
+        "faq": [
+          [
+            "Chi è sepolto ad al-Rifa'i?",
+            "Membri della dinastia di Muhammad Ali, tra cui re Faruk e il khedivè Ismail, e l'ultimo scià di Persia."
+          ],
+          [
+            "È antica quanto il Sultano Hassan?",
+            "No. Al-Rifa'i è dell'inizio del XX secolo; il Sultano Hassan del XIV secolo."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Moschea al-Rifa'i» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "ibn-tulun-mosque",
@@ -1056,7 +2100,97 @@
       "geo": [
         30.0288,
         31.2495
-      ]
+      ],
+      "fr": {
+        "name": "Mosquée d'Ibn Touloun",
+        "area": "Sayeda Zeinab",
+        "duration": "Environ 45 minutes",
+        "intro": [
+          "La mosquée d'Ibn Touloun a été construite au IXe siècle et c'est la plus ancienne mosquée du Caire à avoir gardé sa forme d'origine. Sa cour est vaste et paisible, entourée d'arcades en brique.",
+          "Son emblème est le minaret à escalier extérieur en spirale, que l'on peut gravir pour la vue. Le musée Gayer-Anderson est juste à côté."
+        ],
+        "highlights": [
+          "La vaste cour",
+          "Le minaret en spirale",
+          "Les arcades",
+          "Le musée Gayer-Anderson voisin"
+        ],
+        "tips": [
+          "Montez au minaret si les escaliers ne vous gênent pas",
+          "Calme et superbe pour les photos"
+        ],
+        "faq": [
+          [
+            "Ibn Touloun est-elle la plus ancienne mosquée du Caire ?",
+            "C'est la plus ancienne du Caire encore dans sa forme d'origine. La mosquée d'Amr ibn al-As est plus ancienne mais a été reconstruite de nombreuses fois."
+          ],
+          [
+            "Qu'y a-t-il à côté ?",
+            "Le musée Gayer-Anderson, deux maisons anciennes accolées au mur de la mosquée."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Mosquée d'Ibn Touloun » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Ibn-Tulun-Moschee",
+        "area": "Sayeda Zeinab",
+        "duration": "Etwa 45 Minuten",
+        "intro": [
+          "Die Ibn-Tulun-Moschee wurde im 9. Jahrhundert erbaut und ist die älteste Moschee Kairos, die ihre ursprüngliche Form bewahrt hat. Ihr Hof ist weit und ruhig, umgeben von Arkaden aus Ziegeln.",
+          "Ihr Wahrzeichen ist das Minarett mit außen liegender Wendeltreppe, das man für die Aussicht besteigen kann. Das Gayer-Anderson-Museum liegt direkt nebenan."
+        ],
+        "highlights": [
+          "Der weite Hof",
+          "Das Spiralminarett",
+          "Die Arkaden",
+          "Das Gayer-Anderson-Museum nebenan"
+        ],
+        "tips": [
+          "Das Minarett besteigen, wenn Treppen kein Problem sind",
+          "Ruhig und ideal für Fotos"
+        ],
+        "faq": [
+          [
+            "Ist Ibn Tulun die älteste Moschee Kairos?",
+            "Sie ist die älteste Kairos in ihrer ursprünglichen Form. Die Amr-ibn-al-As-Moschee ist älter, wurde aber viele Male neu gebaut."
+          ],
+          [
+            "Was liegt daneben?",
+            "Das Gayer-Anderson-Museum, zwei alte Häuser, die an die Moscheemauer angebaut sind."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Ibn-Tulun-Moschee (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Moschea di Ibn Tulun",
+        "area": "Sayeda Zeinab",
+        "duration": "Circa 45 minuti",
+        "intro": [
+          "La Moschea di Ibn Tulun fu costruita nel IX secolo ed è la più antica moschea del Cairo ad aver mantenuto la sua forma originale. Il cortile è vasto e tranquillo, circondato da portici in mattoni.",
+          "Il suo simbolo è il minareto con la scala a spirale esterna, che si può salire per la vista. Il Museo Gayer-Anderson è proprio accanto."
+        ],
+        "highlights": [
+          "Il vasto cortile",
+          "Il minareto a spirale",
+          "I portici",
+          "Il Museo Gayer-Anderson accanto"
+        ],
+        "tips": [
+          "Salite sul minareto se le scale non sono un problema",
+          "Tranquilla e ottima per le foto"
+        ],
+        "faq": [
+          [
+            "Ibn Tulun è la moschea più antica del Cairo?",
+            "È la più antica del Cairo ancora nella sua forma originale. La Moschea di Amr ibn al-As è più antica ma è stata ricostruita molte volte."
+          ],
+          [
+            "Cosa c'è accanto?",
+            "Il Museo Gayer-Anderson, due antiche case addossate al muro della moschea."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Moschea di Ibn Tulun» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "al-azhar-mosque",
@@ -1136,7 +2270,97 @@
       "geo": [
         30.0457,
         31.2627
-      ]
+      ],
+      "fr": {
+        "name": "Mosquée al-Azhar",
+        "area": "Al-Azhar, Le Caire islamique",
+        "duration": "30 à 45 minutes",
+        "intro": [
+          "La mosquée al-Azhar a été fondée par les Fatimides au Xe siècle et elle est devenue l'une des plus anciennes universités du monde et un centre du savoir pour le monde islamique.",
+          "Ses minarets datent d'époques différentes, et sa cour en marbre blanc est l'un des plus beaux espaces du vieux Caire. Elle fait face à Khan el-Khalili et à la mosquée al-Hussein."
+        ],
+        "highlights": [
+          "La cour en marbre",
+          "Des minarets de différentes époques",
+          "L'ancienne salle de prière"
+        ],
+        "tips": [
+          "Tenue correcte ; les femmes se couvrent les cheveux",
+          "Retirez vos chaussures à l'entrée",
+          "Visitez-la avant Khan el-Khalili : les deux sont côte à côte"
+        ],
+        "faq": [
+          [
+            "Al-Azhar est-elle une mosquée ou une université ?",
+            "Les deux. La mosquée est venue d'abord, et l'université s'est développée à partir d'elle pour devenir l'une des plus anciennes du monde."
+          ],
+          [
+            "Est-elle proche de Khan el-Khalili ?",
+            "Oui, juste de l'autre côté de la rue."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Mosquée al-Azhar » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Al-Azhar-Moschee",
+        "area": "Al-Azhar, Islamisches Kairo",
+        "duration": "30 bis 45 Minuten",
+        "intro": [
+          "Die al-Azhar-Moschee wurde im 10. Jahrhundert von den Fatimiden gegründet und wuchs zu einer der ältesten Universitäten der Welt und einem Zentrum der Gelehrsamkeit für die islamische Welt heran.",
+          "Ihre Minarette stammen aus verschiedenen Epochen, und ihr Hof aus weißem Marmor ist einer der schönsten Orte im alten Kairo. Gegenüber liegen Khan el-Khalili und die al-Hussein-Moschee."
+        ],
+        "highlights": [
+          "Der Marmorhof",
+          "Minarette aus verschiedenen Epochen",
+          "Die alte Gebetshalle"
+        ],
+        "tips": [
+          "Angemessene Kleidung; Frauen bedecken das Haar",
+          "Schuhe an der Tür ausziehen",
+          "Vor Khan el-Khalili besuchen: Beides liegt nebeneinander"
+        ],
+        "faq": [
+          [
+            "Ist al-Azhar eine Moschee oder eine Universität?",
+            "Beides. Zuerst kam die Moschee, und aus ihr wuchs die Universität, eine der ältesten der Welt."
+          ],
+          [
+            "Ist sie nah an Khan el-Khalili?",
+            "Ja, direkt auf der anderen Straßenseite."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Al-Azhar-Moschee (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Moschea di al-Azhar",
+        "area": "Al-Azhar, Cairo islamica",
+        "duration": "Da 30 a 45 minuti",
+        "intro": [
+          "La Moschea di al-Azhar fu fondata dai Fatimidi nel X secolo ed è diventata una delle università più antiche del mondo e un centro di studi per il mondo islamico.",
+          "I suoi minareti risalgono a epoche diverse, e il cortile in marmo bianco è uno degli spazi più belli del vecchio Cairo. Si trova di fronte a Khan el-Khalili e alla Moschea di al-Hussein."
+        ],
+        "highlights": [
+          "Il cortile in marmo",
+          "Minareti di epoche diverse",
+          "L'antica sala di preghiera"
+        ],
+        "tips": [
+          "Abbigliamento adeguato; le donne coprono i capelli",
+          "Toglietevi le scarpe all'ingresso",
+          "Visitatela prima di Khan el-Khalili: sono una accanto all'altro"
+        ],
+        "faq": [
+          [
+            "Al-Azhar è una moschea o un'università?",
+            "Entrambe. Prima è nata la moschea, e da essa è cresciuta l'università, una delle più antiche del mondo."
+          ],
+          [
+            "È vicina a Khan el-Khalili?",
+            "Sì, proprio dall'altra parte della strada."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Moschea di al-Azhar» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "khan-el-khalili",
@@ -1214,7 +2438,97 @@
       "geo": [
         30.0477,
         31.2622
-      ]
+      ],
+      "fr": {
+        "name": "Khan el-Khalili",
+        "area": "Al-Hussein, Le Caire islamique",
+        "duration": "1 h 30 à 2 heures",
+        "intro": [
+          "Khan el-Khalili est le bazar le plus célèbre du Caire ; il a commencé comme un caravansérail de marchands au XIVe siècle. Ses ruelles étroites regorgent de cuivre, d'argent, de lanternes, d'épices et de souvenirs.",
+          "Au centre se trouve le café historique El Fishawy, avec les mosquées al-Hussein et al-Azhar à côté, et les ruelles mènent à la rue al-Muizz."
+        ],
+        "highlights": [
+          "Les ruelles du vieux bazar",
+          "Le café El Fishawy",
+          "Lanternes, cuivre et argent",
+          "La porte du Badestan"
+        ],
+        "tips": [
+          "Le marchandage est normal : fixez le prix avant d'acheter",
+          "Le soir, il fait plus frais et le marché est illuminé",
+          "Surveillez vos affaires dans la foule"
+        ],
+        "faq": [
+          [
+            "Quel est le meilleur moment pour y aller ?",
+            "En fin d'après-midi ou le soir : il fait plus frais et le bazar est animé."
+          ],
+          [
+            "Avec quoi le combiner ?",
+            "La rue al-Muizz et al-Azhar, tout est accessible à pied."
+          ]
+        ]
+      },
+      "de": {
+        "name": "Khan el-Khalili",
+        "area": "Al-Hussein, Islamisches Kairo",
+        "duration": "1,5 bis 2 Stunden",
+        "intro": [
+          "Khan el-Khalili ist Kairos berühmtester Basar, der im 14. Jahrhundert als Karawanserei für Händler begann. Seine engen Gassen sind voll mit Kupfer, Silber, Laternen, Gewürzen und Souvenirs.",
+          "In der Mitte liegt das historische Café El Fishawy, nebenan die Moscheen al-Hussein und al-Azhar, und die Gassen führen in die al-Muizz-Straße."
+        ],
+        "highlights": [
+          "Die Gassen des alten Basars",
+          "Café El Fishawy",
+          "Laternen, Kupfer und Silber",
+          "Das Badestan-Tor"
+        ],
+        "tips": [
+          "Handeln ist üblich: Preis vor dem Kauf vereinbaren",
+          "Abends ist es kühler und der Markt beleuchtet",
+          "Im Gedränge auf Ihre Sachen achten"
+        ],
+        "faq": [
+          [
+            "Wann ist die beste Zeit für einen Besuch?",
+            "Am späten Nachmittag oder abends: Dann ist es kühler und der Basar lebendig."
+          ],
+          [
+            "Womit kann ich ihn kombinieren?",
+            "Mit der al-Muizz-Straße und al-Azhar, alles zu Fuß erreichbar."
+          ]
+        ]
+      },
+      "it": {
+        "name": "Khan el-Khalili",
+        "area": "Al-Hussein, Cairo islamica",
+        "duration": "Da 1 ora e mezza a 2 ore",
+        "intro": [
+          "Khan el-Khalili è il bazar più famoso del Cairo, nato come caravanserraglio di mercanti nel XIV secolo. I suoi vicoli stretti sono pieni di rame, argento, lanterne, spezie e regali.",
+          "Al centro c'è lo storico caffè El Fishawy, accanto alle moschee di al-Hussein e al-Azhar, e i vicoli portano a Via al-Muizz."
+        ],
+        "highlights": [
+          "I vicoli del vecchio bazar",
+          "Il caffè El Fishawy",
+          "Lanterne, rame e argento",
+          "La porta del Badestan"
+        ],
+        "tips": [
+          "Contrattare è normale: concordate il prezzo prima di comprare",
+          "La sera è più fresco e il mercato è illuminato",
+          "Attenzione ai vostri oggetti nella folla"
+        ],
+        "faq": [
+          [
+            "Qual è il momento migliore per andarci?",
+            "Tardo pomeriggio o sera: è più fresco e il bazar è animato."
+          ],
+          [
+            "Con cosa posso abbinarlo?",
+            "Via al-Muizz e al-Azhar, tutto raggiungibile a piedi."
+          ]
+        ]
+      }
     },
     {
       "slug": "al-muizz-street",
@@ -1295,6 +2609,18 @@
           "en": [
             "Bab al-Futuh and Bab al-Nasr",
             "Two gates of the Fatimid city wall at the north end of the street."
+          ],
+          "fr": [
+            "Bab al-Futuh et Bab al-Nasr",
+            "Deux portes de l'enceinte fatimide, à l'extrémité nord de la rue."
+          ],
+          "de": [
+            "Bab al-Futuh und Bab al-Nasr",
+            "Zwei Tore der fatimidischen Stadtmauer am Nordende der Straße."
+          ],
+          "it": [
+            "Bab al-Futuh e Bab al-Nasr",
+            "Due porte delle mura fatimidi all'estremità nord della strada."
           ]
         },
         {
@@ -1305,6 +2631,18 @@
           "en": [
             "Mosque of al-Hakim",
             "A large Fatimid mosque beside Bab al-Futuh, with a wide courtyard and two minarets."
+          ],
+          "fr": [
+            "Mosquée d'al-Hakim",
+            "Une grande mosquée fatimide à côté de Bab al-Futuh, avec une vaste cour et deux minarets."
+          ],
+          "de": [
+            "Al-Hakim-Moschee",
+            "Eine große Fatimidenmoschee neben dem Bab al-Futuh mit weitem Hof und zwei Minaretten."
+          ],
+          "it": [
+            "Moschea di al-Hakim",
+            "Una grande moschea fatimide accanto a Bab al-Futuh, con un ampio cortile e due minareti."
           ]
         },
         {
@@ -1315,6 +2653,18 @@
           "en": [
             "Mosque and sabil of Suleyman Agha al-Silahdar",
             "An Ottoman-style mosque and public fountain from the Muhammad Ali era."
+          ],
+          "fr": [
+            "Mosquée et sabil de Suleyman Agha al-Silahdar",
+            "Une mosquée de style ottoman et une fontaine publique de l'époque de Méhémet Ali."
+          ],
+          "de": [
+            "Moschee und Sabil des Suleyman Agha al-Silahdar",
+            "Eine Moschee im osmanischen Stil mit öffentlichem Brunnen aus der Zeit Muhammad Alis."
+          ],
+          "it": [
+            "Moschea e sabil di Suleyman Agha al-Silahdar",
+            "Una moschea in stile ottomano con fontana pubblica dell'epoca di Muhammad Ali."
           ]
         },
         {
@@ -1325,6 +2675,18 @@
           "en": [
             "Bayt al-Suhaymi",
             "An Ottoman-era Cairo house with mashrabiya screens and an open courtyard, in Darb al-Asfar lane."
+          ],
+          "fr": [
+            "Bayt al-Suhaymi",
+            "Une maison cairote d'époque ottomane avec moucharabiehs et cour ouverte, dans la ruelle Darb al-Asfar."
+          ],
+          "de": [
+            "Bayt al-Suhaymi",
+            "Ein Kairoer Haus aus osmanischer Zeit mit Maschrabiyya-Gittern und offenem Innenhof, in der Gasse Darb al-Asfar."
+          ],
+          "it": [
+            "Bayt al-Suhaymi",
+            "Una casa cairota di epoca ottomana con grate a mashrabiya e cortile aperto, nel vicolo Darb al-Asfar."
           ]
         },
         {
@@ -1335,6 +2697,18 @@
           "en": [
             "Wikalat Bazaraa",
             "An Ottoman caravanserai where merchants lodged with their goods."
+          ],
+          "fr": [
+            "Wikalat Bazaraa",
+            "Un caravansérail ottoman où les marchands logeaient avec leurs marchandises."
+          ],
+          "de": [
+            "Wikalat Bazaraa",
+            "Eine osmanische Karawanserei, in der Händler mit ihren Waren wohnten."
+          ],
+          "it": [
+            "Wikalat Bazaraa",
+            "Un caravanserraglio ottomano dove i mercanti alloggiavano con le loro merci."
           ]
         },
         {
@@ -1345,6 +2719,18 @@
           "en": [
             "Al-Aqmar Mosque",
             "A small Fatimid mosque known for its carved stone façade."
+          ],
+          "fr": [
+            "Mosquée al-Aqmar",
+            "Une petite mosquée fatimide connue pour sa façade en pierre sculptée."
+          ],
+          "de": [
+            "Al-Aqmar-Moschee",
+            "Eine kleine Fatimidenmoschee, bekannt für ihre gemeißelte Steinfassade."
+          ],
+          "it": [
+            "Moschea al-Aqmar",
+            "Una piccola moschea fatimide nota per la facciata in pietra scolpita."
           ]
         },
         {
@@ -1355,6 +2741,18 @@
           "en": [
             "Sabil-kuttab of Abd al-Rahman Katkhuda",
             "A public water fountain with a children's school above it, in the middle of the street."
+          ],
+          "fr": [
+            "Sabil-kuttab d'Abd al-Rahman Katkhuda",
+            "Une fontaine publique surmontée d'une école pour enfants, au milieu de la rue."
+          ],
+          "de": [
+            "Sabil-Kuttab des Abd al-Rahman Katkhuda",
+            "Ein öffentlicher Brunnen mit einer Kinderschule darüber, mitten in der Straße."
+          ],
+          "it": [
+            "Sabil-kuttab di Abd al-Rahman Katkhuda",
+            "Una fontana pubblica con sopra una scuola per bambini, al centro della strada."
           ]
         },
         {
@@ -1365,6 +2763,18 @@
           "en": [
             "Palace of Amir Bashtak",
             "A 14th-century Mamluk palace with halls and mashrabiya windows."
+          ],
+          "fr": [
+            "Palais de l'émir Bashtak",
+            "Un palais mamelouk du XIVe siècle avec des salles et des fenêtres à moucharabieh."
+          ],
+          "de": [
+            "Palast des Emirs Bashtak",
+            "Ein Mamlukenpalast aus dem 14. Jahrhundert mit Sälen und Maschrabiyya-Fenstern."
+          ],
+          "it": [
+            "Palazzo dell'emiro Bashtak",
+            "Un palazzo mamelucco del XIV secolo con sale e finestre a mashrabiya."
           ]
         },
         {
@@ -1375,6 +2785,18 @@
           "en": [
             "Bath of Inal",
             "A public bathhouse from the Mamluk era."
+          ],
+          "fr": [
+            "Bain d'Inal",
+            "Un bain public de l'époque mamelouke."
+          ],
+          "de": [
+            "Bad des Inal",
+            "Ein öffentliches Badehaus aus der Mamlukenzeit."
+          ],
+          "it": [
+            "Bagno di Inal",
+            "Un bagno pubblico di epoca mamelucca."
           ]
         },
         {
@@ -1385,6 +2807,18 @@
           "en": [
             "Mosque of Sultan Barquq",
             "A Mamluk madrasa and mosque from the late 14th century."
+          ],
+          "fr": [
+            "Mosquée du sultan Barquq",
+            "Une madrasa et mosquée mamelouke de la fin du XIVe siècle."
+          ],
+          "de": [
+            "Moschee des Sultans Barquq",
+            "Eine Mamluken-Madrasa und Moschee aus dem späten 14. Jahrhundert."
+          ],
+          "it": [
+            "Moschea del Sultano Barquq",
+            "Una madrasa e moschea mamelucca della fine del XIV secolo."
           ]
         },
         {
@@ -1395,6 +2829,18 @@
           "en": [
             "Madrasa of al-Nasir Muhammad ibn Qalawun",
             "A Mamluk madrasa next to the Qalawun complex, with a Gothic doorway and a carved minaret."
+          ],
+          "fr": [
+            "Madrasa d'al-Nasir Muhammad ibn Qalawun",
+            "Une madrasa mamelouke à côté du complexe de Qalawun, avec un portail gothique et un minaret sculpté."
+          ],
+          "de": [
+            "Madrasa des al-Nasir Muhammad ibn Qalawun",
+            "Eine Mamluken-Madrasa neben dem Qalawun-Komplex, mit gotischem Portal und verziertem Minarett."
+          ],
+          "it": [
+            "Madrasa di al-Nasir Muhammad ibn Qalawun",
+            "Una madrasa mamelucca accanto al complesso di Qalawun, con un portale gotico e un minareto scolpito."
           ]
         },
         {
@@ -1405,6 +2851,18 @@
           "en": [
             "The Qalawun complex",
             "A Mamluk complex with a mausoleum, madrasa and hospital (bimaristan), one of the street's best-known monuments."
+          ],
+          "fr": [
+            "Le complexe de Qalawun",
+            "Un complexe mamelouk avec mausolée, madrasa et hôpital (bimaristan), l'un des monuments les plus connus de la rue."
+          ],
+          "de": [
+            "Der Qalawun-Komplex",
+            "Ein Mamlukenkomplex mit Mausoleum, Madrasa und Krankenhaus (Bimaristan), eines der bekanntesten Bauwerke der Straße."
+          ],
+          "it": [
+            "Il complesso di Qalawun",
+            "Un complesso mamelucco con mausoleo, madrasa e ospedale (bimaristan), uno dei monumenti più noti della strada."
           ]
         },
         {
@@ -1415,6 +2873,18 @@
           "en": [
             "The Kamiliya madrasa",
             "An Ayyubid-era school, one of the oldest buildings on the street."
+          ],
+          "fr": [
+            "La madrasa Kamiliya",
+            "Une école d'époque ayyoubide, l'un des plus anciens bâtiments de la rue."
+          ],
+          "de": [
+            "Die Kamiliya-Madrasa",
+            "Eine Schule aus der Ayyubidenzeit, eines der ältesten Gebäude der Straße."
+          ],
+          "it": [
+            "La madrasa Kamiliya",
+            "Una scuola di epoca ayyubide, uno degli edifici più antichi della strada."
           ]
         },
         {
@@ -1425,6 +2895,18 @@
           "en": [
             "Musa bin Maimun (Maimonides) synagogue",
             "A synagogue in the Jewish quarter off the street, restored and open to visitors."
+          ],
+          "fr": [
+            "Synagogue Moussa ben Maïmoun (Maïmonide)",
+            "Une synagogue du quartier juif, à l'écart de la rue, restaurée et ouverte aux visiteurs."
+          ],
+          "de": [
+            "Synagoge Musa bin Maimun (Maimonides)",
+            "Eine Synagoge im jüdischen Viertel abseits der Straße, restauriert und für Besucher geöffnet."
+          ],
+          "it": [
+            "Sinagoga Musa bin Maimun (Maimonide)",
+            "Una sinagoga nel quartiere ebraico vicino alla strada, restaurata e aperta ai visitatori."
           ]
         },
         {
@@ -1435,6 +2917,18 @@
           "en": [
             "The al-Ghuri complex",
             "The Mamluk al-Ghuri complex: mosque, madrasa and dome, near Khan el-Khalili and al-Azhar."
+          ],
+          "fr": [
+            "Le complexe d'al-Ghouri",
+            "Le complexe mamelouk d'al-Ghouri : mosquée, madrasa et coupole, près de Khan el-Khalili et d'al-Azhar."
+          ],
+          "de": [
+            "Der al-Ghuri-Komplex",
+            "Der Mamlukenkomplex des al-Ghuri: Moschee, Madrasa und Kuppel, nahe Khan el-Khalili und al-Azhar."
+          ],
+          "it": [
+            "Il complesso di al-Ghuri",
+            "Il complesso mamelucco di al-Ghuri: moschea, madrasa e cupola, vicino a Khan el-Khalili e ad al-Azhar."
           ]
         },
         {
@@ -1445,6 +2939,18 @@
           "en": [
             "Bab Zuweila",
             "The southern gate of Fatimid Cairo; you can climb its minarets for a view over the city."
+          ],
+          "fr": [
+            "Bab Zuweila",
+            "La porte sud du Caire fatimide ; on peut monter à ses minarets pour la vue sur la ville."
+          ],
+          "de": [
+            "Bab Zuweila",
+            "Das Südtor des fatimidischen Kairo; seine Minarette kann man für den Blick über die Stadt besteigen."
+          ],
+          "it": [
+            "Bab Zuweila",
+            "La porta sud del Cairo fatimide; si può salire sui suoi minareti per la vista sulla città."
           ]
         }
       ],
@@ -1452,7 +2958,94 @@
       "geo": [
         30.0505,
         31.2611
-      ]
+      ],
+      "fr": {
+        "name": "Rue al-Muizz",
+        "area": "Gamaleya, Le Caire fatimide",
+        "duration": "1 h 30 à 2 heures",
+        "intro": [
+          "La rue al-Muizz était l'artère principale du Caire fatimide, de Bab al-Futuh au nord à Bab Zuweila au sud. Elle est considérée comme l'une des rues les plus riches au monde en monuments islamiques médiévaux.",
+          "La rue est un musée en plein air d'environ 29 monuments selon le ministère du Tourisme et des Antiquités, de l'époque fatimide à la dynastie de Méhémet Ali. Elle a reçu le nom d'al-Muizz en 1937 et fait partie du Caire historique, inscrit à l'UNESCO depuis 1979. Une grande partie est piétonne."
+        ],
+        "highlights": [
+          "Un musée en plein air d'environ 29 monuments",
+          "Des édifices fatimides, ayyoubides, mamelouks et ottomans côte à côte",
+          "Une belle promenade du soir quand la rue est illuminée"
+        ],
+        "tips": [
+          "Marchez du nord au sud et terminez à Khan el-Khalili",
+          "Le soir, la rue est magnifiquement éclairée",
+          "Portez des chaussures confortables"
+        ],
+        "faq": [
+          [
+            "Quelle est la longueur de la rue ?",
+            "Environ un kilomètre de Bab al-Futuh à Bab Zuweila, facile à pied."
+          ],
+          [
+            "Où le chauffeur me dépose-t-il ?",
+            "À Bab al-Futuh, puis il vous attend près d'al-Azhar ou de Bab Zuweila : vous ne refaites jamais le même chemin."
+          ]
+        ]
+      },
+      "de": {
+        "name": "Al-Muizz-Straße",
+        "area": "Gamaleya, Fatimidisches Kairo",
+        "duration": "1,5 bis 2 Stunden",
+        "intro": [
+          "Die al-Muizz-Straße war die Hauptachse des fatimidischen Kairo, vom Bab al-Futuh im Norden bis zum Bab Zuweila im Süden. Sie gilt als eine der Straßen mit den meisten mittelalterlichen islamischen Bauwerken der Welt.",
+          "Die Straße ist ein Freilichtmuseum mit rund 29 Baudenkmälern laut dem Ministerium für Tourismus und Altertümer, von der Fatimidenzeit bis zur Dynastie Muhammad Alis. Den Namen al-Muizz trägt sie seit 1937, und sie gehört zum historischen Kairo, seit 1979 UNESCO-Welterbe. Ein großer Teil ist Fußgängerzone."
+        ],
+        "highlights": [
+          "Ein Freilichtmuseum mit rund 29 Baudenkmälern",
+          "Bauten der Fatimiden, Ayyubiden, Mamluken und Osmanen nebeneinander",
+          "Ein schöner Abendspaziergang, wenn die Straße beleuchtet ist"
+        ],
+        "tips": [
+          "Von Norden nach Süden gehen und in Khan el-Khalili enden",
+          "Abends ist die Straße wunderschön beleuchtet",
+          "Bequeme Schuhe tragen"
+        ],
+        "faq": [
+          [
+            "Wie lang ist die Straße?",
+            "Etwa einen Kilometer vom Bab al-Futuh bis zum Bab Zuweila, gut zu Fuß zu schaffen."
+          ],
+          [
+            "Wo setzt mich der Fahrer ab?",
+            "Am Bab al-Futuh, und er wartet dann bei al-Azhar oder am Bab Zuweila, damit Sie keinen Weg doppelt gehen."
+          ]
+        ]
+      },
+      "it": {
+        "name": "Via al-Muizz",
+        "area": "Gamaleya, Cairo fatimide",
+        "duration": "Da 1 ora e mezza a 2 ore",
+        "intro": [
+          "Via al-Muizz era l'arteria principale del Cairo fatimide, da Bab al-Futuh a nord fino a Bab Zuweila a sud. È considerata una delle strade più ricche al mondo di monumenti islamici medievali.",
+          "La strada è un museo a cielo aperto con circa 29 monumenti secondo il Ministero del Turismo e delle Antichità, dall'epoca fatimide alla dinastia di Muhammad Ali. Prese il nome di al-Muizz nel 1937 e fa parte del Cairo storico, patrimonio UNESCO dal 1979. Gran parte è pedonale."
+        ],
+        "highlights": [
+          "Un museo a cielo aperto di circa 29 monumenti",
+          "Edifici fatimidi, ayyubidi, mamelucchi e ottomani uno accanto all'altro",
+          "Una bella passeggiata serale con la strada illuminata"
+        ],
+        "tips": [
+          "Camminate da nord a sud e finite a Khan el-Khalili",
+          "La sera la strada è splendidamente illuminata",
+          "Scarpe comode"
+        ],
+        "faq": [
+          [
+            "Quanto è lunga la strada?",
+            "Circa un chilometro da Bab al-Futuh a Bab Zuweila, facile da percorrere a piedi."
+          ],
+          [
+            "Dove mi lascia l'autista?",
+            "A Bab al-Futuh, poi vi aspetta vicino ad al-Azhar o a Bab Zuweila, così non rifate mai la stessa strada."
+          ]
+        ]
+      }
     },
     {
       "slug": "bab-zuweila",
@@ -1532,7 +3125,97 @@
       "geo": [
         30.0428,
         31.2578
-      ]
+      ],
+      "fr": {
+        "name": "Bab Zuweila",
+        "area": "Darb al-Ahmar",
+        "duration": "30 à 45 minutes",
+        "intro": [
+          "Bab Zuweila est l'une des dernières portes conservées de l'enceinte fatimide, construite au XIe siècle à l'extrémité sud de la rue al-Muizz.",
+          "Au-dessus de la porte s'élèvent les deux minarets de la mosquée voisine d'al-Mu'ayyad, et l'on peut y monter pour l'une des plus belles vues sur le vieux Caire."
+        ],
+        "highlights": [
+          "La porte fatimide",
+          "La montée aux minarets",
+          "La vue sur le vieux Caire",
+          "La mosquée d'al-Mu'ayyad voisine"
+        ],
+        "tips": [
+          "Les marches sont nombreuses et étroites",
+          "Faites-en le dernier arrêt de la rue al-Muizz"
+        ],
+        "faq": [
+          [
+            "Peut-on monter à Bab Zuweila ?",
+            "Oui, et la vue depuis les minarets vaut la montée."
+          ],
+          [
+            "Où est-ce par rapport à Khan el-Khalili ?",
+            "Au sud du bazar, au bout de la rue al-Muizz, à quelques minutes à pied."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Bab Zuweila » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Bab Zuweila",
+        "area": "Darb al-Ahmar",
+        "duration": "30 bis 45 Minuten",
+        "intro": [
+          "Das Bab Zuweila ist eines der letzten erhaltenen Tore der fatimidischen Stadtmauer, erbaut im 11. Jahrhundert am Südende der al-Muizz-Straße.",
+          "Über dem Tor ragen die beiden Minarette der benachbarten al-Muayyad-Moschee auf, und oben hat man einen der besten Ausblicke über das alte Kairo."
+        ],
+        "highlights": [
+          "Das Fatimidentor",
+          "Der Aufstieg auf die Minarette",
+          "Der Blick über das alte Kairo",
+          "Die al-Muayyad-Moschee nebenan"
+        ],
+        "tips": [
+          "Die Treppen sind zahlreich und eng",
+          "Als letzten Halt der al-Muizz-Straße einplanen"
+        ],
+        "faq": [
+          [
+            "Kann ich das Bab Zuweila besteigen?",
+            "Ja, und der Blick von den Minaretten lohnt den Aufstieg."
+          ],
+          [
+            "Wo liegt es von Khan el-Khalili aus?",
+            "Südlich des Basars am Ende der al-Muizz-Straße, ein kurzer Fußweg."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Bab Zuweila (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Bab Zuweila",
+        "area": "Darb al-Ahmar",
+        "duration": "Da 30 a 45 minuti",
+        "intro": [
+          "Bab Zuweila è una delle ultime porte superstiti delle mura fatimidi, costruita nell'XI secolo all'estremità sud di Via al-Muizz.",
+          "Sopra la porta svettano i due minareti della vicina Moschea di al-Mu'ayyad, e si può salire per una delle viste più belle sul vecchio Cairo."
+        ],
+        "highlights": [
+          "La porta fatimide",
+          "La salita sui minareti",
+          "La vista sul vecchio Cairo",
+          "La Moschea di al-Mu'ayyad accanto"
+        ],
+        "tips": [
+          "I gradini sono tanti e stretti",
+          "Fatene l'ultima tappa di Via al-Muizz"
+        ],
+        "faq": [
+          [
+            "Si può salire su Bab Zuweila?",
+            "Sì, e la vista dai minareti vale la salita."
+          ],
+          [
+            "Dov'è rispetto a Khan el-Khalili?",
+            "A sud del bazar, alla fine di Via al-Muizz, a pochi passi."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Bab Zuweila» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "hanging-church",
@@ -1612,7 +3295,97 @@
       "geo": [
         30.0053,
         31.2302
-      ]
+      ],
+      "fr": {
+        "name": "L'Église suspendue",
+        "area": "Vieux Caire",
+        "duration": "30 à 45 minutes",
+        "intro": [
+          "L'Église suspendue est l'une des plus anciennes églises d'Égypte. Son nom vient de sa construction au-dessus d'une porte de la forteresse romaine de Babylone : sa nef semble suspendue au-dessus du passage.",
+          "À l'intérieur : un plafond en bois en forme d'arche de Noé, une chaire en marbre et des icônes anciennes. Elle fait partie du complexe religieux du Vieux Caire, près du Musée copte, de l'église Saint-Serge et de la synagogue Ben Ezra."
+        ],
+        "highlights": [
+          "L'escalier et l'entrée",
+          "Le plafond en bois",
+          "La chaire en marbre et les icônes",
+          "Le complexe religieux alentour"
+        ],
+        "tips": [
+          "Tenue correcte",
+          "Combinez-la avec le Musée copte et la mosquée d'Amr ibn al-As lors de la même sortie"
+        ],
+        "faq": [
+          [
+            "Pourquoi l'appelle-t-on l'Église suspendue ?",
+            "Parce qu'elle a été bâtie au-dessus d'une porte de la forteresse de Babylone, si bien qu'elle semblait suspendue au-dessus du passage."
+          ],
+          [
+            "Qu'y a-t-il à côté ?",
+            "Le Musée copte, l'église Saint-Serge, la synagogue Ben Ezra et la mosquée d'Amr ibn al-As."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « L'Église suspendue » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Die Hängende Kirche",
+        "area": "Alt-Kairo",
+        "duration": "30 bis 45 Minuten",
+        "intro": [
+          "Die Hängende Kirche ist eine der ältesten Kirchen Ägyptens. Ihr Name kommt daher, dass sie auf einem Torbau der römischen Festung Babylon errichtet wurde, sodass ihr Kirchenschiff über dem Durchgang zu schweben scheint.",
+          "Innen gibt es eine Holzdecke in Form der Arche Noah, eine Marmorkanzel und alte Ikonen. Sie gehört zum religiösen Viertel von Alt-Kairo, nahe dem Koptischen Museum, der Kirche St. Sergius und der Ben-Esra-Synagoge."
+        ],
+        "highlights": [
+          "Die Treppe und der Eingang",
+          "Die Holzdecke",
+          "Die Marmorkanzel und die Ikonen",
+          "Das religiöse Viertel ringsum"
+        ],
+        "tips": [
+          "Angemessene Kleidung",
+          "Mit dem Koptischen Museum und der Amr-ibn-al-As-Moschee beim selben Ausflug verbinden"
+        ],
+        "faq": [
+          [
+            "Warum heißt sie Hängende Kirche?",
+            "Weil sie über einem Torbau der Festung Babylon errichtet wurde und so über dem Durchgang zu hängen schien."
+          ],
+          [
+            "Was liegt daneben?",
+            "Das Koptische Museum, die Kirche St. Sergius, die Ben-Esra-Synagoge und die Amr-ibn-al-As-Moschee."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Die Hängende Kirche (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "La Chiesa Sospesa",
+        "area": "Vecchio Cairo",
+        "duration": "Da 30 a 45 minuti",
+        "intro": [
+          "La Chiesa Sospesa è una delle chiese più antiche d'Egitto. Il nome deriva dal fatto che fu costruita sopra una porta della fortezza romana di Babilonia, così la sua navata sembra sospesa sopra il passaggio.",
+          "All'interno ci sono un soffitto in legno a forma di Arca di Noè, un pulpito in marmo e antiche icone. Fa parte del complesso religioso del Vecchio Cairo, vicino al Museo Copto, alla Chiesa di San Sergio e alla Sinagoga Ben Ezra."
+        ],
+        "highlights": [
+          "La scalinata e l'ingresso",
+          "Il soffitto in legno",
+          "Il pulpito in marmo e le icone",
+          "Il complesso religioso intorno"
+        ],
+        "tips": [
+          "Abbigliamento adeguato",
+          "Abbinatela al Museo Copto e alla Moschea di Amr ibn al-As nella stessa uscita"
+        ],
+        "faq": [
+          [
+            "Perché si chiama Chiesa Sospesa?",
+            "Perché fu costruita sopra una porta della fortezza di Babilonia, e sembrava sospesa sopra il passaggio."
+          ],
+          [
+            "Cosa c'è accanto?",
+            "Il Museo Copto, la Chiesa di San Sergio, la Sinagoga Ben Ezra e la Moschea di Amr ibn al-As."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «La Chiesa Sospesa» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "amr-ibn-al-as-mosque",
@@ -1690,7 +3463,94 @@
       "geo": [
         30.0101,
         31.2332
-      ]
+      ],
+      "fr": {
+        "name": "Mosquée d'Amr ibn al-As",
+        "area": "Vieux Caire",
+        "duration": "Environ 30 minutes",
+        "intro": [
+          "La mosquée d'Amr ibn al-As fut la première mosquée construite en Égypte et en Afrique, au VIIe siècle après la conquête islamique, dans la ville de Fustat.",
+          "Elle a été reconstruite et agrandie de nombreuses fois au fil des siècles : ce que l'on voit n'est donc pas l'édifice d'origine, mais c'est son emplacement et son histoire qui comptent. Elle se trouve à côté du complexe religieux du Vieux Caire."
+        ],
+        "highlights": [
+          "La vaste cour et ses colonnes",
+          "Son histoire de première mosquée d'Afrique",
+          "Sa proximité avec le complexe religieux"
+        ],
+        "tips": [
+          "Tenue correcte et chaussures retirées",
+          "Visitez-la lors de la même sortie que l'Église suspendue et le Musée de la Civilisation"
+        ],
+        "faq": [
+          [
+            "Est-ce la plus ancienne mosquée d'Égypte ?",
+            "Oui, ce fut la première mosquée construite en Égypte, mais le bâtiment actuel a été reconstruit de nombreuses fois."
+          ],
+          [
+            "Est-elle proche de l'Église suspendue ?",
+            "Oui, toutes deux sont au Vieux Caire, à courte distance l'une de l'autre."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Mosquée d'Amr ibn al-As » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Amr-ibn-al-As-Moschee",
+        "area": "Alt-Kairo",
+        "duration": "Etwa 30 Minuten",
+        "intro": [
+          "Die Amr-ibn-al-As-Moschee war die erste Moschee Ägyptens und Afrikas, erbaut im 7. Jahrhundert nach der islamischen Eroberung in der Stadt Fustat.",
+          "Sie wurde im Laufe der Jahrhunderte viele Male neu gebaut und erweitert; was man sieht, ist also nicht der ursprüngliche Bau, doch Ort und Geschichte zählen. Sie liegt neben dem religiösen Viertel von Alt-Kairo."
+        ],
+        "highlights": [
+          "Der weite Hof und die Säulen",
+          "Ihre Geschichte als erste Moschee Afrikas",
+          "Die Nähe zum religiösen Viertel"
+        ],
+        "tips": [
+          "Angemessene Kleidung, Schuhe ausziehen",
+          "Beim selben Ausflug wie die Hängende Kirche und das Museum der Zivilisation besuchen"
+        ],
+        "faq": [
+          [
+            "Ist das die älteste Moschee Ägyptens?",
+            "Ja, sie war die erste in Ägypten erbaute Moschee, der heutige Bau wurde jedoch viele Male erneuert."
+          ],
+          [
+            "Ist sie nah an der Hängenden Kirche?",
+            "Ja, beide liegen in Alt-Kairo, nur ein kurzes Stück voneinander entfernt."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Amr-ibn-al-As-Moschee (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Moschea di Amr ibn al-As",
+        "area": "Vecchio Cairo",
+        "duration": "Circa 30 minuti",
+        "intro": [
+          "La Moschea di Amr ibn al-As fu la prima moschea costruita in Egitto e in Africa, nel VII secolo dopo la conquista islamica, nella città di Fustat.",
+          "È stata ricostruita e ampliata molte volte nei secoli, quindi quello che si vede non è l'edificio originale, ma contano il luogo e la sua storia. Si trova accanto al complesso religioso del Vecchio Cairo."
+        ],
+        "highlights": [
+          "L'ampio cortile e le colonne",
+          "La sua storia di prima moschea d'Africa",
+          "La vicinanza al complesso religioso"
+        ],
+        "tips": [
+          "Abbigliamento adeguato e scarpe tolte",
+          "Visitatela nella stessa uscita della Chiesa Sospesa e del Museo della Civiltà"
+        ],
+        "faq": [
+          [
+            "È la moschea più antica d'Egitto?",
+            "Sì, fu la prima moschea costruita in Egitto, ma l'edificio attuale è stato ricostruito molte volte."
+          ],
+          [
+            "È vicina alla Chiesa Sospesa?",
+            "Sì, sono entrambe nel Vecchio Cairo, a breve distanza."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Moschea di Amr ibn al-As» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "baron-empain-palace",
@@ -1766,7 +3626,94 @@
       "geo": [
         30.0866,
         31.3302
-      ]
+      ],
+      "fr": {
+        "name": "Palais du Baron Empain",
+        "area": "Héliopolis",
+        "duration": "Environ 1 heure",
+        "intro": [
+          "Le palais du Baron Empain a été construit au début du XXe siècle pour le baron belge Édouard Empain, fondateur du quartier d'Héliopolis. Son architecture s'inspire des temples hindous et cambodgiens et ne ressemble à rien d'autre au Caire.",
+          "Le palais a été restauré et ouvert comme musée sur l'histoire d'Héliopolis, au milieu de vastes jardins."
+        ],
+        "highlights": [
+          "La façade sculptée",
+          "La tour et la terrasse sur le toit",
+          "L'exposition sur l'histoire d'Héliopolis",
+          "Les jardins"
+        ],
+        "tips": [
+          "Il est proche de l'aéroport : idéal comme premier ou dernier arrêt du voyage",
+          "La lumière du matin est la meilleure pour les photos"
+        ],
+        "faq": [
+          [
+            "Le palais est-il ouvert au public ?",
+            "Oui, il a été restauré et ouvert comme musée. Vérifiez sur le site officiel avant d'y aller."
+          ],
+          [
+            "Est-il proche de l'aéroport ?",
+            "Oui, Héliopolis est à côté de l'aéroport du Caire : facile à visiter le jour de l'arrivée ou du départ."
+          ]
+        ]
+      },
+      "de": {
+        "name": "Baron-Empain-Palast",
+        "area": "Heliopolis",
+        "duration": "Etwa 1 Stunde",
+        "intro": [
+          "Der Baron-Empain-Palast wurde Anfang des 20. Jahrhunderts für den belgischen Baron Édouard Empain erbaut, den Gründer des Stadtteils Heliopolis. Seine Architektur ist von hinduistischen und kambodschanischen Tempeln inspiriert und sieht aus wie nichts sonst in Kairo.",
+          "Der Palast wurde restauriert und als Museum zur Geschichte von Heliopolis eröffnet, umgeben von weitläufigen Gärten."
+        ],
+        "highlights": [
+          "Die verzierte Fassade",
+          "Der Turm und die Dachterrasse",
+          "Die Ausstellung zur Geschichte von Heliopolis",
+          "Die Gärten"
+        ],
+        "tips": [
+          "Er liegt nahe am Flughafen, ideal als erster oder letzter Halt der Reise",
+          "Morgenlicht ist am besten für Fotos"
+        ],
+        "faq": [
+          [
+            "Ist der Palast für Besucher geöffnet?",
+            "Ja, er wurde restauriert und als Museum eröffnet. Prüfen Sie vor dem Besuch die offizielle Website."
+          ],
+          [
+            "Ist er nah am Flughafen?",
+            "Ja, Heliopolis liegt neben dem Flughafen Kairo, ein Besuch am An- oder Abreisetag ist also einfach."
+          ]
+        ]
+      },
+      "it": {
+        "name": "Palazzo del Barone Empain",
+        "area": "Heliopolis",
+        "duration": "Circa 1 ora",
+        "intro": [
+          "Il Palazzo del Barone Empain fu costruito all'inizio del XX secolo per il barone belga Édouard Empain, fondatore del quartiere di Heliopolis. Il suo stile si ispira ai templi indù e cambogiani e non somiglia a nient'altro al Cairo.",
+          "Il palazzo è stato restaurato e aperto come museo sulla storia di Heliopolis, circondato da ampi giardini."
+        ],
+        "highlights": [
+          "La facciata scolpita",
+          "La torre e la terrazza sul tetto",
+          "La mostra sulla storia di Heliopolis",
+          "I giardini"
+        ],
+        "tips": [
+          "È vicino all'aeroporto, quindi funziona come prima o ultima tappa del viaggio",
+          "La luce del mattino è la migliore per le foto"
+        ],
+        "faq": [
+          [
+            "Il palazzo è aperto ai visitatori?",
+            "Sì, è stato restaurato e aperto come museo. Controllate il sito ufficiale prima di andare."
+          ],
+          [
+            "È vicino all'aeroporto?",
+            "Sì, Heliopolis è accanto all'aeroporto del Cairo, quindi è facile visitarlo il giorno di arrivo o di partenza."
+          ]
+        ]
+      }
     },
     {
       "slug": "museum-of-islamic-art",
@@ -1846,7 +3793,97 @@
       "geo": [
         30.0442,
         31.2524
-      ]
+      ],
+      "fr": {
+        "name": "Musée d'art islamique",
+        "area": "Bab al-Khalq",
+        "duration": "1 h 30 à 2 heures",
+        "intro": [
+          "Le Musée d'art islamique de Bab al-Khalq est l'un des plus grands musées d'art islamique au monde, ouvert au début du XXe siècle.",
+          "Il présente des pièces d'Égypte et de nombreux autres pays : lampes de mosquée en verre, tapis, boiseries marquetées, manuscrits et instruments scientifiques. Il a été restauré et a rouvert après les dégâts de 2014."
+        ],
+        "highlights": [
+          "Les lampes de mosquée mameloukes en verre",
+          "Boiseries et portes marquetées",
+          "Manuscrits et Corans",
+          "Instruments scientifiques"
+        ],
+        "tips": [
+          "Un excellent choix quand il fait chaud dehors",
+          "Proche de Bab Zuweila : combinez les deux"
+        ],
+        "faq": [
+          [
+            "Convient-il aux enfants ?",
+            "Oui, les salles sont bien organisées et les pièces sont colorées et variées."
+          ],
+          [
+            "Avec quoi le combiner ?",
+            "Bab Zuweila et la rue al-Muizz, ou le Musée égyptien de Tahrir."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Musée d'art islamique » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Museum für Islamische Kunst",
+        "area": "Bab al-Khalq",
+        "duration": "1,5 bis 2 Stunden",
+        "intro": [
+          "Das Museum für Islamische Kunst in Bab al-Khalq ist eines der größten Museen für islamische Kunst der Welt und wurde Anfang des 20. Jahrhunderts eröffnet.",
+          "Es zeigt Stücke aus Ägypten und vielen anderen Ländern: gläserne Moscheelampen, Teppiche, Intarsienarbeiten aus Holz, Handschriften und wissenschaftliche Instrumente. Nach Schäden im Jahr 2014 wurde es restauriert und wiedereröffnet."
+        ],
+        "highlights": [
+          "Gläserne Moscheelampen der Mamluken",
+          "Holzintarsien und Türen",
+          "Handschriften und Korane",
+          "Wissenschaftliche Instrumente"
+        ],
+        "tips": [
+          "Eine gute Wahl, wenn es draußen heiß ist",
+          "Nahe am Bab Zuweila, beides verbinden"
+        ],
+        "faq": [
+          [
+            "Ist es für Kinder geeignet?",
+            "Ja, die Säle sind gut gegliedert und die Stücke bunt und vielfältig."
+          ],
+          [
+            "Womit kann ich es kombinieren?",
+            "Mit Bab Zuweila und der al-Muizz-Straße oder dem Ägyptischen Museum am Tahrir."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Museum für Islamische Kunst (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Museo d'Arte Islamica",
+        "area": "Bab al-Khalq",
+        "duration": "Da 1 ora e mezza a 2 ore",
+        "intro": [
+          "Il Museo d'Arte Islamica di Bab al-Khalq è uno dei più grandi musei di arte islamica al mondo, aperto all'inizio del XX secolo.",
+          "Espone pezzi dall'Egitto e da molti altri paesi: lampade da moschea in vetro, tappeti, legni intarsiati, manoscritti e strumenti scientifici. È stato restaurato e riaperto dopo i danni del 2014."
+        ],
+        "highlights": [
+          "Lampade da moschea mamelucche in vetro",
+          "Legni intarsiati e porte",
+          "Manoscritti e Corani",
+          "Strumenti scientifici"
+        ],
+        "tips": [
+          "Un'ottima scelta quando fuori fa caldo",
+          "Vicino a Bab Zuweila, quindi abbinateli"
+        ],
+        "faq": [
+          [
+            "È adatto ai bambini?",
+            "Sì, le sale sono ben organizzate e i pezzi sono colorati e vari."
+          ],
+          [
+            "Con cosa posso abbinarlo?",
+            "Bab Zuweila e Via al-Muizz, oppure il Museo Egizio di Piazza Tahrir."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Museo d'Arte Islamica» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "manial-palace",
@@ -1929,7 +3966,103 @@
       "geo": [
         30.0266,
         31.2296
-      ]
+      ],
+      "fr": {
+        "name": "Palais de Manial (palais du prince Mohamed Ali)",
+        "area": "Manial (île de Roda), Le Caire",
+        "duration": "1 heure à 1 h 30",
+        "intro": [
+          "Le palais de Manial a été construit entre 1900 et 1929 pour le prince Mohamed Ali Tewfik. C'est aujourd'hui un musée qui présente une époque importante de l'histoire moderne de l'Égypte.",
+          "Son style islamique moderne mêle éléments persans et mamelouks à des touches syriennes, marocaines, andalouses et ottomanes. Un haut mur entoure plusieurs bâtiments séparés et un grand jardin."
+        ],
+        "highlights": [
+          "Le palais de réception et la tour de l'horloge",
+          "La mosquée et le sabil (fontaine publique)",
+          "La salle du trône",
+          "La résidence du prince",
+          "Le musée de la chasse"
+        ],
+        "tips": [
+          "Combinez-le avec le Vieux Caire (Église suspendue et mosquée d'Amr ibn al-As) et le NMEC dans la même journée",
+          "Le palais est un ensemble de bâtiments : prévoyez du temps pour circuler entre eux",
+          "Vérifiez les horaires de visite sur le site officiel avant d'y aller"
+        ],
+        "faq": [
+          [
+            "Qui a construit le palais de Manial ?",
+            "Il a été construit pour le prince Mohamed Ali Tewfik ; les travaux ont duré de 1900 à 1929."
+          ],
+          [
+            "Avec quoi le combiner ?",
+            "Manial est proche du Vieux Caire et du NMEC : une journée facile avec un chauffeur."
+          ]
+        ],
+        "imageAlt": "L'allée bordée de palmiers du jardin du palais du prince Mohamed Ali à Manial"
+      },
+      "de": {
+        "name": "Manial-Palast (Palast des Prinzen Mohamed Ali)",
+        "area": "Manial (Insel Roda), Kairo",
+        "duration": "1 bis 1,5 Stunden",
+        "intro": [
+          "Der Manial-Palast wurde zwischen 1900 und 1929 für Prinz Mohamed Ali Tawfik erbaut. Heute ist er ein Museum, das eine wichtige Epoche der modernen Geschichte Ägyptens zeigt.",
+          "Sein moderner islamischer Stil verbindet persische und mamlukische Elemente mit syrischen, marokkanischen, andalusischen und osmanischen Einflüssen. Eine hohe Mauer umgibt mehrere einzelne Gebäude und einen großen Garten."
+        ],
+        "highlights": [
+          "Der Empfangspalast und der Uhrturm",
+          "Die Moschee und der Sabil (öffentlicher Brunnen)",
+          "Der Thronsaal",
+          "Die Residenz des Prinzen",
+          "Das Jagdmuseum"
+        ],
+        "tips": [
+          "Am selben Tag mit Alt-Kairo (Hängende Kirche und Amr-ibn-al-As-Moschee) und dem NMEC verbinden",
+          "Der Palast besteht aus mehreren Gebäuden, also Zeit für die Wege dazwischen einplanen",
+          "Besuchszeiten vorab auf der offiziellen Website prüfen"
+        ],
+        "faq": [
+          [
+            "Wer hat den Manial-Palast gebaut?",
+            "Er wurde für Prinz Mohamed Ali Tawfik erbaut; die Arbeiten dauerten von 1900 bis 1929."
+          ],
+          [
+            "Womit kann ich ihn kombinieren?",
+            "Manial liegt nahe an Alt-Kairo und dem NMEC, zusammen ein entspannter Tag mit Fahrer."
+          ]
+        ],
+        "imageAlt": "Der palmengesäumte Gartenweg des Palastes von Prinz Mohamed Ali in Manial"
+      },
+      "it": {
+        "name": "Palazzo di Manial (Palazzo del Principe Mohamed Ali)",
+        "area": "Manial (isola di Roda), Cairo",
+        "duration": "Da 1 ora a 1 ora e mezza",
+        "intro": [
+          "Il Palazzo di Manial fu costruito tra il 1900 e il 1929 per il principe Mohamed Ali Tawfik. Oggi è un museo che racconta un'epoca importante della storia moderna dell'Egitto.",
+          "Il suo stile islamico moderno unisce elementi persiani e mamelucchi a tocchi siriani, marocchini, andalusi e ottomani. Un alto muro racchiude diversi edifici separati e un grande giardino."
+        ],
+        "highlights": [
+          "Il palazzo di ricevimento e la torre dell'orologio",
+          "La moschea e il sabil (fontana pubblica)",
+          "La sala del trono",
+          "La residenza del principe",
+          "Il museo della caccia"
+        ],
+        "tips": [
+          "Abbinatelo al Vecchio Cairo (Chiesa Sospesa e Moschea di Amr ibn al-As) e al NMEC nello stesso giorno",
+          "Il palazzo è un insieme di edifici: lasciate tempo per spostarvi tra uno e l'altro",
+          "Controllate gli orari di visita sul sito ufficiale prima di andare"
+        ],
+        "faq": [
+          [
+            "Chi ha costruito il Palazzo di Manial?",
+            "Fu costruito per il principe Mohamed Ali Tawfik; i lavori durarono dal 1900 al 1929."
+          ],
+          [
+            "Con cosa posso abbinarlo?",
+            "Manial è vicino al Vecchio Cairo e al NMEC: insieme fanno una giornata facile con l'autista."
+          ]
+        ],
+        "imageAlt": "Il viale del giardino fiancheggiato da palme del Palazzo del Principe Mohamed Ali a Manial"
+      }
     },
     {
       "slug": "abdeen-palace",
@@ -2009,7 +4142,97 @@
       "geo": [
         30.043,
         31.2477
-      ]
+      ],
+      "fr": {
+        "name": "Palais d'Abdine",
+        "area": "Abdine, centre du Caire",
+        "duration": "1 h 30 à 2 heures",
+        "intro": [
+          "Le khédive Ismaïl a fait construire le palais d'Abdine après son accession au trône en 1863, dans le cadre de son projet de donner au Caire l'allure d'une ville européenne moderne. Conçu par l'architecte français Rousseau, il a demandé une dizaine d'années et a été achevé en 1874, avec quelque 500 pièces.",
+          "Il a été le siège du gouvernement de 1874 jusqu'à la révolution de 1952, puis est devenu l'un des palais présidentiels égyptiens. Il abrite plusieurs musées : le musée des Armes, le musée des Cadeaux présidentiels, le Musée royal, le musée des Documents historiques et le musée de l'Argenterie."
+        ],
+        "highlights": [
+          "Le musée des Armes",
+          "Le musée de l'Argenterie",
+          "Le Musée royal",
+          "Le musée des Cadeaux présidentiels",
+          "Le musée des Documents historiques"
+        ],
+        "tips": [
+          "Il est proche du Musée égyptien de Tahrir et du Musée d'art islamique : tout tient dans une journée"
+        ],
+        "faq": [
+          [
+            "Qui a construit le palais d'Abdine ?",
+            "Le khédive Ismaïl ; il a été achevé en 1874 sur les plans de l'architecte français Rousseau."
+          ],
+          [
+            "Que voir à l'intérieur ?",
+            "Cinq musées : armes, cadeaux présidentiels, Musée royal, documents historiques et argenterie."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Palais d'Abdine » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Abdeen-Palast",
+        "area": "Abdeen, Innenstadt Kairo",
+        "duration": "1,5 bis 2 Stunden",
+        "intro": [
+          "Khedive Ismail ließ den Abdeen-Palast nach seiner Thronbesteigung 1863 errichten, als Teil seines Plans, Kairo das Gesicht einer modernen europäischen Stadt zu geben. Entworfen vom französischen Architekten Rousseau, dauerte der Bau etwa zehn Jahre und wurde 1874 mit rund 500 Räumen fertiggestellt.",
+          "Von 1874 bis zur Revolution von 1952 war er Regierungssitz und wurde später einer der ägyptischen Präsidentenpaläste. Im Inneren gibt es mehrere Museen: das Waffenmuseum, das Museum der Präsidentengeschenke, das Königliche Museum, das Museum historischer Dokumente und das Silbermuseum."
+        ],
+        "highlights": [
+          "Das Waffenmuseum",
+          "Das Silbermuseum",
+          "Das Königliche Museum",
+          "Das Museum der Präsidentengeschenke",
+          "Das Museum historischer Dokumente"
+        ],
+        "tips": [
+          "Er liegt nahe am Ägyptischen Museum am Tahrir und am Museum für Islamische Kunst, alles passt an einen Tag"
+        ],
+        "faq": [
+          [
+            "Wer hat den Abdeen-Palast gebaut?",
+            "Khedive Ismail; er wurde 1874 nach Plänen des französischen Architekten Rousseau vollendet."
+          ],
+          [
+            "Was kann ich drinnen sehen?",
+            "Fünf Museen: Waffen, Präsidentengeschenke, das Königliche Museum, historische Dokumente und Silber."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Abdeen-Palast (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Palazzo di Abdeen",
+        "area": "Abdeen, centro del Cairo",
+        "duration": "Da 1 ora e mezza a 2 ore",
+        "intro": [
+          "Il khedivè Ismail fece costruire il Palazzo di Abdeen dopo la sua salita al trono nel 1863, nell'ambito del suo progetto di dare al Cairo l'aspetto di una moderna città europea. Progettato dall'architetto francese Rousseau, richiese circa dieci anni e fu completato nel 1874, con circa 500 stanze.",
+          "Fu sede del governo dal 1874 fino alla rivoluzione del 1952 e divenne poi uno dei palazzi presidenziali egiziani. All'interno ci sono diversi musei: il Museo delle Armi, il Museo dei Doni Presidenziali, il Museo Reale, il Museo dei Documenti Storici e il Museo dell'Argenteria."
+        ],
+        "highlights": [
+          "Il Museo delle Armi",
+          "Il Museo dell'Argenteria",
+          "Il Museo Reale",
+          "Il Museo dei Doni Presidenziali",
+          "Il Museo dei Documenti Storici"
+        ],
+        "tips": [
+          "È vicino al Museo Egizio di Piazza Tahrir e al Museo d'Arte Islamica, quindi stanno tutti in un giorno"
+        ],
+        "faq": [
+          [
+            "Chi ha costruito il Palazzo di Abdeen?",
+            "Il khedivè Ismail; fu completato nel 1874 su progetto dell'architetto francese Rousseau."
+          ],
+          [
+            "Cosa posso vedere all'interno?",
+            "Cinque musei: armi, doni presidenziali, il Museo Reale, documenti storici e argenteria."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Palazzo di Abdeen» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "coptic-museum",
@@ -2091,7 +4314,100 @@
       "geo": [
         30.006,
         31.2298
-      ]
+      ],
+      "fr": {
+        "name": "Le Musée copte",
+        "area": "Vieux Caire",
+        "duration": "1 heure à 1 h 30",
+        "intro": [
+          "Le Musée copte abrite la plus grande collection d'antiquités coptes au monde. Il a ouvert en 1910, fondé par Marcus Simaika Pacha, qui a rassemblé des antiquités et des éléments architecturaux provenant d'églises anciennes en restauration.",
+          "Le parcours suit le christianisme en Égypte depuis ses débuts et montre comment l'art copte a puisé dans les traditions pharaonique, grecque, romaine et byzantine avant de trouver son propre caractère."
+        ],
+        "highlights": [
+          "Manuscrits enluminés",
+          "Icônes",
+          "Boiseries sculptées",
+          "Peintures murales de monastères et d'églises anciens"
+        ],
+        "tips": [
+          "Il se trouve dans le complexe des religions, à côté de l'Église suspendue : visitez-les avec la mosquée d'Amr ibn al-As",
+          "Le NMEC est tout proche et tient dans la même journée",
+          "Vérifiez les horaires de visite sur le site officiel avant d'y aller"
+        ],
+        "faq": [
+          [
+            "Qui a fondé le Musée copte ?",
+            "Marcus Simaika Pacha ; il a ouvert en 1910."
+          ],
+          [
+            "Avec quoi le combiner ?",
+            "L'Église suspendue et la mosquée d'Amr ibn al-As sont juste à côté, au Vieux Caire, et le NMEC est tout proche."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Le Musée copte » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Das Koptische Museum",
+        "area": "Alt-Kairo",
+        "duration": "1 bis 1,5 Stunden",
+        "intro": [
+          "Das Koptische Museum besitzt die größte Sammlung koptischer Altertümer der Welt. Es wurde 1910 von Marcus Simaika Pascha gegründet, der Altertümer und Bauteile aus alten Kirchen sammelte, die restauriert wurden.",
+          "Die Ausstellung folgt dem Christentum in Ägypten von seinen Anfängen und zeigt, wie die koptische Kunst aus pharaonischen, griechischen, römischen und byzantinischen Traditionen schöpfte, bevor sie ihren eigenen Charakter fand."
+        ],
+        "highlights": [
+          "Illuminierte Handschriften",
+          "Ikonen",
+          "Holzschnitzereien",
+          "Wandmalereien aus alten Klöstern und Kirchen"
+        ],
+        "tips": [
+          "Es liegt im Religionsviertel neben der Hängenden Kirche, also zusammen mit der Amr-ibn-al-As-Moschee besuchen",
+          "Das NMEC ist ganz nah und passt an denselben Tag",
+          "Besuchszeiten vorab auf der offiziellen Website prüfen"
+        ],
+        "faq": [
+          [
+            "Wer hat das Koptische Museum gegründet?",
+            "Marcus Simaika Pascha; es wurde 1910 eröffnet."
+          ],
+          [
+            "Womit kann ich es kombinieren?",
+            "Die Hängende Kirche und die Amr-ibn-al-As-Moschee liegen direkt daneben in Alt-Kairo, und das NMEC ist in der Nähe."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Das Koptische Museum (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Il Museo Copto",
+        "area": "Vecchio Cairo",
+        "duration": "Da 1 ora a 1 ora e mezza",
+        "intro": [
+          "Il Museo Copto custodisce la più grande collezione di antichità copte al mondo. Aprì nel 1910, fondato da Marcus Simaika Pascià, che raccolse antichità ed elementi architettonici da antiche chiese in restauro.",
+          "Il percorso segue il cristianesimo in Egitto dalle origini e mostra come l'arte copta abbia attinto alle tradizioni faraonica, greca, romana e bizantina prima di trovare un carattere proprio."
+        ],
+        "highlights": [
+          "Manoscritti miniati",
+          "Icone",
+          "Legni intagliati",
+          "Pitture murali da antichi monasteri e chiese"
+        ],
+        "tips": [
+          "Si trova nel Complesso delle Religioni accanto alla Chiesa Sospesa: visitateli insieme alla Moschea di Amr ibn al-As",
+          "Il NMEC è vicino e sta nella stessa giornata",
+          "Controllate gli orari di visita sul sito ufficiale prima di andare"
+        ],
+        "faq": [
+          [
+            "Chi ha fondato il Museo Copto?",
+            "Marcus Simaika Pascià; aprì nel 1910."
+          ],
+          [
+            "Con cosa posso abbinarlo?",
+            "La Chiesa Sospesa e la Moschea di Amr ibn al-As sono accanto, nel Vecchio Cairo, e il NMEC è vicino."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Il Museo Copto» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "al-azhar-park",
@@ -2173,7 +4489,100 @@
       "geo": [
         30.0409,
         31.2647
-      ]
+      ],
+      "fr": {
+        "name": "Parc al-Azhar",
+        "area": "Darrasa, Le Caire islamique",
+        "duration": "1 à 2 heures",
+        "intro": [
+          "Le parc al-Azhar couvre environ 30 hectares sur un terrain qui était un monticule de décombres depuis quelque 500 ans. Environ 1,5 million de mètres cubes de gravats ont été dégagés et des centaines de milliers d'arbres et de plantes ont été plantés, créant un poumon vert au cœur du vieux Caire.",
+          "Les travaux ont mis au jour l'enceinte ayyoubide du XIIe siècle, dont environ 1,5 km est aujourd'hui dégagé avec ses tours. Le parc domine Le Caire islamique et la Citadelle."
+        ],
+        "highlights": [
+          "La vue sur la Citadelle et le vieux Caire",
+          "La muraille ayyoubide",
+          "Jardins et allées",
+          "Le coucher du soleil"
+        ],
+        "tips": [
+          "Khan el-Khalili et la mosquée al-Azhar sont à côté et la Citadelle est proche : faites-les ensemble",
+          "La fin d'après-midi et le coucher du soleil sont parfaits pour les photos",
+          "Les horaires peuvent changer : demandez à votre chauffeur ou vérifiez sur Google Maps avant d'y aller"
+        ],
+        "faq": [
+          [
+            "Avec quoi le combiner ?",
+            "Khan el-Khalili et la mosquée al-Azhar sont à côté et la Citadelle est proche : commencez par la Citadelle le matin et terminez au parc au coucher du soleil."
+          ],
+          [
+            "Y a-t-il des monuments dans le parc ?",
+            "Oui, une partie de l'enceinte ayyoubide du XIIe siècle a été découverte pendant la création du parc et a été restaurée."
+          ]
+        ],
+        "imageAlt": "Illustration artistique de « Parc al-Azhar » (image provisoire, en attendant de le photographier nous-mêmes)"
+      },
+      "de": {
+        "name": "Al-Azhar-Park",
+        "area": "Darrasa, Islamisches Kairo",
+        "duration": "1 bis 2 Stunden",
+        "intro": [
+          "Der al-Azhar-Park umfasst rund 30 Hektar auf einem Gelände, das etwa 500 Jahre lang ein Schutthügel gewesen war. Rund 1,5 Millionen Kubikmeter Schutt wurden abgetragen und Hunderttausende Bäume und Pflanzen gesetzt, so entstand eine grüne Lunge mitten im alten Kairo.",
+          "Bei den Arbeiten kam die Ayyubiden-Stadtmauer aus dem 12. Jahrhundert zum Vorschein; heute sind etwa 1,5 km mit ihren Türmen freigelegt. Der Park blickt über das islamische Kairo und die Zitadelle."
+        ],
+        "highlights": [
+          "Blick auf die Zitadelle und das alte Kairo",
+          "Die Ayyubiden-Mauer",
+          "Gärten und Wege",
+          "Der Sonnenuntergang"
+        ],
+        "tips": [
+          "Khan el-Khalili und die al-Azhar-Moschee liegen nebenan, die Zitadelle ist nah, also zusammen besuchen",
+          "Später Nachmittag und Sonnenuntergang sind ideal für Fotos",
+          "Die Öffnungszeiten können sich ändern: Fragen Sie Ihren Fahrer oder schauen Sie vorher in Google Maps nach"
+        ],
+        "faq": [
+          [
+            "Womit kann ich ihn kombinieren?",
+            "Khan el-Khalili und die al-Azhar-Moschee liegen daneben, die Zitadelle in der Nähe: Morgens mit der Zitadelle beginnen und zum Sonnenuntergang im Park enden."
+          ],
+          [
+            "Gibt es Baudenkmäler im Park?",
+            "Ja, beim Bau des Parks wurde ein Abschnitt der Ayyubiden-Mauer aus dem 12. Jahrhundert freigelegt und restauriert."
+          ]
+        ],
+        "imageAlt": "Künstlerische Illustration: Al-Azhar-Park (vorläufiges Bild, bis wir es selbst fotografieren)"
+      },
+      "it": {
+        "name": "Parco al-Azhar",
+        "area": "Darrasa, Cairo islamica",
+        "duration": "Da 1 a 2 ore",
+        "intro": [
+          "Il Parco al-Azhar copre circa 30 ettari su un terreno che per circa 500 anni era stato una collina di detriti. Sono stati rimossi circa 1,5 milioni di metri cubi di macerie e piantati centinaia di migliaia di alberi e piante, creando un polmone verde nel cuore del vecchio Cairo.",
+          "I lavori hanno riportato alla luce le mura ayyubidi del XII secolo, di cui oggi sono visibili circa 1,5 km con le loro torri. Il parco si affaccia sul Cairo islamico e sulla Cittadella."
+        ],
+        "highlights": [
+          "Vista sulla Cittadella e sul vecchio Cairo",
+          "Le mura ayyubidi",
+          "Giardini e viali",
+          "Il tramonto"
+        ],
+        "tips": [
+          "Khan el-Khalili e la Moschea di al-Azhar sono accanto e la Cittadella è vicina: fateli insieme",
+          "Il tardo pomeriggio e il tramonto sono perfetti per le foto",
+          "Gli orari possono cambiare: chiedete al vostro autista o controllate Google Maps prima di andare"
+        ],
+        "faq": [
+          [
+            "Con cosa posso abbinarlo?",
+            "Khan el-Khalili e la Moschea di al-Azhar sono accanto e la Cittadella è vicina: iniziate dalla Cittadella al mattino e finite nel parco al tramonto."
+          ],
+          [
+            "Ci sono monumenti nel parco?",
+            "Sì, durante la costruzione del parco è stato scoperto e restaurato un tratto delle mura ayyubidi del XII secolo."
+          ]
+        ],
+        "imageAlt": "Illustrazione artistica di «Parco al-Azhar» (immagine provvisoria, finché non lo fotograferemo noi)"
+      }
     },
     {
       "slug": "egypt-grand-mosque",
@@ -2185,27 +4594,42 @@
         {
           "src": "/media/grand-mosque/minarets-plaza.webp",
           "ar": "المئذنتين والقبة الرئيسية من الساحة",
-          "en": "The two minarets and main dome from the plaza"
+          "en": "The two minarets and main dome from the plaza",
+          "fr": "Les deux minarets et la coupole principale vus depuis l'esplanade",
+          "de": "Die beiden Minarette und die Hauptkuppel vom Vorplatz aus",
+          "it": "I due minareti e la cupola principale visti dalla piazza"
         },
         {
           "src": "/media/grand-mosque/chandelier.webp",
           "ar": "الثريا الكبيرة على شكل نجمة تحت القبة",
-          "en": "The large star-shaped chandelier under the dome"
+          "en": "The large star-shaped chandelier under the dome",
+          "fr": "Le grand lustre en forme d'étoile sous la coupole",
+          "de": "Der große sternförmige Kronleuchter unter der Kuppel",
+          "it": "Il grande lampadario a forma di stella sotto la cupola"
         },
         {
           "src": "/media/grand-mosque/mihrab.webp",
           "ar": "المحراب بزخارفه ونقوشه",
-          "en": "The decorated mihrab"
+          "en": "The decorated mihrab",
+          "fr": "Le mihrab décoré",
+          "de": "Der verzierte Mihrab",
+          "it": "Il mihrab decorato"
         },
         {
           "src": "/media/grand-mosque/minarets-low.webp",
           "ar": "المئذنتين من مستوى الأرض",
-          "en": "The two minarets seen from ground level"
+          "en": "The two minarets seen from ground level",
+          "fr": "Les deux minarets vus du sol",
+          "de": "Die beiden Minarette vom Boden aus gesehen",
+          "it": "I due minareti visti dal basso"
         },
         {
           "src": "/media/grand-mosque/from-road.webp",
           "ar": "المسجد من الطريق",
-          "en": "The mosque seen from the road"
+          "en": "The mosque seen from the road",
+          "fr": "La mosquée vue depuis la route",
+          "de": "Die Moschee von der Straße aus",
+          "it": "La moschea vista dalla strada"
         }
       ],
       "official": "",
@@ -2281,7 +4705,100 @@
       "geo": [
         30.0017,
         31.7547
-      ]
+      ],
+      "fr": {
+        "name": "La Grande Mosquée d'Égypte",
+        "area": "Centre culturel islamique d'Égypte, Nouvelle Capitale administrative",
+        "duration": "Environ 1 heure",
+        "intro": [
+          "La Grande Mosquée d'Égypte est le cœur du Centre culturel islamique d'Égypte, dans la Nouvelle Capitale administrative. Elle a été officiellement inaugurée en mars 2023 et compte parmi les plus grandes mosquées du monde.",
+          "Ses deux minarets géants encadrent la façade, et à l'intérieur est suspendu un immense lustre en forme d'étoile, présenté comme le plus grand du monde ; le mihrab et les murs sont couverts de sculptures et de calligraphie arabe."
+        ],
+        "highlights": [
+          "Les deux minarets géants",
+          "Le grand lustre sous la coupole",
+          "Le mihrab et les murs sculptés",
+          "La vaste esplanade devant la mosquée"
+        ],
+        "tips": [
+          "La mosquée est dans la Nouvelle Capitale : prévoyez-la comme une sortie à part ou combinez-la avec la mosquée al-Fattah al-Aleem",
+          "Tenue correcte ; les femmes doivent se couvrir les cheveux",
+          "Les horaires de visite peuvent changer : demandez à votre chauffeur ou vérifiez sur Google Maps avant d'y aller"
+        ],
+        "faq": [
+          [
+            "Est-ce la même que la mosquée al-Fattah al-Aleem ?",
+            "Non. Al-Fattah al-Aleem est une autre mosquée de la Nouvelle Capitale, avec quatre minarets ; la Grande Mosquée d'Égypte en a deux et fait partie du Centre culturel islamique d'Égypte."
+          ],
+          [
+            "Est-elle loin du centre du Caire ?",
+            "Oui, la Nouvelle Capitale se trouve à l'est du Caire ; il faut environ une heure de route selon la circulation."
+          ]
+        ],
+        "imageAlt": "Les deux minarets et la coupole principale de la Grande Mosquée d'Égypte vus depuis l'esplanade"
+      },
+      "de": {
+        "name": "Die Große Moschee Ägyptens",
+        "area": "Islamisches Kulturzentrum Ägyptens, Neue Verwaltungshauptstadt",
+        "duration": "Etwa 1 Stunde",
+        "intro": [
+          "Die Große Moschee Ägyptens ist das Herz des Islamischen Kulturzentrums Ägyptens in der Neuen Verwaltungshauptstadt. Sie wurde im März 2023 offiziell eröffnet und zählt zu den größten Moscheen der Welt.",
+          "Zwei riesige Minarette rahmen die Fassade ein, und innen hängt ein gewaltiger sternförmiger Kronleuchter, der als größter der Welt beschrieben wird; Mihrab und Wände sind mit Schnitzereien und arabischer Kalligrafie bedeckt."
+        ],
+        "highlights": [
+          "Die beiden riesigen Minarette",
+          "Der große Kronleuchter unter der Kuppel",
+          "Der Mihrab und die verzierten Wände",
+          "Der weite Vorplatz"
+        ],
+        "tips": [
+          "Die Moschee liegt in der Neuen Hauptstadt: Als eigenen Ausflug planen oder mit der al-Fattah-al-Aleem-Moschee verbinden",
+          "Angemessene Kleidung; Frauen sollten das Haar bedecken",
+          "Die Besuchszeiten können sich ändern: Fragen Sie Ihren Fahrer oder schauen Sie vorher in Google Maps nach"
+        ],
+        "faq": [
+          [
+            "Ist das dieselbe wie die al-Fattah-al-Aleem-Moschee?",
+            "Nein. Al-Fattah al-Aleem ist eine andere Moschee in der Neuen Hauptstadt mit vier Minaretten; die Große Moschee Ägyptens hat zwei und gehört zum Islamischen Kulturzentrum Ägyptens."
+          ],
+          [
+            "Ist sie weit vom Zentrum Kairos entfernt?",
+            "Ja, die Neue Hauptstadt liegt östlich von Kairo; je nach Verkehr fährt man etwa eine Stunde."
+          ]
+        ],
+        "imageAlt": "Die beiden Minarette und die Hauptkuppel der Großen Moschee Ägyptens vom Vorplatz aus"
+      },
+      "it": {
+        "name": "La Grande Moschea d'Egitto",
+        "area": "Centro Culturale Islamico d'Egitto, Nuova Capitale Amministrativa",
+        "duration": "Circa 1 ora",
+        "intro": [
+          "La Grande Moschea d'Egitto è il cuore del Centro Culturale Islamico d'Egitto, nella Nuova Capitale Amministrativa. È stata inaugurata ufficialmente nel marzo 2023 ed è tra le moschee più grandi del mondo.",
+          "I due minareti giganti incorniciano la facciata, e all'interno pende un enorme lampadario a forma di stella, descritto come il più grande del mondo; il mihrab e le pareti sono coperti di intagli e calligrafia araba."
+        ],
+        "highlights": [
+          "I due minareti giganti",
+          "Il grande lampadario sotto la cupola",
+          "Il mihrab e le pareti scolpite",
+          "L'ampia piazza davanti"
+        ],
+        "tips": [
+          "La moschea è nella Nuova Capitale: pianificatela come gita a sé o abbinatela alla Moschea di al-Fattah al-Aleem",
+          "Abbigliamento adeguato; le donne devono coprire i capelli",
+          "Gli orari di visita possono cambiare: chiedete al vostro autista o controllate Google Maps prima di andare"
+        ],
+        "faq": [
+          [
+            "È la stessa della Moschea di al-Fattah al-Aleem?",
+            "No. Al-Fattah al-Aleem è un'altra moschea della Nuova Capitale con quattro minareti; la Grande Moschea d'Egitto ne ha due e fa parte del Centro Culturale Islamico d'Egitto."
+          ],
+          [
+            "È lontana dal centro del Cairo?",
+            "Sì, la Nuova Capitale si trova a est del Cairo; il viaggio dura circa un'ora a seconda del traffico."
+          ]
+        ],
+        "imageAlt": "I due minareti e la cupola principale della Grande Moschea d'Egitto visti dalla piazza"
+      }
     },
     {
       "slug": "nativity-cathedral",
@@ -2293,22 +4810,34 @@
         {
           "src": "/media/cathedral/entrance.webp",
           "ar": "واجهة الكاتدرائية والمدخل بالأعمدة",
-          "en": "The cathedral front and colonnaded entrance"
+          "en": "The cathedral front and colonnaded entrance",
+          "fr": "La façade de la cathédrale et son entrée à colonnade",
+          "de": "Die Front der Kathedrale und der Eingang mit Säulengang",
+          "it": "La facciata della cattedrale e l'ingresso colonnato"
         },
         {
           "src": "/media/cathedral/dome.webp",
           "ar": "رسومات القبة الرئيسية من جوه",
-          "en": "The painted main dome from inside"
+          "en": "The painted main dome from inside",
+          "fr": "La coupole principale peinte vue de l'intérieur",
+          "de": "Die bemalte Hauptkuppel von innen",
+          "it": "La cupola principale dipinta vista dall'interno"
         },
         {
           "src": "/media/cathedral/apse.webp",
           "ar": "تفاصيل الرسومات والزخارف تحت القبة",
-          "en": "Painted details and carved arches under the dome"
+          "en": "Painted details and carved arches under the dome",
+          "fr": "Détails peints et arcs sculptés sous la coupole",
+          "de": "Bemalte Details und geschnitzte Bögen unter der Kuppel",
+          "it": "Dettagli dipinti e archi scolpiti sotto la cupola"
         },
         {
           "src": "/media/cathedral/icon.webp",
           "ar": "أيقونة القديسة بربارة وسط خشب محفور",
-          "en": "An icon of Saint Barbara framed in carved wood"
+          "en": "An icon of Saint Barbara framed in carved wood",
+          "fr": "Une icône de sainte Barbe dans un cadre en bois sculpté",
+          "de": "Eine Ikone der heiligen Barbara in einem geschnitzten Holzrahmen",
+          "it": "Un'icona di Santa Barbara in una cornice di legno intagliato"
         }
       ],
       "official": "",
@@ -2384,6 +4913,274 @@
       "geo": [
         29.9812,
         31.7209
+      ],
+      "fr": {
+        "name": "Cathédrale de la Nativité du Christ",
+        "area": "Nouvelle Capitale administrative",
+        "duration": "Environ 1 heure",
+        "intro": [
+          "La cathédrale de la Nativité du Christ, dans la Nouvelle Capitale administrative, a ouvert le 6 janvier 2019 et est présentée comme la plus grande cathédrale du Moyen-Orient.",
+          "À l'extérieur, on voit ses coupoles, son haut clocher et son entrée à colonnade ; à l'intérieur, la coupole principale est couverte d'icônes coptes colorées, avec du bois sculpté et des vitraux le long des murs."
+        ],
+        "highlights": [
+          "La coupole principale peinte",
+          "Le clocher",
+          "Icônes et boiseries sculptées",
+          "Les vitraux"
+        ],
+        "tips": [
+          "Combinez-la avec la Grande Mosquée d'Égypte lors de la même sortie dans la Nouvelle Capitale",
+          "Tenue correcte",
+          "Les horaires de visite peuvent changer : demandez à votre chauffeur ou vérifiez sur Google Maps avant d'y aller"
+        ],
+        "faq": [
+          [
+            "Est-ce la cathédrale Saint-Marc d'Abbassia ?",
+            "Non. Saint-Marc se trouve à Abbassia, au Caire ; la cathédrale de la Nativité est la nouvelle, dans la Nouvelle Capitale administrative."
+          ],
+          [
+            "Avec quoi la combiner ?",
+            "La Grande Mosquée d'Égypte est aussi dans la Nouvelle Capitale : vous pouvez voir les deux lors d'une même sortie avec votre chauffeur."
+          ]
+        ],
+        "imageAlt": "La cathédrale de la Nativité du Christ et son clocher"
+      },
+      "de": {
+        "name": "Christi-Geburt-Kathedrale",
+        "area": "Neue Verwaltungshauptstadt",
+        "duration": "Etwa 1 Stunde",
+        "intro": [
+          "Die Christi-Geburt-Kathedrale in der Neuen Verwaltungshauptstadt wurde am 6. Januar 2019 eröffnet und gilt als größte Kathedrale im Nahen Osten.",
+          "Außen sieht man ihre Kuppeln, den hohen Glockenturm und den Eingang mit Säulengang; innen ist die Hauptkuppel mit farbigen koptischen Ikonen bedeckt, entlang der Wände gibt es Holzschnitzereien und Buntglasfenster."
+        ],
+        "highlights": [
+          "Die bemalte Hauptkuppel",
+          "Der Glockenturm",
+          "Ikonen und Holzschnitzereien",
+          "Die Buntglasfenster"
+        ],
+        "tips": [
+          "Beim selben Ausflug in die Neue Hauptstadt mit der Großen Moschee Ägyptens verbinden",
+          "Angemessene Kleidung",
+          "Die Besuchszeiten können sich ändern: Fragen Sie Ihren Fahrer oder schauen Sie vorher in Google Maps nach"
+        ],
+        "faq": [
+          [
+            "Ist das die Markuskathedrale in Abbasiya?",
+            "Nein. Die Markuskathedrale steht in Abbasiya in Kairo; die Christi-Geburt-Kathedrale ist die neue in der Neuen Verwaltungshauptstadt."
+          ],
+          [
+            "Womit kann ich sie kombinieren?",
+            "Die Große Moschee Ägyptens liegt ebenfalls in der Neuen Hauptstadt, beide passen in einen Ausflug mit Ihrem Fahrer."
+          ]
+        ],
+        "imageAlt": "Die Christi-Geburt-Kathedrale mit ihrem Glockenturm"
+      },
+      "it": {
+        "name": "Cattedrale della Natività di Cristo",
+        "area": "Nuova Capitale Amministrativa",
+        "duration": "Circa 1 ora",
+        "intro": [
+          "La Cattedrale della Natività di Cristo nella Nuova Capitale Amministrativa è stata aperta il 6 gennaio 2019 ed è descritta come la cattedrale più grande del Medio Oriente.",
+          "All'esterno si vedono le cupole, l'alto campanile e l'ingresso colonnato; all'interno la cupola principale è coperta di icone copte colorate, con legni intagliati e vetrate lungo le pareti."
+        ],
+        "highlights": [
+          "La cupola principale dipinta",
+          "Il campanile",
+          "Icone e legni intagliati",
+          "Le vetrate"
+        ],
+        "tips": [
+          "Abbinatela alla Grande Moschea d'Egitto nella stessa gita alla Nuova Capitale",
+          "Abbigliamento adeguato",
+          "Gli orari di visita possono cambiare: chiedete al vostro autista o controllate Google Maps prima di andare"
+        ],
+        "faq": [
+          [
+            "È la Cattedrale di San Marco ad Abbasiya?",
+            "No. San Marco si trova ad Abbasiya, al Cairo; la Cattedrale della Natività è quella nuova nella Nuova Capitale Amministrativa."
+          ],
+          [
+            "Con cosa posso abbinarla?",
+            "Anche la Grande Moschea d'Egitto è nella Nuova Capitale, quindi potete vederle entrambe in una gita con il vostro autista."
+          ]
+        ],
+        "imageAlt": "La Cattedrale della Natività di Cristo e il suo campanile"
+      }
+    }
+  ],
+  "days": [
+    {
+      "id": "pyramids-gem",
+      "stops": [
+        "giza-pyramids",
+        "grand-egyptian-museum"
+      ],
+      "ar": [
+        "الأهرامات والمتحف المصري الكبير",
+        "الأهرامات وأبو الهول الصبح قبل الزحمة والحر، وبعدها المتحف الكبير اللي جنب الهضبة على طول."
+      ],
+      "en": [
+        "Pyramids & the Grand Egyptian Museum",
+        "The pyramids and the Sphinx in the morning, before the crowds and the heat, then the Grand Egyptian Museum right next to the plateau."
+      ],
+      "fr": [
+        "Pyramides et Grand Musée égyptien",
+        "Les pyramides et le Sphinx le matin, avant la foule et la chaleur, puis le Grand Musée égyptien juste à côté du plateau."
+      ],
+      "de": [
+        "Pyramiden und Großes Ägyptisches Museum",
+        "Morgens die Pyramiden und die Sphinx, vor dem Andrang und der Hitze, danach das Große Ägyptische Museum direkt neben dem Plateau."
+      ],
+      "it": [
+        "Piramidi e Grande Museo Egizio",
+        "Le piramidi e la Sfinge al mattino, prima della folla e del caldo, poi il Grande Museo Egizio proprio accanto all'altopiano."
+      ]
+    },
+    {
+      "id": "saqqara-dahshur-memphis",
+      "stops": [
+        "memphis",
+        "saqqara",
+        "dahshur"
+      ],
+      "ar": [
+        "ممفيس وسقارة ودهشور",
+        "يوم كلاسيكي جنوب الجيزة: تمثال رمسيس في ممفيس، وهرم زوسر ومقابر سقارة، وبعدها الهرم المنحني والأحمر في دهشور."
+      ],
+      "en": [
+        "Memphis, Saqqara & Dahshur",
+        "A classic day south of Giza: the Ramesses colossus at Memphis, Djoser's pyramid and the tombs of Saqqara, then the Bent and Red Pyramids at Dahshur."
+      ],
+      "fr": [
+        "Memphis, Saqqarah et Dahchour",
+        "Une journée classique au sud de Gizeh : le colosse de Ramsès à Memphis, la pyramide de Djéser et les tombeaux de Saqqarah, puis les pyramides rhomboïdale et rouge de Dahchour."
+      ],
+      "de": [
+        "Memphis, Sakkara und Dahschur",
+        "Ein klassischer Tag südlich von Gizeh: der Ramses-Koloss in Memphis, die Djoser-Pyramide und die Gräber von Sakkara, dann die Knick- und die Rote Pyramide in Dahschur."
+      ],
+      "it": [
+        "Menfi, Saqqara e Dahshur",
+        "Una giornata classica a sud di Giza: il colosso di Ramses a Menfi, la piramide di Djoser e le tombe di Saqqara, poi la Piramide Romboidale e la Piramide Rossa a Dahshur."
+      ]
+    },
+    {
+      "id": "islamic-cairo",
+      "stops": [
+        "cairo-citadel",
+        "muhammad-ali-mosque",
+        "sultan-hassan-mosque",
+        "al-rifai-mosque",
+        "al-azhar-mosque",
+        "al-muizz-street",
+        "khan-el-khalili"
+      ],
+      "ar": [
+        "القاهرة الإسلامية",
+        "القلعة وجامع محمد علي الصبح، وبعدها السلطان حسن والرفاعي تحتها، وبعدين الأزهر وشارع المعز، وتختم بالليل في خان الخليلي."
+      ],
+      "en": [
+        "Islamic Cairo",
+        "The Citadel and the Mosque of Muhammad Ali in the morning, Sultan Hassan and al-Rifa'i just below, then Al-Azhar and Al-Muizz Street, ending in Khan el-Khalili in the evening."
+      ],
+      "fr": [
+        "Le Caire islamique",
+        "La Citadelle et la mosquée de Méhémet Ali le matin, Sultan Hassan et al-Rifa'i juste en contrebas, puis al-Azhar et la rue al-Muizz, pour finir le soir à Khan el-Khalili."
+      ],
+      "de": [
+        "Islamisches Kairo",
+        "Morgens die Zitadelle und die Muhammad-Ali-Moschee, Sultan Hassan und al-Rifai direkt darunter, dann al-Azhar und die al-Muizz-Straße, und abends zum Abschluss Khan el-Khalili."
+      ],
+      "it": [
+        "Cairo islamica",
+        "La Cittadella e la Moschea di Muhammad Ali al mattino, il Sultano Hassan e al-Rifa'i proprio sotto, poi al-Azhar e Via al-Muizz, per finire la sera a Khan el-Khalili."
+      ]
+    },
+    {
+      "id": "old-cairo",
+      "stops": [
+        "nmec",
+        "hanging-church",
+        "coptic-museum",
+        "amr-ibn-al-as-mosque",
+        "manial-palace"
+      ],
+      "ar": [
+        "مصر القديمة والمتحف القومي للحضارة",
+        "قاعة المومياوات الملكية في متحف الحضارة، وبعدها مجمع الأديان: الكنيسة المعلقة والمتحف القبطي وجامع عمرو بن العاص، وتختم بقصر المنيل."
+      ],
+      "en": [
+        "Old Cairo & the Museum of Civilization",
+        "The Royal Mummies Hall at the NMEC, then the religious complex: the Hanging Church, the Coptic Museum and the Mosque of Amr ibn al-As, ending at Manial Palace."
+      ],
+      "fr": [
+        "Vieux Caire et Musée de la Civilisation",
+        "La salle des Momies royales au NMEC, puis le complexe religieux : l'Église suspendue, le Musée copte et la mosquée d'Amr ibn al-As, pour finir au palais de Manial."
+      ],
+      "de": [
+        "Alt-Kairo und Museum der Zivilisation",
+        "Die Halle der Königsmumien im NMEC, dann das religiöse Viertel: die Hängende Kirche, das Koptische Museum und die Amr-ibn-al-As-Moschee, zum Abschluss der Manial-Palast."
+      ],
+      "it": [
+        "Vecchio Cairo e Museo della Civiltà",
+        "La Sala delle Mummie Reali al NMEC, poi il complesso religioso: la Chiesa Sospesa, il Museo Copto e la Moschea di Amr ibn al-As, per finire al Palazzo di Manial."
+      ]
+    },
+    {
+      "id": "downtown-museums",
+      "stops": [
+        "egyptian-museum-tahrir",
+        "abdeen-palace",
+        "museum-of-islamic-art",
+        "bab-zuweila"
+      ],
+      "ar": [
+        "متاحف وسط البلد",
+        "المتحف المصري في التحرير، وقصر عابدين بمتاحفه، ومتحف الفن الإسلامي، وتطلع فوق باب زويلة تشوف القاهرة القديمة."
+      ],
+      "en": [
+        "Downtown museums",
+        "The Egyptian Museum in Tahrir, Abdeen Palace and its museums, the Museum of Islamic Art, then climb Bab Zuweila for the view over old Cairo."
+      ],
+      "fr": [
+        "Les musées du centre-ville",
+        "Le Musée égyptien de Tahrir, le palais d'Abdine et ses musées, le Musée d'art islamique, puis la montée à Bab Zuweila pour la vue sur le vieux Caire."
+      ],
+      "de": [
+        "Museen in der Innenstadt",
+        "Das Ägyptische Museum am Tahrir, der Abdeen-Palast mit seinen Museen, das Museum für Islamische Kunst und dann hinauf aufs Bab Zuweila für den Blick über das alte Kairo."
+      ],
+      "it": [
+        "I musei del centro",
+        "Il Museo Egizio di Piazza Tahrir, il Palazzo di Abdeen con i suoi musei, il Museo d'Arte Islamica, poi la salita su Bab Zuweila per la vista sul vecchio Cairo."
+      ]
+    },
+    {
+      "id": "new-capital",
+      "stops": [
+        "egypt-grand-mosque",
+        "nativity-cathedral"
+      ],
+      "ar": [
+        "العاصمة الإدارية الجديدة",
+        "مسجد مصر الكبير ومئذنتيه والنجفة الكبيرة، وكاتدرائية ميلاد المسيح وقبتها الملونة، في مشوار واحد شرق القاهرة."
+      ],
+      "en": [
+        "The New Administrative Capital",
+        "Egypt's Grand Mosque with its two minarets and great chandelier, and the Cathedral of the Nativity with its painted dome, on one trip east of Cairo."
+      ],
+      "fr": [
+        "La Nouvelle Capitale administrative",
+        "La Grande Mosquée d'Égypte, ses deux minarets et son grand lustre, et la cathédrale de la Nativité avec sa coupole peinte, en une seule sortie à l'est du Caire."
+      ],
+      "de": [
+        "Die Neue Verwaltungshauptstadt",
+        "Die Große Moschee Ägyptens mit ihren zwei Minaretten und dem großen Kronleuchter und die Christi-Geburt-Kathedrale mit ihrer bemalten Kuppel, in einem Ausflug östlich von Kairo."
+      ],
+      "it": [
+        "La Nuova Capitale Amministrativa",
+        "La Grande Moschea d'Egitto con i due minareti e il grande lampadario, e la Cattedrale della Natività con la cupola dipinta, in un'unica gita a est del Cairo."
       ]
     }
   ]

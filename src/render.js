@@ -643,7 +643,7 @@ function renderGallery(lang, c) {
   const base = (set.site_url || "").replace(/\/$/, "");
   const photos = c.library.filter(p => p.type !== "video"); /* videos live on the videos page */
   const imgOf = p => p.src || "/media/library/" + p.slug + ".webp", fullOf = p => p.full || imgOf(p);
-  const placeLink = p => p.place && (lang === "ar" || lang === "en") && (c.placePages.places || []).some(x => x.slug === p.place)
+  const placeLink = p => p.place && (c.placePages.places || []).some(x => x.slug === p.place)
     ? ' <a class="gal-place" href="/' + lang + '/guide/' + p.place + '/">' + esc(GAL_X[lang].place) + '</a>' : "";
   const cats = GAL_CATS.filter(k => photos.some(p => p.category === k));
   const chips = '<div class="gal-chips" role="group" aria-label="' + esc(GAL_X[lang].filter) + '"><button type="button" class="on" data-cat="">' + esc(GAL_X[lang].all) + ' <span>' + photos.length + '</span></button>'

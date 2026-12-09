@@ -1,9 +1,9 @@
-/* Guide phase 1: one page per top place (Arabic + English), a "My day" planner page, and the PWA files.
+/* Guide phase 1: one page per top place (all five site languages), a "My day" planner page, and the PWA files.
    Owner rule 2026-12-09: no ticket prices and no opening hours here; every page links to the official website instead. */
 "use strict";
 const { esc, ic, waLink } = require("./shared.js");
 
-const PP_LANGS = ["ar", "en"];
+const PP_LANGS = ["ar", "en", "fr", "de", "it"];
 const PP_UI = {
   ar: {
     guide: "دليل القاهرة والجيزة", home: "الرئيسية", duration: "مدة الزيارة", area: "المكان",
@@ -21,6 +21,8 @@ const PP_UI = {
     mdMsg: "مرحبًا {B}، دي الأماكن اللي عايز أزورها مع سواق خاص:", mdSaved: "متخزن على جهازك بس، من غير حساب.",
     install: "ثبّت الدليل على موبايلك", installHow: "من قايمة المتصفح اختار «إضافة إلى الشاشة الرئيسية».",
     mapTitle: "خريطة مزارات القاهرة والجيزة", mapIntro: "كل المزارات اللي في الدليل على خريطة واحدة. دوس على أي نقطة تشوف المكان وتفتح صفحته.", mapAll: "الكل", mapOpen: "صفحة المكان", mapLink: "شوف كل المزارات على الخريطة", mapOn: "شوفه على الخريطة", mapList: "كل الأماكن اللي على الخريطة", mapDesc: "خريطة تفاعلية لأهم {n} مزار في القاهرة والجيزة والعاصمة الإدارية، ولكل مكان صفحة فيها اللي تشوفه ونصايح الزيارة.",
+    sitesH: "المزارات اللي في الشارع", sitesSub: "بالترتيب من الشمال (باب الفتوح) للجنوب (باب زويلة)", galH: "صور من المكان", vidH: "فيديو من المكان", fullPage: "صفحة المكان كاملة",
+    daysH: "أيام جاهزة", daysSub: "اختار يوم، تشوف مشواره على الخريطة بالترتيب، وتحجزه بضغطة واحدة.", dayFull: "يوم كامل مع سواق خاص: 10 ساعات أو 120 كم", dayBook: "احجز اليوم ده على واتساب", dayAdd: "حطه في يومي", dayAdded: "اتحط في يومي ✓", dayLine: "الخط بيبيّن ترتيب الأماكن، مش الطريق بالظبط.", dayMsg: "مرحبًا {B}، عايز أحجز اليوم ده مع سواق خاص: {d}", showAll: "كل الأماكن", nearBtn: "أقرب الأماكن ليا", nearBusy: "بنحدد مكانك…", nearErr: "مقدرناش نعرف مكانك. اسمح للمتصفح بالموقع وجرّب تاني.", nearH: "أقرب الأماكن لمكانك", nearKm: "حوالي {k} كم (خط مستقيم)", nearYou: "إنت هنا", mydayMap: "يومي على الخريطة", mydayNone: "لسه مضفتش أماكن ليومك. دوس «حطه في يومي» على أي يوم جاهز، أو «ضيف ليومي» في صفحة أي مزار.", mdOnMap: "شوف يومي على الخريطة", stops: "{n} أماكن",
     types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "مصر القديمة", museum: "متحف", market: "سوق" }
   },
   en: {
@@ -39,13 +41,75 @@ const PP_UI = {
     mdMsg: "Hello {B}, these are the places I'd like to visit with a private driver:", mdSaved: "Saved on your device only, no account needed.",
     install: "Install the guide on your phone", installHow: "From your browser menu choose \u201cAdd to Home screen\u201d.",
     mapTitle: "Map of Cairo & Giza sights", mapIntro: "Every place in the guide on one map. Tap any pin to see the place and open its page.", mapAll: "All", mapOpen: "Place page", mapLink: "See all places on the map", mapOn: "See it on the map", mapList: "All places on the map", mapDesc: "Interactive map of the top {n} sights in Cairo, Giza and the New Capital, each with its own page: what to see and visiting tips.",
+    sitesH: "Sites along the street", sitesSub: "In order from north (Bab al-Futuh) to south (Bab Zuweila)", galH: "Photos from the visit", vidH: "Video from the visit", fullPage: "Full place page",
+    daysH: "Ready-made days", daysSub: "Pick a day, see its route on the map in order, and book it in one tap.", dayFull: "A full day with a private driver: 10 hours or 120 km", dayBook: "Book this day on WhatsApp", dayAdd: "Use as my day", dayAdded: "Set as my day ✓", dayLine: "The line shows the order of the places, not the exact road.", dayMsg: "Hello {B}, I'd like to book this day with a private driver: {d}", showAll: "All places", nearBtn: "Places near me", nearBusy: "Finding your location…", nearErr: "We couldn't get your location. Allow location in your browser and try again.", nearH: "Closest places to you", nearKm: "About {k} km (straight line)", nearYou: "You are here", mydayMap: "My day on the map", mydayNone: "You have not added places to your day yet. Tap “Use as my day” on a ready-made day, or “Add to my day” on any place page.", mdOnMap: "See my day on the map", stops: "{n} places",
     types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Old Cairo", museum: "Museum", market: "Bazaar" }
+  },
+  fr: {
+    guide: "Guide du Caire et de Gizeh", home: "Accueil", duration: "Durée de visite", area: "Où",
+    highlights: "À voir", tips: "Conseils pour la visite", faq: "Questions fréquentes", near: "Lieux proches à combiner",
+    add: "Ajouter à ma journée", added: "Dans ma journée ✓", myday: "Ma journée", maps: "Ouvrir dans Google Maps", official: "Site officiel",
+    note: "Les horaires et les prix des billets changent : vérifiez-les sur le site officiel avant d'y aller.",
+    noteNoOfficial: "Les horaires peuvent changer selon la saison et les fêtes : demandez à votre chauffeur ou vérifiez sur Google Maps avant d'y aller.",
+    ctaT: "Visiter {p} avec un chauffeur privé ?", ctaP: "Une voiture propre et climatisée, un chauffeur qui vous attend jusqu'à la fin de la visite, et un prix fixe convenu à l'avance.", ctaB: "Réserver sur WhatsApp",
+    msg: "Bonjour {B}, je souhaite réserver un chauffeur privé pour visiter {p}",
+    titleSfx: "Guide de visite", descTpl: "{p} ({a}) : que voir, durée de visite, conseils et lieux proches. Visitez avec un chauffeur privé de {B}.",
+    top: "Les {n} sites incontournables du Caire et de Gizeh", topSub: "Une page par lieu : que voir, combien de temps prévoir, conseils, et ajoutez-le à votre journée.",
+    mdTitle: "Ma journée au Caire", mdIntro: "Les lieux que vous avez ajoutés depuis le guide. Mettez-les dans l'ordre et envoyez-les à votre chauffeur sur WhatsApp.",
+    mdEmpty: "Vous n'avez encore ajouté aucun lieu. Ouvrez un lieu du guide et touchez « Ajouter à ma journée ».", mdBrowse: "Parcourir les lieux",
+    mdSend: "Envoyer ma journée sur WhatsApp", mdUp: "Monter", mdDown: "Descendre", mdRemove: "Retirer", mdClear: "Tout effacer",
+    mdMsg: "Bonjour {B}, voici les lieux que je souhaite visiter avec un chauffeur privé :", mdSaved: "Enregistré uniquement sur votre appareil, sans compte.",
+    install: "Installez le guide sur votre téléphone", installHow: "Dans le menu du navigateur, choisissez « Ajouter à l'écran d'accueil ».",
+    mapTitle: "Carte des sites du Caire et de Gizeh", mapIntro: "Tous les lieux du guide sur une seule carte. Touchez un repère pour voir le lieu et ouvrir sa page.", mapAll: "Tous", mapOpen: "Page du lieu", mapLink: "Voir tous les lieux sur la carte", mapOn: "Voir sur la carte", mapList: "Tous les lieux de la carte", mapDesc: "Carte interactive des {n} principaux sites du Caire, de Gizeh et de la Nouvelle Capitale, chacun avec sa page : que voir et conseils de visite.",
+    sitesH: "Les monuments de la rue", sitesSub: "Du nord (Bab al-Futuh) au sud (Bab Zuweila)", galH: "Photos de la visite", vidH: "Vidéo de la visite", fullPage: "Page complète du lieu",
+    daysH: "Journées toutes prêtes", daysSub: "Choisissez une journée, voyez son itinéraire dans l'ordre sur la carte et réservez-la en un geste.", dayFull: "Une journée complète avec chauffeur privé : 10 heures ou 120 km", dayBook: "Réserver cette journée sur WhatsApp", dayAdd: "En faire ma journée", dayAdded: "C'est ma journée ✓", dayLine: "La ligne montre l'ordre des lieux, pas la route exacte.", dayMsg: "Bonjour {B}, je souhaite réserver cette journée avec un chauffeur privé : {d}", showAll: "Tous les lieux", nearBtn: "Lieux près de moi", nearBusy: "Recherche de votre position…", nearErr: "Impossible d'obtenir votre position. Autorisez la localisation dans le navigateur et réessayez.", nearH: "Les lieux les plus proches de vous", nearKm: "Environ {k} km (à vol d'oiseau)", nearYou: "Vous êtes ici", mydayMap: "Ma journée sur la carte", mydayNone: "Vous n'avez pas encore ajouté de lieux. Touchez « En faire ma journée » sur une journée toute prête, ou « Ajouter à ma journée » sur la page d'un lieu.", mdOnMap: "Voir ma journée sur la carte", stops: "{n} lieux",
+    types: { pharaonic: "Égypte ancienne", islamic: "Le Caire islamique", coptic: "Vieux Caire", museum: "Musée", market: "Bazar" }
+  },
+  de: {
+    guide: "Kairo- und Gizeh-Reiseführer", home: "Startseite", duration: "Besuchsdauer", area: "Wo",
+    highlights: "Sehenswert", tips: "Tipps für den Besuch", faq: "Häufige Fragen", near: "In der Nähe, gut zu kombinieren",
+    add: "Zu meinem Tag", added: "In meinem Tag ✓", myday: "Mein Tag", maps: "In Google Maps öffnen", official: "Offizielle Website",
+    note: "Öffnungszeiten und Eintrittspreise ändern sich. Prüfen Sie sie vor dem Besuch auf der offiziellen Website.",
+    noteNoOfficial: "Die Zeiten können sich je nach Saison und an Feiertagen ändern. Fragen Sie Ihren Fahrer oder schauen Sie vorher in Google Maps nach.",
+    ctaT: "{p} mit privatem Fahrer besuchen?", ctaP: "Ein sauberes, klimatisiertes Auto und ein Fahrer, der wartet, bis Sie fertig sind, zu einem vorab vereinbarten Festpreis.", ctaB: "Über WhatsApp buchen",
+    msg: "Hallo {B}, ich möchte einen privaten Fahrer für einen Besuch von {p} buchen",
+    titleSfx: "Besucherführer", descTpl: "{p} ({a}): Sehenswertes, Besuchsdauer, Tipps und Orte in der Nähe. Besuchen Sie es mit einem privaten Fahrer von {B}.",
+    top: "Die {n} wichtigsten Sehenswürdigkeiten in Kairo und Gizeh", topSub: "Eine Seite pro Ort: was Sie sehen, wie lange Sie bleiben, Tipps, und fügen Sie ihn Ihrem Tag hinzu.",
+    mdTitle: "Mein Tag in Kairo", mdIntro: "Die Orte, die Sie aus dem Reiseführer hinzugefügt haben. Bringen Sie sie in eine Reihenfolge und schicken Sie sie Ihrem Fahrer per WhatsApp.",
+    mdEmpty: "Sie haben noch keinen Ort hinzugefügt. Öffnen Sie einen Ort im Reiseführer und tippen Sie auf „Zu meinem Tag“.", mdBrowse: "Orte ansehen",
+    mdSend: "Meinen Tag per WhatsApp senden", mdUp: "Nach oben", mdDown: "Nach unten", mdRemove: "Entfernen", mdClear: "Alle löschen",
+    mdMsg: "Hallo {B}, diese Orte möchte ich mit einem privaten Fahrer besuchen:", mdSaved: "Nur auf Ihrem Gerät gespeichert, kein Konto nötig.",
+    install: "Reiseführer auf dem Handy installieren", installHow: "Wählen Sie im Browsermenü „Zum Startbildschirm hinzufügen“.",
+    mapTitle: "Karte der Sehenswürdigkeiten in Kairo und Gizeh", mapIntro: "Alle Orte des Reiseführers auf einer Karte. Tippen Sie auf eine Markierung, um den Ort zu sehen und seine Seite zu öffnen.", mapAll: "Alle", mapOpen: "Zur Ortsseite", mapLink: "Alle Orte auf der Karte ansehen", mapOn: "Auf der Karte ansehen", mapList: "Alle Orte auf der Karte", mapDesc: "Interaktive Karte der {n} wichtigsten Sehenswürdigkeiten in Kairo, Gizeh und der Neuen Hauptstadt, jede mit eigener Seite: Sehenswertes und Besuchstipps.",
+    sitesH: "Die Bauwerke entlang der Straße", sitesSub: "Von Norden (Bab al-Futuh) nach Süden (Bab Zuweila)", galH: "Fotos vom Besuch", vidH: "Video vom Besuch", fullPage: "Ganze Ortsseite",
+    daysH: "Fertige Tagestouren", daysSub: "Wählen Sie einen Tag, sehen Sie die Route der Reihe nach auf der Karte und buchen Sie ihn mit einem Tipp.", dayFull: "Ein ganzer Tag mit privatem Fahrer: 10 Stunden oder 120 km", dayBook: "Diesen Tag per WhatsApp buchen", dayAdd: "Als meinen Tag nehmen", dayAdded: "Ist mein Tag ✓", dayLine: "Die Linie zeigt die Reihenfolge der Orte, nicht die genaue Straße.", dayMsg: "Hallo {B}, ich möchte diesen Tag mit einem privaten Fahrer buchen: {d}", showAll: "Alle Orte", nearBtn: "Orte in meiner Nähe", nearBusy: "Standort wird gesucht…", nearErr: "Ihr Standort konnte nicht ermittelt werden. Erlauben Sie den Standort im Browser und versuchen Sie es erneut.", nearH: "Die nächsten Orte zu Ihnen", nearKm: "Etwa {k} km (Luftlinie)", nearYou: "Sie sind hier", mydayMap: "Mein Tag auf der Karte", mydayNone: "Sie haben Ihrem Tag noch keine Orte hinzugefügt. Tippen Sie bei einer fertigen Tagestour auf „Als meinen Tag nehmen“ oder auf einer Ortsseite auf „Zu meinem Tag“.", mdOnMap: "Meinen Tag auf der Karte ansehen", stops: "{n} Orte",
+    types: { pharaonic: "Altes Ägypten", islamic: "Islamisches Kairo", coptic: "Alt-Kairo", museum: "Museum", market: "Basar" }
+  },
+  it: {
+    guide: "Guida del Cairo e di Giza", home: "Home", duration: "Durata della visita", area: "Dove",
+    highlights: "Da vedere", tips: "Consigli per la visita", faq: "Domande frequenti", near: "Luoghi vicini da abbinare",
+    add: "Aggiungi alla mia giornata", added: "Nella mia giornata ✓", myday: "La mia giornata", maps: "Apri in Google Maps", official: "Sito ufficiale",
+    note: "Orari e prezzi dei biglietti cambiano: controllali sul sito ufficiale prima di andare.",
+    noteNoOfficial: "Gli orari possono cambiare a seconda della stagione e delle feste: chiedi al tuo autista o controlla Google Maps prima di andare.",
+    ctaT: "Vuoi visitare {p} con un autista privato?", ctaP: "Un'auto pulita e climatizzata e un autista che ti aspetta fino alla fine della visita, a un prezzo fisso concordato in anticipo.", ctaB: "Prenota su WhatsApp",
+    msg: "Buongiorno {B}, vorrei prenotare un autista privato per visitare {p}",
+    titleSfx: "Guida alla visita", descTpl: "{p} ({a}): cosa vedere, quanto tempo serve, consigli e luoghi vicini. Visitalo con un autista privato di {B}.",
+    top: "I {n} luoghi da non perdere al Cairo e a Giza", topSub: "Una pagina per ogni luogo: cosa vedere, quanto tempo serve, consigli, e aggiungilo alla tua giornata.",
+    mdTitle: "La mia giornata al Cairo", mdIntro: "I luoghi che hai aggiunto dalla guida. Mettili in ordine e mandali al tuo autista su WhatsApp.",
+    mdEmpty: "Non hai ancora aggiunto nessun luogo. Apri un luogo della guida e tocca «Aggiungi alla mia giornata».", mdBrowse: "Sfoglia i luoghi",
+    mdSend: "Invia la mia giornata su WhatsApp", mdUp: "Su", mdDown: "Giù", mdRemove: "Rimuovi", mdClear: "Cancella tutto",
+    mdMsg: "Buongiorno {B}, questi sono i luoghi che vorrei visitare con un autista privato:", mdSaved: "Salvato solo sul tuo dispositivo, senza account.",
+    install: "Installa la guida sul telefono", installHow: "Dal menu del browser scegli «Aggiungi a schermata Home».",
+    mapTitle: "Mappa dei luoghi del Cairo e di Giza", mapIntro: "Tutti i luoghi della guida su un'unica mappa. Tocca un segnaposto per vedere il luogo e aprire la sua pagina.", mapAll: "Tutti", mapOpen: "Pagina del luogo", mapLink: "Vedi tutti i luoghi sulla mappa", mapOn: "Vedi sulla mappa", mapList: "Tutti i luoghi sulla mappa", mapDesc: "Mappa interattiva dei {n} luoghi principali del Cairo, di Giza e della Nuova Capitale, ognuno con la sua pagina: cosa vedere e consigli per la visita.",
+    sitesH: "I monumenti lungo la strada", sitesSub: "Da nord (Bab al-Futuh) a sud (Bab Zuweila)", galH: "Foto della visita", vidH: "Video della visita", fullPage: "Pagina completa del luogo",
+    daysH: "Giornate pronte", daysSub: "Scegli una giornata, vedi il percorso in ordine sulla mappa e prenotala con un tocco.", dayFull: "Una giornata intera con autista privato: 10 ore o 120 km", dayBook: "Prenota questa giornata su WhatsApp", dayAdd: "Usala come mia giornata", dayAdded: "È la mia giornata ✓", dayLine: "La linea mostra l'ordine dei luoghi, non la strada esatta.", dayMsg: "Buongiorno {B}, vorrei prenotare questa giornata con un autista privato: {d}", showAll: "Tutti i luoghi", nearBtn: "Luoghi vicino a me", nearBusy: "Ricerca della tua posizione…", nearErr: "Non siamo riusciti a trovare la tua posizione. Consenti la posizione nel browser e riprova.", nearH: "I luoghi più vicini a te", nearKm: "Circa {k} km (in linea d'aria)", nearYou: "Sei qui", mydayMap: "La mia giornata sulla mappa", mydayNone: "Non hai ancora aggiunto luoghi alla tua giornata. Tocca «Usala come mia giornata» su una giornata pronta, o «Aggiungi alla mia giornata» nella pagina di un luogo.", mdOnMap: "Vedi la mia giornata sulla mappa", stops: "{n} luoghi",
+    types: { pharaonic: "Antico Egitto", islamic: "Cairo islamica", coptic: "Vecchio Cairo", museum: "Museo", market: "Bazar" }
   }
 };
 
 const ppUrl = (lang, slug) => "/" + lang + "/guide/" + slug + "/";
-/* place pages exist only in ar + en: the fr/de/it language buttons go to that language's guide index */
-const otherLangs = html => html.replace(/href="\/(fr|de|it)\/guide\/[^"]+"/g, 'href="/$1/guide/"');
+/* place pages exist in all five site languages, so the header language buttons keep the same page */
+const otherLangs = html => html;
 const mapsUrl = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q + ", Egypt");
 
 /* small shared script: "add to my day" (localStorage), service worker registration */
@@ -101,10 +165,10 @@ function renderPlacePage(lang, c, p, h) {
     + '</div></section>'
     + '<section class="sec pp-body"><div class="wrap pp-grid"><article class="pp-main">'
     + T.intro.map(t => '<p>' + esc(t) + '</p>').join("")
-    + (p.sites && p.sites.length ? '<h2>' + esc((lang === "ar" ? "المزارات اللي في الشارع" : "Sites along the street") + " (" + p.sites.length + ")") + '</h2><p class="pp-sites-sub">' + esc(lang === "ar" ? "بالترتيب من الشمال (باب الفتوح) للجنوب (باب زويلة)" : "In order from north (Bab al-Futuh) to south (Bab Zuweila)") + '</p><ol class="pp-sites">' + p.sites.map(x => '<li><b>' + esc(x[lang][0]) + '</b><span>' + esc(x[lang][1]) + '</span></li>').join("") + '</ol>' : '')
+    + (p.sites && p.sites.length ? '<h2>' + esc(U.sitesH + " (" + p.sites.length + ")") + '</h2><p class="pp-sites-sub">' + esc(U.sitesSub) + '</p><ol class="pp-sites">' + p.sites.map(x => '<li><b>' + esc(x[lang][0]) + '</b><span>' + esc(x[lang][1]) + '</span></li>').join("") + '</ol>' : '')
     + '<h2>' + esc(U.highlights) + '</h2><ul class="pp-list">' + T.highlights.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
-    + (p.gallery && p.gallery.length ? '<h2>' + esc(lang === "ar" ? "صور من المكان" : "Photos from the visit") + '</h2><div class="pp-gal">' + p.gallery.map(g => '<a href="' + esc(g.src.replace(".webp", "-lg.webp")) + '" target="_blank" rel="noopener"><img src="' + esc(g.src) + '" alt="' + esc(g[lang]) + '" width="420" height="560" loading="lazy" decoding="async"><span>' + esc(g[lang]) + '</span></a>').join("") + '</div>' : '')
-    + (p.videos && p.videos.length ? '<h2>' + esc(lang === "ar" ? "فيديو من المكان" : "Video from the visit") + '</h2><div class="pp-vids">' + p.videos.map(v => '<video controls playsinline muted preload="none" width="360" height="640" poster="/media/' + esc(v) + '-poster-sm.webp" src="/media/' + esc(v) + '.mp4"></video>').join("") + '</div>' : '')
+    + (p.gallery && p.gallery.length ? '<h2>' + esc(U.galH) + '</h2><div class="pp-gal">' + p.gallery.map(g => '<a href="' + esc(g.src.replace(".webp", "-lg.webp")) + '" target="_blank" rel="noopener"><img src="' + esc(g.src) + '" alt="' + esc(g[lang]) + '" width="420" height="560" loading="lazy" decoding="async"><span>' + esc(g[lang]) + '</span></a>').join("") + '</div>' : '')
+    + (p.videos && p.videos.length ? '<h2>' + esc(U.vidH) + '</h2><div class="pp-vids">' + p.videos.map(v => '<video controls playsinline muted preload="none" width="360" height="640" poster="/media/' + esc(v) + '-poster-sm.webp" src="/media/' + esc(v) + '.mp4"></video>').join("") + '</div>' : '')
     + '<h2>' + esc(U.tips) + '</h2><ul class="pp-list pp-tips">' + T.tips.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
     + '<p class="pp-note">' + esc(p.official ? U.note : U.noteNoOfficial) + (p.official ? ' <a target="_blank" rel="noopener" href="' + esc(p.official) + '">' + esc(U.official) + '</a>' : '') + '</p>'
     + '<h2>' + esc(U.faq) + '</h2>' + T.faq.map(q => '<details class="pp-faq"><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>').join("")
@@ -120,7 +184,7 @@ function renderMyDayPage(lang, c, h) {
   const head = ppHead(lang, c, { title: U.mdTitle + " | " + brand, desc: U.mdIntro, path, noindex: true, alt: k => "/" + k + "/guide/my-day/", analyticsHead: h.analytics.head });
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(U.guide) + '</p><h1>' + esc(U.mdTitle) + '</h1><p class="sub">' + esc(U.mdIntro) + '</p><p class="pp-saved">' + esc(U.mdSaved) + '</p></div></section>'
     + '<section class="sec md-sec"><div class="wrap"><ol class="md-list" id="mdList"></ol><div class="md-empty" id="mdEmpty" hidden><p>' + esc(U.mdEmpty) + '</p><a class="v2-btn gold" href="/' + lang + '/guide/#top-places">' + esc(U.mdBrowse) + '</a></div>'
-    + '<div class="md-actions" id="mdActions" hidden><a class="v2-btn gold" id="mdSend" target="_blank" rel="noopener" href="#">' + ic("chat") + esc(U.mdSend) + '</a><button type="button" class="pp-btn" id="mdClear">' + esc(U.mdClear) + '</button></div>'
+    + '<div class="md-actions" id="mdActions" hidden><a class="v2-btn gold" id="mdSend" target="_blank" rel="noopener" href="#">' + ic("chat") + esc(U.mdSend) + '</a><a class="pp-btn" href="/' + lang + '/guide/map/#myday">' + ic("pin") + esc(U.mdOnMap) + '</a><button type="button" class="pp-btn" id="mdClear">' + esc(U.mdClear) + '</button></div>'
     + '<div class="md-install"><b>' + esc(U.install) + '</b><p>' + esc(U.installHow) + '</p></div></div></section>';
   const js = '<script>(function(){var P=' + JSON.stringify(data).replace(/</g, "\\u003c") + ',K="cv-myday",W=' + JSON.stringify("https://wa.me/" + String(set.whatsapp).replace(/\D/g, "") + "?text=") + ',M=' + JSON.stringify(U.mdMsg.split("{B}").join(brand))
     + ',L=' + JSON.stringify({ up: U.mdUp, down: U.mdDown, rm: U.mdRemove }) + ';var by={};P.forEach(function(p){by[p.s]=p});'
@@ -139,24 +203,62 @@ function renderMapPage(lang, c, h) {
   const U = PP_UI[lang], set = c.settings, ar = lang === "ar", brand = ar ? set.brand_ar : set.brand_latin;
   const path = "/" + lang + "/guide/map/", places = c.placePages.places.filter(p => p.geo);
   const base = (set.site_url || "").replace(/\/$/, "");
+  const bySlug = Object.fromEntries(places.map(p => [p.slug, p]));
+  const days = (c.placePages.days || []).map(d => ({ ...d, stops: d.stops.filter(s => bySlug[s]) })).filter(d => d.stops.length > 1);
   const ld = { "@context": "https://schema.org", "@type": "ItemList", name: U.mapTitle, itemListElement: places.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "TouristAttraction", name: p[lang].name, url: base + ppUrl(lang, p.slug), geo: { "@type": "GeoCoordinates", latitude: p.geo[0], longitude: p.geo[1] } } })) };
-  const head = ppHead(lang, c, { title: U.mapTitle + " | " + brand, desc: U.mapDesc.replace("{n}", places.length), path, alt: k => "/" + k + "/guide/map/", ld: [ld], analyticsHead: h.analytics.head })
+  const tripLd = days.map(d => ({ "@context": "https://schema.org", "@type": "TouristTrip", name: d[lang][0], description: d[lang][1], url: base + path + "#day-" + d.id, inLanguage: lang,
+    itinerary: { "@type": "ItemList", itemListElement: d.stops.map((s, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "TouristAttraction", name: bySlug[s][lang].name, url: base + ppUrl(lang, s) } })) } }));
+  const head = ppHead(lang, c, { title: U.mapTitle + " | " + brand, desc: U.mapDesc.replace("{n}", places.length), path, alt: k => "/" + k + "/guide/map/", ld: [ld].concat(tripLd), analyticsHead: h.analytics.head })
     .replace("</head>", '<link rel="stylesheet" href="/vendor/leaflet/leaflet.css"></head>');
   const types = Object.keys(U.types).filter(t => places.some(p => p.type === t));
   const data = places.map(p => ({ s: p.slug, t: p.type, n: p[lang].name, a: p[lang].area, d: p[lang].duration, u: ppUrl(lang, p.slug), i: p.card || "", g: p.geo }));
+  const dayWa = d => waLink(set.whatsapp, U.dayMsg.split("{B}").join(brand).split("{d}").join(d[lang][0]) + "\n" + d.stops.map((s, i) => (i + 1) + ". " + bySlug[s][lang].name).join("\n"));
+  const dayCards = days.map(d => '<article class="day-card" id="day-' + d.id + '"><h3>' + esc(d[lang][0]) + '</h3><p>' + esc(d[lang][1]) + '</p>'
+    + '<ol class="day-stops">' + d.stops.map(s => '<li><a href="' + ppUrl(lang, s) + '">' + esc(bySlug[s][lang].name) + '</a></li>').join("") + '</ol>'
+    + '<p class="day-full">' + ic("clock") + esc(U.dayFull) + '</p>'
+    + '<div class="day-btns"><button type="button" class="pp-btn day-show" data-day="' + d.id + '">' + ic("pin") + esc(U.mapOn) + '</button>'
+    + '<a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(dayWa(d)) + '">' + ic("chat") + esc(U.dayBook) + '</a>'
+    + '<button type="button" class="pp-btn day-use" data-day="' + d.id + '" data-done="' + esc(U.dayAdded) + '">' + ic("check") + '<span>' + esc(U.dayAdd) + '</span></button></div></article>').join("");
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(U.guide) + '</p><h1>' + esc(U.mapTitle) + '</h1><p class="sub">' + esc(U.mapIntro) + '</p></div></section>'
-    + '<section class="sec map-sec"><div class="wrap"><div class="gal-chips map-chips"><button type="button" class="on" data-t="">' + esc(U.mapAll) + ' <span>' + places.length + '</span></button>'
+    + (days.length ? '<section class="sec days-sec" id="days"><div class="wrap"><h2>' + esc(U.daysH) + '</h2><p class="sub">' + esc(U.daysSub) + '</p><div class="day-cards">' + dayCards + '</div></div></section>' : '')
+    + '<section class="sec map-sec" id="map"><div class="wrap"><div class="gal-chips map-chips"><button type="button" class="on" data-t="">' + esc(U.mapAll) + ' <span>' + places.length + '</span></button>'
     + types.map(t => '<button type="button" data-t="' + t + '"><i style="background:' + TYPE_COLORS[t] + '"></i>' + esc(U.types[t]) + ' <span>' + places.filter(p => p.type === t).length + '</span></button>').join("") + '</div>'
+    + '<div class="map-tools"><button type="button" class="pp-btn" id="mapNear">' + ic("pin") + '<span>' + esc(U.nearBtn) + '</span></button><button type="button" class="pp-btn" id="mapMyDay">' + ic("check") + esc(U.mydayMap) + ' <span data-myday-count></span></button></div>'
+    + '<div class="map-status" id="mapStatus" hidden><p><b id="mapStatusT"></b> <small id="mapStatusN"></small></p><button type="button" class="pp-btn" id="mapAll">' + esc(U.showAll) + '</button></div>'
     + '<div id="cvmap" class="cv-map" dir="ltr" role="region" aria-label="' + esc(U.mapTitle) + '"></div>'
+    + '<div class="map-near" id="mapNearBox" hidden><h2>' + esc(U.nearH) + '</h2><ol id="mapNearList"></ol></div>'
     + '<h2 class="map-list-h">' + esc(U.mapList) + '</h2><ol class="map-list">' + places.map(p => '<li data-t="' + p.type + '"><a href="' + ppUrl(lang, p.slug) + '"><i style="background:' + TYPE_COLORS[p.type] + '"></i><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + '</small></a></li>').join("") + '</ol></div></section>';
-  const js = '<script src="/vendor/leaflet/leaflet.js"></script><script>(function(){var P=' + JSON.stringify(data).replace(/</g, "\\u003c") + ',C=' + JSON.stringify(TYPE_COLORS) + ',O=' + JSON.stringify(U.mapOpen) + ',TY=' + JSON.stringify(U.types) + ';'
+  const S = { open: U.mapOpen, types: U.types, line: U.dayLine, stops: U.stops, near: U.nearBtn, busy: U.nearBusy, err: U.nearErr, km: U.nearKm, you: U.nearYou, myday: U.mydayMap, none: U.mydayNone, mdUrl: "/" + lang + "/guide/my-day/", mdLink: U.myday,
+    days: Object.fromEntries(days.map(d => [d.id, { n: d[lang][0], s: d.stops }])) };
+  const js = '<script src="/vendor/leaflet/leaflet.js"></script><script>(function(){var P=' + JSON.stringify(data).replace(/</g, "\\u003c") + ',C=' + JSON.stringify(TYPE_COLORS) + ',S=' + JSON.stringify(S).replace(/</g, "\\u003c") + ',TY=S.types,K="cv-myday";'
     + 'var map=L.map("cvmap",{scrollWheelZoom:false,tap:true});L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"&copy; <a href=\\"https://www.openstreetmap.org/copyright\\">OpenStreetMap</a>"}).addTo(map);'
     + 'function esc(x){return String(x).replace(/[&<>"]/g,function(ch){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[ch]})}'
-    + 'var M={},all=[];P.forEach(function(p){var ic=L.divIcon({className:"cv-pin",html:"<span style=\\"background:"+C[p.t]+"\\"></span>",iconSize:[26,26],iconAnchor:[13,26],popupAnchor:[0,-24]});'
-    + 'var m=L.marker(p.g,{icon:ic,title:p.n,alt:p.n}).bindPopup("<a class=\\"cv-pop\\" href=\\""+p.u+"\\">"+(p.i?"<img src=\\""+p.i+"\\" alt=\\"\\" width=\\"240\\" height=\\"180\\">":"")+"<small>"+esc(TY[p.t]||"")+"</small><b>"+esc(p.n)+"</b><span>"+esc(p.a)+" · "+esc(p.d)+"</span><em>"+esc(O)+"</em></a>",{maxWidth:260,minWidth:220});m.addTo(map);m._t=p.t;M[p.s]=m;all.push(m)});'
-    + 'var core=all.filter(function(m){return m.getLatLng().lng<31.5});function fit(list){if(list.length)map.fitBounds(L.featureGroup(list).getBounds().pad(0.08))}fit(core);setTimeout(function(){map.invalidateSize();if(!M[decodeURIComponent(location.hash.slice(1))])fit(core)},300);'
-    + 'var h=decodeURIComponent(location.hash.slice(1));if(M[h]){map.setView(M[h].getLatLng(),15);M[h].openPopup()}'
-    + 'document.querySelector(".map-chips").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle("on",x===b)});var t=b.getAttribute("data-t"),vis=[];all.forEach(function(m){var on=!t||m._t===t;if(on){m.addTo(map);vis.push(m)}else map.removeLayer(m)});document.querySelectorAll(".map-list li").forEach(function(li){li.hidden=!!t&&li.getAttribute("data-t")!==t});fit(t?vis:core)});'
+    + 'function pop(p){return "<a class=\\"cv-pop\\" href=\\""+p.u+"\\">"+(p.i?"<img src=\\""+p.i+"\\" alt=\\"\\" width=\\"240\\" height=\\"180\\">":"")+"<small>"+esc(TY[p.t]||"")+"</small><b>"+esc(p.n)+"</b><span>"+esc(p.a)+" · "+esc(p.d)+"</span><em>"+esc(S.open)+"</em></a>"}'
+    + 'var M={},by={},all=[];P.forEach(function(p){by[p.s]=p;var ic=L.divIcon({className:"cv-pin",html:"<span style=\\"background:"+C[p.t]+"\\"></span>",iconSize:[26,26],iconAnchor:[13,26],popupAnchor:[0,-24]});'
+    + 'var m=L.marker(p.g,{icon:ic,title:p.n,alt:p.n}).bindPopup(pop(p),{maxWidth:260,minWidth:220});m.addTo(map);m._t=p.t;M[p.s]=m;all.push(m)});'
+    + 'var core=all.filter(function(m){return m.getLatLng().lng<31.5});function fit(list){if(list.length)map.fitBounds(L.featureGroup(list).getBounds().pad(0.08),{maxZoom:16})}'
+    + 'var route=L.layerGroup().addTo(map),me=L.layerGroup().addTo(map),st=document.getElementById("mapStatus"),chips=document.querySelector(".map-chips");'
+    + 'function setChip(b){[].forEach.call(chips.children,function(x){x.classList.toggle("on",x===b)})}'
+    + 'function showAll(){route.clearLayers();st.hidden=true;setChip(chips.children[0]);all.forEach(function(m){m.addTo(map)});document.querySelectorAll(".map-list li").forEach(function(li){li.hidden=false});fit(core)}'
+    + 'function toMap(){var el=document.getElementById("cvmap"),r=el.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)el.scrollIntoView({behavior:"smooth",block:"center"})}'
+    + 'function draw(title,slugs,extra){slugs=slugs.filter(function(s){return by[s]});route.clearLayers();all.forEach(function(m){map.removeLayer(m)});setChip(null);var pts=[],mk=[];'
+    + 'slugs.forEach(function(s,i){var p=by[s];pts.push(p.g);var m=L.marker(p.g,{icon:L.divIcon({className:"cv-num",html:"<span style=\\"background:"+C[p.t]+"\\">"+(i+1)+"</span>",iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-14]}),title:p.n,alt:(i+1)+". "+p.n}).bindPopup(pop(p),{maxWidth:260,minWidth:220});route.addLayer(m);mk.push(m)});'
+    + 'if(pts.length>1)route.addLayer(L.polyline(pts,{color:"#103F49",weight:3,opacity:.8,dashArray:"6 8"}));'
+    + 'document.getElementById("mapStatusT").textContent=title;document.getElementById("mapStatusN").innerHTML=esc(S.stops.replace("{n}",slugs.length))+(pts.length>1?" · "+esc(S.line):"")+(extra||"");st.hidden=false;fit(mk);toMap()}'
+    + 'function showDay(id){var d=S.days[id];if(d)draw(d.n,d.s)}'
+    + 'function myday(){var a=[];try{a=JSON.parse(localStorage.getItem(K)||"[]")}catch(e){}a=a.filter(function(s){return by[s]});var link=" · <a href=\\""+S.mdUrl+"\\">"+esc(S.mdLink)+"</a>";'
+    + 'if(!a.length){route.clearLayers();document.getElementById("mapStatusT").textContent=S.myday;document.getElementById("mapStatusN").innerHTML=esc(S.none);st.hidden=false;return}draw(S.myday,a,link)}'
+    + 'fit(core);setTimeout(function(){map.invalidateSize();if(!route.getLayers().length&&!M[decodeURIComponent(location.hash.slice(1))])fit(core)},300);'
+    + 'var h=decodeURIComponent(location.hash.slice(1));if(M[h]){map.setView(M[h].getLatLng(),15);M[h].openPopup()}else if(h==="myday")myday();else if(h.indexOf("day-")===0)showDay(h.slice(4));'
+    + 'chips.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;route.clearLayers();st.hidden=true;setChip(b);var t=b.getAttribute("data-t"),vis=[];all.forEach(function(m){var on=!t||m._t===t;if(on){m.addTo(map);vis.push(m)}else map.removeLayer(m)});document.querySelectorAll(".map-list li").forEach(function(li){li.hidden=!!t&&li.getAttribute("data-t")!==t});fit(t?vis:core)});'
+    + 'document.getElementById("mapAll").addEventListener("click",showAll);document.getElementById("mapMyDay").addEventListener("click",myday);'
+    + 'document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".day-show");if(b){showDay(b.getAttribute("data-day"));return}b=e.target.closest&&e.target.closest(".day-use");if(b){var d=S.days[b.getAttribute("data-day")];try{localStorage.setItem(K,JSON.stringify(d.s))}catch(x){}b.querySelector("span").textContent=b.getAttribute("data-done");b.classList.add("on");document.querySelectorAll("[data-myday-count]").forEach(function(c){c.textContent="("+d.s.length+")"})}});'
+    + 'var nb=document.getElementById("mapNear");nb.addEventListener("click",function(){if(!navigator.geolocation){document.getElementById("mapNearList").innerHTML="<li class=\\"err\\">"+esc(S.err)+"</li>";document.getElementById("mapNearBox").hidden=false;return}var t=nb.querySelector("span");t.textContent=S.busy;nb.disabled=true;'
+    + 'navigator.geolocation.getCurrentPosition(function(pos){nb.disabled=false;t.textContent=S.near;var la=pos.coords.latitude,lo=pos.coords.longitude,R=6371,rad=Math.PI/180;'
+    + 'function km(g){var dl=(g[0]-la)*rad,dn=(g[1]-lo)*rad,x=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(la*rad)*Math.cos(g[0]*rad)*Math.sin(dn/2)*Math.sin(dn/2);return 2*R*Math.asin(Math.sqrt(x))}'
+    + 'var list=P.map(function(p){return{p:p,k:km(p.g)}}).sort(function(a,b){return a.k-b.k}).slice(0,5);showAll();me.clearLayers();var you=L.circleMarker([la,lo],{radius:9,color:"#fff",weight:3,fillColor:"#1a73e8",fillOpacity:1}).bindPopup(esc(S.you));me.addLayer(you);'
+    + 'document.getElementById("mapNearList").innerHTML=list.map(function(x){var k=x.k<10?x.k.toFixed(1):Math.round(x.k);return "<li><a href=\\""+x.p.u+"\\"><b>"+esc(x.p.n)+"</b><small>"+esc(S.km.replace("{k}",k))+"</small></a></li>"}).join("");document.getElementById("mapNearBox").hidden=false;'
+    + 'fit([you].concat(list.map(function(x){return M[x.p.s]})));toMap()},function(){nb.disabled=false;t.textContent=S.near;var bx=document.getElementById("mapNearBox");document.getElementById("mapNearList").innerHTML="<li class=\\"err\\">"+esc(S.err)+"</li>";bx.hidden=false},{enableHighAccuracy:false,timeout:12000,maximumAge:300000})});'
     + '})();</script>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide map-page">' + otherLangs(h.header("guide/map/")) + body + h.footer + h.waKit + '</div>' + h.analytics.body + PP_SCRIPT + js + '</body></html>';
 }
@@ -174,7 +276,7 @@ function topPlacesSection(lang, c) {
 function placePageFor(lang, c, nameEn) {
   if (!PP_LANGS.includes(lang) || !c.placePages) return null;
   const p = c.placePages.places.find(x => x.match === nameEn);
-  return p ? { url: ppUrl(lang, p.slug), label: lang === "ar" ? "صفحة المكان كاملة" : "Full place page" } : null;
+  return p ? { url: ppUrl(lang, p.slug), label: PP_UI[lang].fullPage } : null;
 }
 
 function pwaFiles(c) {
@@ -187,7 +289,7 @@ function pwaFiles(c) {
     + "self.addEventListener('install',e=>{self.skipWaiting()});\n"
     + "self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});\n"
     + "self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.origin!==location.origin)return;\n"
-    + " const page=r.mode==='navigate'&&/^\\/(ar|en)\\/guide\\//.test(u.pathname);const asset=/^\\/(assets|media\\/fonts|media\\/pwa)\\//.test(u.pathname);\n"
+    + " const page=r.mode==='navigate'&&/^\\/(ar|en|fr|de|it)\\/guide\\//.test(u.pathname);const asset=/^\\/(assets|media\\/fonts|media\\/pwa)\\//.test(u.pathname);\n"
     + " if(page){e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(V).then(c=>c.put(r,cp));return res}).catch(()=>caches.match(r)));return}\n"
     + " if(asset){e.respondWith(caches.match(r).then(hit=>hit||fetch(r).then(res=>{const cp=res.clone();caches.open(V).then(c=>c.put(r,cp));return res})))}});\n";
   return { manifest: JSON.stringify(manifest, null, 2), sw };
