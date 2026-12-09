@@ -1049,5 +1049,6 @@ function ppHelpers(lang, c) {
 }
 const renderPlace = (lang, c, p) => PP.renderPlacePage(lang, c, p, ppHelpers(lang, c));
 const renderMyDay = (lang, c) => PP.renderMyDayPage(lang, c, ppHelpers(lang, c));
+const renderGuideMap = (lang, c) => PP.renderMapPage(lang, c, ppHelpers(lang, c));
 
-module.exports = { renderPlace, renderMyDay, renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
+module.exports = { renderPlace, renderMyDay, renderGuideMap, renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
