@@ -1,7 +1,7 @@
 {
   "en": {
     "title": "Private Driver in Cairo | Cairo Voyage",
-    "description": "Private car with driver in Cairo: 8 hours for $80 (120 km) or 12 hours for $100 (140 km). Driver, fuel and taxes included. Book on WhatsApp.",
+    "description": "Private car with driver in Cairo for a full day: 10 hours or 120 km, from $70 a day. Driver, fuel and taxes included. Book on WhatsApp.",
     "h1": "Private driver in Cairo",
     "intro": "A private car and a professional driver for 10 hours or 120 km. Driver, fuel and taxes included.",
     "headers": [
@@ -54,13 +54,13 @@
       ]
     ],
     "cta": "Book on WhatsApp",
-    "msg": "Hello {B}, I'd like a private driver in Cairo: 8 hours or 12 hours. Date: ...",
+    "msg": "Hello {B}, I'd like a private driver in Cairo for a full day (10 hours). Date: ...",
     "offer": "",
     "offer_link": "See offers"
   },
   "ar": {
     "title": "سائق خاص باليوم في القاهرة | رحلة القاهرة",
-    "description": "عربية بسواق خاص في القاهرة: 8 ساعات بـ 80$ (120 كم) أو 12 ساعة بـ 100$ (140 كم). السائق والبنزين والضريبة شاملين. احجز على واتساب.",
+    "description": "عربية بسواق خاص في القاهرة ليوم كامل: 10 ساعات أو 120 كم، من 70$ في اليوم. السواق والبنزين والضريبة شامل. احجز على واتساب.",
     "h1": "سائق خاص باليوم في القاهرة",
     "intro": "عربية مكيفة وسواق محترف لمدة 10 ساعات أو 120 كم. السعر شامل السائق والبنزين والضريبة.",
     "headers": [
@@ -113,13 +113,13 @@
       ]
     ],
     "cta": "احجز على واتساب",
-    "msg": "مرحبًا {B}، عايز سواق خاص في القاهرة: 8 ساعات أو 12 ساعة. التاريخ: ...",
+    "msg": "مرحبًا {B}، عايز سواق خاص في القاهرة ليوم كامل (10 ساعات). التاريخ: ...",
     "offer": "",
     "offer_link": "شوف العروض"
   },
   "fr": {
     "title": "Chauffeur privé au Caire | Cairo Voyage",
-    "description": "Voiture avec chauffeur au Caire : 8 heures pour 80 $ (120 km) ou 12 heures pour 100 $ (140 km). Chauffeur, carburant et taxes inclus. Réservez sur WhatsApp.",
+    "description": "Voiture avec chauffeur au Caire pour la journée : 10 heures ou 120 km, à partir de 70 $ par jour. Chauffeur, carburant et taxes inclus. Réservez sur WhatsApp.",
     "h1": "Chauffeur privé au Caire",
     "intro": "Voiture privée et chauffeur professionnel pour 10 heures ou 120 km. Chauffeur, carburant et taxes inclus.",
     "headers": [
@@ -130,22 +130,22 @@
     "rows": [
       [
         "Geely Okavango",
-        "80 €",
+        "80 $",
         "7 places"
       ],
       [
         "Jetour X70 Plus",
-        "70 €",
+        "70 $",
         "7 places"
       ],
       [
         "Jetour X90 Plus",
-        "90 €",
+        "90 $",
         "7 places"
       ],
       [
         "Jetour T2",
-        "100 €",
+        "100 $",
         "5 places"
       ]
     ],
@@ -172,13 +172,13 @@
       ]
     ],
     "cta": "Réserver sur WhatsApp",
-    "msg": "Bonjour {B}, je souhaite un chauffeur privé au Caire : 8 heures ou 12 heures. Date : ...",
-    "offer": "Offre de novembre : Jetour T2 à 90 € au lieu de 100 € pour 10 heures ou 120 km.",
+    "msg": "Bonjour {B}, je souhaite un chauffeur privé au Caire pour une journée (10 heures). Date : ...",
+    "offer": "",
     "offer_link": "Voir les offres"
   },
   "de": {
     "title": "Privatfahrer in Kairo | Cairo Voyage",
-    "description": "Auto mit Fahrer in Kairo: 8 Stunden für 80 $ (120 km) oder 12 Stunden für 100 $ (140 km). Fahrer, Kraftstoff und Steuern inklusive. Buchung per WhatsApp.",
+    "description": "Auto mit Fahrer in Kairo für einen ganzen Tag: 10 Stunden oder 120 km, ab 70 $ pro Tag. Fahrer, Kraftstoff und Steuern inklusive. Buchung per WhatsApp.",
     "h1": "Privatfahrer in Kairo",
     "intro": "Privatauto und professioneller Fahrer für 10 Stunden oder 120 km. Fahrer, Kraftstoff und Steuern inklusive.",
     "headers": [
@@ -189,22 +189,22 @@
     "rows": [
       [
         "Geely Okavango",
-        "80 €",
+        "80 $",
         "7 Sitze"
       ],
       [
         "Jetour X70 Plus",
-        "70 €",
+        "70 $",
         "7 Sitze"
       ],
       [
         "Jetour X90 Plus",
-        "90 €",
+        "90 $",
         "7 Sitze"
       ],
       [
         "Jetour T2",
-        "100 €",
+        "100 $",
         "5 Sitze"
       ]
     ],
@@ -231,13 +231,13 @@
       ]
     ],
     "cta": "Per WhatsApp buchen",
-    "msg": "Hallo {B}, ich möchte einen Privatfahrer in Kairo: 8 oder 12 Stunden. Datum: ...",
+    "msg": "Hallo {B}, ich möchte einen Privatfahrer in Kairo für einen ganzen Tag (10 Stunden). Datum: ...",
     "offer": "",
     "offer_link": "Angebote ansehen"
   },
   "it": {
     "title": "Autista privato al Cairo | Cairo Voyage",
-    "description": "Auto con autista al Cairo: 8 ore per 80 $ (120 km) o 12 ore per 100 $ (140 km). Autista, carburante e tasse inclusi. Prenota su WhatsApp.",
+    "description": "Auto con autista al Cairo per un'intera giornata: 10 ore o 120 km, da 70 $ al giorno. Autista, carburante e tasse inclusi. Prenota su WhatsApp.",
     "h1": "Autista privato al Cairo",
     "intro": "Auto privata e autista professionista per 10 ore o 120 km. Autista, carburante e tasse inclusi.",
     "headers": [
@@ -248,22 +248,22 @@
     "rows": [
       [
         "Geely Okavango",
-        "80 €",
+        "80 $",
         "7 posti"
       ],
       [
         "Jetour X70 Plus",
-        "70 €",
+        "70 $",
         "7 posti"
       ],
       [
         "Jetour X90 Plus",
-        "90 €",
+        "90 $",
         "7 posti"
       ],
       [
         "Jetour T2",
-        "100 €",
+        "100 $",
         "5 posti"
       ]
     ],
@@ -290,8 +290,8 @@
       ]
     ],
     "cta": "Prenota su WhatsApp",
-    "msg": "Ciao {B}, vorrei un autista privato al Cairo: 8 ore o 12 ore. Data: ...",
-    "offer": "Offerta di novembre: Jetour T2 a 90 € invece di 100 € per 10 ore o 120 km.",
+    "msg": "Ciao {B}, vorrei un autista privato al Cairo per un'intera giornata (10 ore). Data: ...",
+    "offer": "",
     "offer_link": "Vedi le offerte"
   }
 }
