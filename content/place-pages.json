@@ -1990,6 +1990,109 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "egypt-grand-mosque",
+      "match": "Egypt's Grand Mosque",
+      "type": "islamic",
+      "image": "/media/place-grand-mosque.webp",
+      "imageTall": true,
+      "gallery": [
+        {
+          "src": "/media/grand-mosque/minarets-plaza.webp",
+          "ar": "المئذنتين والقبة الرئيسية من الساحة",
+          "en": "The two minarets and main dome from the plaza"
+        },
+        {
+          "src": "/media/grand-mosque/chandelier.webp",
+          "ar": "الثريا الكبيرة على شكل نجمة تحت القبة",
+          "en": "The large star-shaped chandelier under the dome"
+        },
+        {
+          "src": "/media/grand-mosque/mihrab.webp",
+          "ar": "المحراب بزخارفه ونقوشه",
+          "en": "The decorated mihrab"
+        },
+        {
+          "src": "/media/grand-mosque/minarets-low.webp",
+          "ar": "المئذنتين من مستوى الأرض",
+          "en": "The two minarets seen from ground level"
+        },
+        {
+          "src": "/media/grand-mosque/from-road.webp",
+          "ar": "المسجد من الطريق",
+          "en": "The mosque seen from the road"
+        }
+      ],
+      "official": "",
+      "maps": "Egypt Islamic Cultural Center Grand Mosque New Administrative Capital",
+      "near": [
+        "muhammad-ali-mosque",
+        "al-azhar-mosque",
+        "baron-empain-palace"
+      ],
+      "ar": {
+        "name": "مسجد مصر الكبير",
+        "area": "مركز مصر الثقافي الإسلامي، العاصمة الإدارية",
+        "duration": "حوالي ساعة",
+        "imageAlt": "مئذنتين مسجد مصر الكبير والقبة الرئيسية من الساحة",
+        "intro": [
+          "مسجد مصر الكبير هو قلب مركز مصر الثقافي الإسلامي في العاصمة الإدارية الجديدة. افتتح رسمياً في مارس 2023، وبيعتبر من أكبر مساجد العالم.",
+          "أول حاجة بتلفت نظرك المئذنتين العملاقتين قدام الواجهة، وجوه المسجد ثريا ضخمة على شكل نجمة بتتوصف إنها الأكبر في العالم، والمحراب والحيطان مليانة نقوش وخط عربي."
+        ],
+        "highlights": [
+          "المئذنتين العملاقتين",
+          "الثريا الكبيرة تحت القبة",
+          "المحراب والنقوش",
+          "الساحة الواسعة قدام المسجد"
+        ],
+        "tips": [
+          "المسجد في العاصمة الإدارية، فخطط له مشوار لوحده أو مع مسجد الفتاح العليم",
+          "البس لبس محتشم، والستات تغطي شعرها",
+          "مواعيد الزيارة ممكن تتغير، فاسأل السواق أو راجع خرائط جوجل قبل ما تروح"
+        ],
+        "faq": [
+          [
+            "ده نفس مسجد الفتاح العليم؟",
+            "لأ. الفتاح العليم مسجد تاني في العاصمة الإدارية وله 4 مآذن، أما مسجد مصر الكبير فله مئذنتين وهو جزء من مركز مصر الثقافي الإسلامي."
+          ],
+          [
+            "بعيد عن وسط القاهرة؟",
+            "أيوه، العاصمة الإدارية شرق القاهرة، والمشوار بالعربية حوالي ساعة حسب الزحمة."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Egypt's Grand Mosque",
+        "area": "Egypt's Islamic Cultural Center, New Administrative Capital",
+        "duration": "About 1 hour",
+        "imageAlt": "The two minarets and main dome of Egypt's Grand Mosque from the plaza",
+        "intro": [
+          "Egypt's Grand Mosque is the heart of Egypt's Islamic Cultural Center in the New Administrative Capital. It was officially opened in March 2023 and ranks among the largest mosques in the world.",
+          "Its two giant minarets frame the façade, and inside hangs a huge star-shaped chandelier described as the largest in the world, while the mihrab and walls are covered in carving and Arabic calligraphy."
+        ],
+        "highlights": [
+          "The two giant minarets",
+          "The great chandelier under the dome",
+          "The mihrab and carved walls",
+          "The wide plaza in front"
+        ],
+        "tips": [
+          "The mosque is in the New Capital, so plan it as its own trip or pair it with al-Fattah al-Aleem Mosque",
+          "Dress modestly; women should cover their hair",
+          "Visiting times can change, so ask your driver or check Google Maps before you go"
+        ],
+        "faq": [
+          [
+            "Is this the same as al-Fattah al-Aleem Mosque?",
+            "No. Al-Fattah al-Aleem is another mosque in the New Capital with four minarets; Egypt's Grand Mosque has two and is part of Egypt's Islamic Cultural Center."
+          ],
+          [
+            "Is it far from central Cairo?",
+            "Yes, the New Capital lies east of Cairo; the drive is about an hour depending on traffic."
+          ]
+        ]
+      }
     }
   ]
 }
