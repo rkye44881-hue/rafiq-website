@@ -1,6 +1,42 @@
 {
   "photos": [
     {
+      "slug": "car-jetour-t2-video-20s",
+      "category": "cars",
+      "type": "video",
+      "caption": {
+        "ar": "فيديو: جيتور T2 من عربياتنا",
+        "en": "Video: our Jetour T2",
+        "fr": "Vidéo : notre Jetour T2",
+        "de": "Video: unser Jetour T2",
+        "it": "Video: la nostra Jetour T2"
+      }
+    },
+    {
+      "slug": "car-fleet-video-20s",
+      "category": "cars",
+      "type": "video",
+      "caption": {
+        "ar": "فيديو: جيلي أوكافانجو وجيتور X90 Plus عند المتحف المصري الكبير",
+        "en": "Video: Geely Okavango and Jetour X90 Plus at the Grand Egyptian Museum",
+        "fr": "Vidéo : Geely Okavango et Jetour X90 Plus au Grand Musée égyptien",
+        "de": "Video: Geely Okavango und Jetour X90 Plus am Großen Ägyptischen Museum",
+        "it": "Video: Geely Okavango e Jetour X90 Plus al Grande Museo Egizio"
+      }
+    },
+    {
+      "slug": "car-highlights-video-20s",
+      "category": "cars",
+      "type": "video",
+      "caption": {
+        "ar": "فيديو: عربياتنا في 20 ثانية",
+        "en": "Video: our cars in 20 seconds",
+        "fr": "Vidéo : nos voitures en 20 secondes",
+        "de": "Video: unsere Autos in 20 Sekunden",
+        "it": "Video: le nostre auto in 20 secondi"
+      }
+    },
+    {
       "slug": "jetour-t2-cairo-tower-front",
       "category": "cars",
       "caption": {
