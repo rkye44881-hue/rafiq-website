@@ -95,11 +95,12 @@ function renderPlacePage(lang, c, p, h) {
     + '<a class="pp-btn" target="_blank" rel="noopener" href="' + esc(mapsUrl(p.maps)) + '">' + ic("pin") + esc(U.maps) + '</a>'
     + (p.official ? '<a class="pp-btn" target="_blank" rel="noopener" href="' + esc(p.official) + '">' + ic("copy") + esc(U.official) + '</a>' : '')
     + '<a class="pp-btn pp-myday" href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></div></div>'
-    + (p.image ? '<figure class="pp-pic' + (p.imageTall ? ' tall' : '') + '"><img src="' + esc(p.image) + '" alt="' + esc(T.imageAlt || T.name) + '" width="' + (p.imageTall ? 600 : 800) + '" height="' + (p.imageTall ? 900 : 600) + '" fetchpriority="high" decoding="async">' + (T.imageAlt ? '<figcaption>' + esc(T.imageAlt) + '</figcaption>' : '') + '</figure>' : '')
+    + (p.image ? '<figure class="pp-pic' + (p.imageTall ? ' tall' : '') + '"><img src="' + esc(p.image) + '" alt="' + esc(T.imageAlt || T.name) + '" width="' + (p.imageTall ? 750 : 800) + '" height="' + (p.imageTall ? 1000 : 600) + '" fetchpriority="high" decoding="async">' + (T.imageAlt ? '<figcaption>' + esc(T.imageAlt) + '</figcaption>' : '') + '</figure>' : '')
     + '</div></section>'
     + '<section class="sec pp-body"><div class="wrap pp-grid"><article class="pp-main">'
     + T.intro.map(t => '<p>' + esc(t) + '</p>').join("")
     + '<h2>' + esc(U.highlights) + '</h2><ul class="pp-list">' + T.highlights.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
+    + (p.gallery && p.gallery.length ? '<h2>' + esc(lang === "ar" ? "صور من المكان" : "Photos from the visit") + '</h2><div class="pp-gal">' + p.gallery.map(g => '<a href="' + esc(g.src.replace(".webp", "-lg.webp")) + '" target="_blank" rel="noopener"><img src="' + esc(g.src) + '" alt="' + esc(g[lang]) + '" width="420" height="560" loading="lazy" decoding="async"><span>' + esc(g[lang]) + '</span></a>').join("") + '</div>' : '')
     + '<h2>' + esc(U.tips) + '</h2><ul class="pp-list pp-tips">' + T.tips.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
     + '<p class="pp-note">' + esc(p.official ? U.note : U.noteNoOfficial) + (p.official ? ' <a target="_blank" rel="noopener" href="' + esc(p.official) + '">' + esc(U.official) + '</a>' : '') + '</p>'
     + '<h2>' + esc(U.faq) + '</h2>' + T.faq.map(q => '<details class="pp-faq"><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>').join("")

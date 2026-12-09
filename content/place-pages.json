@@ -150,7 +150,49 @@
         ],
         "imageAlt": "The statue of Ramesses II in the Grand Hall of the Grand Egyptian Museum"
       },
-      "imageTall": true
+      "imageTall": true,
+      "gallery": [
+        {
+          "src": "/media/gem/hall.webp",
+          "ar": "تمثال رمسيس الثاني والسقف الشبكي في البهو العظيم",
+          "en": "Ramesses II and the lattice roof of the Grand Hall"
+        },
+        {
+          "src": "/media/gem/seated-colossus.webp",
+          "ar": "تمثال ملكي جالس ضخم من الجرانيت",
+          "en": "A huge seated royal statue in granite"
+        },
+        {
+          "src": "/media/gem/black-sphinx.webp",
+          "ar": "تمثال أبو الهول من الحجر الأسود",
+          "en": "A sphinx carved in black stone"
+        },
+        {
+          "src": "/media/gem/triad.webp",
+          "ar": "تمثال ثلاثي من الجرانيت",
+          "en": "A granite group statue of three figures"
+        },
+        {
+          "src": "/media/gem/painted-statue.webp",
+          "ar": "تمثال ملوّن لا تزال ألوانه ظاهرة",
+          "en": "A painted statue that keeps its colours"
+        },
+        {
+          "src": "/media/gem/bronze-cat.webp",
+          "ar": "تمثال قطة من البرونز",
+          "en": "A bronze cat statue"
+        },
+        {
+          "src": "/media/gem/royal-head.webp",
+          "ar": "رأس ملكي من الحجر الرملي",
+          "en": "A royal head in sandstone"
+        },
+        {
+          "src": "/media/gem/gilded-mask.webp",
+          "ar": "غطاء تابوت بوجه مذهّب",
+          "en": "A coffin lid with a gilded face"
+        }
+      ]
     },
     {
       "slug": "egyptian-museum-tahrir",
