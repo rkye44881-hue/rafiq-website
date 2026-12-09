@@ -3257,7 +3257,7 @@
             "المتحف القبطي، وكنيسة أبو سرجة، ومعبد بن عزرا، ومسجد عمرو بن العاص."
           ]
         ],
-        "imageAlt": "رسم فني توضيحي لـالكنيسة المعلقة (صورة مؤقتة لحد ما نصوّره بنفسنا)"
+        "imageAlt": "الكنيسة المعلقة في مصر القديمة: البرجين والبلكونة الخشب فوق المدخل"
       },
       "en": {
         "name": "The Hanging Church",
@@ -3287,10 +3287,9 @@
             "The Coptic Museum, the Church of St. Sergius, the Ben Ezra Synagogue and the Mosque of Amr ibn al-As."
           ]
         ],
-        "imageAlt": "Artistic illustration of The Hanging Church (temporary, until we photograph it ourselves)"
+        "imageAlt": "The Hanging Church in Old Cairo: its twin towers and the wooden balcony above the entrance"
       },
       "imageTall": false,
-      "imageAi": true,
       "card": "/media/place-hanging-church-card.webp",
       "geo": [
         30.0053,
@@ -3324,7 +3323,7 @@
             "Le Musée copte, l'église Saint-Serge, la synagogue Ben Ezra et la mosquée d'Amr ibn al-As."
           ]
         ],
-        "imageAlt": "Illustration artistique de « L'Église suspendue » (image provisoire, en attendant de le photographier nous-mêmes)"
+        "imageAlt": "L'Église suspendue au Vieux Caire : ses deux tours et le balcon en bois au-dessus de l'entrée"
       },
       "de": {
         "name": "Die Hängende Kirche",
@@ -3354,7 +3353,7 @@
             "Das Koptische Museum, die Kirche St. Sergius, die Ben-Esra-Synagoge und die Amr-ibn-al-As-Moschee."
           ]
         ],
-        "imageAlt": "Künstlerische Illustration: Die Hängende Kirche (vorläufiges Bild, bis wir es selbst fotografieren)"
+        "imageAlt": "Die Hängende Kirche in Alt-Kairo: die zwei Türme und der Holzbalkon über dem Eingang"
       },
       "it": {
         "name": "La Chiesa Sospesa",
@@ -3384,8 +3383,61 @@
             "Il Museo Copto, la Chiesa di San Sergio, la Sinagoga Ben Ezra e la Moschea di Amr ibn al-As."
           ]
         ],
-        "imageAlt": "Illustrazione artistica di «La Chiesa Sospesa» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+        "imageAlt": "La Chiesa Sospesa al Cairo Vecchio: le due torri e il balcone in legno sopra l'ingresso"
+      },
+      "gallery": [
+        {
+          "src": "/media/hanging/guest-front.webp",
+          "ar": "ساحة الكنيسة المعلقة والسلم المؤدي للمدخل",
+          "en": "The Hanging Church courtyard and the stairway up to the entrance",
+          "fr": "La cour de l'Église suspendue et l'escalier menant à l'entrée",
+          "de": "Der Hof der Hängenden Kirche und die Treppe zum Eingang",
+          "it": "Il cortile della Chiesa Sospesa e la scalinata verso l'ingresso"
+        },
+        {
+          "src": "/media/hanging/church-inside.webp",
+          "ar": "من جوه كنيسة قبطية في مجمع الأديان: حامل أيقونات خشب مشغول",
+          "en": "Inside a Coptic church in the Religions Complex: a carved wooden sanctuary screen",
+          "fr": "Dans une église copte du complexe religieux : une clôture de sanctuaire en bois sculpté",
+          "de": "In einer koptischen Kirche im Religionskomplex: eine geschnitzte hölzerne Altarwand",
+          "it": "In una chiesa copta del complesso religioso: un'iconostasi in legno intagliato"
+        },
+        {
+          "src": "/media/hanging/girdle-relic.webp",
+          "ar": "صندوق ذخائر مكتوب عليه: جزء من زنار القديسة العذراء مريم",
+          "en": "A relic case labelled: a part of Saint Virgin Mary's girdle",
+          "fr": "Un reliquaire portant l'inscription : une partie de la ceinture de la Vierge Marie",
+          "de": "Ein Reliquienschrein mit der Aufschrift: ein Teil des Gürtels der Jungfrau Maria",
+          "it": "Un reliquiario con la scritta: una parte della cintura della Vergine Maria"
+        },
+        {
+          "src": "/media/hanging/cross-relic.webp",
+          "ar": "صندوق ذخائر مكتوب عليه: جزء من خشبة الصليب المقدس وجزء من حجر القبر المقدس",
+          "en": "A relic case labelled: a part of the Holy Cross and a part of the Holy Tomb stones",
+          "fr": "Un reliquaire portant l'inscription : une partie de la Sainte Croix et des pierres du Saint-Sépulcre",
+          "de": "Ein Reliquienschrein mit der Aufschrift: ein Teil des Heiligen Kreuzes und der Steine des Heiligen Grabes",
+          "it": "Un reliquiario con la scritta: una parte della Santa Croce e delle pietre del Santo Sepolcro"
+        },
+        {
+          "src": "/media/hanging/ben-ezra.webp",
+          "ar": "معبد بن عزرا في نفس المجمع: الأعمدة والأقواس المخططة",
+          "en": "Ben Ezra Synagogue in the same complex: columns and striped arches",
+          "fr": "La synagogue Ben Ezra dans le même complexe : colonnes et arcs rayés",
+          "de": "Die Ben-Esra-Synagoge im selben Komplex: Säulen und gestreifte Bögen",
+          "it": "La sinagoga di Ben Ezra nello stesso complesso: colonne e archi a strisce"
+        },
+        {
+          "src": "/media/hanging/old-prints.webp",
+          "ar": "صور قديمة لمصر معروضة للبيع في مصر القديمة",
+          "en": "Old photo prints of Egypt for sale in Old Cairo",
+          "fr": "De vieilles photos de l'Égypte en vente au Vieux Caire",
+          "de": "Alte Fotodrucke von Ägypten zum Verkauf in Alt-Kairo",
+          "it": "Vecchie stampe fotografiche dell'Egitto in vendita al Cairo Vecchio"
+        }
+      ],
+      "videos": [
+        "hanging-church-video"
+      ]
     },
     {
       "slug": "amr-ibn-al-as-mosque",

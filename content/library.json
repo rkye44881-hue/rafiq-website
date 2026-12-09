@@ -1254,6 +1254,138 @@
         "de": "Jetour X90 Plus, Heckansicht",
         "it": "Jetour X90 Plus, vista posteriore"
       }
+    },
+    {
+      "slug": "place-hanging-church",
+      "category": "cairo",
+      "place": "hanging-church",
+      "src": "/media/place-hanging-church.webp",
+      "full": "/media/hanging/facade-lg.webp",
+      "caption": {
+        "ar": "الكنيسة المعلقة في مصر القديمة: البرجين والبلكونة الخشب فوق المدخل",
+        "en": "The Hanging Church in Old Cairo: its twin towers and the wooden balcony above the entrance",
+        "fr": "L'Église suspendue au Vieux Caire : ses deux tours et le balcon en bois au-dessus de l'entrée",
+        "de": "Die Hängende Kirche in Alt-Kairo: die zwei Türme und der Holzbalkon über dem Eingang",
+        "it": "La Chiesa Sospesa al Cairo Vecchio: le due torri e il balcone in legno sopra l'ingresso"
+      }
+    },
+    {
+      "slug": "place-hanging-church-guest-front",
+      "category": "cairo",
+      "place": "hanging-church",
+      "src": "/media/hanging/guest-front.webp",
+      "full": "/media/hanging/guest-front-lg.webp",
+      "caption": {
+        "ar": "الكنيسة المعلقة · ساحة الكنيسة المعلقة والسلم المؤدي للمدخل",
+        "en": "The Hanging Church · The Hanging Church courtyard and the stairway up to the entrance",
+        "fr": "L'Église suspendue · La cour de l'Église suspendue et l'escalier menant à l'entrée",
+        "de": "Die Hängende Kirche · Der Hof der Hängenden Kirche und die Treppe zum Eingang",
+        "it": "La Chiesa Sospesa · Il cortile della Chiesa Sospesa e la scalinata verso l'ingresso"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-hanging-church-church-inside",
+      "category": "cairo",
+      "place": "hanging-church",
+      "src": "/media/hanging/church-inside.webp",
+      "full": "/media/hanging/church-inside-lg.webp",
+      "caption": {
+        "ar": "الكنيسة المعلقة · من جوه كنيسة قبطية في مجمع الأديان: حامل أيقونات خشب مشغول",
+        "en": "The Hanging Church · Inside a Coptic church in the Religions Complex: a carved wooden sanctuary screen",
+        "fr": "L'Église suspendue · Dans une église copte du complexe religieux : une clôture de sanctuaire en bois sculpté",
+        "de": "Die Hängende Kirche · In einer koptischen Kirche im Religionskomplex: eine geschnitzte hölzerne Altarwand",
+        "it": "La Chiesa Sospesa · In una chiesa copta del complesso religioso: un'iconostasi in legno intagliato"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-hanging-church-girdle-relic",
+      "category": "cairo",
+      "place": "hanging-church",
+      "src": "/media/hanging/girdle-relic.webp",
+      "full": "/media/hanging/girdle-relic-lg.webp",
+      "caption": {
+        "ar": "الكنيسة المعلقة · صندوق ذخائر مكتوب عليه: جزء من زنار القديسة العذراء مريم",
+        "en": "The Hanging Church · A relic case labelled: a part of Saint Virgin Mary's girdle",
+        "fr": "L'Église suspendue · Un reliquaire portant l'inscription : une partie de la ceinture de la Vierge Marie",
+        "de": "Die Hängende Kirche · Ein Reliquienschrein mit der Aufschrift: ein Teil des Gürtels der Jungfrau Maria",
+        "it": "La Chiesa Sospesa · Un reliquiario con la scritta: una parte della cintura della Vergine Maria"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-hanging-church-cross-relic",
+      "category": "cairo",
+      "place": "hanging-church",
+      "src": "/media/hanging/cross-relic.webp",
+      "full": "/media/hanging/cross-relic-lg.webp",
+      "caption": {
+        "ar": "الكنيسة المعلقة · صندوق ذخائر مكتوب عليه: جزء من خشبة الصليب المقدس وجزء من حجر القبر المقدس",
+        "en": "The Hanging Church · A relic case labelled: a part of the Holy Cross and a part of the Holy Tomb stones",
+        "fr": "L'Église suspendue · Un reliquaire portant l'inscription : une partie de la Sainte Croix et des pierres du Saint-Sépulcre",
+        "de": "Die Hängende Kirche · Ein Reliquienschrein mit der Aufschrift: ein Teil des Heiligen Kreuzes und der Steine des Heiligen Grabes",
+        "it": "La Chiesa Sospesa · Un reliquiario con la scritta: una parte della Santa Croce e delle pietre del Santo Sepolcro"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-hanging-church-ben-ezra",
+      "category": "cairo",
+      "place": "hanging-church",
+      "src": "/media/hanging/ben-ezra.webp",
+      "full": "/media/hanging/ben-ezra-lg.webp",
+      "caption": {
+        "ar": "الكنيسة المعلقة · معبد بن عزرا في نفس المجمع: الأعمدة والأقواس المخططة",
+        "en": "The Hanging Church · Ben Ezra Synagogue in the same complex: columns and striped arches",
+        "fr": "L'Église suspendue · La synagogue Ben Ezra dans le même complexe : colonnes et arcs rayés",
+        "de": "Die Hängende Kirche · Die Ben-Esra-Synagoge im selben Komplex: Säulen und gestreifte Bögen",
+        "it": "La Chiesa Sospesa · La sinagoga di Ben Ezra nello stesso complesso: colonne e archi a strisce"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-hanging-church-old-prints",
+      "category": "cairo",
+      "place": "hanging-church",
+      "src": "/media/hanging/old-prints.webp",
+      "full": "/media/hanging/old-prints-lg.webp",
+      "caption": {
+        "ar": "الكنيسة المعلقة · صور قديمة لمصر معروضة للبيع في مصر القديمة",
+        "en": "The Hanging Church · Old photo prints of Egypt for sale in Old Cairo",
+        "fr": "L'Église suspendue · De vieilles photos de l'Égypte en vente au Vieux Caire",
+        "de": "Die Hängende Kirche · Alte Fotodrucke von Ägypten zum Verkauf in Alt-Kairo",
+        "it": "La Chiesa Sospesa · Vecchie stampe fotografiche dell'Egitto in vendita al Cairo Vecchio"
+      },
+      "strip": false
+    },
+    {
+      "slug": "hanging-church-video",
+      "category": "cairo",
+      "type": "video",
+      "date": "2026-12-09",
+      "seconds": 4,
+      "caption": {
+        "ar": "فيديو: الكنيسة المعلقة",
+        "en": "Video: the Hanging Church",
+        "fr": "Vidéo : l'Église suspendue",
+        "de": "Video: die Hängende Kirche",
+        "it": "Video: la Chiesa Sospesa"
+      },
+      "title": {
+        "ar": "واجهة الكنيسة المعلقة في مصر القديمة",
+        "en": "The Hanging Church facade in Old Cairo",
+        "fr": "La façade de l'Église suspendue au Vieux Caire",
+        "de": "Die Fassade der Hängenden Kirche in Alt-Kairo",
+        "it": "La facciata della Chiesa Sospesa al Cairo Vecchio"
+      },
+      "desc": {
+        "ar": "لقطة قصيرة للكنيسة المعلقة في مجمع الأديان: البرجين والبلكونة الخشب والسلم المزدحم بالزوار. زورها مع سواق خاص من رحلة القاهرة.",
+        "en": "A short clip of the Hanging Church in the Religions Complex: the twin towers, the wooden balcony and the busy stairway. Visit it with a private driver from Cairo Voyage.",
+        "fr": "Un court extrait de l'Église suspendue dans le complexe religieux : les deux tours, le balcon en bois et l'escalier animé. Visitez-la avec un chauffeur privé de Cairo Voyage.",
+        "de": "Ein kurzer Clip der Hängenden Kirche im Religionskomplex: die zwei Türme, der Holzbalkon und die belebte Treppe. Besuchen Sie sie mit einem Privatfahrer von Cairo Voyage.",
+        "it": "Una breve clip della Chiesa Sospesa nel complesso religioso: le due torri, il balcone in legno e la scalinata affollata. Visitala con un autista privato di Cairo Voyage."
+      }
     }
   ]
 }
