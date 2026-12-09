@@ -8,6 +8,19 @@ const PP = require("./place-pages.js");
 const LANGS = ["ar", "en", "fr", "de", "it"];
 const LANG_BTN = { ar: "ع", en: "EN", fr: "FR", de: "DE", it: "IT" };
 const HTML_LANG = { ar: "ar", en: "en", fr: "fr", de: "de", it: "it" };
+/* hero search: the service words and day trips open guide pages too (owner 2026-12-09: every result leads into the guide, not WhatsApp) */
+const heroWhereUrls = lang => ["/" + lang + "/guide/#ch-17", PP.ppUrl(lang, "giza-pyramids"), "/" + lang + "/north-coast/", "/" + lang + "/guide/map/#days"];
+const HERO_TOUR_URL = { giza: l => PP.ppUrl(l, "giza-pyramids"), gem: l => PP.ppUrl(l, "grand-egyptian-museum"), old: l => "/" + l + "/guide/map/#day-islamic-cairo", alex: l => "/" + l + "/guide/#ch-15", sahel: l => "/" + l + "/north-coast/", fayoum: l => "/" + l + "/guide/#ch-15" };
+const heroTourUrl = (lang, id) => (HERO_TOUR_URL[id] || (l => "/" + l + "/guide/map/#days"))(lang);
+/* hero search: a place opens its own guide page when it has one, otherwise the guide searched for its name */
+const ppSlugByName = c => { const m = {}; ((c.placePages && c.placePages.places) || []).forEach(p => { m[p.match] = p.slug; m[p.en.name] = p.slug; }); return m; };
+const ppPageFor = (c, p) => { const s = ppSlugByName(c)[p.name_en]; return s ? c.placePages.places.find(x => x.slug === s) : null; };
+const placeUrl = (lang, c, p) => { const s = ppSlugByName(c)[p.name_en]; return s ? PP.ppUrl(lang, s) : "/" + lang + "/guide/?q=" + encodeURIComponent(lang === "ar" ? p.name_ar : p.name_en); };
+const guidePagesNotInPlaces = (lang, c) => { const m = ppSlugByName(c), used = new Set(Object.values(c.places).flat().filter(p => p.visible).map(p => m[p.name_en]).filter(Boolean));
+  return ((c.placePages && c.placePages.places) || []).filter(p => !used.has(p.slug)).map(p => ({ n: p[lang].name, a: lang === "ar" ? "" : p.ar.name, area: p[lang].area, u: PP.ppUrl(lang, p.slug) })); };
+const GUIDE_HERO = { ar: ["تصفّح الدليل السياحي", "خريطة المزارات"], en: ["Browse the visitor guide", "Map of the sights"], fr: ["Parcourir le guide", "Carte des sites"], de: ["Zum Reiseführer", "Karte der Sehenswürdigkeiten"], it: ["Sfoglia la guida", "Mappa dei luoghi"] };
+const GUIDE_NAV = { ar: ["الدليل السياحي", "الخريطة"], en: ["Guide", "Map"], fr: ["Guide", "Carte"], de: ["Reiseführer", "Karte"], it: ["Guida", "Mappa"] };
+const guideNavLinks = lang => '<a class="nav-guide" href="/' + lang + '/guide/">' + esc(GUIDE_NAV[lang][0]) + '</a>';
 const NAV_IDS = ["s-services", "s-explore", "s-cities", "s-fleet", "s-steps", "s-faq", "s-contact"];
 const SVC_ICONS = { driver: "wheel", airport: "plane", yourday: "compass", tours: "pyramid", intercity: "route" };
 const CAT_ICONS = { villages: "pin", hotels: "bed", restaurants: "fork", beaches: "wave", events: "music", trips: "route", museums: "museum", sites: "pyramid", mosques: "mosque", malls: "bag", parks: "tree", markets: "lamp", tours: "compass" };
@@ -203,7 +216,7 @@ function siteHeader(lang, c, pagePath, extra) {
   const { MM, navM, mmLinks } = menuDrawer(lang, c, pre);
   const langs = '<div class="langs" role="group" aria-label="Language">' + LANGS.map(k => '<a class="lang-pick" href="/' + k + '/' + pagePath + '" hreflang="' + k + '" aria-current="' + (k === lang) + '">' + LANG_BTN[k] + '</a>').join("") + '</div>';
   const navHead = '<div class="nav-head"><span class="nav-brand">' + esc(ar ? set.brand_ar : set.brand_latin) + '</span><button class="nav-x" type="button" aria-label="' + esc(L.menu) + '">&#10005;</button></div>';
-  const list = '<div class="nav-list">' + MM.items.map((it, i) => '<a href="' + mmLinks[i] + '">' + esc(it[0]) + '</a>').join("") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + '</div>';
+  const list = '<div class="nav-list">' + MM.items.map((it, i) => '<a href="' + mmLinks[i] + '">' + esc(it[0]) + '</a>').join("") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + guideNavLinks(lang) + '</div>';
   return '<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a>' + cairoClock(lang)
     + '<nav class="nav" id="nav">' + navHead + navM + list + '<div class="nav-langs">' + langs + '</div></nav>' + langs + (extra || "") + menuButton(L) + '</div></header><script src="/assets/nav.js?v=' + c.version + '" defer></script>';
 }
@@ -259,7 +272,7 @@ function renderPage(lang, c, page) {
       + '<a class="nav-tile" href="/' + lang + '/north-coast/"><span class="nt-ic" aria-hidden="true">&#8962;</span><b>' + esc(sahelLinkText) + '</b></a></div>';
     const { MM, navM, mmLinks } = menuDrawer(lang, c, pre);
     const navHead = '<div class="nav-head"><span class="nav-brand">' + esc(lang === "ar" ? set.brand_ar : set.brand_latin) + '</span><button class="nav-x" type="button" aria-label="' + esc(L.menu) + '">&#10005;</button></div>';
-    const nav = '<nav class="nav" id="nav">' + navHead + tiles + navM + '<div class="nav-list">' + L.nav.map((n, i) => '<a href="' + pre + '#' + NAV_IDS[i] + '">' + esc(n) + '</a>').join("") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + '</div><div class="nav-langs">' + langs + '</div></nav>';
+    const nav = '<nav class="nav" id="nav">' + navHead + tiles + navM + '<div class="nav-list">' + L.nav.map((n, i) => '<a href="' + pre + '#' + NAV_IDS[i] + '">' + esc(n) + '</a>').join("") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + guideNavLinks(lang) + '</div><div class="nav-langs">' + langs + '</div></nav>';
     return '<header class="hdr" id="hdr"><div class="wrap">' + logo + '<span class="hdr-clock" id="cairoClock" data-lang="' + (ar ? 'ar-EG' : lang) + '" title="' + esc(V5[lang].cairo) + '" hidden><small>' + esc(V5[lang].cairo) + '</small><b></b></span>' + nav + langs
       + '<a class="btn btn-acc btn-wa-h" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a>'
       + '<button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="' + esc(L.menu) + '"><span class="mb-bars" aria-hidden="true"><i></i><i></i><i></i></span></button></div></header>';
@@ -341,6 +354,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
     + '<div class="v2-ctas"><a class="v2-btn dark" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
     + '<div class="v2-search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="v2q" type="search" autocomplete="off" placeholder="' + esc(V.searchPh) + '" aria-label="' + esc(V.searchPh) + '" data-empty="' + esc(V.searchWa) + '"><div class="v2-qr" id="v2qr" hidden></div></div>'
+    + '<p class="v2-guide-links"><a href="/' + lang + '/guide/">' + ic("list") + esc(GUIDE_HERO[lang][0]) + '</a><a href="/' + lang + '/guide/map/">' + ic("pin") + esc(GUIDE_HERO[lang][1]) + '</a></p>'
     + '<div class="v2-happy"><span class="v2-faces">' + [1, 2, 3].map(i => '<img src="/media/home/client-' + i + '.webp" alt="" width="60" height="60">').join("") + '</span><span>' + cnt + '<small>' + esc(V.clients) + '</small></span>' + (set.tripadvisor_rating ? '<a class="v2-ta-chip" href="#s-reviews"><b>' + taNum(set.tripadvisor_rating) + '</b><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><small>' + esc(V5[lang].ta) + '</small></a>' : '') + '</div>'
     + '<h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p></div>'
     + '<div class="v2-cards">'
@@ -534,8 +548,10 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
   } : {
     lang, brand, whatsapp: set.whatsapp, labels: L,
     categories: X.categories,
-    places: Object.fromEntries(Object.entries(c.places).map(([k, list]) => [k, list.filter(p => p.visible).map(p => ({ n: ar ? p.name_ar : p.name_en, a: ar ? "" : p.name_ar, area: ar ? p.area_ar : p.area_en, g: p.governorate, t: p.type || "", img: p.image || "" }))])),
-    tours: c.tours.filter(t => t.visible).map(t => ({ n: t["title_" + lang], d: t["desc_" + lang], h: t.hours, price: t.price || "", city: (X.cities.find(x => x.id === t.city) || {}).name || "", img: t.image || "" }))
+    places: Object.fromEntries(Object.entries(c.places).map(([k, list]) => [k, list.filter(p => p.visible).map(p => { const pg = ppPageFor(c, p); return { n: pg ? pg[lang].name : ar ? p.name_ar : p.name_en, a: ar ? "" : p.name_ar, area: pg ? pg[lang].area : ar ? p.area_ar : p.area_en, g: p.governorate, t: p.type || "", img: p.image || "", u: placeUrl(lang, c, p) }; })])),
+    pages: guidePagesNotInPlaces(lang, c),
+    whereU: heroWhereUrls(lang),
+    tours: c.tours.filter(t => t.visible).map(t => ({ u: heroTourUrl(lang, t.id), n: t["title_" + lang], d: t["desc_" + lang], h: t.hours, price: t.price || "", city: (X.cities.find(x => x.id === t.city) || {}).name || "", img: t.image || "" }))
   };
 
   const base = (set.site_url || "").replace(/\/$/, "");
@@ -578,7 +594,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + weeklySec() + v2Fleet() + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
-    + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
+    + (!sahel && !offersPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
 }
 
 /* ---------- one guide page: Cairo & Giza places, tips, services (no attraction prices) ---------- */
@@ -739,7 +755,7 @@ function renderReviews(lang, c) {
   const cards = c.reviews.map(r => {
     const who = (r.name ? esc(r.name) : esc({ ar: "عميل", en: "Client", fr: "Client", de: "Kunde", it: "Cliente" }[lang])) + (r.city ? " · " + esc(r.city) : "");
     const ttl = pick(r.title), tx = r.transcript && (r.transcript[lang] || r.transcript.en);
-    return '<figure class="rev-card"><video src="/media/reviews/' + esc(r.video) + '.mp4" poster="/media/reviews/' + esc(r.video) + '-poster.webp" controls playsinline preload="none" aria-label="' + (ttl ? esc(ttl) : who) + '"></video>'
+    return '<figure class="rev-card"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="/media/reviews/' + esc(r.video) + '.mp4" poster="/media/reviews/' + esc(r.video) + '-poster.webp" controls playsinline preload="none" aria-label="' + (ttl ? esc(ttl) : who) + '"></video>'
       + '<figcaption>' + (ttl ? '<h2 class="rev-h">' + esc(ttl) + '</h2>' : '<strong>' + who + '</strong>') + (pick(r.desc) ? '<p class="rev-d">' + esc(pick(r.desc)) + '</p>' : '') + (r.trip ? '<span class="rev-trip">' + esc(pick(r.trip)) + '</span>' : '') + (pick(r.quote) ? '<q>' + esc(pick(r.quote)) + '</q>' : '')
       + (tx ? '<details class="rev-tx"><summary>' + esc(TR) + '</summary><p>' + esc(tx) + '</p></details>' : '') + '</figcaption></figure>';
   }).join("");
@@ -880,7 +896,7 @@ function renderPost(lang, c, post) {
   const blocks = post.body[lang].map(b => {
     if (b[0] === "h2") return '<h2>' + esc(b[1]) + '</h2>';
     if (b[0] === "p") return '<p>' + esc(b[1]) + '</p>';
-    if (b[0] === "video") return '<figure class="bl-video"><video src="' + esc(b[1]) + '" controls playsinline preload="metadata"' + (post.video && post.video.poster ? ' poster="' + esc(post.video.poster) + '"' : '') + '></video></figure>';
+    if (b[0] === "video") return '<figure class="bl-video"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="' + esc(b[1]) + '" controls playsinline preload="metadata"' + (post.video && post.video.poster ? ' poster="' + esc(post.video.poster) + '"' : '') + '></video></figure>';
     if (b[0] === "img") { const w = b[3] || 900, h = b[4] || 1200; return '<figure class="bl-img"><img src="' + esc(b[1]) + '" alt="' + esc(b[2]) + '" loading="lazy" width="' + w + '" height="' + h + '"><figcaption>' + esc(b[2]) + '</figcaption></figure>'; }
     if (b[0] === "link") return '<p class="bl-link"><a href="' + esc(b[2]) + '">' + esc(b[1]) + '</a></p>';
     if (b[0] === "cta") return '<p class="bl-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, B.cta) + '">' + ic("chat") + esc(b[1]) + '</a></p>';
@@ -954,10 +970,12 @@ function renderEncyclopedia(lang, c) {
   const paras = (arr, h) => arr.map(t => t.charAt(0) === "\u0001" ? '<' + (h || "h4") + ' class="enc-h">' + esc(t.slice(1)) + '</' + (h || "h4") + '>' : '<p>' + esc(t) + '</p>').join("");
   const chapters = E.chapters;
   const toc = '<nav class="enc-toc" aria-label="' + esc(U.toc) + '"><h2>' + esc(U.toc) + '</h2><ol>' + chapters.map(ch => '<li><a href="#ch-' + ch.num + '"><span class="n">' + ch.num + '</span>' + esc(ch.title) + '</a></li>').join("") + '</ol></nav>';
-  const body = chapters.map(ch => '<details class="enc-ch" id="ch-' + ch.num + '"><summary><span class="n">' + ch.num + '</span><h2 class="t">' + esc(ch.title) + '</h2></summary><div class="enc-body">'
-    + paras(ch.blocks, "h3")
-    + ch.sections.map(s => '<h3><span class="sn">' + esc(s.num) + '</span> ' + esc(s.title) + '</h3>' + paras(s.blocks)).join("")
-    + '</div></details>').join("");
+  /* every heading gets an id (t-<chapter>-<k>, same order as encTopics) so search results can link straight to it */
+  const parasK = (arr, h, ch, kk) => arr.map(t => t.charAt(0) === "\u0001" ? '<' + (h || "h4") + ' class="enc-h" id="t-' + ch.num + '-' + (++kk.k) + '">' + esc(t.slice(1)) + '</' + (h || "h4") + '>' : '<p>' + esc(t) + '</p>').join("");
+  const body = chapters.map(ch => { const kk = { k: 0 }; return '<details class="enc-ch" id="ch-' + ch.num + '"><summary><span class="n">' + ch.num + '</span><h2 class="t">' + esc(ch.title) + '</h2></summary><div class="enc-body">'
+    + parasK(ch.blocks, "h3", ch, kk)
+    + ch.sections.map(s => '<h3 id="t-' + ch.num + '-' + (++kk.k) + '"><span class="sn">' + esc(s.num) + '</span> ' + esc(s.title) + '</h3>' + parasK(s.blocks, null, ch, kk)).join("")
+    + '</div></details>'; }).join("");
   const front = '<details class="enc-ch enc-front"><summary><h2 class="t">' + esc(U.intro) + '</h2></summary><div class="enc-body">' + paras(E.front, "h3") + '</div></details>';
   const cta = '<div class="enc-cta"><p>' + esc(U.cta) + '</p><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.btn) + '</a></div>';
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
@@ -969,12 +987,12 @@ function renderEncyclopedia(lang, c) {
   const hdr = siteHeader(lang, c, "guide/", '<a class="btn btn-acc btn-wa-h" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.wa) + '</a>');
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide enc-page">' + hdr
     + '<section class="sec guide-hero enc-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(U.title) + '</h1><p class="sub">' + esc(E.subtitle) + '</p></div></section>'
-    + '<section class="sec enc-sec enc-qsec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p></div></div></section>'
+    + '<section class="sec enc-sec enc-qsec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p><div id="encRes" class="ss-res" hidden></div></div></div></section>'
     + PP.topPlacesSection(lang, c)
     + '<section class="sec enc-sec enc-main"><div class="wrap">' + toc + front + body + cta + '</div></section>'
     + guideListOnly(lang, c)
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '<script src="/assets/guide-search.js?v=' + c.version + '" defer></script>' + (PP.PP_LANGS.includes(lang) ? PP.PP_SCRIPT : '') + '</body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '<script src="/assets/site-search.js?v=' + c.version + '" defer></script><script src="/assets/guide-search.js?v=' + c.version + '" defer></script>' + (PP.PP_LANGS.includes(lang) ? PP.PP_SCRIPT : '') + '</body></html>';
 }
 
 /* ---------- booking & cancellation terms (content/terms.json): only facts the owner gave ---------- */
@@ -1035,7 +1053,7 @@ function renderVideos(lang, c) {
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(W.pageTitle) + '</h1><p class="sub">' + esc(W.pageIntro) + '</p></div></section>'
     + '<section class="sec vp-sec"><div class="wrap"><div class="vp-grid">' + cards + '</div>'
     + '<p class="svc-cta"><a class="v2-btn gold" target="_blank" rel="noopener" href="' + wa(W.msg) + '">' + ic("chat") + esc(W.cta) + '</a></p></div></section>';
-  const play = '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wv-play");if(!a)return;e.preventDefault();var v=document.createElement("video");v.src=a.getAttribute("href");v.poster=a.querySelector("img").src;v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute("playsinline","");v.width=540;v.height=960;a.parentNode.replaceChild(v,a);var p=v.play();if(p&&p.catch)p.catch(function(){});});</script>';
+  const play = '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wv-play");if(!a)return;e.preventDefault();var v=document.createElement("video");v.setAttribute("controlsList","nodownload noplaybackrate");v.setAttribute("disablePictureInPicture","");v.src=a.getAttribute("href");v.poster=a.querySelector("img").src;v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute("playsinline","");v.width=540;v.height=960;a.parentNode.replaceChild(v,a);var p=v.play();if(p&&p.catch)p.catch(function(){});});</script>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + play + '</body></html>';

@@ -67,6 +67,26 @@
     if (!words.length) out.textContent = "";
     else out.textContent = count ? box.getAttribute("data-count") + ": " + count : box.getAttribute("data-none");
   }
+  /* results with excerpts, shown right under the search box (owner: related topics first, no scrolling) */
+  var resBox = document.getElementById("encRes"), lang = document.documentElement.lang.slice(0, 2), seq = 0;
+  function results() {
+    if (!resBox || !window.CVSearch) return;
+    var q = box.value.trim(), my = ++seq;
+    if (norm(q).length < 2) { resBox.hidden = true; resBox.innerHTML = ""; return; }
+    window.CVSearch.load(lang).then(function (idx) {
+      if (my !== seq) return;
+      resBox.innerHTML = window.CVSearch.html(lang, window.CVSearch.find(idx, q, 8), q, { head: true, showNone: true });
+      resBox.hidden = false;
+    });
+  }
+  box.addEventListener("input", results);
+  box.addEventListener("search", results);
   box.addEventListener("input", run);
   box.addEventListener("search", run);
+  /* /guide/#ch-N opens that chapter */
+  var h0 = decodeURIComponent(location.hash.slice(1)), el0 = h0 && document.getElementById(h0);
+  if (el0) { var d0 = el0.tagName === "DETAILS" ? el0 : el0.closest && el0.closest("details"); if (d0) { d0.open = true; var go = function () { el0.scrollIntoView({ block: "start" }); }; setTimeout(go, 60); window.addEventListener("load", function () { setTimeout(go, 60); }); } }
+  /* /guide/?q=… (from the home page search) opens the guide already searched */
+  var q0 = ""; try { q0 = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
+  if (q0) { box.value = q0; run(); results(); box.scrollIntoView({ block: "start" }); }
 })();

@@ -1697,3 +1697,24 @@ p,li,.sub,.meta,small{color:inherit}
 @media (max-width:700px){.day-cards{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.day-card{scroll-snap-align:start}}
 .map-near{margin:0 0 10px}.map-near .wait{list-style:none;margin-inline-start:-22px;color:#5b6b70}
 .map-near,.cv-map{scroll-margin-top:84px}
+/* home hero: links to the guide and the map under the place search */
+.v2-guide-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0 0;font-size:.92rem}
+.v2-guide-links a{display:inline-flex;align-items:center;gap:6px;color:#103F49;font-weight:600;text-decoration:none;border-bottom:1px solid #C9A04A;padding-bottom:1px}
+.v2-guide-links svg{width:16px;height:16px;flex:none;color:#C9A04A}
+.v2-qr a.v2-qr-pg b::after{content:" ›";color:#C9A04A}
+/* desktop header with the guide link: a little tighter on mid-size screens */
+@media (min-width:981px) and (max-width:1380px){.nav-list{gap:12px}.nav-list a{font-size:14px}}
+@media (min-width:981px) and (max-width:1240px){.nav-list{gap:9px}.nav-list a{font-size:13.5px}}
+/* site search results (home hero dropdown + guide page): topic, chapter, excerpt */
+.ss-h{margin:8px 14px 2px;font-size:.78rem;font-weight:700;letter-spacing:.02em;color:#9A7A2E;text-transform:uppercase}
+.ss-item{display:grid;gap:2px;padding:9px 14px;border-radius:12px;text-decoration:none;color:#24343A}
+.ss-item:hover,.ss-item:focus{background:#F3ECDF}
+.ss-item b{color:#103F49;font-weight:700;font-size:.95rem}
+.ss-item small{color:#6B6B6B;font-size:.78rem}
+.ss-item span{font-size:.86rem;line-height:1.55;color:#3d4b50}
+.ss-item mark{background:#F6E7B8;color:inherit;border-radius:3px;padding:0 1px}
+.ss-all{display:block;padding:9px 14px;font-weight:700;color:#103F49;text-decoration:none}
+.ss-none{margin:8px 14px;color:#6B6B6B;font-size:.9rem}
+.v2-qr{max-height:min(70vh,520px)}
+.ss-res{margin-top:12px;background:#fff;border:1px solid #DCCBB2;border-radius:18px;padding:6px;box-shadow:0 10px 30px rgba(16,63,73,.08)}
+.ss-res[hidden]{display:none}

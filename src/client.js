@@ -185,20 +185,30 @@
     try { navigator.clipboard.writeText(b.dataset.copy).then(done, select); } catch (e) { select(); }
   }));
 
-  /* ---------- home v2: quick place search in the hero → WhatsApp ---------- */
+  /* ---------- home v2: quick place search in the hero → the place's guide page (services and tours → WhatsApp) ---------- */
   const q = document.getElementById("v2q"), qr = document.getElementById("v2qr");
   if (q && qr) {
     const norm = s => String(s || "").toLowerCase().normalize("NFKD").replace(/[ً-ْـ̀-ͯ]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه");
     const list = [];
-    ((L.where && L.where.items) || []).forEach(([, t, msg]) => list.push({ n: t, area: "", msg: L.wa.service.replace("{t}", msg) }));
-    Object.values(D.places || {}).forEach(arr => arr.forEach(p => list.push({ n: p.n, a: p.a, area: p.area, msg: L.wa.place.replace("{p}", p.n) })));
-    (D.tours || []).forEach(t => list.push({ n: t.n, area: t.city, msg: L.wa.tour.replace("{t}", t.n) }));
+    ((L.where && L.where.items) || []).forEach(([, t, msg], i) => list.push({ n: t, area: "", u: (D.whereU || [])[i], msg: L.wa.service.replace("{t}", msg) }));
+    Object.values(D.places || {}).forEach(arr => arr.forEach(p => list.push({ n: p.n, a: p.a, area: p.area, u: p.u, msg: L.wa.place.replace("{p}", p.n) })));
+    (D.pages || []).forEach(p => list.push({ n: p.n, a: p.a, area: p.area, u: p.u }));
+    (D.tours || []).forEach(t => list.push({ n: t.n, area: t.city, u: t.u, msg: L.wa.tour.replace("{t}", t.n) }));
     list.forEach(x => { x.k = norm([x.n, x.a, x.area].join(" ")); });
     const render = () => {
       const v = norm(q.value.trim());
       if (v.length < 2) { qr.hidden = true; qr.innerHTML = ""; return; }
-      const hits = list.filter(x => x.k.includes(v)).slice(0, 6);
-      qr.innerHTML = hits.map(x => '<a target="_blank" rel="noopener" href="' + esc(wa(x.msg)) + '"><b>' + esc(x.n) + '</b>' + (x.area ? '<small>' + esc(x.area) + '</small>' : '') + '</a>').join("")
+      const hits = list.filter(x => x.k.includes(v)).slice(0, 4);
+      const raw = q.value.trim();
+      /* topics from the visitor guide (with a short excerpt) come right after the quick links */
+      if (window.CVSearch) window.CVSearch.load(D.lang).then(idx => {
+        if (q.value.trim() !== raw) return;
+        const seen = new Set(hits.map(x => x.u).filter(Boolean));
+        const top = window.CVSearch.find(idx, raw, 9).filter(x => !seen.has(x.u)).slice(0, 5);
+        const box = qr.querySelector(".ss-slot"); if (box) box.innerHTML = window.CVSearch.html(D.lang, top, raw, { head: true, all: top.length > 0 });
+      });
+      qr.innerHTML = hits.map(x => (x.u ? '<a class="v2-qr-pg" href="' + esc(x.u) + '"><b>' : '<a target="_blank" rel="noopener" href="' + esc(wa(x.msg)) + '"><b>') + esc(x.n) + '</b>' + (x.area ? '<small>' + esc(x.area) + '</small>' : '') + '</a>').join("")
+        + '<div class="ss-slot"></div>'
         + '<a class="v2-qr-wa" target="_blank" rel="noopener" href="' + esc(wa(L.wa.place.replace("{p}", q.value.trim()))) + '">' + esc(q.dataset.empty) + '</a>';
       qr.hidden = false;
     };
@@ -386,8 +396,17 @@
     vid.src = a.getAttribute("href");
     vid.poster = a.querySelector("img").src;
     vid.controls = true; vid.autoplay = true; vid.playsInline = true;
-    vid.setAttribute("playsinline", ""); vid.width = 540; vid.height = 960;
+    vid.setAttribute("playsinline", ""); vid.setAttribute("controlsList", "nodownload noplaybackrate"); vid.setAttribute("disablePictureInPicture", ""); vid.width = 540; vid.height = 960;
     a.parentNode.replaceChild(vid, a);
     var p = vid.play(); if (p && p.catch) p.catch(function () {});
   });
+})();
+
+/* owner rule 2026-12-09: no download option on site videos (hides the browser's download button and the right-click menu on videos) */
+(function () {
+  var fix = function (v) { if (v.dataset.nodl) return; v.dataset.nodl = "1"; v.setAttribute("controlsList", "nodownload noplaybackrate"); v.setAttribute("disablePictureInPicture", ""); v.setAttribute("disableRemotePlayback", ""); };
+  var all = function () { Array.prototype.forEach.call(document.querySelectorAll("video"), fix); };
+  all();
+  document.addEventListener("contextmenu", function (e) { if (e.target && e.target.closest && e.target.closest("video")) e.preventDefault(); });
+  if (window.MutationObserver) new MutationObserver(all).observe(document.documentElement, { childList: true, subtree: true });
 })();
