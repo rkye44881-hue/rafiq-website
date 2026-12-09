@@ -14,7 +14,7 @@ const PP_UI = {
     ctaT: "عايز تزور {p} بسواق خاص؟", ctaP: "عربية نضيفة ومكيّفة وسواق يستناك لحد ما تخلّص، وسعر ثابت متفق عليه من الأول.", ctaB: "احجز على واتساب",
     msg: "مرحبًا {B}، عايز أحجز سواق خاص لزيارة {p}",
     titleSfx: "دليل الزيارة", descTpl: "{p} في {a}: إيه اللي تشوفه، مدة الزيارة، نصايح، وأماكن قريبة. ومعاها سواق خاص من {B}.",
-    top: "أهم 20 مزار في القاهرة والجيزة", topSub: "صفحة لكل مكان: إيه اللي تشوفه، وقت الزيارة، ونصايح، وتضيفه ليومك.",
+    top: "أهم {n} مزار في القاهرة والجيزة", topSub: "صفحة لكل مكان: إيه اللي تشوفه، وقت الزيارة، ونصايح، وتضيفه ليومك.",
     mdTitle: "يومي في القاهرة", mdIntro: "الأماكن اللي ضفتها من الدليل. رتبها زي ما تحب وابعتها للسواق على واتساب.",
     mdEmpty: "لسه مضفتش أي مكان. افتح أي مزار من الدليل ودوس «ضيف ليومي».", mdBrowse: "تصفح الأماكن",
     mdSend: "ابعت يومي على واتساب", mdUp: "لفوق", mdDown: "لتحت", mdRemove: "شيل", mdClear: "امسح الكل",
@@ -31,7 +31,7 @@ const PP_UI = {
     ctaT: "Want to visit {p} with a private driver?", ctaP: "A clean, air-conditioned car and a driver who waits until you are done, at a fixed price agreed in advance.", ctaB: "Book on WhatsApp",
     msg: "Hello {B}, I'd like to book a private driver to visit {p}",
     titleSfx: "Visitor guide", descTpl: "{p} in {a}: what to see, how long to stay, tips and nearby places. Visit with a private driver from {B}.",
-    top: "Top 20 places in Cairo & Giza", topSub: "A page for each place: what to see, how long to stay, tips, and add it to your day.",
+    top: "Top {n} places in Cairo & Giza", topSub: "A page for each place: what to see, how long to stay, tips, and add it to your day.",
     mdTitle: "My day in Cairo", mdIntro: "The places you added from the guide. Put them in order and send them to your driver on WhatsApp.",
     mdEmpty: "You have not added any place yet. Open any place in the guide and tap \u201cAdd to my day\u201d.", mdBrowse: "Browse the places",
     mdSend: "Send my day on WhatsApp", mdUp: "Up", mdDown: "Down", mdRemove: "Remove", mdClear: "Clear all",
@@ -135,7 +135,7 @@ function renderMyDayPage(lang, c, h) {
 function topPlacesSection(lang, c) {
   if (!PP_LANGS.includes(lang) || !c.placePages) return "";
   const U = PP_UI[lang];
-  return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><div class="pp-cards">'
+  return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", c.placePages.places.length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><div class="pp-cards">'
     + c.placePages.places.map(p => '<a class="pp-card" href="' + ppUrl(lang, p.slug) + '"><small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>').join("")
     + '</div></div></section>';
 }

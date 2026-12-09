@@ -1538,6 +1538,154 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "manial-palace",
+      "match": "Manial Palace Museum",
+      "type": "museum",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/museums/manial-palace-museum",
+      "maps": "Manial Palace Museum Cairo",
+      "near": [
+        "amr-ibn-al-as-mosque",
+        "hanging-church",
+        "nmec"
+      ],
+      "ar": {
+        "name": "قصر الأمير محمد علي بالمنيل",
+        "area": "جزيرة المنيل، القاهرة",
+        "duration": "من ساعة لساعة ونص",
+        "intro": [
+          "قصر المنيل اتبنى بين سنة 1900 و1929 للأمير محمد علي توفيق، وبقى النهارده متحف بيحكي فترة مهمة من تاريخ مصر الحديث.",
+          "تصميمه إسلامي حديث بيجمع بين الطراز الفارسي والمملوكي، وفيه لمسات شامية ومغربية وأندلسية وعثمانية. حوالين القصر سور عالي، وجواه كذا مبنى منفصل وجنينة كبيرة."
+        ],
+        "highlights": [
+          "سراية الاستقبال وبرج الساعة",
+          "المسجد والسبيل",
+          "قاعة العرش",
+          "سكن الأمير",
+          "متحف الصيد"
+        ],
+        "tips": [
+          "اجمعه مع مصر القديمة (الكنيسة المعلقة وجامع عمرو) ومتحف الحضارة في نفس اليوم",
+          "القصر عبارة عن كذا مبنى، فخد وقتك بين المباني",
+          "مواعيد الزيارة راجعها على الموقع الرسمي قبل ما تروح"
+        ],
+        "faq": [
+          [
+            "مين بنى قصر المنيل؟",
+            "اتبنى للأمير محمد علي توفيق، والبنا استمر من 1900 لحد 1929."
+          ],
+          [
+            "أجمعه مع إيه؟",
+            "المنيل قريب من مصر القديمة ومتحف الحضارة، فينفع تعملهم مع بعض في يوم واحد مع السواق."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Manial Palace (Prince Mohamed Ali Palace)",
+        "area": "Manial (Roda Island), Cairo",
+        "duration": "1 to 1.5 hours",
+        "intro": [
+          "Manial Palace was built between 1900 and 1929 for Prince Mohamed Ali Tawfik. Today it is a museum that presents an important era of modern Egyptian history.",
+          "Its modern Islamic style blends Persian and Mamluk elements with Syrian, Moroccan, Andalusian and Ottoman touches. A high wall surrounds several separate buildings and a large garden."
+        ],
+        "highlights": [
+          "The reception palace and clock tower",
+          "The mosque and the sabil (public fountain)",
+          "The throne hall",
+          "The prince's residence",
+          "The hunting museum"
+        ],
+        "tips": [
+          "Combine it with Old Cairo (the Hanging Church and Amr ibn al-As Mosque) and the NMEC on the same day",
+          "The palace is a group of buildings, so allow time to walk between them",
+          "Check visiting times on the official website before you go"
+        ],
+        "faq": [
+          [
+            "Who built Manial Palace?",
+            "It was built for Prince Mohamed Ali Tawfik; work ran from 1900 to 1929."
+          ],
+          [
+            "What can I combine it with?",
+            "Manial is close to Old Cairo and the NMEC, so they make an easy day together with a driver."
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "abdeen-palace",
+      "match": "Abdeen Palace Museum",
+      "type": "museum",
+      "image": "",
+      "official": "https://cairo.gov.eg/en/culture/cultural-destinations/cairo-museums/abdeen-palace-museum/",
+      "maps": "Abdeen Palace Museum",
+      "near": [
+        "egyptian-museum-tahrir",
+        "museum-of-islamic-art",
+        "bab-zuweila"
+      ],
+      "ar": {
+        "name": "قصر عابدين",
+        "area": "عابدين، وسط البلد",
+        "duration": "من ساعة ونص لساعتين",
+        "intro": [
+          "الخديوي إسماعيل أمر ببناء قصر عابدين بعد ما مسك الحكم سنة 1863، ضمن خطته إن القاهرة تبقى زي المدن الأوروبية. صممه المعماري الفرنسي روسو، واتبنى في حوالي 10 سنين وخلص سنة 1874، وفيه حوالي 500 أوضة.",
+          "القصر كان مقر الحكم من 1874 لحد ثورة 1952، وبعدها بقى من القصور الرئاسية. جوه القصر مجموعة متاحف: متحف الأسلحة، ومتحف هدايا الرؤساء، والمتحف الملكي، ومتحف الوثائق التاريخية، ومتحف الفضيات."
+        ],
+        "highlights": [
+          "متحف الأسلحة",
+          "متحف الفضيات",
+          "المتحف الملكي",
+          "متحف هدايا الرؤساء",
+          "متحف الوثائق التاريخية"
+        ],
+        "tips": [
+          "قريب من المتحف المصري بالتحرير ومتحف الفن الإسلامي، فينفع تجمعهم في يوم",
+          "مواعيد الزيارة راجعها على الموقع الرسمي قبل ما تروح"
+        ],
+        "faq": [
+          [
+            "مين بنى قصر عابدين؟",
+            "الخديوي إسماعيل، وخلص سنة 1874 بتصميم المعماري الفرنسي روسو."
+          ],
+          [
+            "إيه اللي أشوفه جوه؟",
+            "خمس متاحف: الأسلحة، وهدايا الرؤساء، والمتحف الملكي، والوثائق التاريخية، والفضيات."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Abdeen Palace",
+        "area": "Abdeen, Downtown Cairo",
+        "duration": "1.5 to 2 hours",
+        "intro": [
+          "Khedive Ismail ordered Abdeen Palace built after he came to the throne in 1863, as part of his plan to give Cairo the look of a modern European city. Designed by the French architect Rousseau, it took about ten years and was finished in 1874, with some 500 rooms.",
+          "It was the seat of government from 1874 until the 1952 revolution and later became one of Egypt's presidential palaces. Inside are several museums: the Arms Museum, the Presidential Gifts Museum, the Royal Museum, the Historical Documents Museum and the Silverware Museum."
+        ],
+        "highlights": [
+          "The Arms Museum",
+          "The Silverware Museum",
+          "The Royal Museum",
+          "The Presidential Gifts Museum",
+          "The Historical Documents Museum"
+        ],
+        "tips": [
+          "It is close to the Egyptian Museum in Tahrir and the Museum of Islamic Art, so they fit in one day",
+          "Check visiting times on the official website before you go"
+        ],
+        "faq": [
+          [
+            "Who built Abdeen Palace?",
+            "Khedive Ismail; it was completed in 1874 to a design by the French architect Rousseau."
+          ],
+          [
+            "What can I see inside?",
+            "Five museums: arms, presidential gifts, the Royal Museum, historical documents and silverware."
+          ]
+        ]
+      }
     }
   ]
 }
