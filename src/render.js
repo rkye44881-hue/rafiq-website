@@ -131,7 +131,8 @@ function libraryStrip(lang, c) {
   // a video shows its poster in the strip (no video loads there); the gallery page plays it
   const tile = (p, hidden) => '<img src="' + (p.type === "video" ? "/media/" + p.slug + "-poster-sm.webp" : "/media/library/" + p.slug + "-sm.webp") + '" alt="' + (hidden ? "" : esc(photoCaption(p, lang))) + '" loading="lazy"' + (hidden ? ' aria-hidden="true"' : '') + '>';
   const eager = (t, i) => t;
-  const once = c.library.map((p, i) => eager(tile(p, false), i)).join(""), twice = c.library.map((p, i) => eager(tile(p, true), i)).join("");
+  const pics = c.library.filter(p => p.type !== "video");
+  const once = pics.map((p, i) => eager(tile(p, false), i)).join(""), twice = pics.map((p, i) => eager(tile(p, true), i)).join("");
   return '<section class="sec media-strip" aria-label="' + esc(G.title) + '"><div class="wrap ms-head"><h2 class="ms-title">' + esc(G.title) + '</h2><a class="ms-link" href="/' + lang + '/gallery/">' + esc(G.link) + '</a></div>'
     + '<div class="ms-marquee"><div class="ms-track" style="--n:' + c.library.length + '">' + once + twice + '</div></div></section>';
 }
@@ -630,7 +631,7 @@ function renderGallery(lang, c) {
   const ar = lang === "ar", G = GALLERY_UI[lang], set = c.settings;
   const brand = ar ? set.brand_ar : set.brand_latin;
   const base = (set.site_url || "").replace(/\/$/, "");
-  const photos = c.library;
+  const photos = c.library.filter(p => p.type !== "video"); /* videos live on the videos page */
   const figs = photos.map(p => { const t = esc(photoCaption(p, lang)); const media = p.type === "video"
     ? '<video src="/media/' + p.slug + '.mp4" poster="/media/' + p.slug + '-poster.webp" controls playsinline preload="metadata" aria-label="' + t + '"></video>'
     : '<img src="/media/library/' + p.slug + '.webp" alt="' + t + '" loading="lazy">';
@@ -984,8 +985,11 @@ function renderVideos(lang, c) {
   const all = ((c.weekly || {}).videos || []).filter(v => v.visible !== false && v.start && v.video && (v.added || v.start) <= today);
   const own = v => v.lang === vlang ? 0 : 1;
   const vids = all.filter(v => v.start <= today).sort((a, b) => a.start < b.start ? 1 : -1).concat(all.filter(v => v.start > today).sort((a, b) => a.start < b.start ? -1 : 1)).sort((a, b) => own(a) - own(b));
+  /* car and place clips from the photo library: shown after the weekly videos, same tap-to-play card, nothing loads until play */
+  const pickL = o => (o && (o[lang] || o.en)) || "";
+  const libV = (c.library || []).filter(p => p.type === "video").map(p => ({ lang, lib: true, start: p.date, title: pickL(p.title) || pickL(p.caption), description: pickL(p.desc), video: "/media/" + p.slug + ".mp4", poster: "/media/" + p.slug + "-poster.webp", seconds: p.seconds }));
   const vo = v => ({ "@type": "VideoObject", name: v.title, description: v.description, inLanguage: v.lang, thumbnailUrl: base + v.poster, contentUrl: base + v.video, uploadDate: (v.start <= today ? v.start : (v.added || today)) + "T00:00:00+02:00", duration: "PT" + (v.seconds || 30) + "S" });
-  const ld = { "@context": "https://schema.org", "@type": "ItemList", name: W.pageTitle, url: base + "/" + lang + "/videos/", itemListElement: vids.map((v, i) => ({ "@type": "ListItem", position: i + 1, item: vo(v) })) };
+  const ld = { "@context": "https://schema.org", "@type": "ItemList", name: W.pageTitle, url: base + "/" + lang + "/videos/", itemListElement: vids.concat(libV).map((v, i) => ({ "@type": "ListItem", position: i + 1, item: vo(v) })) };
   const date = d => new Intl.DateTimeFormat(ar ? "ar-EG" : lang === "en" ? "en-GB" : lang, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(d + "T00:00:00Z"));
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(W.seoTitle) + '</title><meta name="description" content="' + esc(W.pageIntro) + '">'
@@ -996,7 +1000,7 @@ function renderVideos(lang, c) {
     + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + analytics(lang, set).head
     + '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script></head><body>';
   const hdr = siteHeader(lang, c, "videos/");
-  const cards = vids.map(v => '<article class="vp-card"' + (v.lang !== lang ? ' lang="' + esc(v.lang) + '" dir="' + (v.lang === "ar" ? "rtl" : "ltr") + '"' : '') + '><div class="wv-media"><a class="wv-play" href="' + esc(v.video) + '" aria-label="' + esc(W.play + ": " + v.title) + '"><img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div>'
+  const cards = vids.concat(libV).map(v => '<article class="vp-card"' + (v.lang !== lang ? ' lang="' + esc(v.lang) + '" dir="' + (v.lang === "ar" ? "rtl" : "ltr") + '"' : '') + '><div class="wv-media"><a class="wv-play" href="' + esc(v.video) + '" aria-label="' + esc(W.play + ": " + v.title) + '"><img src="' + esc(v.poster) + '" alt="' + esc(v.title) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div>'
     + '<div class="vp-tx">' + (v.start <= today ? '<time datetime="' + esc(v.start) + '">' + esc(date(v.start)) + '</time>' : '') + '<h2>' + esc(v.title) + '</h2><p>' + esc(v.description) + '</p></div></article>').join("");
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(W.pageTitle) + '</h1><p class="sub">' + esc(W.pageIntro) + '</p></div></section>'
     + '<section class="sec vp-sec"><div class="wrap"><div class="vp-grid">' + cards + '</div>'
