@@ -5059,6 +5059,391 @@
         ],
         "imageAlt": "La Cattedrale della Natività di Cristo e il suo campanile"
       }
+    },
+    {
+      "slug": "cairo-airport",
+      "match": "Cairo International Airport",
+      "type": "airport",
+      "image": "/media/place-cairo-airport.webp",
+      "official": "",
+      "maps": "Cairo International Airport",
+      "near": [
+        "baron-empain-palace",
+        "khan-el-khalili",
+        "egyptian-museum-tahrir"
+      ],
+      "ar": {
+        "name": "مطار القاهرة الدولي",
+        "area": "مصر الجديدة، شمال شرق القاهرة",
+        "duration": "حسب موعد رحلتك",
+        "intro": [
+          "مطار القاهرة الدولي (كوده CAI) هو المطار الرئيسي في مصر، وأغلب الرحلات الدولية اللي جاية القاهرة بتنزل فيه. موجود في مصر الجديدة شمال شرق القاهرة، على بعد حوالي 15 كم من وسط البلد، ووقت المشوار بالعربية بيختلف حسب الزحمة.",
+          "المطار اتفتح سنة 1963، وفيه 3 مباني ركاب: مبنى 1 وهو الأقدم، ومبنى 2 اللي اتجدد واتفتح تاني سنة 2016، ومبنى 3 وهو الأكبر واتفتح سنة 2009، ومنه بتشتغل مصر للطيران وشركات تحالف ستار. وفيه كمان مبنى للرحلات الموسمية زي الحج والعمرة. المباني متوصلة ببعض بقطار صغير جوه المطار اسمه الميني مترو."
+        ],
+        "highlights": [
+          "مبنى 3: مصر للطيران وشركات تحالف ستار",
+          "مبنى 1 ومبنى 2: شركات طيران تانية",
+          "الميني مترو اللي بيربط المباني ببعض",
+          "قريب من قصر البارون في مصر الجديدة"
+        ],
+        "tips": [
+          "اتأكد من رقم المبنى المكتوب في تذكرتك أو في تطبيق شركة الطيران",
+          "ابعت رقم رحلتك للسواق علشان يتابع ميعاد وصولها لو اتأخرت",
+          "في مشوار السفر سيب وقت كفاية للزحمة، خصوصًا في ساعات الذروة"
+        ],
+        "faq": [
+          [
+            "أنهي مبنى هنزل فيه؟",
+            "مكتوب في تذكرتك أو في تطبيق شركة الطيران. مصر للطيران وشركات تحالف ستار بتشتغل من مبنى 3."
+          ],
+          [
+            "إزاي أوصل من المطار للفندق؟",
+            "أسهل طريقة إنك تحجز سواق خاص قبل ما توصل. السواق بيتابع رحلتك وبيتواصل معاك على واتساب، والسعر متفق عليه من الأول ومن غير مقدم."
+          ],
+          [
+            "هو نفس مطار سفنكس؟",
+            "لأ. مطار سفنكس مطار تاني في غرب الجيزة، والمسافة بين المطارين حوالي 50 كم. بص على كود المطار في تذكرتك: CAI لمطار القاهرة وSPX لمطار سفنكس."
+          ]
+        ],
+        "imageAlt": "رسم توضيحي لمطار القاهرة الدولي (صورة مؤقتة لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Cairo International Airport",
+        "area": "Heliopolis, northeast Cairo",
+        "duration": "Depends on your flight",
+        "intro": [
+          "Cairo International Airport (code CAI) is Egypt's main airport, and most international flights to Cairo land here. It is in Heliopolis, northeast of the city, about 15 km from downtown; the drive time depends on traffic.",
+          "The airport opened in 1963 and has three passenger terminals: Terminal 1, the oldest; Terminal 2, renovated and reopened in 2016; and Terminal 3, the largest, opened in 2009 and used by EgyptAir and Star Alliance airlines. There is also a Seasonal Flights Terminal, mainly for pilgrimage flights. A small train inside the airport, the MiniMetro, links the terminals."
+        ],
+        "highlights": [
+          "Terminal 3: EgyptAir and Star Alliance airlines",
+          "Terminals 1 and 2: other airlines",
+          "The MiniMetro linking the terminals",
+          "Close to the Baron Empain Palace in Heliopolis"
+        ],
+        "tips": [
+          "Check the terminal number on your ticket or in your airline app",
+          "Send your flight number to your driver so they can follow any delay",
+          "For departures, allow plenty of time for traffic, especially at rush hour"
+        ],
+        "faq": [
+          [
+            "Which terminal will I land at?",
+            "It is on your ticket or in your airline app. EgyptAir and Star Alliance airlines use Terminal 3."
+          ],
+          [
+            "How do I get from the airport to my hotel?",
+            "The easiest way is to book a private driver before you land. The driver follows your flight and contacts you on WhatsApp, with a price agreed in advance and no deposit."
+          ],
+          [
+            "Is it the same as Sphinx Airport?",
+            "No. Sphinx Airport is a different airport in west Giza, about 50 km away. Check the airport code on your ticket: CAI for Cairo, SPX for Sphinx."
+          ]
+        ],
+        "imageAlt": "Illustration of Cairo International Airport (temporary, until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Aéroport international du Caire",
+        "area": "Héliopolis, nord-est du Caire",
+        "duration": "Selon votre vol",
+        "intro": [
+          "L'aéroport international du Caire (code CAI) est le principal aéroport d'Égypte : la plupart des vols internationaux vers Le Caire y atterrissent. Il se trouve à Héliopolis, au nord-est de la ville, à environ 15 km du centre ; la durée du trajet dépend de la circulation.",
+          "Ouvert en 1963, il compte trois terminaux passagers : le terminal 1, le plus ancien ; le terminal 2, rénové et rouvert en 2016 ; et le terminal 3, le plus grand, ouvert en 2009 et utilisé par EgyptAir et les compagnies de Star Alliance. Il existe aussi un terminal des vols saisonniers, surtout pour les pèlerinages. Un petit train interne, le MiniMetro, relie les terminaux."
+        ],
+        "highlights": [
+          "Terminal 3 : EgyptAir et Star Alliance",
+          "Terminaux 1 et 2 : autres compagnies",
+          "Le MiniMetro entre les terminaux",
+          "Proche du palais du baron Empain à Héliopolis"
+        ],
+        "tips": [
+          "Vérifiez le numéro du terminal sur votre billet ou dans l'application de la compagnie",
+          "Envoyez votre numéro de vol au chauffeur pour qu'il suive un éventuel retard",
+          "Au départ, prévoyez assez de temps pour la circulation, surtout aux heures de pointe"
+        ],
+        "faq": [
+          [
+            "À quel terminal vais-je arriver ?",
+            "C'est indiqué sur votre billet ou dans l'application de la compagnie. EgyptAir et Star Alliance utilisent le terminal 3."
+          ],
+          [
+            "Comment aller de l'aéroport à mon hôtel ?",
+            "Le plus simple est de réserver un chauffeur privé avant d'arriver. Il suit votre vol et vous contacte sur WhatsApp, avec un prix convenu à l'avance et sans acompte."
+          ],
+          [
+            "Est-ce le même que l'aéroport Sphinx ?",
+            "Non. L'aéroport Sphinx est un autre aéroport, à l'ouest de Gizeh, à environ 50 km. Regardez le code sur votre billet : CAI pour Le Caire, SPX pour Sphinx."
+          ]
+        ],
+        "imageAlt": "Illustration de l'aéroport international du Caire (provisoire, en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Internationaler Flughafen Kairo",
+        "area": "Heliopolis, Nordosten Kairos",
+        "duration": "Je nach Flug",
+        "intro": [
+          "Der Internationale Flughafen Kairo (Code CAI) ist der wichtigste Flughafen Ägyptens; die meisten internationalen Flüge nach Kairo landen hier. Er liegt in Heliopolis im Nordosten der Stadt, etwa 15 km vom Zentrum entfernt; die Fahrzeit hängt vom Verkehr ab.",
+          "Der Flughafen wurde 1963 eröffnet und hat drei Passagierterminals: Terminal 1, das älteste; Terminal 2, renoviert und 2016 wiedereröffnet; und Terminal 3, das größte, 2009 eröffnet und von EgyptAir und den Star-Alliance-Gesellschaften genutzt. Dazu kommt ein Terminal für Saisonflüge, vor allem für Pilgerreisen. Ein kleiner Zug im Flughafen, die MiniMetro, verbindet die Terminals."
+        ],
+        "highlights": [
+          "Terminal 3: EgyptAir und Star Alliance",
+          "Terminals 1 und 2: andere Fluggesellschaften",
+          "Die MiniMetro zwischen den Terminals",
+          "Nahe dem Baron-Empain-Palast in Heliopolis"
+        ],
+        "tips": [
+          "Prüfen Sie die Terminalnummer auf Ihrem Ticket oder in der App der Fluggesellschaft",
+          "Schicken Sie Ihre Flugnummer an den Fahrer, damit er Verspätungen verfolgen kann",
+          "Planen Sie für den Abflug genug Zeit für den Verkehr ein, besonders zur Hauptverkehrszeit"
+        ],
+        "faq": [
+          [
+            "An welchem Terminal lande ich?",
+            "Das steht auf Ihrem Ticket oder in der App der Fluggesellschaft. EgyptAir und Star Alliance nutzen Terminal 3."
+          ],
+          [
+            "Wie komme ich vom Flughafen zum Hotel?",
+            "Am einfachsten buchen Sie vor der Landung einen Privatfahrer. Er verfolgt Ihren Flug und meldet sich per WhatsApp, zu einem vorab vereinbarten Preis und ohne Anzahlung."
+          ],
+          [
+            "Ist das derselbe wie der Sphinx-Flughafen?",
+            "Nein. Der Sphinx-Flughafen ist ein anderer Flughafen im Westen von Gizeh, etwa 50 km entfernt. Achten Sie auf den Code auf Ihrem Ticket: CAI für Kairo, SPX für Sphinx."
+          ]
+        ],
+        "imageAlt": "Illustration des Internationalen Flughafens Kairo (vorläufig, bis wir eigene Fotos haben)"
+      },
+      "it": {
+        "name": "Aeroporto internazionale del Cairo",
+        "area": "Heliopolis, nord-est del Cairo",
+        "duration": "Dipende dal volo",
+        "intro": [
+          "L'aeroporto internazionale del Cairo (codice CAI) è il principale aeroporto d'Egitto: la maggior parte dei voli internazionali per il Cairo atterra qui. Si trova a Heliopolis, a nord-est della città, a circa 15 km dal centro; il tempo di percorrenza dipende dal traffico.",
+          "Aperto nel 1963, ha tre terminal passeggeri: il Terminal 1, il più antico; il Terminal 2, ristrutturato e riaperto nel 2016; e il Terminal 3, il più grande, aperto nel 2009 e usato da EgyptAir e dalle compagnie Star Alliance. C'è anche un terminal per i voli stagionali, soprattutto per i pellegrinaggi. Un piccolo treno interno, il MiniMetro, collega i terminal."
+        ],
+        "highlights": [
+          "Terminal 3: EgyptAir e Star Alliance",
+          "Terminal 1 e 2: altre compagnie",
+          "Il MiniMetro tra i terminal",
+          "Vicino al Palazzo del Barone Empain a Heliopolis"
+        ],
+        "tips": [
+          "Controlla il numero del terminal sul biglietto o nell'app della compagnia",
+          "Invia il numero del volo all'autista, così può seguire eventuali ritardi",
+          "Per la partenza calcola tempo in più per il traffico, soprattutto nelle ore di punta"
+        ],
+        "faq": [
+          [
+            "In quale terminal arriverò?",
+            "È indicato sul biglietto o nell'app della compagnia. EgyptAir e Star Alliance usano il Terminal 3."
+          ],
+          [
+            "Come arrivo dall'aeroporto all'hotel?",
+            "Il modo più semplice è prenotare un autista privato prima di atterrare. Segue il tuo volo e ti contatta su WhatsApp, con un prezzo concordato prima e senza anticipo."
+          ],
+          [
+            "È lo stesso dell'aeroporto Sphinx?",
+            "No. L'aeroporto Sphinx è un altro aeroporto, a ovest di Giza, a circa 50 km. Controlla il codice sul biglietto: CAI per il Cairo, SPX per Sphinx."
+          ]
+        ],
+        "imageAlt": "Illustrazione dell'aeroporto internazionale del Cairo (provvisoria, finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-cairo-airport-card.webp",
+      "geo": [
+        30.1219,
+        31.4056
+      ]
+    },
+    {
+      "slug": "sphinx-airport",
+      "match": "Sphinx International Airport",
+      "type": "airport",
+      "image": "/media/place-sphinx-airport.webp",
+      "official": "",
+      "maps": "Sphinx International Airport",
+      "near": [
+        "grand-egyptian-museum",
+        "giza-pyramids",
+        "saqqara"
+      ],
+      "ar": {
+        "name": "مطار سفنكس الدولي",
+        "area": "غرب الجيزة، طريق مصر إسكندرية الصحراوي",
+        "duration": "حسب موعد رحلتك",
+        "intro": [
+          "مطار سفنكس الدولي (كوده SPX) مطار صغير في غرب الجيزة على طريق مصر إسكندرية الصحراوي، على بعد حوالي 12 كم من الأهرامات والمتحف المصري الكبير. بدأ رحلات تجريبية سنة 2019، واستقبل أول رحلة دولية في يناير 2020.",
+          "فيه مبنى ركاب واحد للرحلات الداخلية والدولية، وعدد رحلاته أقل بكتير من مطار القاهرة. ميزته الكبيرة إنه قريب من الأهرامات والمتحف الكبير، وإن الطرق منه مفتوحة على إسكندرية والفيوم والساحل الشمالي."
+        ],
+        "highlights": [
+          "قريب من الأهرامات والمتحف الكبير",
+          "مبنى ركاب واحد صغير وسهل",
+          "طرق مباشرة لإسكندرية والفيوم والساحل الشمالي"
+        ],
+        "tips": [
+          "لو هتنزل في سفنكس، فندق في الجيزة أو جنب الأهرامات بيوفر عليك مشوار طويل",
+          "بص على كود المطار في تذكرتك (SPX) علشان ماتتلخبطش مع مطار القاهرة",
+          "ابعت رقم رحلتك للسواق علشان يتابع ميعاد وصولها"
+        ],
+        "faq": [
+          [
+            "المطار ده بعيد عن وسط القاهرة؟",
+            "أيوه، هو في غرب الجيزة وبعيد عن وسط البلد، لكنه قريب من الأهرامات والمتحف الكبير (حوالي 12 كم)."
+          ],
+          [
+            "إزاي أوصل من مطار سفنكس للفندق؟",
+            "احجز سواق خاص قبل ما توصل. السواق بيتابع رحلتك وبيتواصل معاك على واتساب، والسعر متفق عليه من الأول ومن غير مقدم."
+          ],
+          [
+            "هو نفس مطار القاهرة؟",
+            "لأ. مطار القاهرة في مصر الجديدة شرق المدينة، والمسافة بين المطارين حوالي 50 كم."
+          ]
+        ],
+        "imageAlt": "رسم توضيحي لمطار سفنكس الدولي (صورة مؤقتة لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Sphinx International Airport",
+        "area": "West Giza, Cairo–Alexandria desert road",
+        "duration": "Depends on your flight",
+        "intro": [
+          "Sphinx International Airport (code SPX) is a small airport in west Giza on the Cairo–Alexandria desert road, about 12 km from the Pyramids and the Grand Egyptian Museum. It began test flights in 2019 and received its first international flight in January 2020.",
+          "It has one passenger terminal for domestic and international flights, with far fewer flights than Cairo Airport. Its big advantage is being close to the Pyramids and the Grand Egyptian Museum, with direct roads to Alexandria, Fayoum and the North Coast."
+        ],
+        "highlights": [
+          "Close to the Pyramids and the Grand Egyptian Museum",
+          "One small, easy terminal",
+          "Direct roads to Alexandria, Fayoum and the North Coast"
+        ],
+        "tips": [
+          "If you land at Sphinx, a hotel in Giza or near the Pyramids saves you a long drive",
+          "Check the airport code on your ticket (SPX) so you do not mix it up with Cairo Airport",
+          "Send your flight number to your driver so they can follow your arrival"
+        ],
+        "faq": [
+          [
+            "Is it far from central Cairo?",
+            "Yes. It is in west Giza, far from downtown, but close to the Pyramids and the Grand Egyptian Museum (about 12 km)."
+          ],
+          [
+            "How do I get from Sphinx Airport to my hotel?",
+            "Book a private driver before you land. The driver follows your flight and contacts you on WhatsApp, with a price agreed in advance and no deposit."
+          ],
+          [
+            "Is it the same as Cairo Airport?",
+            "No. Cairo Airport is in Heliopolis, east of the city, about 50 km away."
+          ]
+        ],
+        "imageAlt": "Illustration of Sphinx International Airport (temporary, until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Aéroport international Sphinx",
+        "area": "Ouest de Gizeh, route désertique Le Caire–Alexandrie",
+        "duration": "Selon votre vol",
+        "intro": [
+          "L'aéroport international Sphinx (code SPX) est un petit aéroport à l'ouest de Gizeh, sur la route désertique Le Caire–Alexandrie, à environ 12 km des Pyramides et du Grand Musée égyptien. Il a commencé des vols d'essai en 2019 et a reçu son premier vol international en janvier 2020.",
+          "Il possède un seul terminal pour les vols intérieurs et internationaux, avec beaucoup moins de vols que l'aéroport du Caire. Son grand avantage : la proximité des Pyramides et du Grand Musée, et des routes directes vers Alexandrie, le Fayoum et la Côte Nord."
+        ],
+        "highlights": [
+          "Proche des Pyramides et du Grand Musée égyptien",
+          "Un seul terminal, petit et simple",
+          "Routes directes vers Alexandrie, le Fayoum et la Côte Nord"
+        ],
+        "tips": [
+          "Si vous arrivez à Sphinx, un hôtel à Gizeh ou près des Pyramides vous évite un long trajet",
+          "Vérifiez le code sur votre billet (SPX) pour ne pas confondre avec l'aéroport du Caire",
+          "Envoyez votre numéro de vol au chauffeur pour qu'il suive votre arrivée"
+        ],
+        "faq": [
+          [
+            "Est-il loin du centre du Caire ?",
+            "Oui, il est à l'ouest de Gizeh, loin du centre, mais proche des Pyramides et du Grand Musée (environ 12 km)."
+          ],
+          [
+            "Comment aller de l'aéroport Sphinx à mon hôtel ?",
+            "Réservez un chauffeur privé avant d'arriver. Il suit votre vol et vous contacte sur WhatsApp, avec un prix convenu à l'avance et sans acompte."
+          ],
+          [
+            "Est-ce le même que l'aéroport du Caire ?",
+            "Non. L'aéroport du Caire est à Héliopolis, à l'est de la ville, à environ 50 km."
+          ]
+        ],
+        "imageAlt": "Illustration de l'aéroport international Sphinx (provisoire, en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Internationaler Flughafen Sphinx",
+        "area": "West-Gizeh, Wüstenstraße Kairo–Alexandria",
+        "duration": "Je nach Flug",
+        "intro": [
+          "Der Internationale Flughafen Sphinx (Code SPX) ist ein kleiner Flughafen im Westen von Gizeh an der Wüstenstraße Kairo–Alexandria, etwa 12 km von den Pyramiden und dem Großen Ägyptischen Museum entfernt. Testflüge begannen 2019, der erste internationale Flug landete im Januar 2020.",
+          "Er hat ein einziges Terminal für Inlands- und Auslandsflüge, mit deutlich weniger Flügen als der Flughafen Kairo. Sein großer Vorteil ist die Nähe zu den Pyramiden und zum Großen Museum sowie direkte Straßen nach Alexandria, Fayum und an die Nordküste."
+        ],
+        "highlights": [
+          "Nahe den Pyramiden und dem Großen Ägyptischen Museum",
+          "Ein kleines, übersichtliches Terminal",
+          "Direkte Straßen nach Alexandria, Fayum und an die Nordküste"
+        ],
+        "tips": [
+          "Wenn Sie in Sphinx landen, spart ein Hotel in Gizeh oder bei den Pyramiden eine lange Fahrt",
+          "Achten Sie auf den Code auf Ihrem Ticket (SPX), um ihn nicht mit dem Flughafen Kairo zu verwechseln",
+          "Schicken Sie Ihre Flugnummer an den Fahrer, damit er Ihre Ankunft verfolgen kann"
+        ],
+        "faq": [
+          [
+            "Ist er weit vom Zentrum Kairos entfernt?",
+            "Ja, er liegt im Westen von Gizeh, weit vom Zentrum, aber nahe den Pyramiden und dem Großen Museum (etwa 12 km)."
+          ],
+          [
+            "Wie komme ich vom Flughafen Sphinx zum Hotel?",
+            "Buchen Sie vor der Landung einen Privatfahrer. Er verfolgt Ihren Flug und meldet sich per WhatsApp, zu einem vorab vereinbarten Preis und ohne Anzahlung."
+          ],
+          [
+            "Ist das derselbe wie der Flughafen Kairo?",
+            "Nein. Der Flughafen Kairo liegt in Heliopolis im Osten der Stadt, etwa 50 km entfernt."
+          ]
+        ],
+        "imageAlt": "Illustration des Internationalen Flughafens Sphinx (vorläufig, bis wir eigene Fotos haben)"
+      },
+      "it": {
+        "name": "Aeroporto internazionale Sphinx",
+        "area": "Giza ovest, strada desertica Cairo–Alessandria",
+        "duration": "Dipende dal volo",
+        "intro": [
+          "L'aeroporto internazionale Sphinx (codice SPX) è un piccolo aeroporto a ovest di Giza, sulla strada desertica Cairo–Alessandria, a circa 12 km dalle Piramidi e dal Grande Museo Egizio. Ha iniziato i voli di prova nel 2019 e ha ricevuto il primo volo internazionale nel gennaio 2020.",
+          "Ha un solo terminal per voli nazionali e internazionali, con molti meno voli dell'aeroporto del Cairo. Il suo grande vantaggio è la vicinanza alle Piramidi e al Grande Museo, con strade dirette verso Alessandria, il Fayyum e la Costa Nord."
+        ],
+        "highlights": [
+          "Vicino alle Piramidi e al Grande Museo Egizio",
+          "Un solo terminal, piccolo e semplice",
+          "Strade dirette verso Alessandria, il Fayyum e la Costa Nord"
+        ],
+        "tips": [
+          "Se atterri a Sphinx, un hotel a Giza o vicino alle Piramidi ti evita un lungo tragitto",
+          "Controlla il codice sul biglietto (SPX) per non confonderlo con l'aeroporto del Cairo",
+          "Invia il numero del volo all'autista, così può seguire il tuo arrivo"
+        ],
+        "faq": [
+          [
+            "È lontano dal centro del Cairo?",
+            "Sì, si trova a ovest di Giza, lontano dal centro, ma vicino alle Piramidi e al Grande Museo (circa 12 km)."
+          ],
+          [
+            "Come arrivo dall'aeroporto Sphinx all'hotel?",
+            "Prenota un autista privato prima di atterrare. Segue il tuo volo e ti contatta su WhatsApp, con un prezzo concordato prima e senza anticipo."
+          ],
+          [
+            "È lo stesso dell'aeroporto del Cairo?",
+            "No. L'aeroporto del Cairo è a Heliopolis, a est della città, a circa 50 km."
+          ]
+        ],
+        "imageAlt": "Illustrazione dell'aeroporto internazionale Sphinx (provvisoria, finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-sphinx-airport-card.webp",
+      "geo": [
+        30.1097,
+        30.8944
+      ]
     }
   ],
   "days": [

@@ -2330,6 +2330,459 @@
         "de": "Die Nil-Uferpromenade: ein entspannter Tag mit Privatfahrer",
         "it": "Il lungofiume del Nilo: una giornata tranquilla con un autista privato"
       }
+    },
+    {
+      "slug": "cairo-airport-transfer-guide",
+      "draft": false,
+      "date": "2026-12-10",
+      "cover": "/media/library/jetour-t2-front.webp",
+      "cover_alt": {
+        "ar": "عربية جيتور T2 من عربيات رحلة القاهرة",
+        "en": "A Jetour T2 from the Cairo Voyage fleet",
+        "fr": "Un Jetour T2 de la flotte Cairo Voyage",
+        "de": "Ein Jetour T2 aus der Flotte von Cairo Voyage",
+        "it": "Una Jetour T2 della flotta Cairo Voyage"
+      },
+      "keywords": [
+        "توصيل مطار القاهرة",
+        "مطار سفنكس",
+        "cairo airport transfer",
+        "sphinx airport transfer",
+        "cairo airport private driver"
+      ],
+      "title": {
+        "ar": "توصيل مطار القاهرة ومطار سفنكس: دليل الوصول وحجز سواق خاص",
+        "en": "Cairo Airport transfer guide: terminals, Sphinx Airport and your private driver",
+        "fr": "Transfert aéroport du Caire : terminaux, aéroport Sphinx et chauffeur privé",
+        "de": "Flughafentransfer Kairo: Terminals, Flughafen Sphinx und Ihr Privatfahrer",
+        "it": "Transfer aeroporto del Cairo: terminal, aeroporto Sphinx e autista privato"
+      },
+      "excerpt": {
+        "ar": "هتنزل في مطار القاهرة ولا مطار سفنكس؟ اعرف المباني والمسافات، وإزاي تحجز توصيل المطار بسواق خاص بسعر ثابت من 30 دولار ومن غير مقدم.",
+        "en": "Landing at Cairo Airport or Sphinx Airport? Terminals, distances, and how to book a private airport transfer at a fixed price from $30 with no deposit.",
+        "fr": "Vous arrivez à l'aéroport du Caire ou à Sphinx ? Terminaux, distances et réservation d'un transfert privé à prix fixe dès 30 $, sans acompte.",
+        "de": "Landen Sie in Kairo oder in Sphinx? Terminals, Entfernungen und wie Sie einen privaten Flughafentransfer zum Festpreis ab 30 $ ohne Anzahlung buchen.",
+        "it": "Atterri al Cairo o a Sphinx? Terminal, distanze e come prenotare un transfer privato a prezzo fisso da 30 $, senza anticipo."
+      },
+      "seo_title": {
+        "ar": "توصيل مطار القاهرة وسفنكس بسواق خاص",
+        "en": "Cairo Airport Transfer Guide (CAI & Sphinx)",
+        "fr": "Transfert aéroport du Caire (CAI et Sphinx)",
+        "de": "Flughafentransfer Kairo (CAI und Sphinx)",
+        "it": "Transfer aeroporto del Cairo (CAI e Sphinx)"
+      },
+      "body": {
+        "ar": [
+          [
+            "p",
+            "لو رحلتك لمصر نازلة في القاهرة، أول سؤال هيقابلك: هنزل في أنهي مطار، وأوصل فندقي إزاي؟ الدليل ده بيشرحلك مطار القاهرة الدولي ومطار سفنكس، وإزاي تحجز توصيل المطار بسواق خاص بسعر ثابت من غير مقدم."
+          ],
+          [
+            "h2",
+            "مطار القاهرة الدولي (CAI)"
+          ],
+          [
+            "p",
+            "ده المطار الرئيسي في مصر، وأغلب الرحلات الدولية بتنزل فيه. موجود في مصر الجديدة شمال شرق القاهرة، على بعد حوالي 15 كم من وسط البلد. فيه 3 مباني ركاب: مبنى 1، ومبنى 2، ومبنى 3 وهو الأكبر ومنه بتشتغل مصر للطيران وشركات تحالف ستار. المباني متوصلة ببعض بقطار صغير اسمه الميني مترو."
+          ],
+          [
+            "link",
+            "كل تفاصيل مطار القاهرة في الدليل السياحي",
+            "/ar/guide/cairo-airport/"
+          ],
+          [
+            "h2",
+            "مطار سفنكس الدولي (SPX)"
+          ],
+          [
+            "p",
+            "مطار أصغر في غرب الجيزة على طريق مصر إسكندرية الصحراوي، على بعد حوالي 12 كم من الأهرامات والمتحف المصري الكبير. فيه مبنى ركاب واحد، وعدد رحلاته أقل. لو نازل في سفنكس وفندقك في الجيزة أو جنب الأهرامات، هتوفر مشوار طويل."
+          ],
+          [
+            "link",
+            "كل تفاصيل مطار سفنكس في الدليل السياحي",
+            "/ar/guide/sphinx-airport/"
+          ],
+          [
+            "h2",
+            "اتأكد من المطار قبل ما تحجز"
+          ],
+          [
+            "p",
+            "المسافة بين المطارين حوالي 50 كم، فبص على كود المطار في تذكرتك: CAI لمطار القاهرة وSPX لمطار سفنكس. ولو نازل في مطار القاهرة، رقم المبنى مكتوب في التذكرة أو في تطبيق شركة الطيران."
+          ],
+          [
+            "h2",
+            "توصيل المطار بسواق خاص: إزاي بيشتغل؟"
+          ],
+          [
+            "p",
+            "ابعتلنا على واتساب رقم رحلتك، وتاريخ وميعاد الوصول، وعدد الركاب والشنط، وعنوان الفندق. بنأكدلك العربية والسعر قبل ما توصل. السواق بيتابع رحلتك، ولو اتأخرت بيظبط ميعاده عليها، وبيتواصل معاك على واتساب علشان تتقابلوا بسهولة بعد ما تخلص الجوازات والشنط."
+          ],
+          [
+            "p",
+            "السعر للعربية كلها، شامل السواق والبنزين، ونفس السعر لمطار القاهرة ومطار سفنكس. توصيل المطار اتجاه واحد بيبدأ من 30 دولار، وبيختلف حسب العربية. مفيش مقدم، والإلغاء مجاني لحد 24 ساعة قبل الرحلة."
+          ],
+          [
+            "link",
+            "شوف أسعار توصيل المطار لكل عربية",
+            "/ar/prices/"
+          ],
+          [
+            "h2",
+            "نصايح للوصول بالليل وللسفر"
+          ],
+          [
+            "p",
+            "لو طيارتك واصلة بالليل، الحجز المسبق بيريحك من التفاوض مع أي حد في صالة الوصول. وفي مشوار السفر سيب وقت كفاية للزحمة، خصوصًا في ساعات الذروة. ولو استقبال VIP جوه المطار يهمك، اسألنا عليه، ده خدمة إضافية برسوم منفصلة."
+          ],
+          [
+            "h2",
+            "كمّل رحلتك من المطار"
+          ],
+          [
+            "p",
+            "تقدر تحجز نفس السواق ليوم كامل (10 ساعات أو 120 كم) تزور فيه الأهرامات والمتحف الكبير أو القاهرة الإسلامية. شوف الأماكن في الدليل السياحي وخطط يومك."
+          ],
+          [
+            "link",
+            "الدليل السياحي للقاهرة والجيزة",
+            "/ar/guide/"
+          ],
+          [
+            "cta",
+            "احجز توصيل المطار على واتساب"
+          ]
+        ],
+        "en": [
+          [
+            "p",
+            "If your trip to Egypt starts in Cairo, the first questions are: which airport will I land at, and how do I get to my hotel? This guide explains Cairo International Airport and Sphinx Airport, and how to book a private airport transfer at a fixed price with no deposit."
+          ],
+          [
+            "h2",
+            "Cairo International Airport (CAI)"
+          ],
+          [
+            "p",
+            "Egypt's main airport, where most international flights land. It is in Heliopolis, northeast of Cairo, about 15 km from downtown. It has three passenger terminals: Terminal 1, Terminal 2 and Terminal 3, the largest, used by EgyptAir and Star Alliance airlines. A small train called the MiniMetro links the terminals."
+          ],
+          [
+            "link",
+            "Cairo Airport in our travel guide",
+            "/en/guide/cairo-airport/"
+          ],
+          [
+            "h2",
+            "Sphinx International Airport (SPX)"
+          ],
+          [
+            "p",
+            "A smaller airport in west Giza on the Cairo–Alexandria desert road, about 12 km from the Pyramids and the Grand Egyptian Museum. It has one passenger terminal and fewer flights. If you land at Sphinx and stay in Giza or near the Pyramids, you save a long drive."
+          ],
+          [
+            "link",
+            "Sphinx Airport in our travel guide",
+            "/en/guide/sphinx-airport/"
+          ],
+          [
+            "h2",
+            "Check your airport before you book"
+          ],
+          [
+            "p",
+            "The two airports are about 50 km apart, so check the code on your ticket: CAI for Cairo, SPX for Sphinx. If you land at Cairo Airport, your terminal number is on the ticket or in your airline app."
+          ],
+          [
+            "h2",
+            "How a private Cairo airport transfer works"
+          ],
+          [
+            "p",
+            "Send us on WhatsApp your flight number, arrival date and time, number of passengers and bags, and your hotel address. We confirm the car and the price before you land. Your driver follows your flight, adjusts to any delay, and contacts you on WhatsApp so you meet easily once you are through passport control and baggage."
+          ],
+          [
+            "p",
+            "The price is per car and includes the driver and fuel, and it is the same for Cairo Airport and Sphinx Airport. A one-way airport transfer starts from $30, depending on the car. There is no deposit, and cancellation is free up to 24 hours before."
+          ],
+          [
+            "link",
+            "See airport transfer prices for every car",
+            "/en/prices/"
+          ],
+          [
+            "h2",
+            "Tips for night arrivals and departures"
+          ],
+          [
+            "p",
+            "If you land at night, booking in advance spares you any haggling in the arrivals hall. For departures, allow enough time for traffic, especially at rush hour. If you want a VIP meet and assist service inside the airport, ask us: it is an extra service with a separate fee."
+          ],
+          [
+            "h2",
+            "Carry on from the airport"
+          ],
+          [
+            "p",
+            "You can book the same driver for a full day (10 hours or 120 km) to visit the Pyramids, the Grand Egyptian Museum or Islamic Cairo. Explore the places in our travel guide and plan your day."
+          ],
+          [
+            "link",
+            "Our Cairo & Giza travel guide",
+            "/en/guide/"
+          ],
+          [
+            "cta",
+            "Book your airport transfer on WhatsApp"
+          ]
+        ],
+        "fr": [
+          [
+            "p",
+            "Si votre voyage en Égypte commence au Caire, les premières questions sont : à quel aéroport vais-je atterrir, et comment rejoindre mon hôtel ? Ce guide présente l'aéroport international du Caire et l'aéroport Sphinx, et explique comment réserver un transfert privé à prix fixe, sans acompte."
+          ],
+          [
+            "h2",
+            "Aéroport international du Caire (CAI)"
+          ],
+          [
+            "p",
+            "Le principal aéroport d'Égypte, où atterrissent la plupart des vols internationaux. Il se trouve à Héliopolis, au nord-est du Caire, à environ 15 km du centre. Il compte trois terminaux : le terminal 1, le terminal 2 et le terminal 3, le plus grand, utilisé par EgyptAir et les compagnies de Star Alliance. Un petit train, le MiniMetro, relie les terminaux."
+          ],
+          [
+            "link",
+            "L'aéroport du Caire dans notre guide",
+            "/fr/guide/cairo-airport/"
+          ],
+          [
+            "h2",
+            "Aéroport international Sphinx (SPX)"
+          ],
+          [
+            "p",
+            "Un aéroport plus petit à l'ouest de Gizeh, sur la route désertique Le Caire–Alexandrie, à environ 12 km des Pyramides et du Grand Musée égyptien. Il a un seul terminal et moins de vols. Si vous atterrissez à Sphinx et logez à Gizeh ou près des Pyramides, vous évitez un long trajet."
+          ],
+          [
+            "link",
+            "L'aéroport Sphinx dans notre guide",
+            "/fr/guide/sphinx-airport/"
+          ],
+          [
+            "h2",
+            "Vérifiez votre aéroport avant de réserver"
+          ],
+          [
+            "p",
+            "Les deux aéroports sont à environ 50 km l'un de l'autre : regardez le code sur votre billet, CAI pour Le Caire, SPX pour Sphinx. À l'aéroport du Caire, le numéro du terminal figure sur le billet ou dans l'application de la compagnie."
+          ],
+          [
+            "h2",
+            "Comment fonctionne un transfert privé depuis l'aéroport du Caire"
+          ],
+          [
+            "p",
+            "Envoyez-nous sur WhatsApp votre numéro de vol, la date et l'heure d'arrivée, le nombre de passagers et de bagages, et l'adresse de votre hôtel. Nous confirmons la voiture et le prix avant votre arrivée. Le chauffeur suit votre vol, s'adapte à un éventuel retard et vous contacte sur WhatsApp pour vous retrouver facilement après les passeports et les bagages."
+          ],
+          [
+            "p",
+            "Le prix est par voiture, chauffeur et carburant compris, et il est le même pour l'aéroport du Caire et l'aéroport Sphinx. Un transfert aller simple commence à 30 $, selon la voiture. Aucun acompte, et l'annulation est gratuite jusqu'à 24 heures avant."
+          ],
+          [
+            "link",
+            "Voir les prix des transferts aéroport pour chaque voiture",
+            "/fr/prices/"
+          ],
+          [
+            "h2",
+            "Conseils pour les arrivées de nuit et les départs"
+          ],
+          [
+            "p",
+            "Si vous arrivez de nuit, réserver à l'avance vous évite de négocier dans le hall d'arrivée. Au départ, prévoyez assez de temps pour la circulation, surtout aux heures de pointe. Pour un accueil VIP dans l'aéroport, demandez-nous : c'est un service supplémentaire avec des frais séparés."
+          ],
+          [
+            "h2",
+            "Poursuivez votre voyage depuis l'aéroport"
+          ],
+          [
+            "p",
+            "Vous pouvez réserver le même chauffeur pour une journée complète (10 heures ou 120 km) et visiter les Pyramides, le Grand Musée égyptien ou Le Caire islamique. Découvrez les lieux dans notre guide et préparez votre journée."
+          ],
+          [
+            "link",
+            "Notre guide du Caire et de Gizeh",
+            "/fr/guide/"
+          ],
+          [
+            "cta",
+            "Réserver le transfert aéroport sur WhatsApp"
+          ]
+        ],
+        "de": [
+          [
+            "p",
+            "Wenn Ihre Ägyptenreise in Kairo beginnt, stellen sich zuerst zwei Fragen: An welchem Flughafen lande ich, und wie komme ich zum Hotel? Dieser Ratgeber erklärt den Internationalen Flughafen Kairo und den Flughafen Sphinx und zeigt, wie Sie einen privaten Flughafentransfer zum Festpreis und ohne Anzahlung buchen."
+          ],
+          [
+            "h2",
+            "Internationaler Flughafen Kairo (CAI)"
+          ],
+          [
+            "p",
+            "Der wichtigste Flughafen Ägyptens, an dem die meisten internationalen Flüge landen. Er liegt in Heliopolis im Nordosten Kairos, etwa 15 km vom Zentrum. Es gibt drei Terminals: Terminal 1, Terminal 2 und Terminal 3, das größte, das EgyptAir und die Star-Alliance-Gesellschaften nutzen. Ein kleiner Zug, die MiniMetro, verbindet die Terminals."
+          ],
+          [
+            "link",
+            "Der Flughafen Kairo in unserem Reiseführer",
+            "/de/guide/cairo-airport/"
+          ],
+          [
+            "h2",
+            "Internationaler Flughafen Sphinx (SPX)"
+          ],
+          [
+            "p",
+            "Ein kleinerer Flughafen im Westen von Gizeh an der Wüstenstraße Kairo–Alexandria, etwa 12 km von den Pyramiden und dem Großen Ägyptischen Museum. Er hat ein Terminal und weniger Flüge. Wenn Sie in Sphinx landen und in Gizeh oder bei den Pyramiden übernachten, sparen Sie eine lange Fahrt."
+          ],
+          [
+            "link",
+            "Der Flughafen Sphinx in unserem Reiseführer",
+            "/de/guide/sphinx-airport/"
+          ],
+          [
+            "h2",
+            "Prüfen Sie Ihren Flughafen vor der Buchung"
+          ],
+          [
+            "p",
+            "Die beiden Flughäfen liegen etwa 50 km auseinander. Achten Sie auf den Code auf Ihrem Ticket: CAI für Kairo, SPX für Sphinx. Am Flughafen Kairo steht die Terminalnummer auf dem Ticket oder in der App der Fluggesellschaft."
+          ],
+          [
+            "h2",
+            "So funktioniert ein privater Flughafentransfer in Kairo"
+          ],
+          [
+            "p",
+            "Schicken Sie uns per WhatsApp Ihre Flugnummer, Ankunftsdatum und -zeit, die Zahl der Personen und Gepäckstücke sowie die Hoteladresse. Wir bestätigen Auto und Preis vor Ihrer Landung. Der Fahrer verfolgt Ihren Flug, passt sich Verspätungen an und meldet sich per WhatsApp, damit Sie sich nach Passkontrolle und Gepäckausgabe leicht treffen."
+          ],
+          [
+            "p",
+            "Der Preis gilt pro Auto inklusive Fahrer und Kraftstoff und ist für den Flughafen Kairo und Sphinx gleich. Ein Transfer in eine Richtung beginnt bei 30 $, je nach Auto. Keine Anzahlung, kostenlose Stornierung bis 24 Stunden vorher."
+          ],
+          [
+            "link",
+            "Flughafentransfer-Preise für jedes Auto",
+            "/de/prices/"
+          ],
+          [
+            "h2",
+            "Tipps für nächtliche Ankünfte und Abflüge"
+          ],
+          [
+            "p",
+            "Wenn Sie nachts landen, ersparen Sie sich mit einer Vorabbuchung jedes Verhandeln in der Ankunftshalle. Für den Abflug planen Sie genug Zeit für den Verkehr ein, besonders zur Hauptverkehrszeit. Für einen VIP-Empfang im Flughafen fragen Sie uns: Das ist ein Zusatzservice mit eigener Gebühr."
+          ],
+          [
+            "h2",
+            "Vom Flughafen weiter auf Entdeckungstour"
+          ],
+          [
+            "p",
+            "Sie können denselben Fahrer für einen ganzen Tag (10 Stunden oder 120 km) buchen und die Pyramiden, das Große Ägyptische Museum oder das islamische Kairo besuchen. Entdecken Sie die Orte in unserem Reiseführer und planen Sie Ihren Tag."
+          ],
+          [
+            "link",
+            "Unser Reiseführer für Kairo und Gizeh",
+            "/de/guide/"
+          ],
+          [
+            "cta",
+            "Flughafentransfer per WhatsApp buchen"
+          ]
+        ],
+        "it": [
+          [
+            "p",
+            "Se il tuo viaggio in Egitto inizia al Cairo, le prime domande sono: in quale aeroporto atterrerò e come arrivo in hotel? Questa guida spiega l'aeroporto internazionale del Cairo e l'aeroporto Sphinx, e come prenotare un transfer privato a prezzo fisso, senza anticipo."
+          ],
+          [
+            "h2",
+            "Aeroporto internazionale del Cairo (CAI)"
+          ],
+          [
+            "p",
+            "Il principale aeroporto d'Egitto, dove atterra la maggior parte dei voli internazionali. Si trova a Heliopolis, a nord-est del Cairo, a circa 15 km dal centro. Ha tre terminal: il Terminal 1, il Terminal 2 e il Terminal 3, il più grande, usato da EgyptAir e dalle compagnie Star Alliance. Un piccolo treno, il MiniMetro, collega i terminal."
+          ],
+          [
+            "link",
+            "L'aeroporto del Cairo nella nostra guida",
+            "/it/guide/cairo-airport/"
+          ],
+          [
+            "h2",
+            "Aeroporto internazionale Sphinx (SPX)"
+          ],
+          [
+            "p",
+            "Un aeroporto più piccolo a ovest di Giza, sulla strada desertica Cairo–Alessandria, a circa 12 km dalle Piramidi e dal Grande Museo Egizio. Ha un solo terminal e meno voli. Se atterri a Sphinx e alloggi a Giza o vicino alle Piramidi, risparmi un lungo tragitto."
+          ],
+          [
+            "link",
+            "L'aeroporto Sphinx nella nostra guida",
+            "/it/guide/sphinx-airport/"
+          ],
+          [
+            "h2",
+            "Controlla il tuo aeroporto prima di prenotare"
+          ],
+          [
+            "p",
+            "I due aeroporti distano circa 50 km: controlla il codice sul biglietto, CAI per il Cairo, SPX per Sphinx. All'aeroporto del Cairo il numero del terminal è sul biglietto o nell'app della compagnia."
+          ],
+          [
+            "h2",
+            "Come funziona un transfer privato dall'aeroporto del Cairo"
+          ],
+          [
+            "p",
+            "Inviaci su WhatsApp il numero del volo, data e ora di arrivo, numero di passeggeri e bagagli e l'indirizzo dell'hotel. Confermiamo auto e prezzo prima che tu atterri. L'autista segue il tuo volo, si adatta a eventuali ritardi e ti contatta su WhatsApp per incontrarvi facilmente dopo passaporti e bagagli."
+          ],
+          [
+            "p",
+            "Il prezzo è per auto, con autista e carburante inclusi, ed è lo stesso per l'aeroporto del Cairo e per Sphinx. Un transfer di sola andata parte da 30 $, a seconda dell'auto. Nessun anticipo, e la cancellazione è gratuita fino a 24 ore prima."
+          ],
+          [
+            "link",
+            "Vedi i prezzi dei transfer aeroportuali per ogni auto",
+            "/it/prices/"
+          ],
+          [
+            "h2",
+            "Consigli per arrivi notturni e partenze"
+          ],
+          [
+            "p",
+            "Se atterri di notte, prenotare in anticipo ti evita di contrattare nella sala arrivi. Per la partenza calcola tempo sufficiente per il traffico, soprattutto nelle ore di punta. Per un servizio VIP di accoglienza in aeroporto chiedici: è un servizio extra con un costo a parte."
+          ],
+          [
+            "h2",
+            "Continua il viaggio dall'aeroporto"
+          ],
+          [
+            "p",
+            "Puoi prenotare lo stesso autista per una giornata intera (10 ore o 120 km) e visitare le Piramidi, il Grande Museo Egizio o il Cairo islamico. Scopri i luoghi nella nostra guida e organizza la tua giornata."
+          ],
+          [
+            "link",
+            "La nostra guida del Cairo e di Giza",
+            "/it/guide/"
+          ],
+          [
+            "cta",
+            "Prenota il transfer aeroportuale su WhatsApp"
+          ]
+        ]
+      }
     }
   ]
 }

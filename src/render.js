@@ -9,7 +9,7 @@ const LANGS = ["ar", "en", "fr", "de", "it"];
 const LANG_BTN = { ar: "ع", en: "EN", fr: "FR", de: "DE", it: "IT" };
 const HTML_LANG = { ar: "ar", en: "en", fr: "fr", de: "de", it: "it" };
 /* hero search: the service words and day trips open guide pages too (owner 2026-12-09: every result leads into the guide, not WhatsApp) */
-const heroWhereUrls = lang => ["/" + lang + "/guide/#ch-17", PP.ppUrl(lang, "giza-pyramids"), "/" + lang + "/north-coast/", "/" + lang + "/guide/map/#days"];
+const heroWhereUrls = lang => [PP.ppUrl(lang, "cairo-airport"), PP.ppUrl(lang, "giza-pyramids"), "/" + lang + "/north-coast/", "/" + lang + "/guide/map/#days"];
 const HERO_TOUR_URL = { giza: l => PP.ppUrl(l, "giza-pyramids"), gem: l => PP.ppUrl(l, "grand-egyptian-museum"), old: l => "/" + l + "/guide/map/#day-islamic-cairo", alex: l => "/" + l + "/guide/#ch-15", sahel: l => "/" + l + "/north-coast/", fayoum: l => "/" + l + "/guide/#ch-15" };
 const heroTourUrl = (lang, id) => (HERO_TOUR_URL[id] || (l => "/" + l + "/guide/map/#days"))(lang);
 /* hero search: a place opens its own guide page when it has one, otherwise the guide searched for its name */

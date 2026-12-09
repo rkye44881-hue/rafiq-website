@@ -24,7 +24,7 @@ const PP_UI = {
     sitesH: "المزارات اللي في الشارع", sitesSub: "بالترتيب من الشمال (باب الفتوح) للجنوب (باب زويلة)", galH: "صور من المكان", vidH: "فيديو من المكان", fullPage: "صفحة المكان كاملة",
     nearDenied: "المتصفح مش مسموحله يعرف مكانك. افتح إعدادات الموقع في المتصفح (علامة القفل جنب العنوان) واسمح بـ«الموقع الجغرافي»، وبعدين دوس تاني.", nearOff: "مقدرناش نحدد مكانك. اتأكد إن خدمة الموقع (GPS) شغالة على الموبايل، ولو فاتح اللينك من جوه تطبيق، افتحه في كروم أو سفاري ودوس تاني.",
     daysH: "أيام جاهزة", daysSub: "اختار يوم، تشوف مشواره على الخريطة بالترتيب، وتحجزه بضغطة واحدة.", dayFull: "يوم كامل مع سواق خاص: 10 ساعات أو 120 كم", dayBook: "احجز اليوم ده على واتساب", dayAdd: "حطه في يومي", dayAdded: "اتحط في يومي ✓", dayLine: "الخط بيبيّن ترتيب الأماكن، مش الطريق بالظبط.", dayMsg: "مرحبًا {B}، عايز أحجز اليوم ده مع سواق خاص: {d}", showAll: "كل الأماكن", nearBtn: "أقرب الأماكن ليا", nearBusy: "بنحدد مكانك…", nearErr: "مقدرناش نعرف مكانك. اسمح للمتصفح بالموقع وجرّب تاني.", nearH: "أقرب الأماكن لمكانك", nearKm: "حوالي {k} كم (خط مستقيم)", nearYou: "إنت هنا", mydayMap: "يومي على الخريطة", mydayNone: "لسه مضفتش أماكن ليومك. دوس «حطه في يومي» على أي يوم جاهز، أو «ضيف ليومي» في صفحة أي مزار.", mdOnMap: "شوف يومي على الخريطة", stops: "{n} أماكن",
-    types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "مصر القديمة", museum: "متحف", market: "سوق" }
+    types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "مصر القديمة", museum: "متحف", market: "سوق", airport: "مطار" }
   },
   en: {
     guide: "Cairo & Giza guide", home: "Home", duration: "Visit time", area: "Where",
@@ -45,7 +45,7 @@ const PP_UI = {
     sitesH: "Sites along the street", sitesSub: "In order from north (Bab al-Futuh) to south (Bab Zuweila)", galH: "Photos from the visit", vidH: "Video from the visit", fullPage: "Full place page",
     nearDenied: "Your browser is not allowed to know your location. Open the site settings (the lock next to the address), allow “Location”, then tap again.", nearOff: "We couldn't find your location. Make sure location (GPS) is on, and if you opened this link inside an app, open it in Chrome or Safari and tap again.",
     daysH: "Ready-made days", daysSub: "Pick a day, see its route on the map in order, and book it in one tap.", dayFull: "A full day with a private driver: 10 hours or 120 km", dayBook: "Book this day on WhatsApp", dayAdd: "Use as my day", dayAdded: "Set as my day ✓", dayLine: "The line shows the order of the places, not the exact road.", dayMsg: "Hello {B}, I'd like to book this day with a private driver: {d}", showAll: "All places", nearBtn: "Places near me", nearBusy: "Finding your location…", nearErr: "We couldn't get your location. Allow location in your browser and try again.", nearH: "Closest places to you", nearKm: "About {k} km (straight line)", nearYou: "You are here", mydayMap: "My day on the map", mydayNone: "You have not added places to your day yet. Tap “Use as my day” on a ready-made day, or “Add to my day” on any place page.", mdOnMap: "See my day on the map", stops: "{n} places",
-    types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Old Cairo", museum: "Museum", market: "Bazaar" }
+    types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Old Cairo", museum: "Museum", market: "Bazaar", airport: "Airport" }
   },
   fr: {
     guide: "Guide du Caire et de Gizeh", home: "Accueil", duration: "Durée de visite", area: "Où",
@@ -66,7 +66,7 @@ const PP_UI = {
     sitesH: "Les monuments de la rue", sitesSub: "Du nord (Bab al-Futuh) au sud (Bab Zuweila)", galH: "Photos de la visite", vidH: "Vidéo de la visite", fullPage: "Page complète du lieu",
     nearDenied: "Votre navigateur n'a pas le droit de connaître votre position. Ouvrez les paramètres du site (le cadenas à côté de l'adresse), autorisez « Position », puis touchez à nouveau.", nearOff: "Impossible de trouver votre position. Vérifiez que la localisation (GPS) est activée, et si vous avez ouvert ce lien dans une application, ouvrez-le dans Chrome ou Safari et touchez à nouveau.",
     daysH: "Journées toutes prêtes", daysSub: "Choisissez une journée, voyez son itinéraire dans l'ordre sur la carte et réservez-la en un geste.", dayFull: "Une journée complète avec chauffeur privé : 10 heures ou 120 km", dayBook: "Réserver cette journée sur WhatsApp", dayAdd: "En faire ma journée", dayAdded: "C'est ma journée ✓", dayLine: "La ligne montre l'ordre des lieux, pas la route exacte.", dayMsg: "Bonjour {B}, je souhaite réserver cette journée avec un chauffeur privé : {d}", showAll: "Tous les lieux", nearBtn: "Lieux près de moi", nearBusy: "Recherche de votre position…", nearErr: "Impossible d'obtenir votre position. Autorisez la localisation dans le navigateur et réessayez.", nearH: "Les lieux les plus proches de vous", nearKm: "Environ {k} km (à vol d'oiseau)", nearYou: "Vous êtes ici", mydayMap: "Ma journée sur la carte", mydayNone: "Vous n'avez pas encore ajouté de lieux. Touchez « En faire ma journée » sur une journée toute prête, ou « Ajouter à ma journée » sur la page d'un lieu.", mdOnMap: "Voir ma journée sur la carte", stops: "{n} lieux",
-    types: { pharaonic: "Égypte ancienne", islamic: "Le Caire islamique", coptic: "Vieux Caire", museum: "Musée", market: "Bazar" }
+    types: { pharaonic: "Égypte ancienne", islamic: "Le Caire islamique", coptic: "Vieux Caire", museum: "Musée", market: "Bazar", airport: "Aéroport" }
   },
   de: {
     guide: "Kairo- und Gizeh-Reiseführer", home: "Startseite", duration: "Besuchsdauer", area: "Wo",
@@ -87,7 +87,7 @@ const PP_UI = {
     sitesH: "Die Bauwerke entlang der Straße", sitesSub: "Von Norden (Bab al-Futuh) nach Süden (Bab Zuweila)", galH: "Fotos vom Besuch", vidH: "Video vom Besuch", fullPage: "Ganze Ortsseite",
     nearDenied: "Ihr Browser darf Ihren Standort nicht abrufen. Öffnen Sie die Website-Einstellungen (das Schloss neben der Adresse), erlauben Sie „Standort“ und tippen Sie erneut.", nearOff: "Ihr Standort wurde nicht gefunden. Prüfen Sie, ob die Standortermittlung (GPS) eingeschaltet ist. Wenn Sie den Link in einer App geöffnet haben, öffnen Sie ihn in Chrome oder Safari und tippen Sie erneut.",
     daysH: "Fertige Tagestouren", daysSub: "Wählen Sie einen Tag, sehen Sie die Route der Reihe nach auf der Karte und buchen Sie ihn mit einem Tipp.", dayFull: "Ein ganzer Tag mit privatem Fahrer: 10 Stunden oder 120 km", dayBook: "Diesen Tag per WhatsApp buchen", dayAdd: "Als meinen Tag nehmen", dayAdded: "Ist mein Tag ✓", dayLine: "Die Linie zeigt die Reihenfolge der Orte, nicht die genaue Straße.", dayMsg: "Hallo {B}, ich möchte diesen Tag mit einem privaten Fahrer buchen: {d}", showAll: "Alle Orte", nearBtn: "Orte in meiner Nähe", nearBusy: "Standort wird gesucht…", nearErr: "Ihr Standort konnte nicht ermittelt werden. Erlauben Sie den Standort im Browser und versuchen Sie es erneut.", nearH: "Die nächsten Orte zu Ihnen", nearKm: "Etwa {k} km (Luftlinie)", nearYou: "Sie sind hier", mydayMap: "Mein Tag auf der Karte", mydayNone: "Sie haben Ihrem Tag noch keine Orte hinzugefügt. Tippen Sie bei einer fertigen Tagestour auf „Als meinen Tag nehmen“ oder auf einer Ortsseite auf „Zu meinem Tag“.", mdOnMap: "Meinen Tag auf der Karte ansehen", stops: "{n} Orte",
-    types: { pharaonic: "Altes Ägypten", islamic: "Islamisches Kairo", coptic: "Alt-Kairo", museum: "Museum", market: "Basar" }
+    types: { pharaonic: "Altes Ägypten", islamic: "Islamisches Kairo", coptic: "Alt-Kairo", museum: "Museum", market: "Basar", airport: "Flughafen" }
   },
   it: {
     guide: "Guida del Cairo e di Giza", home: "Home", duration: "Durata della visita", area: "Dove",
@@ -108,7 +108,7 @@ const PP_UI = {
     sitesH: "I monumenti lungo la strada", sitesSub: "Da nord (Bab al-Futuh) a sud (Bab Zuweila)", galH: "Foto della visita", vidH: "Video della visita", fullPage: "Pagina completa del luogo",
     nearDenied: "Il browser non ha il permesso di conoscere la tua posizione. Apri le impostazioni del sito (il lucchetto accanto all'indirizzo), consenti «Posizione» e tocca di nuovo.", nearOff: "Non siamo riusciti a trovare la tua posizione. Controlla che la localizzazione (GPS) sia attiva e, se hai aperto il link dentro un'app, aprilo in Chrome o Safari e tocca di nuovo.",
     daysH: "Giornate pronte", daysSub: "Scegli una giornata, vedi il percorso in ordine sulla mappa e prenotala con un tocco.", dayFull: "Una giornata intera con autista privato: 10 ore o 120 km", dayBook: "Prenota questa giornata su WhatsApp", dayAdd: "Usala come mia giornata", dayAdded: "È la mia giornata ✓", dayLine: "La linea mostra l'ordine dei luoghi, non la strada esatta.", dayMsg: "Buongiorno {B}, vorrei prenotare questa giornata con un autista privato: {d}", showAll: "Tutti i luoghi", nearBtn: "Luoghi vicino a me", nearBusy: "Ricerca della tua posizione…", nearErr: "Non siamo riusciti a trovare la tua posizione. Consenti la posizione nel browser e riprova.", nearH: "I luoghi più vicini a te", nearKm: "Circa {k} km (in linea d'aria)", nearYou: "Sei qui", mydayMap: "La mia giornata sulla mappa", mydayNone: "Non hai ancora aggiunto luoghi alla tua giornata. Tocca «Usala come mia giornata» su una giornata pronta, o «Aggiungi alla mia giornata» nella pagina di un luogo.", mdOnMap: "Vedi la mia giornata sulla mappa", stops: "{n} luoghi",
-    types: { pharaonic: "Antico Egitto", islamic: "Cairo islamica", coptic: "Vecchio Cairo", museum: "Museo", market: "Bazar" }
+    types: { pharaonic: "Antico Egitto", islamic: "Cairo islamica", coptic: "Vecchio Cairo", museum: "Museo", market: "Bazar", airport: "Aeroporto" }
   }
 };
 
@@ -203,7 +203,7 @@ function renderMyDayPage(lang, c, h) {
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide md-page">' + otherLangs(h.header("guide/my-day/")) + body + h.footer + h.waKit + '</div>' + h.analytics.body + js + '</body></html>';
 }
 
-const TYPE_COLORS = { pharaonic: "#9A4C26", islamic: "#103F49", coptic: "#7A5C99", museum: "#42766F", market: "#C9A04A" };
+const TYPE_COLORS = { pharaonic: "#9A4C26", islamic: "#103F49", coptic: "#7A5C99", museum: "#42766F", market: "#C9A04A", airport: "#3F6C8C" };
 function renderMapPage(lang, c, h) {
   const U = PP_UI[lang], set = c.settings, ar = lang === "ar", brand = ar ? set.brand_ar : set.brand_latin;
   const path = "/" + lang + "/guide/map/", places = c.placePages.places.filter(p => p.geo);
@@ -213,7 +213,7 @@ function renderMapPage(lang, c, h) {
   const ld = { "@context": "https://schema.org", "@type": "ItemList", name: U.mapTitle, itemListElement: places.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "TouristAttraction", name: p[lang].name, url: base + ppUrl(lang, p.slug), geo: { "@type": "GeoCoordinates", latitude: p.geo[0], longitude: p.geo[1] } } })) };
   const tripLd = days.map(d => ({ "@context": "https://schema.org", "@type": "TouristTrip", name: d[lang][0], description: d[lang][1], url: base + path + "#day-" + d.id, inLanguage: lang,
     itinerary: { "@type": "ItemList", itemListElement: d.stops.map((s, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "TouristAttraction", name: bySlug[s][lang].name, url: base + ppUrl(lang, s) } })) } }));
-  const head = ppHead(lang, c, { title: U.mapTitle + " | " + brand, desc: U.mapDesc.replace("{n}", places.length), path, alt: k => "/" + k + "/guide/map/", ld: [ld].concat(tripLd), analyticsHead: h.analytics.head })
+  const head = ppHead(lang, c, { title: U.mapTitle + " | " + brand, desc: U.mapDesc.replace("{n}", places.filter(p => p.type !== "airport").length), path, alt: k => "/" + k + "/guide/map/", ld: [ld].concat(tripLd), analyticsHead: h.analytics.head })
     .replace("</head>", '<link rel="stylesheet" href="/vendor/leaflet/leaflet.css"></head>');
   const types = Object.keys(U.types).filter(t => places.some(p => p.type === t));
   const data = places.map(p => ({ s: p.slug, t: p.type, n: p[lang].name, a: p[lang].area, d: p[lang].duration, u: ppUrl(lang, p.slug), i: p.card || "", g: p.geo }));
@@ -277,7 +277,7 @@ function renderMapPage(lang, c, h) {
 function topPlacesSection(lang, c) {
   if (!PP_LANGS.includes(lang) || !c.placePages) return "";
   const U = PP_UI[lang];
-  return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", c.placePages.places.length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><p><a class="pp-btn pp-maplink" href="/' + lang + '/guide/map/">' + esc(U.mapLink) + '</a></p><div class="pp-cards">'
+  return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", c.placePages.places.filter(p => p.type !== "airport").length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><p><a class="pp-btn pp-maplink" href="/' + lang + '/guide/map/">' + esc(U.mapLink) + '</a></p><div class="pp-cards">'
     + c.placePages.places.map(p => '<a class="pp-card' + (p.card ? ' has-img' : '') + '" href="' + ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>').join("")
     + '</div></div></section>';
 }

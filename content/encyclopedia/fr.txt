@@ -728,7 +728,7 @@ SEC|17.2|Météo et tenue
 P|Les visites en extérieur sont généralement plus confortables pendant les périodes douces de l'année. Les mois d'été exigent un départ tôt, de l'eau, un chapeau, une crème solaire et des pauses à l'ombre. En hiver, il peut faire froid le soir. Suivez les prévisions météo avant le voyage.
 SEC|17.3|Photographie
 P|La photographie personnelle et commerciale peut être soumise à des règles différentes sur les sites archéologiques et dans les musées.
-P|Les femmes enceintes, l'éclairage, le flash ou la photographie dans certaines salles peuvent être interdits.
+P|Les trépieds, l'éclairage, le flash ou la photographie dans certaines salles peuvent être interdits.
 H|Photographier les habitants, les employés et les enfants exige une autorisation claire.
 P|Les drones sont soumis à des règles et à des autorisations spéciales ; ne promettez donc pas leur utilisation.
 P|Ne touchez pas aux antiquités et ne grimpez pas sur un bâtiment ou un mur qui n'est pas prévu à cet effet, pour prendre une photo.
@@ -740,6 +740,13 @@ P|N'entrez pas dans les tunnels, les tombes, les bâtiments fermés ou les zones
 P|Suivez les instructions du personnel de sécurité et des employés sur les sites archéologiques et religieux.
 SEC|17.5|Accessibilité
 P|Certains sites archéologiques ont des sols inégaux, des escaliers et des passages étroits ; ne supposez donc pas que chaque site convient aux fauteuils roulants ou aux poussettes. Demandez à l'opérateur les entrées alternatives, les toilettes, les sièges, les zones d'ombre et les ascenseurs, et précisez le niveau de marche requis avant de confirmer le programme.
+SEC|17.6|Les aéroports et l'arrivée au Caire
+H|Aéroport international du Caire (CAI)
+P|Le principal aéroport d'Égypte, à Héliopolis, au nord-est du Caire, à environ 15 km du centre. Ouvert en 1963, il compte trois terminaux passagers : le terminal 1 (le plus ancien), le terminal 2 (rouvert en 2016 après rénovation) et le terminal 3 (le plus grand, ouvert en 2009 et utilisé par EgyptAir et les compagnies de Star Alliance), ainsi qu'un terminal des vols saisonniers pour les pèlerinages. Un petit train interne, le MiniMetro, relie les terminaux.
+H|Aéroport international Sphinx (SPX)
+P|Un aéroport plus petit à l'ouest de Gizeh, sur la route désertique Le Caire–Alexandrie, à environ 12 km des Pyramides et du Grand Musée égyptien. Il a commencé des vols d'essai en 2019, a reçu son premier vol international en janvier 2020 et possède un seul terminal pour les vols intérieurs et internationaux.
+H|Conseils pour l'arrivée
+P|Vérifiez le code de l'aéroport sur votre billet (CAI ou SPX) : les deux aéroports sont à environ 50 km l'un de l'autre. Envoyez votre numéro de vol au chauffeur pour qu'il suive votre arrivée, et au départ prévoyez assez de temps pour la circulation. Si vous arrivez à Sphinx, un hôtel à Gizeh peut vous éviter un long trajet.
 CH|18|Index des lieux par type de visiteur
 P|Type de visiteur
 P|Lieux prioritaires
