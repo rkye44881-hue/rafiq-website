@@ -96,7 +96,7 @@ P|Sie wirkt optisch manchmal höher, wegen ihrer relativ erhöhten Lage und weil
 H|Mykerinos-Pyramide – Pyramid of Menkaure
 P|Die kleinste der drei Hauptpyramiden. An ihrem Sockel sind Spuren der Verwendung von Granit neben Kalkstein zu sehen. Mit ihr verbunden sind Königinnenpyramiden und ein Totentempel.
 H|Die Große Sphinx – Great Sphinx
-P|Eine gewaltige Statue mit Löwenkörper und Menschenkopf, aus dem natürlichen Fels gemeißelt und im Kontext mit dem Chephren-Komplex verbunden. Sie gehört zu den bekanntesten Symbolen des alten Ägypten. Hypothesen zur Datierung einzelner Teile des Gebiets oder zur Funktion der Statue sollten bei Meinungsverschiedenheiten als Forschungsdebatten dargestellt werden, nicht als gesicherte Tatsachen.
+P|Eine gewaltige Statue mit Löwenkörper und Menschenkopf, aus dem natürlichen Fels gemeißelt und im Kontext mit dem Chephren-Komplex verbunden. Sie gehört zu den bekanntesten Symbolen des alten Ägypten. Einige Theorien zur Datierung von Teilen des Gebiets oder zur Funktion der Statue sind in der Forschung noch umstritten.
 P|Weitere Elemente auf dem Plateau
 H|Taltempel des Chephren: eine Station, die mit den Ritualen der Aufnahme des königlichen Leichnams verbunden ist.
 P|Aufweg: ein zeremonieller Korridor, der den Taltempel mit dem Totentempel verbindet.
@@ -335,7 +335,7 @@ P|Markuskathedrale in Abbasiya: ein moderner kirchlicher Sitz von religiöser un
 P|Kirche des heiligen Simon des Gerbers im Mokattam: ein in den Berg gehauener kirchlicher Komplex im Mokattam-Gebiet.
 H|Kirchen des Viertels Haret Zuweila: eine Gruppe koptischer Kirchen mit langer Geschichte.
 P|Kirchen von Schubra, Heliopolis und Zeitoun: sie spiegeln die Ausbreitung der koptischen Gemeinde in die Viertel des modernen Kairo wider.
-P|Stätten, die mit der Reise der Heiligen Familie verbunden sind: Die Überlieferung sollte als kirchliche Tradition dargestellt werden, und der tatsächliche Zugang ist zu prüfen.
+P|Stätten, die mit der Reise der Heiligen Familie verbunden sind: Die Erzählung folgt der kirchlichen Überlieferung, und manche Stätten sind nicht immer für Besucher geöffnet, fragen Sie daher vorher nach.
 SEC|7.3|Jüdisches Erbe
 P|Neben der Ben-Ezra-Synagoge im Alt-Kairo hat Kairo Stätten, die mit der jüngeren jüdischen Geschichte verbunden sind, darunter der Tempel der Samaritaner im Stadtzentrum und andere Orte, die geschlossen sein oder nur begrenzten Zugang haben können. Nehmen Sie nicht an, dass alle Gotteshäuser dem allgemeinen Tourismus offenstehen; wenden Sie sich bei Bedarf an die zuständige Stelle und holen Sie eine vorherige Genehmigung ein.
 SEC|7.4|Verhaltensregeln bei religiösen Besuchen
@@ -644,7 +644,7 @@ H|Kunst und Musik
 P|Oum-Kalthoum-Museum, die Oper, Museen für moderne Kunst, Ausstellungen
 P|Programm der Vorführungen prüfen
 CH|15|Ausflüge in die Umgebung außerhalb Kairos
-P|Diese Ziele liegen nicht alle in den Gouvernements Kairo und Giza, gehören aber zur Planung des Aufenthalts der Besucher in Kairo. Sie sollten klar als Ausflüge außerhalb der Stadt bzw. außerhalb ihrer Verwaltungsgrenzen dargestellt werden.
+P|Diese Ziele liegen nicht alle in den Gouvernements Kairo und Giza, gehören aber zur Planung des Aufenthalts der Besucher in Kairo. Es sind Tagesausflüge außerhalb der Stadt.
 P|Ziel
 P|Art des Ausflugs
 P|Mögliche Routen
@@ -909,7 +909,6 @@ H|E. Ergänzende Reiseführer und Referenzen
 P|Visit Egypt – Kairo und Giza — https://visitegypt.travel/destinations/giza.html
 P|Cairo Tourism – Stadtviertel Kairos für Besucher — https://www.cairotourism.org/best-neighborhoods-in-cairo-for-tourists-location-guide/
 P|Holiday in Egypt – Wo in Kairo übernachten? — https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo
-H|Abschließende Hinweise und spätere Entwicklung
+H|Abschließende Hinweise
 P|Diese Enzyklopädie bietet eine breite thematische und geografische Abdeckung, ist aber kein endgültiges Verzeichnis jedes Denkmals oder Gebäudes in Groß-Kairo; allein das historische Kairo umfasst eine große Zahl kleiner Bauwerke, die nicht alle für allgemeine Besuche geeignet sind. Manche Stätten sind geschlossen, in Restaurierung oder erfordern eine Genehmigung oder besondere Abstimmung.
-P|Der nächste sinnvolle Schritt ist der Aufbau einer räumlichen Datenbank für jede Stätte, mit: dem arabischen und englischen Namen, der Kategorie, dem Gebiet, der Beschreibung, der Epoche, der Bedeutung des Besuchs, einer ungefähren Dauer, der Zugänglichkeit, dem Link zur offiziellen Website, dem Kartenlink, dem Prüfstatus und dem Datum der letzten Überprüfung. Danach können lizenzierte Fotos, Karten und interaktive Links hinzugefügt werden.
-P|In dieser Ausgabe gibt es keine Ticketpreise. Falls sie künftig aufgenommen werden, sollten sie in einem eigenen datierten Anhang mit dem Datum der letzten Prüfung stehen, damit sie nicht mit den stabileren historischen Informationen vermischt werden.
+P|Eintrittspreise und Öffnungszeiten ändern sich. Prüfen Sie sie vor dem Besuch auf der offiziellen Website des jeweiligen Ortes.

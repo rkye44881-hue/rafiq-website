@@ -96,7 +96,7 @@ P|A volte appare visivamente più alta, per la sua posizione relativamente eleva
 H|Piramide di Micerino – Pyramid of Menkaure
 P|È la più piccola delle tre piramidi principali. Alla base si notano tracce dell'uso del granito accanto al calcare. È collegata a piramidi di regine e a un tempio funerario.
 H|La Grande Sfinge – Great Sphinx
-P|Un'enorme statua con corpo di leone e testa umana, scolpita nella roccia naturale e collegata nel contesto al complesso di Chefren. È uno dei simboli più famosi dell'Antico Egitto. Le ipotesi sulla datazione di alcune parti dell'area o sulla funzione della statua vanno presentate come dibattiti di ricerca quando vi sono disaccordi, non come fatti accertati.
+P|Un'enorme statua con corpo di leone e testa umana, scolpita nella roccia naturale e collegata nel contesto al complesso di Chefren. È uno dei simboli più famosi dell'Antico Egitto. Alcune teorie sulla datazione di parti dell'area o sulla funzione della statua sono ancora discusse dagli studiosi.
 P|Altri elementi sull'altopiano
 H|Tempio della valle di Chefren: una stazione legata ai riti di accoglienza del corpo reale.
 P|La strada rialzata: un corridoio cerimoniale che collega il tempio della valle con il tempio funerario.
@@ -335,7 +335,7 @@ P|Cattedrale di San Marco ad Abbassia: una sede ecclesiale moderna di rilievo re
 P|Chiesa di San Simone il Conciatore al Mokattam: un complesso ecclesiale scavato nella montagna, nell'area del Mokattam.
 H|Chiese del quartiere di Haret Zuweila: un gruppo di chiese copte con una lunga storia.
 P|Chiese di Shubra, Heliopolis e Zeitoun: riflettono l'espansione della comunità copta nei quartieri del Cairo moderno.
-P|Siti legati al viaggio della Sacra Famiglia: il racconto va presentato come tradizione ecclesiale, e l'accesso reale va verificato.
+P|Siti legati al viaggio della Sacra Famiglia: il racconto segue la tradizione della Chiesa, e alcuni siti non sono sempre aperti ai visitatori, quindi informatevi prima di andare.
 SEC|7.3|Patrimonio ebraico
 P|Oltre alla sinagoga Ben Ezra nel Cairo Antica, il Cairo ha luoghi legati alla storia ebraica moderna, tra cui il tempio dei Samaritani nel centro città e altri siti che possono essere chiusi o avere accesso limitato. Non si deve presumere che tutti i luoghi di culto siano aperti al turismo generale; contattate l'ente responsabile e ottenete un'autorizzazione preventiva quando necessario.
 SEC|7.4|Galateo della visita religiosa
@@ -644,7 +644,7 @@ H|Arti e musica
 P|Museo Umm Kulthum, l'Opera, i musei d'arte moderna, le mostre
 P|Verificare il programma degli spettacoli
 CH|15|Escursioni nei dintorni, fuori dal Cairo
-P|Queste destinazioni non si trovano tutte nei governatorati del Cairo e di Giza, ma rientrano nella pianificazione del soggiorno del visitatore al Cairo. Devono essere presentate chiaramente come escursioni fuori dalla città o fuori dai suoi confini amministrativi.
+P|Queste destinazioni non si trovano tutte nei governatorati del Cairo e di Giza, ma rientrano nella pianificazione del soggiorno del visitatore al Cairo. Sono gite di un giorno fuori città.
 P|Destinazione
 P|Natura dell'escursione
 P|Assi possibili
@@ -909,7 +909,6 @@ H|E. Guide e riferimenti turistici di supporto
 P|Visit Egypt – Cairo e Giza — https://visitegypt.travel/destinations/giza.html
 P|Cairo Tourism – Quartieri del Cairo per i visitatori — https://www.cairotourism.org/best-neighborhoods-in-cairo-for-tourists-location-guide/
 P|Holiday in Egypt – Dove alloggiare al Cairo? — https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo
-H|Note conclusive e sviluppo futuro
+H|Note conclusive
 P|Questa enciclopedia offre una copertura tematica e geografica ampia, ma non è un inventario definitivo di ogni monumento o edificio della Grande Cairo; il solo Cairo storica contiene un gran numero di piccole strutture che non sono tutte adatte alla visita pubblica. Alcuni siti sono chiusi, in restauro o richiedono un permesso o un coordinamento speciale.
-P|La fase successiva opportuna è costruire un database spaziale per ogni sito, con: il nome in arabo e in inglese, la categoria, il quartiere, la descrizione, il periodo, l'importanza della visita, una durata approssimativa, la facilità di accesso, il link al sito ufficiale, il link alla mappa, lo stato di verifica e la data dell'ultima revisione. Si possono poi aggiungere foto con licenza, mappe e link interattivi.
-P|In questa edizione non ci sono prezzi dei biglietti. Se in futuro verranno aggiunti, dovranno stare in un'appendice separata e datata, con la data dell'ultima verifica, così da non mescolarsi con le informazioni storiche più stabili.
+P|Prezzi dei biglietti e orari cambiano: controllali sul sito ufficiale di ogni luogo prima di andare.

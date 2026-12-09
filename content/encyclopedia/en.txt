@@ -96,7 +96,7 @@ P|It sometimes looks the tallest visually because of its relatively elevated pos
 H|Pyramid of Menkaure – Pyramid of Menkaure
 P|The smallest of the three main pyramids. Remains of granite use are visible at its base alongside limestone. It is linked to queens' pyramids and a mortuary temple.
 H|Great Sphinx – Great Sphinx
-P|A huge statue with a lion's body and a human head, carved from the natural bedrock and contextually linked to the Khafre complex. It is one of the most famous symbols of ancient Egypt. Hypotheses about the dating of some parts of the area or the statue's function should be presented as research debates where there is disagreement, not as settled facts.
+P|A huge statue with a lion's body and a human head, carved from the natural bedrock and contextually linked to the Khafre complex. It is one of the most famous symbols of ancient Egypt. Some theories about the dating of parts of the area or the statue's purpose are still debated by researchers.
 P|Other elements on the plateau
 H|Valley temple of Khafre: a station linked to rituals of receiving the royal body.
 P|Causeway: a ceremonial corridor connecting the valley temple with the mortuary temple.
@@ -335,7 +335,7 @@ P|St Mark's Cathedral in Abbassia: a modern church seat with religious and histo
 P|Church of St Simon the Tanner in Muqattam: a church complex carved into the mountain in the Muqattam area.
 H|Churches of Haret Zuweila: a group of Coptic churches with a long history.
 P|Churches of Shubra, Heliopolis and Zeitoun: they reflect the expansion of the Coptic community into modern Cairo's districts.
-P|Sites linked to the Holy Family's journey: the story should be presented as church tradition, and actual access should be checked.
+P|Sites linked to the Holy Family's journey: the story follows church tradition, and some sites are not always open to visitors, so ask before you go.
 SEC|7.3|Jewish heritage
 P|Alongside Ben Ezra Synagogue in Old Cairo, Cairo has landmarks linked to modern Jewish history, including the Temple of the Samaritans in downtown and other sites that may be closed or have limited access. Do not assume that all places of worship are open to general tourism; contact the responsible body and obtain prior approval where needed.
 SEC|7.4|Etiquette for religious visits
@@ -644,7 +644,7 @@ H|Arts and music
 P|Umm Kulthum Museum, the Opera, modern art museums, exhibitions
 P|Check the programme of performances
 CH|15|Nearby trips outside Cairo
-P|These destinations are not all within Cairo and Giza governorates, but they are part of planning a visitor's stay in Cairo. They should be clearly presented as trips outside the city or outside its administrative boundaries.
+P|These destinations are not all within Cairo and Giza governorates, but they are part of planning a visitor's stay in Cairo. They are day trips outside the city.
 P|Destination
 P|Nature of the trip
 P|Possible axes
@@ -909,7 +909,6 @@ H|E. Supporting tourist guides and references
 P|Visit Egypt – Cairo and Giza — https://visitegypt.travel/destinations/giza.html
 P|Cairo Tourism – Cairo neighbourhoods for visitors — https://www.cairotourism.org/best-neighborhoods-in-cairo-for-tourists-location-guide/
 P|Holiday in Egypt – Where to stay in Cairo — https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo
-H|Closing notes and later development
+H|Closing notes
 P|This encyclopedia provides broad thematic and geographic coverage, but it is not a final inventory of every monument or building in Greater Cairo. Historic Cairo alone contains a large number of small structures that are not all suitable for general visits. Some sites are closed, under restoration, or require a permit or special coordination.
-P|The appropriate next stage is to build a spatial database for each site, including: the Arabic and English names, the category, the district, the description, the period, the importance of the visit, an approximate duration, ease of access, the official website link, the map link, the verification status and the date of the last review. Licensed photos, maps and interactive links can then be added.
-P|There are no ticket prices in this edition. If they are added in future, they should be placed in a separate dated appendix, with the date of the last check, so that they are not mixed with the more stable historical information.
+P|Ticket prices and opening times change, so check each site's official website before you go.

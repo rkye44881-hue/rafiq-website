@@ -96,7 +96,7 @@ P|Elle paraît parfois la plus haute visuellement, en raison de sa position rela
 H|Pyramide de Mykérinos – Pyramid of Menkaure
 P|La plus petite des trois grandes pyramides. On voit à sa base des traces d'utilisation du granit à côté du calcaire. Elle est liée aux pyramides des reines et à un temple funéraire.
 H|Le Grand Sphinx – Great Sphinx
-P|Une statue monumentale au corps de lion et à tête humaine, taillée dans le rocher naturel et liée contextuellement au complexe de Khéphren. C'est l'un des symboles les plus célèbres de l'Égypte ancienne. Les hypothèses sur la datation de certaines parties de la zone ou sur la fonction de la statue doivent être présentées comme des débats de recherche lorsqu'il existe des désaccords, et non comme des faits établis.
+P|Une statue monumentale au corps de lion et à tête humaine, taillée dans le rocher naturel et liée contextuellement au complexe de Khéphren. C'est l'un des symboles les plus célèbres de l'Égypte ancienne. Certaines hypothèses sur la datation de parties du site ou sur la fonction de la statue restent débattues par les chercheurs.
 P|Autres éléments sur le plateau
 H|Temple de la vallée de Khéphren : une station liée aux rites de réception de la dépouille royale.
 P|La chaussée : un couloir cérémoniel reliant le temple de la vallée au temple funéraire.
@@ -335,7 +335,7 @@ P|Cathédrale Saint-Marc à Abbassia : un siège ecclésial moderne d'importance
 P|Église Saint-Siméon le Corroyeur au Mokattam : un complexe ecclésial creusé dans la montagne, dans la zone du Mokattam.
 H|Églises du quartier de Zuweila : un ensemble d'églises coptes à l'histoire ancienne.
 P|Églises de Choubra, d'Héliopolis et de Zeitoun : elles reflètent l'expansion de la communauté copte dans les quartiers du Caire moderne.
-P|Sites liés au voyage de la Sainte Famille : le récit doit être présenté comme une tradition ecclésiale, et l'accès réel doit être vérifié.
+P|Sites liés au voyage de la Sainte Famille : le récit suit la tradition de l'Église, et certains sites ne sont pas toujours ouverts au public ; renseignez-vous avant d'y aller.
 SEC|7.3|Le patrimoine juif
 P|Outre la synagogue Ben Ezra du Vieux Caire, le Caire compte des lieux liés à l'histoire juive moderne, dont le temple des Samaritains au centre-ville et d'autres sites parfois fermés ou d'accès limité. Ne supposez pas que tous les lieux de culte sont ouverts au tourisme général ; contactez l'organisme responsable et obtenez une autorisation préalable si nécessaire.
 SEC|7.4|Règles de conduite lors des visites religieuses
@@ -644,7 +644,7 @@ H|Arts et musique
 P|Musée Oum Kalthoum, l'Opéra, les musées d'art moderne, les expositions
 P|Vérifiez le programme des spectacles
 CH|15|Excursions proches hors du Caire
-P|Ces destinations ne se trouvent pas toutes dans les gouvernorats du Caire et de Gizeh, mais elles entrent dans la planification du séjour du visiteur au Caire. Elles doivent être présentées clairement comme des excursions hors de la ville ou hors de ses limites administratives.
+P|Ces destinations ne se trouvent pas toutes dans les gouvernorats du Caire et de Gizeh, mais elles entrent dans la planification du séjour du visiteur au Caire. Ce sont des excursions d'une journée hors de la ville.
 P|Destination
 P|Nature de l'excursion
 P|Axes possibles
@@ -909,7 +909,6 @@ H|E. Guides et références touristiques complémentaires
 P|Visit Egypt – Le Caire et Gizeh — https://visitegypt.travel/destinations/giza.html
 P|Cairo Tourism – Quartiers du Caire pour les visiteurs — https://www.cairotourism.org/best-neighborhoods-in-cairo-for-tourists-location-guide/
 P|Holiday in Egypt – Où séjourner au Caire ? — https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo
-H|Remarques finales et développement ultérieur
+H|Remarques finales
 P|Cette encyclopédie offre une couverture thématique et géographique large, mais ce n'est pas un inventaire définitif de chaque monument ou bâtiment du Grand Caire ; le seul Caire historique compte un grand nombre de petites structures qui ne se prêtent pas toutes à la visite publique. Certains sites sont fermés, en restauration, ou exigent une autorisation ou une coordination particulière.
-P|L'étape suivante appropriée consiste à construire une base de données spatiale pour chaque site, comprenant : le nom en arabe et en anglais, la catégorie, le quartier, la description, la période, l'intérêt de la visite, une durée approximative, la facilité d'accès, le lien vers le site officiel, le lien vers la carte, le statut de vérification et la date de la dernière révision. On pourra ensuite ajouter des photos sous licence, des cartes et des liens interactifs.
-P|Il n'y a pas de prix de billets dans cette édition. S'ils sont ajoutés à l'avenir, ils devront figurer dans une annexe séparée datée avec la date de la dernière vérification, afin de ne pas être mêlés aux informations historiques plus stables.
+P|Les prix des billets et les horaires changent : vérifiez-les sur le site officiel de chaque lieu avant d'y aller.
