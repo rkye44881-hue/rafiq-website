@@ -17,4 +17,15 @@ function parseEncyclopedia(text) {
   });
   return out;
 }
-module.exports = { parseEncyclopedia };
+/* topics for search: every heading (chapter, section, sub-heading) with the paragraphs under it; ids match the page (t-<chapter>-<k>) */
+function encTopics(E) {
+  const out = [];
+  E.chapters.forEach(ch => {
+    let k = 0, cur = { id: "ch-" + ch.num, title: ch.title, ch: ch.title, text: [] }; out.push(cur);
+    const walk = blocks => blocks.forEach(b => { if (b.charAt(0) === "\u0001") { k++; cur = { id: "t-" + ch.num + "-" + k, title: b.slice(1), ch: ch.title, text: [] }; out.push(cur); } else cur.text.push(b); });
+    walk(ch.blocks);
+    ch.sections.forEach(sec => { k++; cur = { id: "t-" + ch.num + "-" + k, title: sec.title, ch: ch.title, text: [] }; out.push(cur); walk(sec.blocks); });
+  });
+  return out;
+}
+module.exports = { parseEncyclopedia, encTopics };

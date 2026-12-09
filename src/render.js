@@ -594,7 +594,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + weeklySec() + v2Fleet() + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
-    + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
+    + (!sahel && !offersPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
 }
 
 /* ---------- one guide page: Cairo & Giza places, tips, services (no attraction prices) ---------- */
@@ -970,10 +970,12 @@ function renderEncyclopedia(lang, c) {
   const paras = (arr, h) => arr.map(t => t.charAt(0) === "\u0001" ? '<' + (h || "h4") + ' class="enc-h">' + esc(t.slice(1)) + '</' + (h || "h4") + '>' : '<p>' + esc(t) + '</p>').join("");
   const chapters = E.chapters;
   const toc = '<nav class="enc-toc" aria-label="' + esc(U.toc) + '"><h2>' + esc(U.toc) + '</h2><ol>' + chapters.map(ch => '<li><a href="#ch-' + ch.num + '"><span class="n">' + ch.num + '</span>' + esc(ch.title) + '</a></li>').join("") + '</ol></nav>';
-  const body = chapters.map(ch => '<details class="enc-ch" id="ch-' + ch.num + '"><summary><span class="n">' + ch.num + '</span><h2 class="t">' + esc(ch.title) + '</h2></summary><div class="enc-body">'
-    + paras(ch.blocks, "h3")
-    + ch.sections.map(s => '<h3><span class="sn">' + esc(s.num) + '</span> ' + esc(s.title) + '</h3>' + paras(s.blocks)).join("")
-    + '</div></details>').join("");
+  /* every heading gets an id (t-<chapter>-<k>, same order as encTopics) so search results can link straight to it */
+  const parasK = (arr, h, ch, kk) => arr.map(t => t.charAt(0) === "\u0001" ? '<' + (h || "h4") + ' class="enc-h" id="t-' + ch.num + '-' + (++kk.k) + '">' + esc(t.slice(1)) + '</' + (h || "h4") + '>' : '<p>' + esc(t) + '</p>').join("");
+  const body = chapters.map(ch => { const kk = { k: 0 }; return '<details class="enc-ch" id="ch-' + ch.num + '"><summary><span class="n">' + ch.num + '</span><h2 class="t">' + esc(ch.title) + '</h2></summary><div class="enc-body">'
+    + parasK(ch.blocks, "h3", ch, kk)
+    + ch.sections.map(s => '<h3 id="t-' + ch.num + '-' + (++kk.k) + '"><span class="sn">' + esc(s.num) + '</span> ' + esc(s.title) + '</h3>' + parasK(s.blocks, null, ch, kk)).join("")
+    + '</div></details>'; }).join("");
   const front = '<details class="enc-ch enc-front"><summary><h2 class="t">' + esc(U.intro) + '</h2></summary><div class="enc-body">' + paras(E.front, "h3") + '</div></details>';
   const cta = '<div class="enc-cta"><p>' + esc(U.cta) + '</p><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.btn) + '</a></div>';
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
@@ -985,12 +987,12 @@ function renderEncyclopedia(lang, c) {
   const hdr = siteHeader(lang, c, "guide/", '<a class="btn btn-acc btn-wa-h" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.wa) + '</a>');
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide enc-page">' + hdr
     + '<section class="sec guide-hero enc-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(U.title) + '</h1><p class="sub">' + esc(E.subtitle) + '</p></div></section>'
-    + '<section class="sec enc-sec enc-qsec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p></div></div></section>'
+    + '<section class="sec enc-sec enc-qsec"><div class="wrap"><div class="enc-search" role="search"><label class="enc-search-l" for="encQ">' + esc(U.search) + '</label><input id="encQ" type="search" autocomplete="off" placeholder="' + esc(U.searchPh) + '" data-none="' + esc(U.none) + '" data-count="' + esc(U.count) + '"><p id="encCount" class="enc-count" aria-live="polite"></p><div id="encRes" class="ss-res" hidden></div></div></div></section>'
     + PP.topPlacesSection(lang, c)
     + '<section class="sec enc-sec enc-main"><div class="wrap">' + toc + front + body + cta + '</div></section>'
     + guideListOnly(lang, c)
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
-    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '<script src="/assets/guide-search.js?v=' + c.version + '" defer></script>' + (PP.PP_LANGS.includes(lang) ? PP.PP_SCRIPT : '') + '</body></html>';
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '<script src="/assets/site-search.js?v=' + c.version + '" defer></script><script src="/assets/guide-search.js?v=' + c.version + '" defer></script>' + (PP.PP_LANGS.includes(lang) ? PP.PP_SCRIPT : '') + '</body></html>';
 }
 
 /* ---------- booking & cancellation terms (content/terms.json): only facts the owner gave ---------- */

@@ -5,7 +5,7 @@ const fs = require("fs");
 const path = require("path");
 const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
 
-const { parseEncyclopedia } = require("./src/encyclopedia.js");
+const { parseEncyclopedia, encTopics } = require("./src/encyclopedia.js");
 const ROOT = __dirname;
 const OUT = path.join(ROOT, "dist");
 const read = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
@@ -72,6 +72,13 @@ for (const lang of LANGS) {
 /* the stylesheet ships without comments and line breaks (smaller download, same rules) */
 fs.writeFileSync(path.join(OUT, "assets/style.css"), fs.readFileSync(path.join(ROOT, "src/style.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n").replace(/\n+/g, "\n").trim());
 fs.copyFileSync(path.join(ROOT, "src/guide-search.js"), path.join(OUT, "assets/guide-search.js"));
+fs.copyFileSync(path.join(ROOT, "src/site-search.js"), path.join(OUT, "assets/site-search.js"));
+/* site search index per language (guide place pages + every encyclopedia topic), loaded by the home search only when the visitor starts typing */
+for (const lang of LANGS) {
+  const items = content.placePages.places.map(p => ({ t: p[lang].name, c: p[lang].area, x: [].concat(p[lang].intro, p[lang].highlights, p[lang].tips, p[lang].faq.map(q => q.join(" "))).join(" "), u: "/" + lang + "/guide/" + p.slug + "/", k: "p" }))
+    .concat(encTopics(content.encyclopedia[lang]).filter(t => t.text.length || t.id.indexOf("ch-") === 0).map(t => ({ t: t.title, c: t.ch, x: t.text.join(" "), u: "/" + lang + "/guide/#" + t.id, k: "e" })));
+  fs.writeFileSync(path.join(OUT, "assets", "search-" + lang + ".json"), JSON.stringify(items));
+}
 fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT, "src/nav.js"), "utf8"));
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
   fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8"));

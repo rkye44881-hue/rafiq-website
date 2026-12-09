@@ -198,8 +198,17 @@
     const render = () => {
       const v = norm(q.value.trim());
       if (v.length < 2) { qr.hidden = true; qr.innerHTML = ""; return; }
-      const hits = list.filter(x => x.k.includes(v)).slice(0, 6);
+      const hits = list.filter(x => x.k.includes(v)).slice(0, 4);
+      const raw = q.value.trim();
+      /* topics from the visitor guide (with a short excerpt) come right after the quick links */
+      if (window.CVSearch) window.CVSearch.load(D.lang).then(idx => {
+        if (q.value.trim() !== raw) return;
+        const seen = new Set(hits.map(x => x.u).filter(Boolean));
+        const top = window.CVSearch.find(idx, raw, 9).filter(x => !seen.has(x.u)).slice(0, 5);
+        const box = qr.querySelector(".ss-slot"); if (box) box.innerHTML = window.CVSearch.html(D.lang, top, raw, { head: true, all: top.length > 0 });
+      });
       qr.innerHTML = hits.map(x => (x.u ? '<a class="v2-qr-pg" href="' + esc(x.u) + '"><b>' : '<a target="_blank" rel="noopener" href="' + esc(wa(x.msg)) + '"><b>') + esc(x.n) + '</b>' + (x.area ? '<small>' + esc(x.area) + '</small>' : '') + '</a>').join("")
+        + '<div class="ss-slot"></div>'
         + '<a class="v2-qr-wa" target="_blank" rel="noopener" href="' + esc(wa(L.wa.place.replace("{p}", q.value.trim()))) + '">' + esc(q.dataset.empty) + '</a>';
       qr.hidden = false;
     };
