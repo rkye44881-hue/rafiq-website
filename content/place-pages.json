@@ -1686,6 +1686,79 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "coptic-museum",
+      "match": "Coptic Museum",
+      "type": "museum",
+      "image": "",
+      "official": "https://egymonuments.gov.eg/en/museums/the-coptic-museum",
+      "maps": "Coptic Museum Cairo",
+      "near": [
+        "hanging-church",
+        "amr-ibn-al-as-mosque",
+        "nmec"
+      ],
+      "ar": {
+        "name": "المتحف القبطي",
+        "area": "مصر القديمة، القاهرة",
+        "duration": "من ساعة لساعة ونص",
+        "intro": [
+          "المتحف القبطي فيه أكبر مجموعة آثار قبطية في العالم. افتتح سنة 1910، وأسسه مرقص سميكة باشا اللي جمع آثار وعناصر معمارية من كنايس قديمة كانت بتترمم.",
+          "المعروضات بتحكي تاريخ المسيحية في مصر من بدايتها، وبتوضح إزاي الفن القبطي اتأثر بالفن الفرعوني واليوناني والروماني والبيزنطي وبعدين بقى له شخصيته."
+        ],
+        "highlights": [
+          "المخطوطات المزخرفة",
+          "الأيقونات",
+          "الأعمال الخشبية المحفورة",
+          "الرسومات الجدارية من الأديرة والكنايس القديمة"
+        ],
+        "tips": [
+          "المتحف في مجمع الأديان جنب الكنيسة المعلقة، فزوره معاها ومع جامع عمرو بن العاص",
+          "متحف الحضارة قريب، فينفع تكمل بيه نفس اليوم",
+          "مواعيد الزيارة راجعها على الموقع الرسمي قبل ما تروح"
+        ],
+        "faq": [
+          [
+            "مين أسس المتحف القبطي؟",
+            "مرقص سميكة باشا، وافتتح سنة 1910."
+          ],
+          [
+            "أجمعه مع إيه؟",
+            "الكنيسة المعلقة وجامع عمرو بن العاص جنبه في مصر القديمة، ومتحف الحضارة قريب منهم."
+          ]
+        ]
+      },
+      "en": {
+        "name": "The Coptic Museum",
+        "area": "Old Cairo",
+        "duration": "1 to 1.5 hours",
+        "intro": [
+          "The Coptic Museum holds the largest collection of Coptic antiquities in the world. It opened in 1910, founded by Marcus Simaika Pasha, who gathered antiquities and architectural pieces from old churches under restoration.",
+          "The displays follow Christianity in Egypt from its beginnings and show how Coptic art drew on Pharaonic, Greek, Roman and Byzantine traditions before finding its own character."
+        ],
+        "highlights": [
+          "Illuminated manuscripts",
+          "Icons",
+          "Carved woodwork",
+          "Wall paintings from old monasteries and churches"
+        ],
+        "tips": [
+          "It sits in the Religions Complex next to the Hanging Church, so visit them together with Amr ibn al-As Mosque",
+          "The NMEC is close by, so it fits on the same day",
+          "Check visiting times on the official website before you go"
+        ],
+        "faq": [
+          [
+            "Who founded the Coptic Museum?",
+            "Marcus Simaika Pasha; it opened in 1910."
+          ],
+          [
+            "What can I combine it with?",
+            "The Hanging Church and Amr ibn al-As Mosque are next to it in Old Cairo, and the NMEC is nearby."
+          ]
+        ]
+      }
     }
   ]
 }
