@@ -1735,3 +1735,34 @@ p,li,.sub,.meta,small{color:inherit}
 .lp-plan b{color:#9A4C26}
 @media(max-width:560px){.lp-plan li{grid-template-columns:1fr;gap:2px}}
 .pp-landing{display:block;margin-top:12px;color:#E8D9B8;font-weight:700;text-decoration:underline}
+/* guide: "+ add to my day" on each card, area filter, floating my-day bar (owner 2026-12-10) */
+.pp-item{position:relative;display:flex}
+.pp-item>.pp-card{flex:1}
+.pp-item[hidden],.pp-item.zoff,.pp-tabs button[hidden]{display:none!important}
+.pp-add.pp-add-sm{position:absolute;top:8px;inset-inline-end:8px;min-height:36px;padding:6px 12px;font-size:.82rem;background:#F7F0E1;color:#103F49;border-color:#C9A04A;box-shadow:0 4px 12px rgba(11,47,55,.3)}
+.pp-add.pp-add-sm.on{background:#42766F;color:#fff;border-color:#fff}
+.pp-zones{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
+.pp-zones>span{font-weight:700;color:#103F49;font-size:.92rem}
+.pp-zones button{font:inherit;font-size:.86rem;border:1px solid #DCCBB2;background:#fff;color:#103F49;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:36px}
+.pp-zones button span{color:#8a7a62;font-size:.78rem}
+.pp-zones button.on{background:#C9A04A;border-color:#C9A04A;color:#1b1b1b}
+.pp-zones button.on span{color:#3a3020}
+.md-rule{display:inline-flex;align-items:center;gap:8px;background:#F3EAD7;border:1px solid #DCCBB2;border-radius:999px;padding:8px 16px;color:#103F49;font-weight:700;margin:6px 0 0}
+.md-rule svg{width:18px;height:18px}
+.cv-plan{position:fixed;z-index:44;bottom:calc(18px + env(safe-area-inset-bottom,0px));inset-inline-start:18px;max-width:560px;display:flex;align-items:center;gap:10px;background:#103F49;color:#F7F5EF;border:1px solid #C9A04A;border-radius:18px;padding:10px 12px;box-shadow:0 14px 34px -10px rgba(0,0,0,.45)}
+.cv-plan[hidden]{display:none}
+.cv-plan-tx{display:flex;flex-direction:column;min-width:0;flex:1}
+.cv-plan-tx b{font-size:1rem}
+.cv-plan-tx small{color:#E8D9B8;font-size:.78rem}
+.cv-plan a{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:9px 14px;font-weight:700;font-size:.86rem;text-decoration:none;white-space:nowrap;min-height:40px}
+.cv-plan-wa{background:#128C7E;color:#fff}
+.cv-plan-wa svg{width:18px;height:18px}
+.cv-plan-open{background:#F7F5EF;color:#103F49}
+body.has-plan #site{padding-bottom:84px}
+@media (max-width:899px){
+  .cv-plan{inset-inline:8px;bottom:calc(76px + env(safe-area-inset-bottom,0px));max-width:none;padding:8px 10px;gap:8px}
+  .cv-plan a{padding:8px 11px;font-size:.8rem}
+  .cv-plan-tx small{font-size:.7rem;line-height:1.25}
+  body.has-plan #site{padding-bottom:70px}
+}
+@media (max-width:640px){.pp-zones{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.pp-zones>*{flex:0 0 auto;white-space:nowrap}}

@@ -209,7 +209,8 @@
         }
       ],
       "top": true,
-      "landing": true
+      "landing": true,
+      "zone": "giza"
     },
     {
       "slug": "grand-egyptian-museum",
@@ -454,7 +455,8 @@
         "imageAlt": "La statua di Ramses II nella Grande Sala del Grande Museo Egizio"
       },
       "top": true,
-      "landing": true
+      "landing": true,
+      "zone": "giza"
     },
     {
       "slug": "egyptian-museum-tahrir",
@@ -631,7 +633,8 @@
         ],
         "imageAlt": "Illustrazione artistica di «Museo Egizio, Tahrir» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "downtown"
     },
     {
       "slug": "nmec",
@@ -955,7 +958,8 @@
         ],
         "imageAlt": "Una statua reale seduta in pietra nera nella sala principale del NMEC"
       },
-      "top": true
+      "top": true,
+      "zone": "oldcairo"
     },
     {
       "slug": "saqqara",
@@ -1188,7 +1192,8 @@
         ],
         "imageAlt": "Una statua in pietra dipinta di un uomo seduto a gambe incrociate, dalla nostra visita a Saqqara"
       },
-      "top": true
+      "top": true,
+      "zone": "giza"
     },
     {
       "slug": "dahshur",
@@ -1354,7 +1359,8 @@
         ],
         "imageAlt": "Illustrazione artistica di «Dahshur: Piramide Romboidale e Piramide Rossa» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "giza"
     },
     {
       "slug": "memphis",
@@ -1519,7 +1525,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Menfi (Mit Rahina)» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "zone": "giza"
     },
     {
       "slug": "cairo-citadel",
@@ -1689,7 +1696,8 @@
           ]
         ]
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "muhammad-ali-mosque",
@@ -1858,7 +1866,8 @@
           ]
         ]
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "sultan-hassan-mosque",
@@ -2024,7 +2033,8 @@
         ],
         "imageAlt": "Illustrazione artistica di «Moschea-madrasa del Sultano Hassan» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "al-rifai-mosque",
@@ -2190,7 +2200,8 @@
         ],
         "imageAlt": "Illustrazione artistica di «Moschea al-Rifa'i» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "ibn-tulun-mosque",
@@ -2362,7 +2373,8 @@
         ],
         "imageAlt": "Illustrazione artistica di «Moschea di Ibn Tulun» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "al-azhar-mosque",
@@ -2533,7 +2545,8 @@
         ],
         "imageAlt": "Illustrazione artistica di «Moschea di al-Azhar» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "khan-el-khalili",
@@ -2702,7 +2715,8 @@
           ]
         ]
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "al-muizz-street",
@@ -3220,7 +3234,8 @@
           ]
         ]
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "bab-zuweila",
@@ -3391,7 +3406,8 @@
         ],
         "imageAlt": "Illustrazione artistica di «Bab Zuweila» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "hanging-church",
@@ -3616,7 +3632,8 @@
       "videos": [
         "hanging-church-video"
       ],
-      "top": true
+      "top": true,
+      "zone": "oldcairo"
     },
     {
       "slug": "amr-ibn-al-as-mosque",
@@ -3781,7 +3798,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Moschea di Amr ibn al-As» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "zone": "oldcairo"
     },
     {
       "slug": "baron-empain-palace",
@@ -3979,7 +3997,8 @@
           "it": "Statue e decorazioni scolpite sulla facciata"
         }
       ],
-      "top": true
+      "top": true,
+      "zone": "east"
     },
     {
       "slug": "museum-of-islamic-art",
@@ -4149,7 +4168,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Museo d'Arte Islamica» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "zone": "islamic"
     },
     {
       "slug": "manial-palace",
@@ -4423,7 +4443,8 @@
       "videos": [
         "manial-palace-video",
         "manial-portrait-video"
-      ]
+      ],
+      "zone": "downtown"
     },
     {
       "slug": "abdeen-palace",
@@ -4593,7 +4614,8 @@
           ]
         ],
         "imageAlt": "Illustrazione artistica di «Palazzo di Abdeen» (immagine provvisoria, finché non lo fotograferemo noi)"
-      }
+      },
+      "zone": "downtown"
     },
     {
       "slug": "coptic-museum",
@@ -4771,7 +4793,8 @@
         ],
         "imageAlt": "Illustrazione artistica di «Il Museo Copto» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "oldcairo"
     },
     {
       "slug": "al-azhar-park",
@@ -4947,7 +4970,8 @@
         ],
         "imageAlt": "Illustrazione artistica di «Parco al-Azhar» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "islamic"
     },
     {
       "slug": "egypt-grand-mosque",
@@ -5163,7 +5187,8 @@
           ]
         ],
         "imageAlt": "I due minareti e la cupola principale della Grande Moschea d'Egitto visti dalla piazza"
-      }
+      },
+      "zone": "capital"
     },
     {
       "slug": "nativity-cathedral",
@@ -5371,7 +5396,8 @@
           ]
         ],
         "imageAlt": "La Cattedrale della Natività di Cristo e il suo campanile"
-      }
+      },
+      "zone": "capital"
     },
     {
       "slug": "cairo-airport",
@@ -5566,7 +5592,8 @@
       "geo": [
         30.1219,
         31.4056
-      ]
+      ],
+      "zone": "east"
     },
     {
       "slug": "sphinx-airport",
@@ -5756,7 +5783,8 @@
       "geo": [
         30.1097,
         30.8944
-      ]
+      ],
+      "zone": "west"
     },
     {
       "slug": "cairo-tower",
@@ -5932,7 +5960,8 @@
         ],
         "imageAlt": "Immagine provvisoria Cairo Voyage della Torre del Cairo (finché non la fotografiamo noi)"
       },
-      "top": true
+      "top": true,
+      "zone": "downtown"
     },
     {
       "slug": "cave-church",
@@ -6107,7 +6136,8 @@
           ]
         ],
         "imageAlt": "Immagine provvisoria Cairo Voyage della chiesa rupestre di San Simone (finché non la fotografiamo noi)"
-      }
+      },
+      "zone": "islamic"
     },
     {
       "slug": "gayer-anderson-museum",
@@ -6282,7 +6312,8 @@
           ]
         ],
         "imageAlt": "Immagine provvisoria Cairo Voyage del Museo Gayer-Anderson (finché non lo fotografiamo noi)"
-      }
+      },
+      "zone": "islamic"
     },
     {
       "slug": "ben-ezra-synagogue",
@@ -6458,7 +6489,8 @@
           ]
         ],
         "imageAlt": "Sinagoga di Ben Ezra nel Complesso delle religioni, Cairo vecchia"
-      }
+      },
+      "zone": "oldcairo"
     },
     {
       "slug": "abu-serga-church",
@@ -6634,7 +6666,8 @@
           ]
         ],
         "imageAlt": "Immagine provvisoria Cairo Voyage della chiesa di Abu Serga (finché non la fotografiamo noi)"
-      }
+      },
+      "zone": "oldcairo"
     },
     {
       "slug": "roda-nilometer",
@@ -6809,7 +6842,8 @@
           ]
         ],
         "imageAlt": "Immagine provvisoria Cairo Voyage del Nilometro di Roda (finché non lo fotografiamo noi)"
-      }
+      },
+      "zone": "downtown"
     },
     {
       "slug": "fayoum-wadi-el-hitan",
@@ -6984,7 +7018,8 @@
           ]
         ],
         "imageAlt": "Immagine provvisoria Cairo Voyage del Fayyum e di Wadi El Hitan (finché non lo fotografiamo noi)"
-      }
+      },
+      "zone": "outside"
     },
     {
       "slug": "wadi-natrun-monasteries",
@@ -7159,7 +7194,1889 @@
           ]
         ],
         "imageAlt": "Immagine provvisoria Cairo Voyage dei monasteri del Wadi Natrun (finché non li fotografiamo noi)"
-      }
+      },
+      "zone": "outside"
+    },
+    {
+      "slug": "mall-of-egypt",
+      "match": "Mall of Egypt",
+      "type": "shopping",
+      "image": "/media/place-mall-of-egypt.webp",
+      "official": "",
+      "maps": "Mall of Egypt, 6th of October",
+      "near": [
+        "mall-of-arabia",
+        "arkan-plaza",
+        "grand-egyptian-museum"
+      ],
+      "ar": {
+        "name": "مول مصر",
+        "area": "طريق الواحات، 6 أكتوبر",
+        "duration": "من 3 لـ5 ساعات",
+        "intro": [
+          "مول مصر في مدينة 6 أكتوبر على طريق الواحات، افتتحته شركة ماجد الفطيم سنة 2017، وهو من أكبر المولات في مصر.",
+          "أشهر حاجة فيه «سكي إيجيبت»، منحدر تزلج جوه المول بتلج حقيقي، وده أول منحدر تزلج داخلي في أفريقيا. وفيه كمان محلات ماركات وسينما ومطاعم وهايبر ماركت."
+        ],
+        "highlights": [
+          "سكي إيجيبت: تلج وتزلج جوه المول",
+          "محلات ماركات عالمية",
+          "سينما ومطاعم وكافيهات"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "مش بعيد عن الأهرامات والمتحف المصري الكبير، فممكن تجمعه معاهم في نفس اليوم"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـمول مصر بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Mall of Egypt",
+        "area": "Wahat Road, 6th of October",
+        "duration": "3 to 5 hours",
+        "intro": [
+          "Mall of Egypt is in 6th of October City on the Wahat Road. It was opened by Majid Al Futtaim in 2017 and is one of the largest malls in Egypt.",
+          "Its best-known feature is Ski Egypt, an indoor slope with real snow and the first indoor ski slope in Africa. There are also brand shops, a cinema, restaurants and a hypermarket."
+        ],
+        "highlights": [
+          "Ski Egypt: real snow inside the mall",
+          "International brand shops",
+          "Cinema, restaurants and cafés"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "It is not far from the Pyramids and the Grand Egyptian Museum, so you can combine them in one day"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Mall of Egypt (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Mall of Egypt",
+        "area": "Route d'Al-Wahat, 6-Octobre",
+        "duration": "3 à 5 heures",
+        "intro": [
+          "Le Mall of Egypt se trouve à 6-Octobre, sur la route d'Al-Wahat. Ouvert par Majid Al Futtaim en 2017, c'est l'un des plus grands centres commerciaux d'Égypte.",
+          "Son attraction la plus connue est Ski Egypt, une piste couverte avec de la vraie neige, la première piste de ski couverte d'Afrique. On y trouve aussi des boutiques de marques, un cinéma, des restaurants et un hypermarché."
+        ],
+        "highlights": [
+          "Ski Egypt : de la vraie neige dans le centre",
+          "Boutiques de marques internationales",
+          "Cinéma, restaurants et cafés"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Il n'est pas loin des pyramides et du Grand Musée égyptien : vous pouvez les combiner dans la même journée"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Mall of Egypt (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Mall of Egypt",
+        "area": "Wahat-Straße, 6. Oktober",
+        "duration": "3 bis 5 Stunden",
+        "intro": [
+          "Die Mall of Egypt liegt in der Stadt 6. Oktober an der Wahat-Straße. Sie wurde 2017 von Majid Al Futtaim eröffnet und gehört zu den größten Einkaufszentren Ägyptens.",
+          "Bekannt ist sie vor allem für Ski Egypt, eine Indoor-Piste mit echtem Schnee und die erste Indoor-Skipiste Afrikas. Dazu kommen Markengeschäfte, ein Kino, Restaurants und ein Hypermarkt."
+        ],
+        "highlights": [
+          "Ski Egypt: echter Schnee im Einkaufszentrum",
+          "Internationale Markengeschäfte",
+          "Kino, Restaurants und Cafés"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Sie liegt nicht weit von den Pyramiden und dem Großen Ägyptischen Museum, Sie können beides an einem Tag verbinden"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Mall of Egypt (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Mall of Egypt",
+        "area": "Strada di Al-Wahat, 6 Ottobre",
+        "duration": "Da 3 a 5 ore",
+        "intro": [
+          "Il Mall of Egypt si trova a 6 Ottobre, sulla strada di Al-Wahat. È stato aperto da Majid Al Futtaim nel 2017 ed è uno dei centri commerciali più grandi d'Egitto.",
+          "La sua attrazione più famosa è Ski Egypt, una pista coperta con neve vera e la prima pista da sci al coperto dell'Africa. Ci sono anche negozi di marca, un cinema, ristoranti e un ipermercato."
+        ],
+        "highlights": [
+          "Ski Egypt: neve vera dentro il centro",
+          "Negozi di marchi internazionali",
+          "Cinema, ristoranti e caffè"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "Non è lontano dalle Piramidi e dal Grande Museo Egizio, quindi puoi abbinarli nello stesso giorno"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Mall of Egypt (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-mall-of-egypt-card.webp",
+      "geo": [
+        29.9726,
+        31.017
+      ],
+      "zone": "west"
+    },
+    {
+      "slug": "mall-of-arabia",
+      "match": "",
+      "type": "shopping",
+      "image": "/media/place-mall-of-arabia.webp",
+      "official": "",
+      "maps": "Mall of Arabia, 6th of October",
+      "near": [
+        "mall-of-egypt",
+        "arkan-plaza",
+        "americana-plaza"
+      ],
+      "ar": {
+        "name": "مول العرب",
+        "area": "6 أكتوبر",
+        "duration": "من ساعتين لـ4 ساعات",
+        "intro": [
+          "مول العرب في مدينة 6 أكتوبر، ومن أكبر المولات في غرب القاهرة.",
+          "فيه محلات ملابس وأحذية وأدوات منزلية، ومطاعم وكافيهات، وسينما، وأماكن ألعاب للأطفال."
+        ],
+        "highlights": [
+          "محلات من كل الأنواع",
+          "مطاعم وكافيهات",
+          "سينما وألعاب أطفال"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "قريب من مول مصر وأماكن الشيخ زايد، فممكن تزور أكتر من مكان في نفس المشوار"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـمول العرب بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Mall of Arabia",
+        "area": "6th of October",
+        "duration": "2 to 4 hours",
+        "intro": [
+          "Mall of Arabia is in 6th of October City and is one of the largest malls in west Cairo.",
+          "It has fashion, shoe and home shops, restaurants and cafés, a cinema and play areas for children."
+        ],
+        "highlights": [
+          "Shops of every kind",
+          "Restaurants and cafés",
+          "Cinema and kids' play areas"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "It is close to Mall of Egypt and the Sheikh Zayed malls, so you can visit more than one on the same trip"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Mall of Arabia (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Mall of Arabia",
+        "area": "6-Octobre",
+        "duration": "2 à 4 heures",
+        "intro": [
+          "Le Mall of Arabia se trouve à 6-Octobre et c'est l'un des plus grands centres commerciaux de l'ouest du Caire.",
+          "On y trouve des boutiques de mode, de chaussures et de maison, des restaurants et cafés, un cinéma et des espaces de jeux pour enfants."
+        ],
+        "highlights": [
+          "Des boutiques de tous types",
+          "Restaurants et cafés",
+          "Cinéma et jeux pour enfants"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Il est proche du Mall of Egypt et des centres de Cheikh Zayed : vous pouvez en voir plusieurs dans le même trajet"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Mall of Arabia (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Mall of Arabia",
+        "area": "6. Oktober",
+        "duration": "2 bis 4 Stunden",
+        "intro": [
+          "Die Mall of Arabia liegt in der Stadt 6. Oktober und ist eines der größten Einkaufszentren im Westen Kairos.",
+          "Es gibt Mode-, Schuh- und Haushaltsgeschäfte, Restaurants und Cafés, ein Kino und Spielbereiche für Kinder."
+        ],
+        "highlights": [
+          "Geschäfte aller Art",
+          "Restaurants und Cafés",
+          "Kino und Spielbereiche für Kinder"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Sie liegt nahe der Mall of Egypt und den Einkaufszentren von Scheich Zayed, Sie können mehrere auf einer Fahrt besuchen"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Mall of Arabia (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Mall of Arabia",
+        "area": "6 Ottobre",
+        "duration": "Da 2 a 4 ore",
+        "intro": [
+          "Il Mall of Arabia si trova a 6 Ottobre ed è uno dei centri commerciali più grandi del Cairo ovest.",
+          "Ci sono negozi di moda, scarpe e casa, ristoranti e caffè, un cinema e aree gioco per bambini."
+        ],
+        "highlights": [
+          "Negozi di ogni tipo",
+          "Ristoranti e caffè",
+          "Cinema e giochi per bambini"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "È vicino al Mall of Egypt e ai centri di Sheikh Zayed, quindi puoi visitarne più di uno nello stesso giro"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Mall of Arabia (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-mall-of-arabia-card.webp",
+      "geo": [
+        30.0069,
+        30.9737
+      ],
+      "zone": "west"
+    },
+    {
+      "slug": "cairo-festival-city",
+      "match": "Cairo Festival City",
+      "type": "shopping",
+      "image": "/media/place-cairo-festival-city.webp",
+      "official": "",
+      "maps": "Cairo Festival City Mall",
+      "near": [
+        "downtown-katameya",
+        "point-90-mall",
+        "district-5"
+      ],
+      "ar": {
+        "name": "كايرو فستيفال سيتي مول",
+        "area": "الطريق الدائري، القاهرة الجديدة (التجمع)",
+        "duration": "من ساعتين لـ4 ساعات",
+        "intro": [
+          "كايرو فستيفال سيتي مول في القاهرة الجديدة (التجمع) على الطريق الدائري، تبع مجموعة الفطيم، واتفتح سنة 2013.",
+          "فيه محلات ماركات عالمية، وفرع إيكيا، وسينما، ومطاعم وكافيهات كتير، منها جزء مفتوح في الهوا الطلق."
+        ],
+        "highlights": [
+          "محلات ماركات عالمية",
+          "إيكيا",
+          "مطاعم وكافيهات في الهوا الطلق"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "على الطريق الدائري، فممكن تعدّي عليه في يوم وصولك أو سفرك لو وقت الطيارة يسمح"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـكايرو فستيفال سيتي مول بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Cairo Festival City Mall",
+        "area": "Ring Road, New Cairo",
+        "duration": "2 to 4 hours",
+        "intro": [
+          "Cairo Festival City Mall is in New Cairo on the Ring Road. It belongs to the Al-Futtaim group and opened in 2013.",
+          "It has international brand shops, an IKEA store, a cinema and many restaurants and cafés, some of them in an open-air area."
+        ],
+        "highlights": [
+          "International brand shops",
+          "IKEA",
+          "Open-air restaurants and cafés"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "It is on the Ring Road, so you can stop there on your arrival or departure day if your flight time allows"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Cairo Festival City Mall (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Cairo Festival City Mall",
+        "area": "Périphérique, Nouveau Caire",
+        "duration": "2 à 4 heures",
+        "intro": [
+          "Le Cairo Festival City Mall se trouve au Nouveau Caire, sur le périphérique. Il appartient au groupe Al-Futtaim et a ouvert en 2013.",
+          "On y trouve des boutiques de marques internationales, un magasin IKEA, un cinéma et de nombreux restaurants et cafés, dont une partie en plein air."
+        ],
+        "highlights": [
+          "Boutiques de marques internationales",
+          "IKEA",
+          "Restaurants et cafés en plein air"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Il est sur le périphérique : vous pouvez vous y arrêter le jour de votre arrivée ou de votre départ si l'heure du vol le permet"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Cairo Festival City Mall (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Cairo Festival City Mall",
+        "area": "Ringstraße, Neu-Kairo",
+        "duration": "2 bis 4 Stunden",
+        "intro": [
+          "Die Cairo Festival City Mall liegt in Neu-Kairo an der Ringstraße. Sie gehört zur Al-Futtaim-Gruppe und wurde 2013 eröffnet.",
+          "Es gibt internationale Markengeschäfte, ein IKEA-Haus, ein Kino und viele Restaurants und Cafés, einige davon im Freien."
+        ],
+        "highlights": [
+          "Internationale Markengeschäfte",
+          "IKEA",
+          "Restaurants und Cafés im Freien"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Sie liegt an der Ringstraße, Sie können am An- oder Abreisetag dort halten, wenn Ihre Flugzeit es erlaubt"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Cairo Festival City Mall (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Cairo Festival City Mall",
+        "area": "Raccordo anulare, Nuovo Cairo",
+        "duration": "Da 2 a 4 ore",
+        "intro": [
+          "Il Cairo Festival City Mall si trova al Nuovo Cairo, sul raccordo anulare. Appartiene al gruppo Al-Futtaim ed è stato aperto nel 2013.",
+          "Ci sono negozi di marchi internazionali, un negozio IKEA, un cinema e molti ristoranti e caffè, in parte all'aperto."
+        ],
+        "highlights": [
+          "Negozi di marchi internazionali",
+          "IKEA",
+          "Ristoranti e caffè all'aperto"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "È sul raccordo anulare, quindi puoi fermarti il giorno dell'arrivo o della partenza se l'orario del volo lo permette"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Cairo Festival City Mall (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-cairo-festival-city-card.webp",
+      "geo": [
+        30.0288,
+        31.4086
+      ],
+      "zone": "newcairo"
+    },
+    {
+      "slug": "city-stars",
+      "match": "City Stars",
+      "type": "shopping",
+      "image": "/media/place-city-stars.webp",
+      "official": "",
+      "maps": "Citystars Mall, Nasr City",
+      "near": [
+        "baron-empain-palace",
+        "cairo-airport",
+        "cairo-festival-city"
+      ],
+      "ar": {
+        "name": "سيتي ستارز",
+        "area": "مدينة نصر، جنب مصر الجديدة",
+        "duration": "من ساعتين لـ4 ساعات",
+        "intro": [
+          "سيتي ستارز في مدينة نصر جنب مصر الجديدة، ومن أكبر وأشهر المولات في القاهرة، وجزء من مجمع فيه فنادق ومكاتب.",
+          "فيه محلات من كل الأنواع على أكتر من دور، وسينما، ومطاعم، وأماكن ألعاب للأطفال."
+        ],
+        "highlights": [
+          "محلات على أكتر من دور",
+          "سينما ومطاعم",
+          "ألعاب للأطفال"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "قريب من قصر البارون في مصر الجديدة، فممكن تجمعهم في نفس المشوار"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـسيتي ستارز بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Citystars",
+        "area": "Nasr City, next to Heliopolis",
+        "duration": "2 to 4 hours",
+        "intro": [
+          "Citystars is in Nasr City next to Heliopolis. It is one of the largest and best-known malls in Cairo and part of a complex with hotels and offices.",
+          "It has shops of every kind over several floors, a cinema, restaurants and play areas for children."
+        ],
+        "highlights": [
+          "Shops over several floors",
+          "Cinema and restaurants",
+          "Kids' play areas"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "It is close to the Baron Empain Palace in Heliopolis, so you can combine them on one trip"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Citystars (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Citystars",
+        "area": "Nasr City, près d'Héliopolis",
+        "duration": "2 à 4 heures",
+        "intro": [
+          "Citystars se trouve à Nasr City, près d'Héliopolis. C'est l'un des centres commerciaux les plus grands et les plus connus du Caire, au sein d'un ensemble avec hôtels et bureaux.",
+          "On y trouve des boutiques de tous types sur plusieurs étages, un cinéma, des restaurants et des espaces de jeux pour enfants."
+        ],
+        "highlights": [
+          "Boutiques sur plusieurs étages",
+          "Cinéma et restaurants",
+          "Jeux pour enfants"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Il est proche du palais du Baron Empain à Héliopolis : vous pouvez les combiner dans le même trajet"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Citystars (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Citystars",
+        "area": "Nasr City, neben Heliopolis",
+        "duration": "2 bis 4 Stunden",
+        "intro": [
+          "Citystars liegt in Nasr City neben Heliopolis. Es ist eines der größten und bekanntesten Einkaufszentren Kairos und Teil eines Komplexes mit Hotels und Büros.",
+          "Es gibt Geschäfte aller Art auf mehreren Etagen, ein Kino, Restaurants und Spielbereiche für Kinder."
+        ],
+        "highlights": [
+          "Geschäfte auf mehreren Etagen",
+          "Kino und Restaurants",
+          "Spielbereiche für Kinder"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Es liegt nahe dem Baron-Empain-Palast in Heliopolis, Sie können beides auf einer Fahrt verbinden"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Citystars (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Citystars",
+        "area": "Nasr City, vicino a Eliopoli",
+        "duration": "Da 2 a 4 ore",
+        "intro": [
+          "Citystars si trova a Nasr City, vicino a Eliopoli. È uno dei centri commerciali più grandi e famosi del Cairo e fa parte di un complesso con hotel e uffici.",
+          "Ci sono negozi di ogni tipo su più piani, un cinema, ristoranti e aree gioco per bambini."
+        ],
+        "highlights": [
+          "Negozi su più piani",
+          "Cinema e ristoranti",
+          "Giochi per bambini"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "È vicino al Palazzo del Barone Empain a Eliopoli, quindi puoi abbinarli nello stesso giro"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Citystars (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-city-stars-card.webp",
+      "geo": [
+        30.0731,
+        31.3457
+      ],
+      "zone": "east"
+    },
+    {
+      "slug": "downtown-katameya",
+      "match": "",
+      "type": "shopping",
+      "image": "/media/place-downtown-katameya.webp",
+      "official": "",
+      "maps": "Downtown Mall Katameya, New Cairo",
+      "near": [
+        "cairo-festival-city",
+        "district-5",
+        "point-90-mall"
+      ],
+      "ar": {
+        "name": "داون تاون مول",
+        "area": "القطامية، التجمع",
+        "duration": "من ساعة لـ3 ساعات",
+        "intro": [
+          "داون تاون مول (داون تاون القطامية) في التجمع، مول مفتوح في الهوا الطلق.",
+          "مشهور بالمطاعم والكافيهات اللي جنب بعض، ومناسب لقعدة بالليل أو غدا مع العيلة، وفيه محلات كمان."
+        ],
+        "highlights": [
+          "مول مفتوح في الهوا الطلق",
+          "مطاعم وكافيهات كتير",
+          "قعدة حلوة بالليل"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "أحلى وقته بالليل لما الجو يبقى ألطف"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـداون تاون مول بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Downtown Katameya",
+        "area": "Katameya, New Cairo",
+        "duration": "1 to 3 hours",
+        "intro": [
+          "Downtown Mall (Downtown Katameya) is an open-air mall in New Cairo.",
+          "It is known for its many restaurants and cafés side by side, good for an evening out or a family lunch, and it has shops too."
+        ],
+        "highlights": [
+          "Open-air mall",
+          "Lots of restaurants and cafés",
+          "A nice evening out"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "It is nicest in the evening when the air is cooler"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Downtown Katameya (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Downtown Katameya",
+        "area": "Katameya, Nouveau Caire",
+        "duration": "1 à 3 heures",
+        "intro": [
+          "Le Downtown Mall (Downtown Katameya) est un centre commercial en plein air au Nouveau Caire.",
+          "Il est connu pour ses nombreux restaurants et cafés côte à côte, parfait pour une soirée ou un déjeuner en famille, et il a aussi des boutiques."
+        ],
+        "highlights": [
+          "Centre commercial en plein air",
+          "Beaucoup de restaurants et cafés",
+          "Une belle soirée"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "C'est le soir qu'il est le plus agréable, quand l'air est plus frais"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Downtown Katameya (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Downtown Katameya",
+        "area": "Katameya, Neu-Kairo",
+        "duration": "1 bis 3 Stunden",
+        "intro": [
+          "Die Downtown Mall (Downtown Katameya) ist ein Einkaufszentrum unter freiem Himmel in Neu-Kairo.",
+          "Bekannt ist sie für viele Restaurants und Cafés nebeneinander, gut für einen Abend oder ein Familienessen, und es gibt auch Geschäfte."
+        ],
+        "highlights": [
+          "Einkaufszentrum unter freiem Himmel",
+          "Viele Restaurants und Cafés",
+          "Ein schöner Abend"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Am schönsten ist es abends, wenn es kühler ist"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Downtown Katameya (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Downtown Katameya",
+        "area": "Katameya, Nuovo Cairo",
+        "duration": "Da 1 a 3 ore",
+        "intro": [
+          "Il Downtown Mall (Downtown Katameya) è un centro commerciale all'aperto al Nuovo Cairo.",
+          "È noto per i tanti ristoranti e caffè uno accanto all'altro, ideale per una serata o un pranzo in famiglia, e ha anche negozi."
+        ],
+        "highlights": [
+          "Centro commerciale all'aperto",
+          "Tanti ristoranti e caffè",
+          "Una bella serata"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "Il momento migliore è la sera, quando l'aria è più fresca"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Downtown Katameya (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-downtown-katameya-card.webp",
+      "geo": [
+        30.0108,
+        31.4321
+      ],
+      "zone": "newcairo"
+    },
+    {
+      "slug": "district-5",
+      "match": "",
+      "type": "shopping",
+      "image": "/media/place-district-5.webp",
+      "official": "",
+      "maps": "District 5 Marakez, New Katameya",
+      "near": [
+        "downtown-katameya",
+        "cairo-festival-city",
+        "point-90-mall"
+      ],
+      "ar": {
+        "name": "ديستريكت 5",
+        "area": "القطامية الجديدة، التجمع",
+        "duration": "من ساعة لـ3 ساعات",
+        "intro": [
+          "ديستريكت 5 مشروع كبير لشركة مراكز في القطامية الجديدة بالتجمع.",
+          "فيه منطقة تجارية بمحلات ومطاعم وكافيهات، وأجزاء من المشروع لسه بتكمل."
+        ],
+        "highlights": [
+          "منطقة تجارية جديدة",
+          "مطاعم وكافيهات",
+          "مكان هادي نسبيًا"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "اسأل السواق عن الأماكن المفتوحة حاليًا، لأن أجزاء من المشروع لسه بتتبني"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـديستريكت 5 بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "District 5",
+        "area": "New Katameya, New Cairo",
+        "duration": "1 to 3 hours",
+        "intro": [
+          "District 5 is a large development by Marakez in New Katameya, New Cairo.",
+          "It has a retail area with shops, restaurants and cafés, and parts of the project are still being completed."
+        ],
+        "highlights": [
+          "A new retail area",
+          "Restaurants and cafés",
+          "Relatively calm"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "Ask your driver which parts are open now, as some of the project is still under construction"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for District 5 (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "District 5",
+        "area": "Nouvelle Katameya, Nouveau Caire",
+        "duration": "1 à 3 heures",
+        "intro": [
+          "District 5 est un grand projet de Marakez à la Nouvelle Katameya, au Nouveau Caire.",
+          "Il comprend une zone commerciale avec boutiques, restaurants et cafés, et certaines parties du projet sont encore en cours."
+        ],
+        "highlights": [
+          "Une nouvelle zone commerciale",
+          "Restaurants et cafés",
+          "Plutôt calme"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Demandez à votre chauffeur ce qui est ouvert en ce moment, car une partie du projet est encore en construction"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour District 5 (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "District 5",
+        "area": "Neu-Katameya, Neu-Kairo",
+        "duration": "1 bis 3 Stunden",
+        "intro": [
+          "District 5 ist ein großes Projekt von Marakez in Neu-Katameya, Neu-Kairo.",
+          "Es gibt einen Einkaufsbereich mit Geschäften, Restaurants und Cafés; Teile des Projekts werden noch fertiggestellt."
+        ],
+        "highlights": [
+          "Ein neuer Einkaufsbereich",
+          "Restaurants und Cafés",
+          "Eher ruhig"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Fragen Sie Ihren Fahrer, was gerade geöffnet ist, da Teile des Projekts noch gebaut werden"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für District 5 (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "District 5",
+        "area": "Nuova Katameya, Nuovo Cairo",
+        "duration": "Da 1 a 3 ore",
+        "intro": [
+          "District 5 è un grande progetto di Marakez a Nuova Katameya, al Nuovo Cairo.",
+          "Ha un'area commerciale con negozi, ristoranti e caffè, e alcune parti del progetto sono ancora in completamento."
+        ],
+        "highlights": [
+          "Una nuova area commerciale",
+          "Ristoranti e caffè",
+          "Abbastanza tranquillo"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "Chiedi al tuo autista cosa è aperto ora, perché parte del progetto è ancora in costruzione"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per District 5 (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-district-5-card.webp",
+      "geo": [
+        29.9918,
+        31.4247
+      ],
+      "zone": "newcairo"
+    },
+    {
+      "slug": "point-90-mall",
+      "match": "",
+      "type": "shopping",
+      "image": "/media/place-point-90-mall.webp",
+      "official": "",
+      "maps": "Point 90 Mall, New Cairo",
+      "near": [
+        "cairo-festival-city",
+        "downtown-katameya",
+        "district-5"
+      ],
+      "ar": {
+        "name": "بوينت 90 مول",
+        "area": "شارع التسعين الجنوبي، التجمع الخامس",
+        "duration": "من ساعة لـ3 ساعات",
+        "intro": [
+          "بوينت 90 مول في التجمع الخامس على شارع التسعين الجنوبي، قريب من الجامعة الأمريكية بالقاهرة.",
+          "فيه محلات ومطاعم وكافيهات، ومناسب لمشوار تسوق قصير أو قعدة."
+        ],
+        "highlights": [
+          "محلات متنوعة",
+          "مطاعم وكافيهات",
+          "مشوار قصير في التجمع"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "ممكن تجمعه مع كايرو فستيفال أو داون تاون في نفس المشوار"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـبوينت 90 مول بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Point 90 Mall",
+        "area": "South 90th Street, Fifth Settlement",
+        "duration": "1 to 3 hours",
+        "intro": [
+          "Point 90 Mall is in the Fifth Settlement on South 90th Street, near the American University in Cairo.",
+          "It has shops, restaurants and cafés, good for a short shopping trip or a break."
+        ],
+        "highlights": [
+          "A mix of shops",
+          "Restaurants and cafés",
+          "A short stop in New Cairo"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "You can combine it with Cairo Festival City or Downtown Katameya on the same trip"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Point 90 Mall (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Point 90 Mall",
+        "area": "Rue 90 Sud, Cinquième Quartier",
+        "duration": "1 à 3 heures",
+        "intro": [
+          "Le Point 90 Mall se trouve au Cinquième Quartier, sur la rue 90 Sud, près de l'Université américaine du Caire.",
+          "Il a des boutiques, des restaurants et des cafés, idéal pour un court shopping ou une pause."
+        ],
+        "highlights": [
+          "Boutiques variées",
+          "Restaurants et cafés",
+          "Un petit arrêt au Nouveau Caire"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Vous pouvez le combiner avec Cairo Festival City ou Downtown Katameya dans le même trajet"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Point 90 Mall (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Point 90 Mall",
+        "area": "Südliche 90. Straße, Fünfte Siedlung",
+        "duration": "1 bis 3 Stunden",
+        "intro": [
+          "Die Point 90 Mall liegt in der Fünften Siedlung an der südlichen 90. Straße, nahe der Amerikanischen Universität in Kairo.",
+          "Es gibt Geschäfte, Restaurants und Cafés, gut für einen kurzen Einkauf oder eine Pause."
+        ],
+        "highlights": [
+          "Gemischte Geschäfte",
+          "Restaurants und Cafés",
+          "Ein kurzer Halt in Neu-Kairo"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Sie können sie auf derselben Fahrt mit Cairo Festival City oder Downtown Katameya verbinden"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Point 90 Mall (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Point 90 Mall",
+        "area": "Via 90 Sud, Quinto Insediamento",
+        "duration": "Da 1 a 3 ore",
+        "intro": [
+          "Il Point 90 Mall si trova nel Quinto Insediamento, sulla Via 90 Sud, vicino all'Università Americana del Cairo.",
+          "Ha negozi, ristoranti e caffè, ideale per un breve giro di shopping o una pausa."
+        ],
+        "highlights": [
+          "Negozi vari",
+          "Ristoranti e caffè",
+          "Una breve sosta al Nuovo Cairo"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "Puoi abbinarlo a Cairo Festival City o Downtown Katameya nello stesso giro"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Point 90 Mall (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-point-90-mall-card.webp",
+      "geo": [
+        30.0206,
+        31.4927
+      ],
+      "zone": "newcairo"
+    },
+    {
+      "slug": "arkan-plaza",
+      "match": "",
+      "type": "shopping",
+      "image": "/media/place-arkan-plaza.webp",
+      "official": "",
+      "maps": "Arkan Plaza, Sheikh Zayed",
+      "near": [
+        "americana-plaza",
+        "capital-business-park",
+        "galleria40"
+      ],
+      "ar": {
+        "name": "أركان بلازا",
+        "area": "محور 26 يوليو، الشيخ زايد",
+        "duration": "من ساعة لـ3 ساعات",
+        "intro": [
+          "أركان بلازا في الشيخ زايد على محور 26 يوليو، مول مفتوح فيه ممرات للمشي.",
+          "فيه مطاعم وكافيهات ومحلات، ومن أشهر أماكن الخروج في الشيخ زايد."
+        ],
+        "highlights": [
+          "مول مفتوح للمشي",
+          "مطاعم وكافيهات",
+          "محلات"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "قريب من أمريكانا بلازا وكابيتال بيزنس بارك، فممكن تلف عليهم في نفس المشوار"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـأركان بلازا بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Arkan Plaza",
+        "area": "26th of July Corridor, Sheikh Zayed",
+        "duration": "1 to 3 hours",
+        "intro": [
+          "Arkan Plaza is in Sheikh Zayed on the 26th of July Corridor, an open-air mall with walkways.",
+          "It has restaurants, cafés and shops and is one of the best-known places to go out in Sheikh Zayed."
+        ],
+        "highlights": [
+          "Open-air mall to stroll",
+          "Restaurants and cafés",
+          "Shops"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "It is close to Americana Plaza and Capital Business Park, so you can see them on the same trip"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Arkan Plaza (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Arkan Plaza",
+        "area": "Axe du 26-Juillet, Cheikh Zayed",
+        "duration": "1 à 3 heures",
+        "intro": [
+          "Arkan Plaza se trouve à Cheikh Zayed, sur l'axe du 26-Juillet : un centre commercial en plein air avec des allées piétonnes.",
+          "On y trouve restaurants, cafés et boutiques ; c'est l'un des lieux de sortie les plus connus de Cheikh Zayed."
+        ],
+        "highlights": [
+          "Centre en plein air pour flâner",
+          "Restaurants et cafés",
+          "Boutiques"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Il est proche d'Americana Plaza et de Capital Business Park : vous pouvez les voir dans le même trajet"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Arkan Plaza (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Arkan Plaza",
+        "area": "26.-Juli-Achse, Scheich Zayed",
+        "duration": "1 bis 3 Stunden",
+        "intro": [
+          "Arkan Plaza liegt in Scheich Zayed an der 26.-Juli-Achse, ein Einkaufszentrum unter freiem Himmel mit Fußwegen.",
+          "Es gibt Restaurants, Cafés und Geschäfte; es ist einer der bekanntesten Ausgehorte in Scheich Zayed."
+        ],
+        "highlights": [
+          "Einkaufszentrum zum Bummeln im Freien",
+          "Restaurants und Cafés",
+          "Geschäfte"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Es liegt nahe Americana Plaza und Capital Business Park, Sie können alle auf einer Fahrt besuchen"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Arkan Plaza (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Arkan Plaza",
+        "area": "Asse 26 Luglio, Sheikh Zayed",
+        "duration": "Da 1 a 3 ore",
+        "intro": [
+          "Arkan Plaza si trova a Sheikh Zayed sull'asse 26 Luglio: un centro commerciale all'aperto con vialetti pedonali.",
+          "Ha ristoranti, caffè e negozi ed è uno dei luoghi più noti per uscire a Sheikh Zayed."
+        ],
+        "highlights": [
+          "Centro all'aperto per passeggiare",
+          "Ristoranti e caffè",
+          "Negozi"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "È vicino ad Americana Plaza e Capital Business Park, quindi puoi vederli nello stesso giro"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Arkan Plaza (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-arkan-plaza-card.webp",
+      "geo": [
+        30.0247,
+        30.9887
+      ],
+      "zone": "west"
+    },
+    {
+      "slug": "americana-plaza",
+      "match": "",
+      "type": "shopping",
+      "image": "/media/place-americana-plaza.webp",
+      "official": "",
+      "maps": "Americana Plaza, Sheikh Zayed",
+      "near": [
+        "arkan-plaza",
+        "capital-business-park",
+        "galleria40"
+      ],
+      "ar": {
+        "name": "أمريكانا بلازا",
+        "area": "محور 26 يوليو، الشيخ زايد",
+        "duration": "من ساعة لـ3 ساعات",
+        "intro": [
+          "أمريكانا بلازا في الشيخ زايد على محور 26 يوليو، قريب من أركان بلازا.",
+          "فيه محلات ومطاعم وكافيهات، ومناسب لمشوار تسوق أو قعدة."
+        ],
+        "highlights": [
+          "محلات",
+          "مطاعم وكافيهات",
+          "قريب من أركان بلازا"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "ممكن تجمعه مع أركان بلازا وجاليريا 40 في نفس المشوار"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـأمريكانا بلازا بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Americana Plaza",
+        "area": "26th of July Corridor, Sheikh Zayed",
+        "duration": "1 to 3 hours",
+        "intro": [
+          "Americana Plaza is in Sheikh Zayed on the 26th of July Corridor, near Arkan Plaza.",
+          "It has shops, restaurants and cafés, good for a shopping trip or a break."
+        ],
+        "highlights": [
+          "Shops",
+          "Restaurants and cafés",
+          "Close to Arkan Plaza"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "You can combine it with Arkan Plaza and Galleria40 on the same trip"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Americana Plaza (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Americana Plaza",
+        "area": "Axe du 26-Juillet, Cheikh Zayed",
+        "duration": "1 à 3 heures",
+        "intro": [
+          "Americana Plaza se trouve à Cheikh Zayed, sur l'axe du 26-Juillet, près d'Arkan Plaza.",
+          "On y trouve boutiques, restaurants et cafés, pour un moment de shopping ou une pause."
+        ],
+        "highlights": [
+          "Boutiques",
+          "Restaurants et cafés",
+          "Près d'Arkan Plaza"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Vous pouvez le combiner avec Arkan Plaza et Galleria40 dans le même trajet"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Americana Plaza (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Americana Plaza",
+        "area": "26.-Juli-Achse, Scheich Zayed",
+        "duration": "1 bis 3 Stunden",
+        "intro": [
+          "Americana Plaza liegt in Scheich Zayed an der 26.-Juli-Achse, nahe Arkan Plaza.",
+          "Es gibt Geschäfte, Restaurants und Cafés, gut für einen Einkauf oder eine Pause."
+        ],
+        "highlights": [
+          "Geschäfte",
+          "Restaurants und Cafés",
+          "Nahe Arkan Plaza"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Sie können es auf derselben Fahrt mit Arkan Plaza und Galleria40 verbinden"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Americana Plaza (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Americana Plaza",
+        "area": "Asse 26 Luglio, Sheikh Zayed",
+        "duration": "Da 1 a 3 ore",
+        "intro": [
+          "Americana Plaza si trova a Sheikh Zayed sull'asse 26 Luglio, vicino ad Arkan Plaza.",
+          "Ha negozi, ristoranti e caffè, ideale per un giro di shopping o una pausa."
+        ],
+        "highlights": [
+          "Negozi",
+          "Ristoranti e caffè",
+          "Vicino ad Arkan Plaza"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "Puoi abbinarlo ad Arkan Plaza e Galleria40 nello stesso giro"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Americana Plaza (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-americana-plaza-card.webp",
+      "geo": [
+        30.0273,
+        30.9852
+      ],
+      "zone": "west"
+    },
+    {
+      "slug": "capital-business-park",
+      "match": "",
+      "type": "shopping",
+      "image": "/media/place-capital-business-park.webp",
+      "official": "",
+      "maps": "Capital Business Park, Sheikh Zayed",
+      "near": [
+        "arkan-plaza",
+        "americana-plaza",
+        "galleria40"
+      ],
+      "ar": {
+        "name": "كابيتال بيزنس بارك",
+        "area": "محور 26 يوليو، الشيخ زايد",
+        "duration": "من ساعة لساعتين",
+        "intro": [
+          "كابيتال بيزنس بارك في الشيخ زايد على محور 26 يوليو، مشروع لشركة درة.",
+          "فيه مكاتب، ومنطقة مطاعم وكافيهات ومحلات، ومناسب لقعدة أو غدا."
+        ],
+        "highlights": [
+          "مطاعم وكافيهات",
+          "محلات",
+          "مكان منظم وهادي"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "قريب من أركان بلازا وأمريكانا بلازا"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـكابيتال بيزنس بارك بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Capital Business Park",
+        "area": "26th of July Corridor, Sheikh Zayed",
+        "duration": "1 to 2 hours",
+        "intro": [
+          "Capital Business Park is in Sheikh Zayed on the 26th of July Corridor, a development by Dorra.",
+          "It has offices plus an area with restaurants, cafés and shops, good for a break or lunch."
+        ],
+        "highlights": [
+          "Restaurants and cafés",
+          "Shops",
+          "Tidy and calm"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "It is close to Arkan Plaza and Americana Plaza"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Capital Business Park (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Capital Business Park",
+        "area": "Axe du 26-Juillet, Cheikh Zayed",
+        "duration": "1 à 2 heures",
+        "intro": [
+          "Capital Business Park se trouve à Cheikh Zayed, sur l'axe du 26-Juillet ; c'est un projet de Dorra.",
+          "Il comprend des bureaux et un espace de restaurants, cafés et boutiques, idéal pour une pause ou un déjeuner."
+        ],
+        "highlights": [
+          "Restaurants et cafés",
+          "Boutiques",
+          "Ordonné et calme"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Il est proche d'Arkan Plaza et d'Americana Plaza"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Capital Business Park (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Capital Business Park",
+        "area": "26.-Juli-Achse, Scheich Zayed",
+        "duration": "1 bis 2 Stunden",
+        "intro": [
+          "Der Capital Business Park liegt in Scheich Zayed an der 26.-Juli-Achse, ein Projekt von Dorra.",
+          "Es gibt Büros und einen Bereich mit Restaurants, Cafés und Geschäften, gut für eine Pause oder ein Mittagessen."
+        ],
+        "highlights": [
+          "Restaurants und Cafés",
+          "Geschäfte",
+          "Gepflegt und ruhig"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Er liegt nahe Arkan Plaza und Americana Plaza"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Capital Business Park (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Capital Business Park",
+        "area": "Asse 26 Luglio, Sheikh Zayed",
+        "duration": "Da 1 a 2 ore",
+        "intro": [
+          "Capital Business Park si trova a Sheikh Zayed sull'asse 26 Luglio; è un progetto di Dorra.",
+          "Ha uffici e un'area con ristoranti, caffè e negozi, ideale per una pausa o un pranzo."
+        ],
+        "highlights": [
+          "Ristoranti e caffè",
+          "Negozi",
+          "Ordinato e tranquillo"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "È vicino ad Arkan Plaza e Americana Plaza"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Capital Business Park (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-capital-business-park-card.webp",
+      "geo": [
+        30.0338,
+        30.9805
+      ],
+      "zone": "west"
+    },
+    {
+      "slug": "galleria40",
+      "match": "",
+      "type": "shopping",
+      "image": "/media/place-galleria40.webp",
+      "official": "",
+      "maps": "Galleria40, Sheikh Zayed",
+      "near": [
+        "arkan-plaza",
+        "americana-plaza",
+        "capital-business-park"
+      ],
+      "ar": {
+        "name": "جاليريا 40",
+        "area": "محور 26 يوليو، الشيخ زايد",
+        "duration": "من ساعة لـ3 ساعات",
+        "intro": [
+          "جاليريا 40 في الشيخ زايد على محور 26 يوليو، مول مفتوح في الهوا الطلق.",
+          "فيه مطاعم وكافيهات ومحلات، ومناسب لقعدة بالليل."
+        ],
+        "highlights": [
+          "مول مفتوح",
+          "مطاعم وكافيهات",
+          "قعدة بالليل"
+        ],
+        "tips": [
+          "السواق بيستناك برا لحد ما تخلّص، وتقدر تسيب الشنط في العربية وتكمل مشوارك",
+          "الزحمة بتزيد الخميس والجمعة بالليل، والصبح أو أول الأسبوع أهدى",
+          "ممكن تجمعه مع أركان بلازا وأمريكانا بلازا في نفس المشوار"
+        ],
+        "faq": [
+          [
+            "السواق يستناني وأنا بتسوق؟",
+            "أيوه، السواق بيستناك لحد ما تخلّص، وتقدر تسيب مشترياتك في العربية وتروح مكان تاني بعدها."
+          ],
+          [
+            "ينفع أجمع المول مع مزارات في نفس اليوم؟",
+            "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ]
+        ],
+        "imageAlt": "صورة مؤقتة لـجاليريا 40 بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+      },
+      "en": {
+        "name": "Galleria40",
+        "area": "26th of July Corridor, Sheikh Zayed",
+        "duration": "1 to 3 hours",
+        "intro": [
+          "Galleria40 is in Sheikh Zayed on the 26th of July Corridor, an open-air mall.",
+          "It has restaurants, cafés and shops and is good for an evening out."
+        ],
+        "highlights": [
+          "Open-air mall",
+          "Restaurants and cafés",
+          "An evening out"
+        ],
+        "tips": [
+          "Your driver waits outside until you are done, and you can leave your bags in the car and carry on",
+          "It gets busy on Thursday and Friday evenings; mornings and early in the week are calmer",
+          "You can combine it with Arkan Plaza and Americana Plaza on the same trip"
+        ],
+        "faq": [
+          [
+            "Will the driver wait while I shop?",
+            "Yes. The driver waits until you are done, and you can leave your shopping in the car and go on to another place."
+          ],
+          [
+            "Can I combine the mall with sightseeing on the same day?",
+            "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ]
+        ],
+        "imageAlt": "Temporary Cairo Voyage placeholder image for Galleria40 (until we photograph it ourselves)"
+      },
+      "fr": {
+        "name": "Galleria40",
+        "area": "Axe du 26-Juillet, Cheikh Zayed",
+        "duration": "1 à 3 heures",
+        "intro": [
+          "Galleria40 se trouve à Cheikh Zayed, sur l'axe du 26-Juillet : un centre commercial en plein air.",
+          "On y trouve restaurants, cafés et boutiques, idéal pour une soirée."
+        ],
+        "highlights": [
+          "Centre en plein air",
+          "Restaurants et cafés",
+          "Une soirée"
+        ],
+        "tips": [
+          "Votre chauffeur vous attend dehors jusqu'à la fin, et vous pouvez laisser vos sacs dans la voiture pour continuer",
+          "Il y a beaucoup de monde le jeudi et le vendredi soir ; le matin et le début de semaine sont plus calmes",
+          "Vous pouvez le combiner avec Arkan Plaza et Americana Plaza dans le même trajet"
+        ],
+        "faq": [
+          [
+            "Le chauffeur m'attend pendant mes achats ?",
+            "Oui. Le chauffeur vous attend jusqu'à la fin, et vous pouvez laisser vos achats dans la voiture pour aller ailleurs ensuite."
+          ],
+          [
+            "Puis-je combiner le centre commercial et des visites le même jour ?",
+            "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
+          ]
+        ],
+        "imageAlt": "Image provisoire Cairo Voyage pour Galleria40 (en attendant nos propres photos)"
+      },
+      "de": {
+        "name": "Galleria40",
+        "area": "26.-Juli-Achse, Scheich Zayed",
+        "duration": "1 bis 3 Stunden",
+        "intro": [
+          "Galleria40 liegt in Scheich Zayed an der 26.-Juli-Achse, ein Einkaufszentrum unter freiem Himmel.",
+          "Es gibt Restaurants, Cafés und Geschäfte, gut für einen Abend."
+        ],
+        "highlights": [
+          "Einkaufszentrum im Freien",
+          "Restaurants und Cafés",
+          "Ein Abend"
+        ],
+        "tips": [
+          "Ihr Fahrer wartet draußen, bis Sie fertig sind, und Sie können Ihre Taschen im Auto lassen und weiterfahren",
+          "Donnerstag- und Freitagabend ist viel los; morgens und am Wochenanfang ist es ruhiger",
+          "Sie können es auf derselben Fahrt mit Arkan Plaza und Americana Plaza verbinden"
+        ],
+        "faq": [
+          [
+            "Wartet der Fahrer, während ich einkaufe?",
+            "Ja. Der Fahrer wartet, bis Sie fertig sind, und Sie können Ihre Einkäufe im Auto lassen und danach woanders hinfahren."
+          ],
+          [
+            "Kann ich das Einkaufszentrum am selben Tag mit Besichtigungen verbinden?",
+            "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
+          ]
+        ],
+        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Galleria40 (bis wir selbst fotografieren)"
+      },
+      "it": {
+        "name": "Galleria40",
+        "area": "Asse 26 Luglio, Sheikh Zayed",
+        "duration": "Da 1 a 3 ore",
+        "intro": [
+          "Galleria40 si trova a Sheikh Zayed sull'asse 26 Luglio: un centro commerciale all'aperto.",
+          "Ha ristoranti, caffè e negozi, ideale per una serata."
+        ],
+        "highlights": [
+          "Centro all'aperto",
+          "Ristoranti e caffè",
+          "Una serata"
+        ],
+        "tips": [
+          "L'autista ti aspetta fuori fino alla fine, e puoi lasciare le borse in auto e proseguire",
+          "Giovedì e venerdì sera c'è molta gente; la mattina e l'inizio della settimana sono più tranquilli",
+          "Puoi abbinarlo ad Arkan Plaza e Americana Plaza nello stesso giro"
+        ],
+        "faq": [
+          [
+            "L'autista mi aspetta mentre faccio shopping?",
+            "Sì. L'autista ti aspetta fino alla fine, e puoi lasciare gli acquisti in auto e andare poi in un altro posto."
+          ],
+          [
+            "Posso abbinare il centro commerciale a delle visite nello stesso giorno?",
+            "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
+          ]
+        ],
+        "imageAlt": "Immagine provvisoria Cairo Voyage per Galleria40 (finché non lo fotografiamo noi)"
+      },
+      "imageTall": false,
+      "imageAi": true,
+      "card": "/media/place-galleria40-card.webp",
+      "geo": [
+        30.0231,
+        30.9906
+      ],
+      "zone": "west"
     }
   ],
   "days": [
