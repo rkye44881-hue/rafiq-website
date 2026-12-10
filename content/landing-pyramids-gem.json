@@ -1,0 +1,145 @@
+{
+  "_note": "Landing page /{lang}/pyramids-gem-private-driver/ (owner 2026-12-10). Prices come from service-driver.json rows (full day per car). Facts only from the owner: full day 10 h or 120 km from the guest's hotel, pay at the end of the day (cash, or card +5%), no deposit, free cancellation up to 24 h, free water, driver waits outside each place. No ticket prices.",
+  "slug": "pyramids-gem-private-driver",
+  "image": "/media/tour-grand-egyptian-museum-tut.webp",
+  "ar": {
+    "title": "يوم الأهرامات والمتحف المصري الكبير بسواق خاص | رحلة القاهرة",
+    "description": "يوم كامل بعربية وسواق خاص: الأهرامات وأبو الهول الصبح، والمتحف المصري الكبير بعد الضهر. 10 ساعات أو 120 كم من فندقك، من 70$ للعربية. احجز على واتساب.",
+    "h1": "يوم الأهرامات والمتحف المصري الكبير بسواق خاص",
+    "intro": "أشهر يوم في القاهرة بعربيتك وسواقك لوحدك: نعدّي عليك في الفندق، نبدأ بالأهرامات وأبو الهول قبل الزحمة والحر، وبعدها المتحف المصري الكبير اللي جنب الهضبة على طول. السواق بيستناك برا كل مكان، وانت ماشي على راحتك.",
+    "planTitle": "شكل اليوم",
+    "plan": [
+      ["الصبح", "السواق يعدّي عليك في الفندق، وتبدأ بهضبة الجيزة: الهرم الأكبر وهرم خفرع وهرم منكاورع."],
+      ["قبل الضهر", "نقطة البانوراما للصور، وبعدها أبو الهول ومعبد الوادي."],
+      ["بعد الضهر", "المتحف المصري الكبير، دقايق بالعربية من الأهرامات: كنوز توت عنخ آمون والدرج العظيم."],
+      ["آخر اليوم", "رجوع للفندق، أو وقفة زيادة لو لسه في وقت من الـ 10 ساعات."]
+    ],
+    "pricesTitle": "السعر للعربية كاملة (يوم 10 ساعات أو 120 كم)",
+    "priceNote": "السعر للعربية مش للفرد، وشامل السواق والبنزين والضريبة. تذاكر دخول الأماكن مش داخلة في السعر.",
+    "includesTitle": "اليوم بيشمل",
+    "includes": ["نعدّي عليك في فندقك، والـ 10 ساعات أو 120 كم بتتحسب من الفندق", "عربية نضيفة ومكيّفة ومية ببلاش", "سواق مواعيده مظبوطة وبيستناك برا كل مكان", "من غير مقدم، والإلغاء ببلاش لحد 24 ساعة قبل الميعاد", "الدفع آخر اليوم: كاش، أو فيزا بزيادة 5%"],
+    "faqTitle": "أسئلة شائعة",
+    "faq": [
+      ["المتحف الكبير والأهرامات ينفعوا في يوم واحد؟", "أيوه، المتحف جنب الهضبة على طول، ويوم 10 ساعات بيكفي الاتنين براحة لو بدأت بدري."],
+      ["تذاكر الدخول داخلة في السعر؟", "لأ. السعر للعربية والسواق والبنزين، والتذاكر بتشتريها انت. راجع أسعارها ومواعيدها على المواقع الرسمية."],
+      ["ينفع آخد مرشد؟", "أيوه، نقدر نوفر مرشد، وسعره حسب اللغة ونتفق عليه قبل الرحلة."],
+      ["إزاي أحجز؟", "ابعتلنا على واتساب التاريخ واسم الفندق وعدد الأفراد، ونأكدلك العربية والسعر. مفيش مقدم."]
+    ],
+    "linksTitle": "اقرا عن الأماكن",
+    "cta": "احجز اليوم ده على واتساب",
+    "msg": "مرحبًا {B}، عايز أحجز يوم الأهرامات والمتحف المصري الكبير بسواق خاص. التاريخ: ... الفندق: ... عدد الأفراد: ...",
+    "nav": "يوم الأهرامات والمتحف الكبير"
+  },
+  "en": {
+    "title": "Pyramids & Grand Egyptian Museum Day with a Private Driver | Cairo Voyage",
+    "description": "A full day with your own car and driver: the Pyramids and Sphinx in the morning, the Grand Egyptian Museum in the afternoon. 10 hours or 120 km from your hotel, from $70 per car.",
+    "h1": "Pyramids & Grand Egyptian Museum day with a private driver",
+    "intro": "Cairo's most popular day, with a car and driver just for you: we pick you up at your hotel, start with the Pyramids and the Sphinx before the crowds and the heat, then visit the Grand Egyptian Museum right next to the plateau. Your driver waits outside every stop, so you go at your own pace.",
+    "planTitle": "How the day goes",
+    "plan": [
+      ["Morning", "Pickup at your hotel, then the Giza plateau: the Great Pyramid and the pyramids of Khafre and Menkaure."],
+      ["Late morning", "The panorama point for photos, then the Sphinx and the Valley Temple."],
+      ["Afternoon", "The Grand Egyptian Museum, a few minutes' drive from the Pyramids: Tutankhamun's treasures and the Grand Staircase."],
+      ["End of the day", "Back to your hotel, or one more stop if there is time left in your 10 hours."]
+    ],
+    "pricesTitle": "Price per car (10 hours or 120 km)",
+    "priceNote": "Prices are per car, not per person, and include the driver, fuel and taxes. Entrance tickets are not included.",
+    "includesTitle": "What the day includes",
+    "includes": ["Pickup at your hotel; the 10 hours or 120 km count from your hotel", "A clean, air-conditioned car and free water", "A punctual driver who waits outside every stop", "No deposit, free cancellation up to 24 hours before", "Pay at the end of the day: cash, or card with a 5% fee"],
+    "faqTitle": "Questions",
+    "faq": [
+      ["Can I do the Grand Egyptian Museum and the Pyramids in one day?", "Yes. The museum is right next to the plateau, and a 10-hour day covers both comfortably if you start early."],
+      ["Are entrance tickets included?", "No. The price covers the car, driver and fuel; you buy the tickets. Check prices and opening times on the official websites."],
+      ["Can I have a guide?", "Yes, we can arrange a guide. The price depends on the language and is agreed before the trip."],
+      ["How do I book?", "Send us your date, hotel and number of people on WhatsApp and we confirm the car and price. No deposit."]
+    ],
+    "linksTitle": "Read about the places",
+    "cta": "Book this day on WhatsApp",
+    "msg": "Hello {B}, I'd like to book the Pyramids & Grand Egyptian Museum day with a private driver. Date: ... Hotel: ... People: ...",
+    "nav": "Pyramids & GEM day"
+  },
+  "fr": {
+    "title": "Pyramides et Grand Musée égyptien avec chauffeur privé | Cairo Voyage",
+    "description": "Une journée avec votre voiture et votre chauffeur : les pyramides et le Sphinx le matin, le Grand Musée égyptien l'après-midi. 10 heures ou 120 km depuis votre hôtel, dès 70 $ par voiture.",
+    "h1": "Journée Pyramides et Grand Musée égyptien avec chauffeur privé",
+    "intro": "La journée la plus demandée au Caire, avec une voiture et un chauffeur rien que pour vous : prise en charge à votre hôtel, les pyramides et le Sphinx avant la foule et la chaleur, puis le Grand Musée égyptien juste à côté du plateau. Le chauffeur vous attend à chaque arrêt, vous allez à votre rythme.",
+    "planTitle": "Déroulement de la journée",
+    "plan": [
+      ["Matin", "Prise en charge à l'hôtel, puis le plateau de Gizeh : la Grande Pyramide et les pyramides de Khéphren et Mykérinos."],
+      ["Fin de matinée", "Le point panoramique pour les photos, puis le Sphinx et le temple de la vallée."],
+      ["Après-midi", "Le Grand Musée égyptien, à quelques minutes en voiture : les trésors de Toutânkhamon et le Grand Escalier."],
+      ["Fin de journée", "Retour à l'hôtel, ou un arrêt de plus s'il reste du temps sur vos 10 heures."]
+    ],
+    "pricesTitle": "Prix par voiture (10 heures ou 120 km)",
+    "priceNote": "Prix par voiture, pas par personne, chauffeur, carburant et taxes compris. Les billets d'entrée ne sont pas inclus.",
+    "includesTitle": "La journée comprend",
+    "includes": ["Prise en charge à l'hôtel ; les 10 heures ou 120 km comptent depuis votre hôtel", "Une voiture propre et climatisée, eau offerte", "Un chauffeur ponctuel qui vous attend à chaque arrêt", "Sans acompte, annulation gratuite jusqu'à 24 heures avant", "Paiement en fin de journée : espèces, ou carte avec 5 % de frais"],
+    "faqTitle": "Questions",
+    "faq": [
+      ["Peut-on faire le Grand Musée et les pyramides le même jour ?", "Oui. Le musée est juste à côté du plateau et une journée de 10 heures suffit pour les deux si vous partez tôt."],
+      ["Les billets d'entrée sont-ils inclus ?", "Non. Le prix couvre la voiture, le chauffeur et le carburant ; vous achetez les billets. Vérifiez prix et horaires sur les sites officiels."],
+      ["Peut-on avoir un guide ?", "Oui, nous pouvons prévoir un guide. Le prix dépend de la langue et se convient avant le voyage."],
+      ["Comment réserver ?", "Envoyez-nous sur WhatsApp la date, l'hôtel et le nombre de personnes ; nous confirmons la voiture et le prix. Sans acompte."]
+    ],
+    "linksTitle": "En savoir plus sur les lieux",
+    "cta": "Réserver cette journée sur WhatsApp",
+    "msg": "Bonjour {B}, je souhaite réserver la journée Pyramides et Grand Musée égyptien avec chauffeur privé. Date : ... Hôtel : ... Personnes : ...",
+    "nav": "Journée Pyramides et GEM"
+  },
+  "de": {
+    "title": "Pyramiden & Großes Ägyptisches Museum mit Privatfahrer | Cairo Voyage",
+    "description": "Ein ganzer Tag mit eigenem Auto und Fahrer: morgens Pyramiden und Sphinx, nachmittags das Große Ägyptische Museum. 10 Stunden oder 120 km ab Ihrem Hotel, ab 70 $ pro Auto.",
+    "h1": "Pyramiden & Großes Ägyptisches Museum mit Privatfahrer",
+    "intro": "Der beliebteste Tag in Kairo, mit Auto und Fahrer nur für Sie: Abholung am Hotel, zuerst Pyramiden und Sphinx vor dem Andrang und der Hitze, dann das Große Ägyptische Museum direkt neben dem Plateau. Ihr Fahrer wartet an jedem Halt, Sie bestimmen das Tempo.",
+    "planTitle": "So läuft der Tag",
+    "plan": [
+      ["Morgens", "Abholung am Hotel, dann das Plateau von Gizeh: die Cheops-Pyramide und die Pyramiden von Chephren und Mykerinos."],
+      ["Später Vormittag", "Der Panoramapunkt für Fotos, dann Sphinx und Taltempel."],
+      ["Nachmittags", "Das Große Ägyptische Museum, wenige Fahrminuten entfernt: die Schätze Tutanchamuns und die Große Treppe."],
+      ["Zum Abschluss", "Zurück zum Hotel oder noch ein Halt, wenn von den 10 Stunden Zeit übrig ist."]
+    ],
+    "pricesTitle": "Preis pro Auto (10 Stunden oder 120 km)",
+    "priceNote": "Preise pro Auto, nicht pro Person, inklusive Fahrer, Kraftstoff und Steuern. Eintrittskarten sind nicht enthalten.",
+    "includesTitle": "Im Tag enthalten",
+    "includes": ["Abholung am Hotel; die 10 Stunden oder 120 km zählen ab Ihrem Hotel", "Ein sauberes, klimatisiertes Auto und kostenloses Wasser", "Ein pünktlicher Fahrer, der an jedem Halt wartet", "Keine Anzahlung, kostenlose Stornierung bis 24 Stunden vorher", "Zahlung am Ende des Tages: bar oder per Karte mit 5 % Gebühr"],
+    "faqTitle": "Fragen",
+    "faq": [
+      ["Schafft man Museum und Pyramiden an einem Tag?", "Ja. Das Museum liegt direkt neben dem Plateau, und ein 10-Stunden-Tag reicht bequem für beides, wenn Sie früh starten."],
+      ["Sind Eintrittskarten enthalten?", "Nein. Der Preis deckt Auto, Fahrer und Kraftstoff; die Tickets kaufen Sie selbst. Preise und Öffnungszeiten finden Sie auf den offiziellen Websites."],
+      ["Kann ich einen Reiseleiter bekommen?", "Ja, wir können einen Reiseleiter organisieren. Der Preis hängt von der Sprache ab und wird vor der Reise vereinbart."],
+      ["Wie buche ich?", "Schicken Sie uns per WhatsApp Datum, Hotel und Personenzahl; wir bestätigen Auto und Preis. Keine Anzahlung."]
+    ],
+    "linksTitle": "Mehr über die Orte",
+    "cta": "Diesen Tag per WhatsApp buchen",
+    "msg": "Hallo {B}, ich möchte den Tag Pyramiden & Großes Ägyptisches Museum mit Privatfahrer buchen. Datum: ... Hotel: ... Personen: ...",
+    "nav": "Pyramiden & GEM-Tag"
+  },
+  "it": {
+    "title": "Piramidi e Grande Museo Egizio con autista privato | Cairo Voyage",
+    "description": "Una giornata con auto e autista tutti per voi: piramidi e Sfinge al mattino, Grande Museo Egizio nel pomeriggio. 10 ore o 120 km dal vostro hotel, da 70 $ per auto.",
+    "h1": "Giornata Piramidi e Grande Museo Egizio con autista privato",
+    "intro": "La giornata più richiesta al Cairo, con auto e autista solo per voi: vi prendiamo in hotel, iniziamo da piramidi e Sfinge prima della folla e del caldo, poi il Grande Museo Egizio proprio accanto all'altopiano. L'autista vi aspetta a ogni tappa, andate col vostro ritmo.",
+    "planTitle": "Come si svolge la giornata",
+    "plan": [
+      ["Mattina", "Partenza dall'hotel, poi l'altopiano di Giza: la Grande Piramide e le piramidi di Chefren e Micerino."],
+      ["Tarda mattinata", "Il punto panoramico per le foto, poi la Sfinge e il Tempio a valle."],
+      ["Pomeriggio", "Il Grande Museo Egizio, a pochi minuti d'auto: i tesori di Tutankhamon e la Grande Scalinata."],
+      ["Fine giornata", "Ritorno in hotel, o una tappa in più se avanza tempo nelle 10 ore."]
+    ],
+    "pricesTitle": "Prezzo per auto (10 ore o 120 km)",
+    "priceNote": "Prezzi per auto, non a persona, con autista, carburante e tasse inclusi. I biglietti d'ingresso non sono inclusi.",
+    "includesTitle": "La giornata comprende",
+    "includes": ["Partenza dal vostro hotel; le 10 ore o 120 km si contano dall'hotel", "Auto pulita e climatizzata, acqua offerta", "Un autista puntuale che vi aspetta a ogni tappa", "Nessun anticipo, cancellazione gratuita fino a 24 ore prima", "Pagamento a fine giornata: contanti, o carta con il 5% in più"],
+    "faqTitle": "Domande",
+    "faq": [
+      ["Si possono fare il Grande Museo e le piramidi in un giorno?", "Sì. Il museo è accanto all'altopiano e una giornata di 10 ore basta per entrambi se partite presto."],
+      ["I biglietti d'ingresso sono inclusi?", "No. Il prezzo copre auto, autista e carburante; i biglietti li comprate voi. Controllate prezzi e orari sui siti ufficiali."],
+      ["Posso avere una guida?", "Sì, possiamo organizzare una guida. Il prezzo dipende dalla lingua e si concorda prima del viaggio."],
+      ["Come prenoto?", "Mandateci su WhatsApp data, hotel e numero di persone; confermiamo auto e prezzo. Nessun anticipo."]
+    ],
+    "linksTitle": "Scopri i luoghi",
+    "cta": "Prenota questa giornata su WhatsApp",
+    "msg": "Ciao {B}, vorrei prenotare la giornata Piramidi e Grande Museo Egizio con autista privato. Data: ... Hotel: ... Persone: ...",
+    "nav": "Giornata Piramidi e GEM"
+  }
+}

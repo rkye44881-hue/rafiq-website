@@ -3,7 +3,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
+const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia, encTopics } = require("./src/encyclopedia.js");
 const ROOT = __dirname;
@@ -23,6 +23,7 @@ const content = {
   encyclopedia: { ar: parseEncyclopedia(fs.readFileSync(path.join(ROOT, "content/encyclopedia/ar.txt"), "utf8")), en: parseEncyclopedia(fs.readFileSync(path.join(ROOT, "content/encyclopedia/en.txt"), "utf8")), fr: parseEncyclopedia(fs.readFileSync(path.join(ROOT, "content/encyclopedia/fr.txt"), "utf8")), de: parseEncyclopedia(fs.readFileSync(path.join(ROOT, "content/encyclopedia/de.txt"), "utf8")), it: parseEncyclopedia(fs.readFileSync(path.join(ROOT, "content/encyclopedia/it.txt"), "utf8")) },
   library: read("content/library.json").photos,
   driverPage: read("content/service-driver.json"),
+  landingPG: read("content/landing-pyramids-gem.json"),
   reviews: read("content/reviews.json").reviews,
   tripadvisor: read("content/tripadvisor.json"),
   /* {clients} in the About text is filled from settings.clients_count (one number for the whole site) */
@@ -53,6 +54,8 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, "gallery", "index.html"), renderGallery(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "private-driver-cairo"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "private-driver-cairo", "index.html"), renderDriverPage(lang, content));
+  fs.mkdirSync(path.join(OUT, lang, content.landingPG.slug), { recursive: true });
+  fs.writeFileSync(path.join(OUT, lang, content.landingPG.slug, "index.html"), renderLanding(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "reviews"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "reviews", "index.html"), renderReviews(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "about"), { recursive: true });
@@ -114,7 +117,7 @@ const base = (content.settings.site_url || "").replace(/\/$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + ["", "offers/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
+  + ["", "offers/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
   + "\n" + LANGS.map(l => "  <url><loc>" + base + "/" + l + "/videos/</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + '/videos/"/>').join("") + "</url>").join("\n")
   + "\n</urlset>\n");
 { const pwa = require("./src/place-pages.js").pwaFiles(content); fs.writeFileSync(path.join(OUT, "manifest.webmanifest"), pwa.manifest); fs.writeFileSync(path.join(OUT, "sw.js"), pwa.sw); }

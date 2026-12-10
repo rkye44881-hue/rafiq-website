@@ -6,6 +6,8 @@ const { esc, ic, waLink } = require("./shared.js");
 const PP_LANGS = ["ar", "en", "fr", "de", "it"];
 const PP_UI = {
   ar: {
+    popBook: "احجز مشوار لهنا على واتساب",
+    reviewed: "آخر مراجعة للمعلومات", locale: "ar-EG-u-nu-latn",
     guide: "دليل القاهرة والجيزة", home: "الرئيسية", duration: "مدة الزيارة", area: "المكان",
     highlights: "أهم حاجات تشوفها", tips: "نصايح للزيارة", faq: "أسئلة شائعة", near: "أماكن قريبة تزورها معاه",
     add: "ضيف ليومي", added: "في يومي ✓", myday: "يومي", maps: "افتح في خرائط جوجل", official: "الموقع الرسمي",
@@ -29,6 +31,8 @@ const PP_UI = {
     types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "قبطي ومجمع الأديان", museum: "متحف", market: "سوق", airport: "مطار", landmark: "معلم", daytrip: "رحلة يوم" }
   },
   en: {
+    popBook: "Book a ride here on WhatsApp",
+    reviewed: "Information last reviewed", locale: "en-GB",
     guide: "Cairo & Giza guide", home: "Home", duration: "Visit time", area: "Where",
     highlights: "What to see", tips: "Tips for your visit", faq: "Questions", near: "Nearby places to combine",
     add: "Add to my day", added: "In my day ✓", myday: "My day", maps: "Open in Google Maps", official: "Official website",
@@ -52,6 +56,8 @@ const PP_UI = {
     types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Coptic & Religions Complex", museum: "Museum", market: "Bazaar", airport: "Airport", landmark: "Landmark", daytrip: "Day trip" }
   },
   fr: {
+    popBook: "Réserver un trajet ici sur WhatsApp",
+    reviewed: "Informations vérifiées en", locale: "fr-FR",
     guide: "Guide du Caire et de Gizeh", home: "Accueil", duration: "Durée de visite", area: "Où",
     highlights: "À voir", tips: "Conseils pour la visite", faq: "Questions fréquentes", near: "Lieux proches à combiner",
     add: "Ajouter à ma journée", added: "Dans ma journée ✓", myday: "Ma journée", maps: "Ouvrir dans Google Maps", official: "Site officiel",
@@ -75,6 +81,8 @@ const PP_UI = {
     types: { pharaonic: "Égypte ancienne", islamic: "Le Caire islamique", coptic: "Copte et complexe des religions", museum: "Musée", market: "Bazar", airport: "Aéroport", landmark: "Point de vue", daytrip: "Excursion" }
   },
   de: {
+    popBook: "Fahrt hierher per WhatsApp buchen",
+    reviewed: "Angaben zuletzt geprüft", locale: "de-DE",
     guide: "Kairo- und Gizeh-Reiseführer", home: "Startseite", duration: "Besuchsdauer", area: "Wo",
     highlights: "Sehenswert", tips: "Tipps für den Besuch", faq: "Häufige Fragen", near: "In der Nähe, gut zu kombinieren",
     add: "Zu meinem Tag", added: "In meinem Tag ✓", myday: "Mein Tag", maps: "In Google Maps öffnen", official: "Offizielle Website",
@@ -98,6 +106,8 @@ const PP_UI = {
     types: { pharaonic: "Altes Ägypten", islamic: "Islamisches Kairo", coptic: "Koptisch & Religionskomplex", museum: "Museum", market: "Basar", airport: "Flughafen", landmark: "Wahrzeichen", daytrip: "Tagesausflug" }
   },
   it: {
+    popBook: "Prenota una corsa qui su WhatsApp",
+    reviewed: "Informazioni verificate a", locale: "it-IT",
     guide: "Guida del Cairo e di Giza", home: "Home", duration: "Durata della visita", area: "Dove",
     highlights: "Da vedere", tips: "Consigli per la visita", faq: "Domande frequenti", near: "Luoghi vicini da abbinare",
     add: "Aggiungi alla mia giornata", added: "Nella mia giornata ✓", myday: "La mia giornata", maps: "Apri in Google Maps", official: "Sito ufficiale",
@@ -153,6 +163,7 @@ function renderPlacePage(lang, c, p, h) {
   const base = (set.site_url || "").replace(/\/$/, "");
   const all = c.placePages.places, bySlug = Object.fromEntries(all.map(x => [x.slug, x]));
   const path = ppUrl(lang, p.slug);
+  const rev = p.reviewed || c.placePages.reviewed || ""; /* owner 2026-12-10: show when the facts were last checked */
   const title = T.name + " | " + U.titleSfx + " | " + brand;
   const desc = U.descTpl.split("{p}").join(T.name).split("{a}").join(T.area).split("{B}").join(brand);
   const wa = waLink(set.whatsapp, U.msg.split("{B}").join(brand).split("{p}").join(T.name));
@@ -185,9 +196,10 @@ function renderPlacePage(lang, c, p, h) {
     + (p.gallery && p.gallery.length ? '<h2>' + esc(U.galH) + '</h2><div class="pp-gal">' + p.gallery.map(g => '<a href="' + esc(g.src.replace(".webp", "-lg.webp")) + '" target="_blank" rel="noopener"><img src="' + esc(g.src) + '" alt="' + esc(g[lang]) + '" width="420" height="560" loading="lazy" decoding="async"><span>' + esc(g[lang]) + '</span></a>').join("") + '</div>' : '')
     + (p.videos && p.videos.length ? '<h2>' + esc(U.vidH) + '</h2><div class="pp-vids">' + p.videos.map(v => '<video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline muted preload="none" width="360" height="640" poster="/media/' + esc(v) + '-poster-sm.webp" src="/media/' + esc(v) + '.mp4"></video>').join("") + '</div>' : '')
     + '<h2>' + esc(U.tips) + '</h2><ul class="pp-list pp-tips">' + T.tips.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
+    + (rev ? '<p class="pp-rev">' + esc(U.reviewed) + ': <time datetime="' + rev + '">' + esc(new Date(rev + "T12:00:00Z").toLocaleDateString(U.locale, { month: "long", year: "numeric", timeZone: "UTC" })) + '</time></p>' : '')
     + '<p class="pp-note">' + esc(p.official ? U.note : U.noteNoOfficial) + (p.official ? ' <a target="_blank" rel="noopener" href="' + esc(p.official) + '">' + esc(U.official) + '</a>' : '') + '</p>'
     + '<h2>' + esc(U.faq) + '</h2>' + T.faq.map(q => '<details class="pp-faq"><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>').join("")
-    + '</article><aside class="pp-side"><div class="pp-cta"><h2>' + esc(U.ctaT.split("{p}").join(T.name)) + '</h2><p>' + esc(U.ctaP) + '</p><a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(wa) + '">' + ic("chat") + esc(U.ctaB) + '</a></div></aside></div></section>'
+    + '</article><aside class="pp-side"><div class="pp-cta"><h2>' + esc(U.ctaT.split("{p}").join(T.name)) + '</h2><p>' + esc(U.ctaP) + '</p><a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(wa) + '">' + ic("chat") + esc(U.ctaB) + '</a>' + (p.landing && c.landingPG ? '<a class="pp-landing" href="/' + lang + '/' + c.landingPG.slug + '/">' + esc(c.landingPG[lang].nav) + (ar ? ' ←' : ' →') + '</a>' : '') + '</div></aside></div></section>'
     + (nearCards ? '<section class="sec pp-near"><div class="wrap"><h2>' + esc(U.near) + '</h2><div class="pp-cards">' + nearCards + '</div></div></section>' : '');
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide pp-page">' + otherLangs(h.header(path.slice(4))) + body + h.footer + h.waKit + '</div>' + h.analytics.body + PP_SCRIPT + '</body></html>';
 }
@@ -226,7 +238,7 @@ function renderMapPage(lang, c, h) {
   const head = ppHead(lang, c, { title: U.mapTitle + " | " + brand, desc: U.mapDesc.replace("{n}", places.filter(p => p.type !== "airport").length), path, alt: k => "/" + k + "/guide/map/", ld: [ld].concat(tripLd), analyticsHead: h.analytics.head })
     .replace("</head>", '<link rel="stylesheet" href="/vendor/leaflet/leaflet.css"></head>');
   const types = Object.keys(U.types).filter(t => places.some(p => p.type === t));
-  const data = places.map(p => ({ s: p.slug, t: p.type, n: p[lang].name, a: p[lang].area, d: p[lang].duration, u: ppUrl(lang, p.slug), i: p.card || "", g: p.geo }));
+  const data = places.map(p => ({ s: p.slug, t: p.type, n: p[lang].name, a: p[lang].area, d: p[lang].duration, u: ppUrl(lang, p.slug), i: p.card || "", g: p.geo, w: waLink(set.whatsapp, U.msg.split("{B}").join(brand).split("{p}").join(p[lang].name)) }));
   const dayWa = d => waLink(set.whatsapp, U.dayMsg.split("{B}").join(brand).split("{d}").join(d[lang][0]) + "\n" + d.stops.map((s, i) => (i + 1) + ". " + bySlug[s][lang].name).join("\n"));
   const dayCards = days.map(d => '<article class="day-card" id="day-' + d.id + '"><h3>' + esc(d[lang][0]) + '</h3><p>' + esc(d[lang][1]) + '</p>'
     + '<ol class="day-stops">' + d.stops.map(s => '<li><a href="' + ppUrl(lang, s) + '">' + esc(bySlug[s][lang].name) + '</a></li>').join("") + '</ol>'
@@ -243,12 +255,12 @@ function renderMapPage(lang, c, h) {
     + '<div class="map-near" id="mapNearBox" hidden><h2>' + esc(U.nearH) + '</h2><ol id="mapNearList"></ol></div>'
     + '<div id="cvmap" class="cv-map" dir="ltr" role="region" aria-label="' + esc(U.mapTitle) + '"></div>'
         + '<h2 class="map-list-h">' + esc(U.mapList) + '</h2><ol class="map-list">' + places.map(p => '<li data-t="' + p.type + '"><a href="' + ppUrl(lang, p.slug) + '"><i style="background:' + TYPE_COLORS[p.type] + '"></i><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + '</small></a></li>').join("") + '</ol></div></section>';
-  const S = { open: U.mapOpen, types: U.types, line: U.dayLine, stops: U.stops, near: U.nearBtn, busy: U.nearBusy, err: U.nearErr, denied: U.nearDenied, off: U.nearOff, km: U.nearKm, you: U.nearYou, myday: U.mydayMap, none: U.mydayNone, mdUrl: "/" + lang + "/guide/my-day/", mdLink: U.myday,
+  const S = { open: U.mapOpen, book: U.popBook, types: U.types, line: U.dayLine, stops: U.stops, near: U.nearBtn, busy: U.nearBusy, err: U.nearErr, denied: U.nearDenied, off: U.nearOff, km: U.nearKm, you: U.nearYou, myday: U.mydayMap, none: U.mydayNone, mdUrl: "/" + lang + "/guide/my-day/", mdLink: U.myday,
     days: Object.fromEntries(days.map(d => [d.id, { n: d[lang][0], s: d.stops }])) };
   const js = '<script src="/vendor/leaflet/leaflet.js"></script><script>(function(){var P=' + JSON.stringify(data).replace(/</g, "\\u003c") + ',C=' + JSON.stringify(TYPE_COLORS) + ',S=' + JSON.stringify(S).replace(/</g, "\\u003c") + ',TY=S.types,K="cv-myday";'
     + 'var map=L.map("cvmap",{scrollWheelZoom:false,tap:true});L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"&copy; <a href=\\"https://www.openstreetmap.org/copyright\\">OpenStreetMap</a>"}).addTo(map);'
     + 'function esc(x){return String(x).replace(/[&<>"]/g,function(ch){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[ch]})}'
-    + 'function pop(p){return "<a class=\\"cv-pop\\" href=\\""+p.u+"\\">"+(p.i?"<img src=\\""+p.i+"\\" alt=\\"\\" width=\\"240\\" height=\\"180\\">":"")+"<small>"+esc(TY[p.t]||"")+"</small><b>"+esc(p.n)+"</b><span>"+esc(p.a)+" · "+esc(p.d)+"</span><em>"+esc(S.open)+"</em></a>"}'
+    + 'function pop(p){return "<a class=\\"cv-pop\\" href=\\""+p.u+"\\">"+(p.i?"<img src=\\""+p.i+"\\" alt=\\"\\" width=\\"240\\" height=\\"180\\">":"")+"<small>"+esc(TY[p.t]||"")+"</small><b>"+esc(p.n)+"</b><span>"+esc(p.a)+" · "+esc(p.d)+"</span><em>"+esc(S.open)+"</em></a><a class=\\"cv-popwa\\" href=\\""+p.w+"\\" target=\\"_blank\\" rel=\\"noopener\\">"+esc(S.book)+"</a>"}'
     + 'var M={},by={},all=[];P.forEach(function(p){by[p.s]=p;var ic=L.divIcon({className:"cv-pin",html:"<span style=\\"background:"+C[p.t]+"\\"></span>",iconSize:[26,26],iconAnchor:[13,26],popupAnchor:[0,-24]});'
     + 'var m=L.marker(p.g,{icon:ic,title:p.n,alt:p.n}).bindPopup(pop(p),{maxWidth:260,minWidth:220});m.addTo(map);m._t=p.t;M[p.s]=m;all.push(m)});'
     + 'var core=all.filter(function(m){return m.getLatLng().lng<31.5});function fit(list){if(list.length)map.fitBounds(L.featureGroup(list).getBounds().pad(0.08),{maxZoom:16})}'
@@ -292,7 +304,7 @@ function topPlacesSection(lang, c) {
   /* owner 2026-12-10: the 20 must-sees first, then "more places you may like" grouped by kind (tabs) */
   const groups = Object.keys(U.groups).filter(g => more.some(p => p.type === g));
   const moreSec = more.length ? '<section class="sec pp-top pp-more" id="more-places"><div class="wrap"><h2>' + esc(U.moreH) + '</h2><p class="sub">' + esc(U.moreSub) + '</p>'
-    + '<div class="pp-tabs" role="tablist"><button type="button" class="on" data-g="">' + esc(U.all) + ' <span>' + more.length + '</span></button>'
+    + '<div class="pp-tabs"><button type="button" class="on" data-g="">' + esc(U.all) + ' <span>' + more.length + '</span></button>'
     + groups.map(g => '<button type="button" data-g="' + g + '"><i style="background:' + TYPE_COLORS[g] + '"></i>' + esc(U.groups[g]) + ' <span>' + more.filter(p => p.type === g).length + '</span></button>').join("") + '</div>'
     + groups.map(g => '<div class="pp-group" data-g="' + g + '"><h3>' + esc(U.groups[g]) + '</h3><div class="pp-cards">' + more.filter(p => p.type === g).map(card).join("") + '</div></div>').join("")
     + '</div></section>'
