@@ -1851,3 +1851,30 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 }
 @media (min-width:981px){.wac.wac-ai .wac-b{height:min(400px,calc(100vh - 360px))}}
 .wac-ai .wac-foot{flex-direction:column-reverse;justify-content:center;gap:4px;text-align:center}
+
+/* ---------- test: "your day" card in light blue + pink with motion ---------- */
+#site .svc-card.feat.pk,.svc-card.feat.pk{position:relative;border-radius:28px;border:1.5px solid rgba(255,255,255,.8);color:#1F2A44;
+  background:linear-gradient(150deg,#DDF0FF 0%,#EAF6FF 45%,#FFD3E4 100%);
+  box-shadow:0 22px 50px -18px rgba(62,142,216,.45),0 8px 24px -12px rgba(217,70,127,.35)}
+.svc-card.pk .blob{position:absolute;border-radius:50%;filter:blur(30px);opacity:.55;z-index:0;pointer-events:none}
+.svc-card.pk .b1{width:220px;height:220px;background:#9FD3F7;top:-60px;left:-60px;animation:pkF1 7s ease-in-out infinite}
+.svc-card.pk .b2{width:200px;height:200px;background:#F48FB8;bottom:-70px;right:-50px;animation:pkF2 8s ease-in-out infinite}
+.svc-card.pk > *:not(.blob){position:relative;z-index:1}
+.svc-card.pk .svc-ph{position:relative;background:linear-gradient(180deg,#BFE3FB,#FCD6E6)}
+.svc-card.pk .svc-ph img{opacity:.92}
+.svc-card.pk .road{position:absolute;left:0;right:0;bottom:16px;height:4px;background:repeating-linear-gradient(90deg,#fff 0 18px,transparent 18px 32px);opacity:.9;animation:pkRoad 1s linear infinite}
+.svc-card.pk .pk-car{position:absolute;bottom:18px;width:70px;animation:pkDrive 6s linear infinite}
+#site .svc-card.feat.pk .ic,.svc-card.feat.pk .ic{background:#fff;color:#D9467F;border-color:#fff;box-shadow:0 8px 20px -8px rgba(217,70,127,.6)}
+.svc-card.pk .ic svg{animation:pkSpin 6s linear infinite}
+#site .svc-card.feat.pk h3,.svc-card.feat.pk h3{background:linear-gradient(90deg,#3E8ED8,#D9467F,#3E8ED8);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:pkShine 4s linear infinite}
+.svc-card.feat.pk p{color:#4A5570}
+.svc-card.feat.pk li{font-weight:600;background:rgba(255,255,255,.75);border:1px solid rgba(62,142,216,.25);color:#3E8ED8}
+.svc-card.feat.pk li:nth-child(2){color:#D9467F;border-color:rgba(217,70,127,.3)}
+#site .svc-card.feat.pk .go,.svc-card.feat.pk .go{justify-self:start;display:inline-flex;align-items:center;gap:8px;color:#fff;padding:11px 22px;border-radius:999px;background:linear-gradient(90deg,#3E8ED8,#D9467F);box-shadow:0 10px 22px -10px rgba(217,70,127,.7)}
+@keyframes pkF1{50%{transform:translate(40px,30px) scale(1.1)}}
+@keyframes pkF2{50%{transform:translate(-40px,-25px) scale(1.15)}}
+@keyframes pkDrive{from{right:-80px}to{right:110%}}
+@keyframes pkRoad{to{background-position:32px 0}}
+@keyframes pkSpin{to{transform:rotate(360deg)}}
+@keyframes pkShine{to{background-position:200% center}}
+@media (prefers-reduced-motion:reduce){.svc-card.pk *{animation:none!important}}
