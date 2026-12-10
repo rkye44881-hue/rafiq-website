@@ -1947,3 +1947,41 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #s-plan{padding-block:40px 8px}
 #s-plan .sec-head{margin-bottom:28px}
 @media (max-width:600px){#s-services{padding-bottom:32px}#s-plan{padding-block:16px 0}#s-plan .sec-head{margin-bottom:20px}}
+
+/* ---------- price calculator (light blue + pink, like the planner) ---------- */
+.cc-box{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:22px;align-items:start}
+.cc-form,.cc-res{border-radius:26px;padding:24px;border:1.5px solid #fff;box-shadow:0 18px 40px -24px rgba(62,142,216,.45)}
+.cc-form{background:linear-gradient(160deg,#F2F9FF,#FFF6F9);display:grid;gap:18px}
+.cc-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#fff;padding:5px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(62,142,216,.15)}
+.cc-tab{border:0;background:none;border-radius:999px;padding:10px 8px;font:inherit;font-weight:600;font-size:.9rem;color:#4A5570;cursor:pointer;transition:background .25s,color .25s}
+.cc-tab[aria-selected="true"]{background:linear-gradient(90deg,#3E8ED8,#D9467F);color:#fff;box-shadow:0 8px 18px -10px rgba(217,70,127,.7)}
+.cc-grp[hidden],.cc-opt[hidden]{display:none}
+.cc-lb{font-weight:700;color:#1F2A44;margin:0 0 8px}.cc-lb small{font-weight:400;color:#6B7590}
+.cc-chips{display:flex;flex-wrap:wrap;gap:8px}
+.cc-chip{display:grid;gap:1px;text-align:start;border:1.5px solid rgba(62,142,216,.2);background:#fff;border-radius:14px;padding:9px 14px;font:inherit;cursor:pointer;color:#1F2A44;transition:border-color .2s,transform .2s,box-shadow .2s}
+.cc-chip b{font-size:.92rem}.cc-chip small{font-size:.75rem;color:#6B7590}
+.cc-chip:hover{transform:translateY(-2px)}
+.cc-chip[aria-pressed="true"]{border-color:#D9467F;box-shadow:0 8px 18px -12px rgba(217,70,127,.8);background:#FFF4F8}
+.cc-seg{display:inline-flex;flex-wrap:wrap;gap:6px}
+.cc-opt{border:1.5px solid rgba(62,142,216,.25);background:#fff;border-radius:999px;padding:8px 16px;font:inherit;font-size:.9rem;cursor:pointer;color:#3E8ED8}
+.cc-opt[aria-pressed="true"]{background:#3E8ED8;color:#fff;border-color:#3E8ED8}
+.cc-step{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:999px;padding:4px;border:1.5px solid rgba(62,142,216,.2)}
+.cc-step button{width:36px;height:36px;border-radius:50%;border:0;background:#EAF6FF;color:#3E8ED8;font-size:1.2rem;cursor:pointer}
+.cc-dn{min-width:2ch;text-align:center;font-weight:700;font-size:1.1rem}
+.cc-zayed{display:flex;align-items:center;gap:8px;font-size:.9rem;color:#4A5570;cursor:pointer}
+.cc-zayed input{width:18px;height:18px;accent-color:#D9467F}
+.cc-res{background:linear-gradient(160deg,#DDF0FF,#FFD3E4);display:grid;gap:8px;text-align:center;position:sticky;top:90px}
+.cc-tl{margin:0;font-weight:600;color:#4A5570}
+.cc-price{margin:0;font-size:3.2rem;font-weight:800;line-height:1.1;background:linear-gradient(90deg,#3E8ED8,#D9467F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cc-price.pop{animation:ccPop .45s ease}
+@keyframes ccPop{40%{transform:scale(1.08)}}
+.cc-what{margin:0;font-weight:600;color:#1F2A44;min-height:1.5em}
+.cc-fix{margin:0;font-size:.85rem;color:#2E8B6A}
+.cc-note{margin:0;font-size:.8rem;color:#6B7590}
+.cc-book{margin-top:6px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;color:#fff;font-weight:700;text-decoration:none;background:linear-gradient(90deg,#3E8ED8,#D9467F);box-shadow:0 10px 22px -10px rgba(217,70,127,.7);transition:transform .2s}
+.cc-book:hover{transform:translateY(-2px)}
+.cc-book svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7}
+@media (max-width:900px){.cc-box{grid-template-columns:1fr}.cc-res{position:static}}
+@media (max-width:600px){.cc-form,.cc-res{padding:18px}.cc-tab{font-size:.78rem;padding:9px 4px}.cc-price{font-size:2.6rem}}
+@media (prefers-reduced-motion:reduce){.cc-price.pop,.cc-chip,.cc-tab{animation:none;transition:none}}
+@media (max-width:600px){.cc-chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.cc-chip{padding:7px 10px;border-radius:12px}.cc-chip b{font-size:.82rem}.cc-chip small{font-size:.7rem}.cc-form{gap:14px}}

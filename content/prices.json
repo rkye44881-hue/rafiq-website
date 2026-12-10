@@ -31,7 +31,7 @@
       ],
       [
         "Fiat Tipo",
-        "اطلب السعر"
+        "60$"
       ],
       [
         "Hyundai H1",
@@ -107,7 +107,7 @@
       ],
       [
         "Fiat Tipo",
-        "On request"
+        "$60"
       ],
       [
         "Hyundai H1",
@@ -183,7 +183,7 @@
       ],
       [
         "Fiat Tipo",
-        "Sur demande"
+        "60 $"
       ],
       [
         "Hyundai H1",
@@ -259,7 +259,7 @@
       ],
       [
         "Fiat Tipo",
-        "Auf Anfrage"
+        "60 $"
       ],
       [
         "Hyundai H1",
@@ -335,7 +335,7 @@
       ],
       [
         "Fiat Tipo",
-        "Su richiesta"
+        "60 $"
       ],
       [
         "Hyundai H1",
@@ -378,5 +378,47 @@
     "offer_link": "Vedi le offerte",
     "seo_title": "Prezzi autista privato e transfer aeroporto | Cairo Voyage",
     "seo_desc": "Prezzi chiari per autista privato a ore e per transfer aeroporto al Cairo, autista, carburante e tasse inclusi."
-  }
+  },
+  "intercity": [
+    {
+      "id": "hrg",
+      "one_way": 220,
+      "round_trip": 0,
+      "name_ar": "الغردقة",
+      "name_en": "Hurghada",
+      "name_fr": "Hurghada",
+      "name_de": "Hurghada",
+      "name_it": "Hurghada"
+    },
+    {
+      "id": "ssh",
+      "one_way": 220,
+      "round_trip": 0,
+      "name_ar": "شرم الشيخ",
+      "name_en": "Sharm El Sheikh",
+      "name_fr": "Charm el-Cheikh",
+      "name_de": "Scharm El-Scheich",
+      "name_it": "Sharm el-Sheikh"
+    },
+    {
+      "id": "alex",
+      "one_way": 100,
+      "round_trip": 200,
+      "name_ar": "الإسكندرية",
+      "name_en": "Alexandria",
+      "name_fr": "Alexandrie",
+      "name_de": "Alexandria",
+      "name_it": "Alessandria"
+    },
+    {
+      "id": "sahel",
+      "one_way": 150,
+      "round_trip": 250,
+      "name_ar": "الساحل الشمالي",
+      "name_en": "North Coast",
+      "name_fr": "Côte Nord",
+      "name_de": "Nordküste",
+      "name_it": "Costa Nord"
+    }
+  ]
 }
