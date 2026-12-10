@@ -1985,3 +1985,11 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 @media (max-width:600px){.cc-form,.cc-res{padding:18px}.cc-tab{font-size:.78rem;padding:9px 4px}.cc-price{font-size:2.6rem}}
 @media (prefers-reduced-motion:reduce){.cc-price.pop,.cc-chip,.cc-tab{animation:none;transition:none}}
 @media (max-width:600px){.cc-chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.cc-chip{padding:7px 10px;border-radius:12px}.cc-chip b{font-size:.82rem}.cc-chip small{font-size:.7rem}.cc-form{gap:14px}}
+/* calculator spacing matches the other home sections; tap targets at least 44px (Google mobile guidance) */
+#s-price{padding-block:0}
+.page-guide #s-price{padding-top:32px}
+.cc-tab,.cc-opt,.cc-chip,.cc-zayed,.cc-book{min-height:44px}
+.cc-step button{width:44px;height:44px}
+.cc-opt{display:inline-flex;align-items:center}
+.pl-x{width:32px;height:32px}
+.page-guide #s-price + .sec{padding-top:56px}@media (max-width:600px){.page-guide #s-price + .sec{padding-top:40px}}
