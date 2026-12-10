@@ -378,12 +378,25 @@
   const send = t => { t = (t || "").trim(); if (!t) { ta.focus(); return; }
     if (mode === "ai") { if (busy) return; ta.value = ""; ask(t.slice(0, 700)); return; }
     wa(t); close(); };
-  /* on phones the box is a full-screen sheet: lock the page behind it and follow the keyboard */
-  const vv = window.visualViewport;
-  const fit = () => { if (vv && box.classList.contains("on")) box.style.setProperty("--wac-h", vv.height + "px"); };
+  /* on phones the box is a full-screen sheet: the page behind it is frozen (iOS-safe body lock)
+     and the sheet follows the visible area when the keyboard opens or closes */
+  const vv = window.visualViewport, phone = () => window.matchMedia("(max-width:980px)").matches;
+  let savedY = 0, locked = false;
+  const fit = () => {
+    if (!box.classList.contains("on") || !phone()) return;
+    box.style.setProperty("--wac-h", (vv ? vv.height : window.innerHeight) + "px");
+    box.style.setProperty("--wac-top", (vv ? vv.offsetTop : 0) + "px");
+    body.scrollTop = body.scrollHeight;
+  };
   if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); }
-  const open = () => { check(); box.hidden = false; document.documentElement.classList.add("wac-open"); requestAnimationFrame(() => { box.classList.add("on"); fit(); }); };
-  const close = () => { box.classList.remove("on"); document.documentElement.classList.remove("wac-open"); ta.blur(); setTimeout(() => { box.hidden = true; }, 200); };
+  ta.addEventListener("focus", () => { setTimeout(fit, 50); setTimeout(fit, 350); });
+  ta.addEventListener("blur", () => { setTimeout(fit, 50); setTimeout(fit, 350); });
+  const lock = () => { if (locked || !phone()) return; locked = true; savedY = window.scrollY;
+    const st = document.body.style; st.position = "fixed"; st.top = -savedY + "px"; st.left = "0"; st.right = "0"; st.width = "100%"; };
+  const unlock = () => { if (!locked) return; locked = false;
+    const st = document.body.style; st.position = st.top = st.left = st.right = st.width = ""; window.scrollTo({ top: savedY, behavior: "instant" }); };
+  const open = () => { check(); box.hidden = false; document.documentElement.classList.add("wac-open"); lock(); requestAnimationFrame(() => { box.classList.add("on"); fit(); }); };
+  const close = () => { ta.blur(); box.classList.remove("on"); document.documentElement.classList.remove("wac-open"); unlock(); setTimeout(() => { box.hidden = true; }, 200); };
   document.addEventListener("click", e => {
     const a = e.target.closest && e.target.closest(".fab, .m-bar .m-wa");
     if (a) { e.preventDefault(); box.hidden ? open() : close(); }
