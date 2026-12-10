@@ -1878,3 +1878,17 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 @keyframes pkSpin{to{transform:rotate(360deg)}}
 @keyframes pkShine{to{background-position:200% center}}
 @media (prefers-reduced-motion:reduce){.svc-card.pk *{animation:none!important}}
+/* test card: show the whole car */
+.svc-card.feat.pk .svc-ph{height:320px}
+.svc-card.feat.pk .svc-ph img{object-position:50% 58%}
+.svc-card.feat.pk .pk-car{width:56px;bottom:12px}
+.svc-card.feat.pk .road{bottom:10px;height:3px;opacity:.7}
+@media (min-width:601px){
+  #site .svc-card.feat.pk,.svc-card.feat.pk{grid-template-columns:minmax(240px,37%) 1fr;column-gap:30px;row-gap:12px;padding:0;padding-inline-end:30px;grid-template-rows:1fr repeat(5,auto) 1fr}
+  .svc-card.feat.pk .svc-ph{grid-column:1;grid-row:1 / -1;margin:0;height:100%;min-height:400px}
+  .svc-card.feat.pk .svc-ph img{object-position:50% 55%}
+  .svc-card.feat.pk > :not(.svc-ph):not(.blob){grid-column:2}
+  .svc-card.feat.pk .ic{grid-row:2}.svc-card.feat.pk h3{grid-row:3}.svc-card.feat.pk p{grid-row:4}.svc-card.feat.pk ul{grid-row:5}.svc-card.feat.pk .go{grid-row:6}
+  #site .svc-card.feat.pk .ic,.svc-card.feat.pk .ic{margin-top:0}
+  .svc-card.feat.pk p{max-width:none}
+}
