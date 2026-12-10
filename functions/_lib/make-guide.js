@@ -24,7 +24,8 @@ async function make() {
         b.tips && b.tips.length ? "Tips: " + b.tips.join("; ") : "",
         (b.faq || []).map(q => "Q: " + q[0] + " A: " + q[1]).join(" "),
         p.sites ? "Monuments: " + p.sites.map(s => (s[l] || s.en || []).join(": ")).join("; ") : "",
-        p.near && p.near.length ? "Near: " + p.near.join(", ") : ""
+        p.near && p.near.length ? "Near: " + p.near.join(", ") : "",
+        p.type === "shopping" ? "Category: entertainment and outings (malls count as entertainment places) / أماكن ترفيهية وخروجات وتسوق / loisirs / Unterhaltung / divertimento" : ""
       ].filter(Boolean);
       docs.push({ k: "p", l, t: b.name, u: "/" + l + "/guide/" + p.slug + "/", x: parts.join("\n") });
     }
