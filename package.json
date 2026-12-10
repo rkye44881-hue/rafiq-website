@@ -1,0 +1,11 @@
+{
+  "name": "rafiq-website",
+  "private": true,
+  "description": "Cairo Voyage static site. The only package is the Claude SDK used by the website assistant (functions/api/chat.js); the site build itself needs none.",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0"
+  }
+}

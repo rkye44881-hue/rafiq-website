@@ -331,22 +331,65 @@
   window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
 })();
 
-/* WhatsApp chat box */
+/* Chat box: the Claude assistant when it is switched on (GET /api/chat says so), otherwise the plain WhatsApp box */
 (function () {
   const box = document.getElementById("wac"); if (!box) return;
-  const ta = box.querySelector("textarea");
-  const open = () => { box.hidden = false; requestAnimationFrame(() => box.classList.add("on")); };
+  const ta = box.querySelector("textarea"), body = box.querySelector(".wac-b"), form = box.querySelector(".wac-f"), goBtn = form.querySelector("button");
+  const wa = t => { document.dispatchEvent(new Event("wac-send")); window.open("https://wa.me/" + box.dataset.n + (t ? "?text=" + encodeURIComponent(t) : ""), "_blank", "noopener"); };
+  let mode = "wa", checked = false, busy = false; const log = []; let A = {};
+  try { A = JSON.parse(box.dataset.ai || "{}"); } catch (e) {}
+  const el = (tag, cls, txt) => { const n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; };
+  const scroll = () => { body.scrollTop = body.scrollHeight; };
+  const bubble = (who, text) => { const p = el("p", "wac-msg" + (who === "user" ? " wac-me" : ""), text); body.appendChild(p); scroll(); return p; };
+  const bookBtn = text => { const b = el("button", "wac-book", A.book); b.type = "button"; b.addEventListener("click", () => wa(text)); body.appendChild(b); scroll(); };
+  const quick = list => { const q = el("div", "wac-q"); list.forEach(t => { const b = el("button", null, t); b.type = "button"; b.addEventListener("click", () => send(t)); q.appendChild(b); }); body.appendChild(q); };
+  /* switch the box to the assistant */
+  const toAI = () => {
+    mode = "ai"; box.classList.add("wac-ai");
+    box.querySelector(".wac-h b").textContent = A.t; box.querySelector(".wac-h small").textContent = A.s;
+    body.textContent = ""; bubble("bot", A.hi); quick(A.q);
+    ta.placeholder = A.ph; ta.setAttribute("aria-label", A.ph); goBtn.textContent = A.go;
+    const foot = el("div", "wac-foot"); const h = el("button", "wac-human", A.human); h.type = "button";
+    h.addEventListener("click", () => { const last = log.filter(m => m.role === "user").map(m => m.content).slice(-1)[0]; wa(last || ""); });
+    foot.appendChild(h); foot.appendChild(el("small", null, A.note)); form.after(foot);
+    body.setAttribute("aria-live", "polite");
+  };
+  const check = () => { if (checked) return; checked = true;
+    fetch("/api/chat", { headers: { accept: "application/json" } }).then(r => r.ok ? r.json() : null).then(j => { if (j && j.on && A.t) toAI(); }).catch(() => {}); };
+  const ask = async text => {
+    log.push({ role: "user", content: text }); bubble("user", text);
+    const q = body.querySelector(".wac-q"); if (q) q.remove();
+    busy = true; goBtn.disabled = true; const w = bubble("bot", A.wait); w.classList.add("wac-wait");
+    let reply = "", err = "";
+    try {
+      const r = await fetch("/api/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lang: box.dataset.lang, messages: log.slice(-12) }) });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.reply) reply = j.reply; else err = j.error === "busy" ? A.busy : A.err;
+    } catch (e) { err = A.err; }
+    w.remove(); busy = false; goBtn.disabled = false;
+    if (!reply) { log.pop(); bubble("bot", err); return; }
+    log.push({ role: "assistant", content: reply });
+    const m = reply.match(/\[\[\s*BOOK:\s*([\s\S]*?)\]\]/);
+    const shown = reply.replace(/\[\[\s*BOOK:[\s\S]*?\]\]/g, "").trim();
+    if (shown) bubble("bot", shown);
+    if (m && m[1].trim()) bookBtn(m[1].trim());
+  };
+  const send = t => { t = (t || "").trim(); if (!t) { ta.focus(); return; }
+    if (mode === "ai") { if (busy) return; ta.value = ""; ask(t.slice(0, 700)); return; }
+    wa(t); close(); };
+  const open = () => { check(); box.hidden = false; requestAnimationFrame(() => box.classList.add("on")); };
   const close = () => { box.classList.remove("on"); setTimeout(() => { box.hidden = true; }, 200); };
-  const send = t => { t = (t || "").trim(); if (!t) { ta.focus(); return; } document.dispatchEvent(new Event("wac-send")); window.open("https://wa.me/" + box.dataset.n + "?text=" + encodeURIComponent(t), "_blank", "noopener"); close(); };
   document.addEventListener("click", e => {
     const a = e.target.closest && e.target.closest(".fab, .m-bar .m-wa");
     if (a) { e.preventDefault(); box.hidden ? open() : close(); }
   });
   box.querySelector(".wac-x").addEventListener("click", close);
-  box.querySelectorAll(".wac-q button").forEach(b => b.addEventListener("click", () => { ta.value = b.textContent; send(ta.value); }));
-  box.querySelector(".wac-f").addEventListener("submit", e => { e.preventDefault(); send(ta.value); });
+  box.querySelectorAll(".wac-q button").forEach(b => b.addEventListener("click", () => send(b.textContent)));
+  form.addEventListener("submit", e => { e.preventDefault(); send(ta.value); });
   ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(ta.value); } });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) close(); });
+  /* warm up the check after the page settles, so the first click already shows the right box */
+  setTimeout(check, 2500);
 })();
 
 /* FAQ tabs */
