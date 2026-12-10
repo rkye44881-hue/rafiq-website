@@ -5,6 +5,7 @@
 // (the chat box then falls back to plain WhatsApp, as before).
 import Anthropic from "@anthropic-ai/sdk";
 import { systemPrompt } from "../_lib/knowledge.js";
+import { guideExcerpts } from "../_lib/guide-search.js";
 
 const LANGS = { ar: "Arabic", en: "English", fr: "French", de: "German", it: "Italian" };
 const MAX_TURNS = 12;        // only the last 12 messages are sent to Claude
@@ -70,6 +71,16 @@ export async function onRequestPost({ request, env }) {
   if (!messages) return json({ error: "bad" }, 400);
   // tell Claude the page language once, at the start of the conversation
   messages[0] = { role: "user", content: `[Page language: ${LANGS[lang]}]\n${messages[0].content}` };
+  // add the matching parts of our own Cairo guide (searched with the guest's last two messages)
+  const asked = messages.filter(m => m.role === "user").slice(-2).map(m => m.content).join("\n");
+  const found = guideExcerpts(asked, lang);
+  if (found) {
+    const last = messages[messages.length - 1];
+    messages[messages.length - 1] = { role: "user", content: [
+      { type: "text", text: last.content },
+      { type: "text", text: "<guide_excerpts>\n" + found + "\n</guide_excerpts>" }
+    ] };
+  }
 
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 45e3 });
   const today = new Date().toISOString().slice(0, 10);

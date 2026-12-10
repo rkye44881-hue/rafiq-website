@@ -155,3 +155,5 @@ if (content.settings.tidio_script && content.settings.tidio_enabled !== false) {
   }
 }
 console.log("Built " + LANGS.length + " pages into dist/");
+/* the website assistant reads the guide from functions/_lib/guide-data.js; rebuild it from the same content */
+require("./functions/_lib/make-guide.js").make().then(n => console.log("Assistant guide index: " + n + " items"));
