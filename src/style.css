@@ -1942,3 +1942,8 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .pl-pin.up{transform:translate(-50%,calc(-100% + 13px))}
 .pl-pin{transform:translate(-50%,-13px)}
 @media (max-width:600px){.pl-pin{transform:translate(-50%,-11px)}.pl-pin.up{transform:translate(-50%,calc(-100% + 11px))}}
+/* planner sits right under the services: tighter spacing so it reads as one flow */
+#s-services{padding-bottom:56px}
+#s-plan{padding-block:40px 8px}
+#s-plan .sec-head{margin-bottom:28px}
+@media (max-width:600px){#s-services{padding-bottom:32px}#s-plan{padding-block:16px 0}#s-plan .sec-head{margin-bottom:20px}}
