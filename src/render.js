@@ -10,7 +10,7 @@ const LANG_BTN = { ar: "ع", en: "EN", fr: "FR", de: "DE", it: "IT" };
 const HTML_LANG = { ar: "ar", en: "en", fr: "fr", de: "de", it: "it" };
 /* hero search: the service words and day trips open guide pages too (owner 2026-12-09: every result leads into the guide, not WhatsApp) */
 const heroWhereUrls = lang => [PP.ppUrl(lang, "cairo-airport"), PP.ppUrl(lang, "giza-pyramids"), "/" + lang + "/north-coast/", "/" + lang + "/guide/map/#days"];
-const HERO_TOUR_URL = { giza: l => PP.ppUrl(l, "giza-pyramids"), gem: l => PP.ppUrl(l, "grand-egyptian-museum"), old: l => "/" + l + "/guide/map/#day-islamic-cairo", alex: l => "/" + l + "/guide/#ch-15", sahel: l => "/" + l + "/north-coast/", fayoum: l => "/" + l + "/guide/#ch-15" };
+const HERO_TOUR_URL = { giza: l => PP.ppUrl(l, "giza-pyramids"), gem: l => PP.ppUrl(l, "grand-egyptian-museum"), old: l => "/" + l + "/guide/map/#day-islamic-cairo", alex: l => "/" + l + "/guide/#ch-15", sahel: l => "/" + l + "/north-coast/", fayoum: l => PP.ppUrl(l, "fayoum-wadi-el-hitan") };
 const heroTourUrl = (lang, id) => (HERO_TOUR_URL[id] || (l => "/" + l + "/guide/map/#days"))(lang);
 /* hero search: a place opens its own guide page when it has one, otherwise the guide searched for its name */
 const ppSlugByName = c => { const m = {}; ((c.placePages && c.placePages.places) || []).forEach(p => { m[p.match] = p.slug; m[p.en.name] = p.slug; }); return m; };
@@ -133,11 +133,11 @@ const MEDIA_UI = {
 };
 /* Photo library: an endless strip of library photos (duplicated once so the loop has no jump) */
 const GALLERY_UI = {
-  ar: { title: "مكتبة الصور", intro: "صور حقيقية من القاهرة والجيزة والإسكندرية والساحل الشمالي، وعربيات جيتور T2 مع سائق.", more: "كل صورة هنا من رحلاتنا الفعلية. تقدر تشوف العربية، والأماكن اللي بنوصلها، وتحجز سواق خاص لنفس الوجهة من واتساب.", link: "المكتبة كاملة", seoTitle: "مكتبة الصور | رحلة القاهرة", seoDesc: "صور حقيقية من القاهرة والجيزة والإسكندرية والساحل الشمالي، وعربيات جيتور T2 بسائق خاص.", locale: "ar_EG" },
-  en: { title: "Photo library", intro: "Real photos from Cairo, Giza, Alexandria and the North Coast, and our Jetour T2 cars with drivers.", more: "Every photo here is from our real trips. See the car, the places we drive to, and book a private driver for the same route on WhatsApp.", link: "See the full library", seoTitle: "Photo library | Cairo Voyage", seoDesc: "Real photos of Cairo, Giza, Alexandria and the North Coast, and our Jetour T2 cars with private drivers.", locale: "en_US" },
-  fr: { title: "Photothèque", intro: "De vraies photos du Caire, de Gizeh, d'Alexandrie et de la Côte Nord, et nos Jetour T2 avec chauffeur.", more: "Chaque photo vient de nos trajets réels. Découvrez la voiture et les lieux où nous conduisons, et réservez un chauffeur pour le même trajet sur WhatsApp.", link: "Voir toute la photothèque", seoTitle: "Photothèque | Cairo Voyage", seoDesc: "Vraies photos du Caire, de Gizeh, d'Alexandrie et de la Côte Nord, et nos Jetour T2 avec chauffeur privé.", locale: "fr_FR" },
-  de: { title: "Fotogalerie", intro: "Echte Fotos aus Kairo, Gizeh, Alexandria und der Nordküste sowie unsere Jetour T2 mit Fahrer.", more: "Jedes Foto hier stammt von unseren echten Fahrten. Sehen Sie das Auto und die Orte, zu denen wir fahren, und buchen Sie einen Fahrer für dieselbe Strecke per WhatsApp.", link: "Ganze Galerie ansehen", seoTitle: "Fotogalerie | Cairo Voyage", seoDesc: "Echte Fotos von Kairo, Gizeh, Alexandria und der Nordküste und unsere Jetour T2 mit Privatfahrer.", locale: "de_DE" },
-  it: { title: "Galleria fotografica", intro: "Foto reali del Cairo, di Giza, Alessandria e della Costa Nord, e le nostre Jetour T2 con autista.", more: "Ogni foto qui viene dai nostri viaggi reali. Guardate l'auto e i luoghi dove guidiamo, e prenotate un autista per lo stesso percorso su WhatsApp.", link: "Guarda tutta la galleria", seoTitle: "Galleria foto | Cairo Voyage", seoDesc: "Foto reali del Cairo, Giza, Alessandria e della Costa Nord, e le nostre Jetour T2 con autista privato.", locale: "it_IT" }
+  ar: { carsTitle: "عربياتنا", title: "مكتبة الصور", intro: "صور حقيقية من القاهرة والجيزة والإسكندرية والساحل الشمالي، وعربيات جيتور T2 مع سائق.", more: "كل صورة هنا من رحلاتنا الفعلية. تقدر تشوف العربية، والأماكن اللي بنوصلها، وتحجز سواق خاص لنفس الوجهة من واتساب.", link: "المكتبة كاملة", seoTitle: "مكتبة الصور | رحلة القاهرة", seoDesc: "صور حقيقية من القاهرة والجيزة والإسكندرية والساحل الشمالي، وعربيات جيتور T2 بسائق خاص.", locale: "ar_EG" },
+  en: { carsTitle: "Our cars", title: "Photo library", intro: "Real photos from Cairo, Giza, Alexandria and the North Coast, and our Jetour T2 cars with drivers.", more: "Every photo here is from our real trips. See the car, the places we drive to, and book a private driver for the same route on WhatsApp.", link: "See the full library", seoTitle: "Photo library | Cairo Voyage", seoDesc: "Real photos of Cairo, Giza, Alexandria and the North Coast, and our Jetour T2 cars with private drivers.", locale: "en_US" },
+  fr: { carsTitle: "Nos voitures", title: "Photothèque", intro: "De vraies photos du Caire, de Gizeh, d'Alexandrie et de la Côte Nord, et nos Jetour T2 avec chauffeur.", more: "Chaque photo vient de nos trajets réels. Découvrez la voiture et les lieux où nous conduisons, et réservez un chauffeur pour le même trajet sur WhatsApp.", link: "Voir toute la photothèque", seoTitle: "Photothèque | Cairo Voyage", seoDesc: "Vraies photos du Caire, de Gizeh, d'Alexandrie et de la Côte Nord, et nos Jetour T2 avec chauffeur privé.", locale: "fr_FR" },
+  de: { carsTitle: "Unsere Autos", title: "Fotogalerie", intro: "Echte Fotos aus Kairo, Gizeh, Alexandria und der Nordküste sowie unsere Jetour T2 mit Fahrer.", more: "Jedes Foto hier stammt von unseren echten Fahrten. Sehen Sie das Auto und die Orte, zu denen wir fahren, und buchen Sie einen Fahrer für dieselbe Strecke per WhatsApp.", link: "Ganze Galerie ansehen", seoTitle: "Fotogalerie | Cairo Voyage", seoDesc: "Echte Fotos von Kairo, Gizeh, Alexandria und der Nordküste und unsere Jetour T2 mit Privatfahrer.", locale: "de_DE" },
+  it: { carsTitle: "Le nostre auto", title: "Galleria fotografica", intro: "Foto reali del Cairo, di Giza, Alessandria e della Costa Nord, e le nostre Jetour T2 con autista.", more: "Ogni foto qui viene dai nostri viaggi reali. Guardate l'auto e i luoghi dove guidiamo, e prenotate un autista per lo stesso percorso su WhatsApp.", link: "Guarda tutta la galleria", seoTitle: "Galleria foto | Cairo Voyage", seoDesc: "Foto reali del Cairo, Giza, Alessandria e della Costa Nord, e le nostre Jetour T2 con autista privato.", locale: "it_IT" }
 };
 const photoCaption = (p, lang) => (p.caption && (p.caption[lang] || p.caption.en)) || "";
 function libraryStrip(lang, c) {
@@ -145,9 +145,10 @@ function libraryStrip(lang, c) {
   // a video shows its poster in the strip (no video loads there); the gallery page plays it
   const tile = (p, hidden) => '<img src="' + (p.type === "video" ? "/media/" + p.slug + "-poster-sm.webp" : p.src || "/media/library/" + p.slug + "-sm.webp") + '" alt="' + (hidden ? "" : esc(photoCaption(p, lang))) + '" loading="lazy"' + (hidden ? ' aria-hidden="true"' : '') + '>';
   const eager = (t, i) => t;
-  const pics = c.library.filter(p => p.type !== "video" && p.strip !== false); /* extra place photos stay on the gallery page only, to keep every page light */
+  /* owner 2026-12-10: the moving strip shows our cars only, simple; every other photo lives on the gallery page */
+  const pics = c.library.filter(p => p.type !== "video" && p.strip !== false && p.category === "cars");
   const once = pics.map((p, i) => eager(tile(p, false), i)).join(""), twice = pics.map((p, i) => eager(tile(p, true), i)).join("");
-  return '<section class="sec media-strip" aria-label="' + esc(G.title) + '"><div class="wrap ms-head"><h2 class="ms-title">' + esc(G.title) + '</h2><a class="ms-link" href="/' + lang + '/gallery/">' + esc(G.link) + '</a></div>'
+  return '<section class="sec media-strip" aria-label="' + esc(G.carsTitle) + '"><div class="wrap ms-head"><h2 class="ms-title">' + esc(G.carsTitle) + '</h2><a class="ms-link" href="/' + lang + '/gallery/">' + esc(G.link) + '</a></div>'
     + '<div class="ms-marquee"><div class="ms-track" style="--n:' + pics.length + '">' + once + twice + '</div></div></section>';
 }
 
@@ -217,7 +218,7 @@ function siteHeader(lang, c, pagePath, extra) {
   const langs = '<div class="langs" role="group" aria-label="Language">' + LANGS.map(k => '<a class="lang-pick" href="/' + k + '/' + pagePath + '" hreflang="' + k + '" aria-current="' + (k === lang) + '">' + LANG_BTN[k] + '</a>').join("") + '</div>';
   const navHead = '<div class="nav-head"><span class="nav-brand">' + esc(ar ? set.brand_ar : set.brand_latin) + '</span><button class="nav-x" type="button" aria-label="' + esc(L.menu) + '">&#10005;</button></div>';
   const list = '<div class="nav-list">' + MM.items.map((it, i) => '<a href="' + mmLinks[i] + '">' + esc(it[0]) + '</a>').join("") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + guideNavLinks(lang) + '</div>';
-  return '<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a>' + cairoClock(lang)
+  return '<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/" aria-label="' + esc(ar ? set.brand_ar : set.brand_latin) + '">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a>' + cairoClock(lang)
     + '<nav class="nav" id="nav">' + navHead + navM + list + '<div class="nav-langs">' + langs + '</div></nav>' + langs + (extra || "") + menuButton(L) + '</div></header><script src="/assets/nav.js?v=' + c.version + '" defer></script>';
 }
 /* "Video of the week" (Arabic and English home pages only). The newest video whose start date has come is shown;
@@ -723,7 +724,8 @@ function renderDriverPage(lang, c) {
   const hdr = siteHeader(lang, c, "private-driver-cairo/");
   // three columns in the table; the "what's included" list below carries the rest
   const table = '<div class="pt-wrap"><table class="pt"><thead><tr>' + T.headers.slice(0, 3).map(h => '<th scope="col">' + esc(h) + '</th>').join("") + '</tr></thead><tbody>'
-    + T.rows.map(r => '<tr>' + r.slice(0, 3).map((v, i) => i === 1 ? '<td class="pt-price">' + esc(v) + '</td>' : '<td>' + esc(v) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div><p class="pt-offer">' + esc(T.offer) + ' <a href="/' + lang + '/offers/">' + esc(T.offer_link) + '</a></p>';
+    + T.rows.map(r => '<tr>' + r.slice(0, 3).map((v, i) => i === 1 ? '<td class="pt-price">' + esc(v) + '</td>' : '<td>' + esc(v) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div><p class="pt-offer">' + esc(T.offer) + ' <a href="/' + lang + '/offers/">' + esc(T.offer_link) + '</a></p>'
+    + (c.landingPG ? '<p class="pt-offer"><a href="/' + lang + '/' + c.landingPG.slug + '/">' + esc(c.landingPG[lang].nav) + (ar ? ' ←' : ' →') + '</a></p>' : '');
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(T.h1) + '</h1><p class="sub">' + esc(T.intro) + '</p></div></section>'
     + '<section class="sec"><div class="wrap">' + table + '<h2 class="svc-h">' + esc(T.includes_title) + '</h2><ul class="svc-list">' + T.includes.map(x => '<li>' + esc(x) + '</li>').join("") + '</ul>'
     + trustBox(lang, c)
@@ -731,6 +733,47 @@ function renderDriverPage(lang, c) {
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.faq_title) + '</h2>' + T.faq.map(f => '<details class="gcity"><summary><span>' + esc(f[0]) + '</span></summary><p class="gp-h" style="padding:14px 18px">' + esc(f[1]) + '</p></details>').join("") + '</div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + longCopy(lang, "driver")
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
+}
+
+/* ---------- landing page: Pyramids + Grand Egyptian Museum day with a private driver (owner 2026-12-10) ---------- */
+function renderLanding(lang, c) {
+  const ar = lang === "ar", LP = c.landingPG, T = LP[lang], set = c.settings, D = c.driverPage[lang];
+  const brand = ar ? set.brand_ar : set.brand_latin;
+  const base = (set.site_url || "").replace(/\/$/, "");
+  const slug = LP.slug + "/", url = base + "/" + lang + "/" + slug;
+  const waUrl = waLink(set.whatsapp, T.msg.split("{B}").join(brand));
+  const ld = [
+    { "@context": "https://schema.org", "@type": "Service", name: T.h1, description: T.description, serviceType: "Private driver day tour", inLanguage: lang, url, image: base + LP.image,
+      provider: { "@type": "LocalBusiness", name: brand, telephone: "+" + set.whatsapp }, areaServed: ["Giza", "Cairo"],
+      offers: D.rows.map(r => ({ "@type": "Offer", name: r[0], price: r[1].replace(/[^0-9]/g, ""), priceCurrency: "USD", description: D.headers[1] })) },
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: T.faq.map(f => ({ "@type": "Question", name: f[0], acceptedAnswer: { "@type": "Answer", text: f[1] } })) },
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: brand, item: base + "/" + lang + "/" }, { "@type": "ListItem", position: 2, name: T.h1, item: url }] }
+  ];
+  const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+    + '<title>' + esc(T.title) + '</title><meta name="description" content="' + esc(T.description) + '">'
+    + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/' + slug + '">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/' + slug + '"><link rel="canonical" href="' + url + '">'
+    + '<meta property="og:title" content="' + esc(T.title) + '"><meta property="og:description" content="' + esc(T.description) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + base + LP.image + '"><meta property="og:site_name" content="' + esc(set.brand_latin) + '">'
+    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
+    + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
+    + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + analytics(lang, set).head
+    + '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script></head><body>';
+  const hdr = siteHeader(lang, c, slug);
+  const table = '<div class="pt-wrap"><table class="pt"><thead><tr>' + D.headers.slice(0, 3).map(h => '<th scope="col">' + esc(h) + '</th>').join("") + '</tr></thead><tbody>'
+    + D.rows.map(r => '<tr>' + r.slice(0, 3).map((v, i) => i === 1 ? '<td class="pt-price">' + esc(v) + '</td>' : '<td>' + esc(v) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div><p class="pt-offer">' + esc(T.priceNote) + '</p>';
+  const links = ["giza-pyramids", "grand-egyptian-museum"].map(s => (c.placePages.places.find(p => p.slug === s) || null)).filter(Boolean)
+    .map(p => '<a class="pp-card has-img" href="' + PP.ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + '</small></a>').join("");
+  const body = '<section class="sec guide-hero lp-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(T.h1) + '</h1><p class="sub">' + esc(T.intro) + '</p>'
+    + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waUrl + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>'
+    + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.planTitle) + '</h2><ol class="lp-plan">' + T.plan.map(s => '<li><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></li>').join("") + '</ol>'
+    + '<h2 class="svc-h">' + esc(T.pricesTitle) + '</h2>' + table
+    + '<h2 class="svc-h">' + esc(T.includesTitle) + '</h2><ul class="svc-list">' + T.includes.map(x => '<li>' + esc(x) + '</li>').join("") + '</ul>'
+    + trustBox(lang, c)
+    + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waUrl + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>'
+    + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.faqTitle) + '</h2>' + T.faq.map(f => '<details class="gcity"><summary><span>' + esc(f[0]) + '</span></summary><p class="gp-h" style="padding:14px 18px">' + esc(f[1]) + '</p></details>').join("")
+    + (links ? '<h2 class="svc-h">' + esc(T.linksTitle) + '</h2><div class="pp-cards">' + links + '</div>' : '') + '</div></section>';
+  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
@@ -1069,4 +1112,4 @@ const renderPlace = (lang, c, p) => PP.renderPlacePage(lang, c, p, ppHelpers(lan
 const renderMyDay = (lang, c) => PP.renderMyDayPage(lang, c, ppHelpers(lang, c));
 const renderGuideMap = (lang, c) => PP.renderMapPage(lang, c, ppHelpers(lang, c));
 
-module.exports = { renderPlace, renderMyDay, renderGuideMap, renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
+module.exports = { renderLanding, renderPlace, renderMyDay, renderGuideMap, renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };

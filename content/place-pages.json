@@ -1,5 +1,6 @@
 {
   "_note": "Phase 1 of the guide: one page per top place, in all five site languages (ar, en, fr, de, it). Owner rule 2026-12-09: no ticket prices and no opening hours on these pages; link to the official site instead. Facts must be well established; nothing invented.",
+  "reviewed": "2026-12-10",
   "places": [
     {
       "slug": "giza-pyramids",
@@ -207,7 +208,8 @@
           "it": "La Camera del Re nella Grande Piramide: pareti di granito accanto al sarcofago di pietra"
         }
       ],
-      "top": true
+      "top": true,
+      "landing": true
     },
     {
       "slug": "grand-egyptian-museum",
@@ -451,7 +453,8 @@
         ],
         "imageAlt": "La statua di Ramses II nella Grande Sala del Grande Museo Egizio"
       },
-      "top": true
+      "top": true,
+      "landing": true
     },
     {
       "slug": "egyptian-museum-tahrir",
