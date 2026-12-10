@@ -7363,8 +7363,8 @@
       "imageAi": true,
       "card": "/media/place-mall-of-egypt-card.webp",
       "geo": [
-        29.9726,
-        31.017
+        29.9723,
+        31.0171
       ],
       "zone": "west"
     },
@@ -7534,8 +7534,8 @@
       "imageAi": true,
       "card": "/media/place-mall-of-arabia-card.webp",
       "geo": [
-        30.0069,
-        30.9737
+        30.0066,
+        30.9754
       ],
       "zone": "west"
     },
@@ -7706,7 +7706,7 @@
       "card": "/media/place-cairo-festival-city-card.webp",
       "geo": [
         30.0288,
-        31.4086
+        31.4077
       ],
       "zone": "newcairo"
     },
@@ -7876,8 +7876,8 @@
       "imageAi": true,
       "card": "/media/place-city-stars-card.webp",
       "geo": [
-        30.0731,
-        31.3457
+        30.0743,
+        31.3468
       ],
       "zone": "east"
     },
@@ -7895,10 +7895,10 @@
       ],
       "ar": {
         "name": "داون تاون مول",
-        "area": "القطامية، التجمع",
+        "area": "شارع التسعين، التجمع الخامس",
         "duration": "من ساعة لـ3 ساعات",
         "intro": [
-          "داون تاون مول (داون تاون القطامية) في التجمع، مول مفتوح في الهوا الطلق.",
+          "داون تاون مول (داون تاون القطامية) في التجمع الخامس على شارع التسعين، مول مفتوح في الهوا الطلق.",
           "مشهور بالمطاعم والكافيهات اللي جنب بعض، ومناسب لقعدة بالليل أو غدا مع العيلة، وفيه محلات كمان."
         ],
         "highlights": [
@@ -7925,10 +7925,10 @@
       },
       "en": {
         "name": "Downtown Katameya",
-        "area": "Katameya, New Cairo",
+        "area": "90th Street, Fifth Settlement",
         "duration": "1 to 3 hours",
         "intro": [
-          "Downtown Mall (Downtown Katameya) is an open-air mall in New Cairo.",
+          "Downtown Mall (Downtown Katameya) is an open-air mall in the Fifth Settlement, on 90th Street, New Cairo.",
           "It is known for its many restaurants and cafés side by side, good for an evening out or a family lunch, and it has shops too."
         ],
         "highlights": [
@@ -7955,10 +7955,10 @@
       },
       "fr": {
         "name": "Downtown Katameya",
-        "area": "Katameya, Nouveau Caire",
+        "area": "Rue 90, Cinquième Quartier",
         "duration": "1 à 3 heures",
         "intro": [
-          "Le Downtown Mall (Downtown Katameya) est un centre commercial en plein air au Nouveau Caire.",
+          "Le Downtown Mall (Downtown Katameya) est un centre commercial en plein air au Cinquième Quartier, sur la rue 90, au Nouveau Caire.",
           "Il est connu pour ses nombreux restaurants et cafés côte à côte, parfait pour une soirée ou un déjeuner en famille, et il a aussi des boutiques."
         ],
         "highlights": [
@@ -7985,10 +7985,10 @@
       },
       "de": {
         "name": "Downtown Katameya",
-        "area": "Katameya, Neu-Kairo",
+        "area": "90. Straße, Fünfte Siedlung",
         "duration": "1 bis 3 Stunden",
         "intro": [
-          "Die Downtown Mall (Downtown Katameya) ist ein Einkaufszentrum unter freiem Himmel in Neu-Kairo.",
+          "Die Downtown Mall (Downtown Katameya) ist ein Einkaufszentrum unter freiem Himmel in der Fünften Siedlung an der 90. Straße, Neu-Kairo.",
           "Bekannt ist sie für viele Restaurants und Cafés nebeneinander, gut für einen Abend oder ein Familienessen, und es gibt auch Geschäfte."
         ],
         "highlights": [
@@ -8015,10 +8015,10 @@
       },
       "it": {
         "name": "Downtown Katameya",
-        "area": "Katameya, Nuovo Cairo",
+        "area": "Via 90, Quinto Insediamento",
         "duration": "Da 1 a 3 ore",
         "intro": [
-          "Il Downtown Mall (Downtown Katameya) è un centro commerciale all'aperto al Nuovo Cairo.",
+          "Il Downtown Mall (Downtown Katameya) è un centro commerciale all'aperto nel Quinto Insediamento, sulla Via 90, al Nuovo Cairo.",
           "È noto per i tanti ristoranti e caffè uno accanto all'altro, ideale per una serata o un pranzo in famiglia, e ha anche negozi."
         ],
         "highlights": [
@@ -8047,8 +8047,8 @@
       "imageAi": true,
       "card": "/media/place-downtown-katameya-card.webp",
       "geo": [
-        30.0108,
-        31.4321
+        30.0185,
+        31.4122
       ],
       "zone": "newcairo"
     },
@@ -8218,8 +8218,8 @@
       "imageAi": true,
       "card": "/media/place-district-5-card.webp",
       "geo": [
-        29.9918,
-        31.4247
+        29.9563,
+        31.4506
       ],
       "zone": "newcairo"
     },
@@ -8389,8 +8389,8 @@
       "imageAi": true,
       "card": "/media/place-point-90-mall-card.webp",
       "geo": [
-        30.0206,
-        31.4927
+        30.0203,
+        31.495
       ],
       "zone": "newcairo"
     },
@@ -8560,8 +8560,8 @@
       "imageAi": true,
       "card": "/media/place-arkan-plaza-card.webp",
       "geo": [
-        30.0247,
-        30.9887
+        30.0207,
+        31.0036
       ],
       "zone": "west"
     },
@@ -8731,8 +8731,8 @@
       "imageAi": true,
       "card": "/media/place-americana-plaza-card.webp",
       "geo": [
-        30.0273,
-        30.9852
+        30.0275,
+        31.0132
       ],
       "zone": "west"
     },
@@ -8750,10 +8750,10 @@
       ],
       "ar": {
         "name": "كابيتال بيزنس بارك",
-        "area": "محور 26 يوليو، الشيخ زايد",
+        "area": "أول الشيخ زايد، محور 26 يوليو",
         "duration": "من ساعة لساعتين",
         "intro": [
-          "كابيتال بيزنس بارك في الشيخ زايد على محور 26 يوليو، مشروع لشركة درة.",
+          "كابيتال بيزنس بارك في أول الشيخ زايد على محور 26 يوليو (محافظة الجيزة)، مشروع لشركة درة.",
           "فيه مكاتب، ومنطقة مطاعم وكافيهات ومحلات، ومناسب لقعدة أو غدا."
         ],
         "highlights": [
@@ -8780,10 +8780,10 @@
       },
       "en": {
         "name": "Capital Business Park",
-        "area": "26th of July Corridor, Sheikh Zayed",
+        "area": "Entrance of Sheikh Zayed, 26th of July Corridor",
         "duration": "1 to 2 hours",
         "intro": [
-          "Capital Business Park is in Sheikh Zayed on the 26th of July Corridor, a development by Dorra.",
+          "Capital Business Park is at the entrance of Sheikh Zayed on the 26th of July Corridor (Giza Governorate), a development by Dorra.",
           "It has offices plus an area with restaurants, cafés and shops, good for a break or lunch."
         ],
         "highlights": [
@@ -8810,10 +8810,10 @@
       },
       "fr": {
         "name": "Capital Business Park",
-        "area": "Axe du 26-Juillet, Cheikh Zayed",
+        "area": "Entrée de Cheikh Zayed, axe du 26-Juillet",
         "duration": "1 à 2 heures",
         "intro": [
-          "Capital Business Park se trouve à Cheikh Zayed, sur l'axe du 26-Juillet ; c'est un projet de Dorra.",
+          "Capital Business Park se trouve à l'entrée de Cheikh Zayed, sur l'axe du 26-Juillet (gouvernorat de Gizeh) ; c'est un projet de Dorra.",
           "Il comprend des bureaux et un espace de restaurants, cafés et boutiques, idéal pour une pause ou un déjeuner."
         ],
         "highlights": [
@@ -8840,10 +8840,10 @@
       },
       "de": {
         "name": "Capital Business Park",
-        "area": "26.-Juli-Achse, Scheich Zayed",
+        "area": "Eingang von Scheich Zayed, 26.-Juli-Achse",
         "duration": "1 bis 2 Stunden",
         "intro": [
-          "Der Capital Business Park liegt in Scheich Zayed an der 26.-Juli-Achse, ein Projekt von Dorra.",
+          "Der Capital Business Park liegt am Eingang von Scheich Zayed an der 26.-Juli-Achse (Gouvernement Gizeh), ein Projekt von Dorra.",
           "Es gibt Büros und einen Bereich mit Restaurants, Cafés und Geschäften, gut für eine Pause oder ein Mittagessen."
         ],
         "highlights": [
@@ -8870,10 +8870,10 @@
       },
       "it": {
         "name": "Capital Business Park",
-        "area": "Asse 26 Luglio, Sheikh Zayed",
+        "area": "Ingresso di Sheikh Zayed, asse 26 Luglio",
         "duration": "Da 1 a 2 ore",
         "intro": [
-          "Capital Business Park si trova a Sheikh Zayed sull'asse 26 Luglio; è un progetto di Dorra.",
+          "Capital Business Park si trova all'ingresso di Sheikh Zayed sull'asse 26 Luglio (governatorato di Giza); è un progetto di Dorra.",
           "Ha uffici e un'area con ristoranti, caffè e negozi, ideale per una pausa o un pranzo."
         ],
         "highlights": [
@@ -8902,8 +8902,8 @@
       "imageAi": true,
       "card": "/media/place-capital-business-park-card.webp",
       "geo": [
-        30.0338,
-        30.9805
+        30.0242,
+        31.0132
       ],
       "zone": "west"
     },
@@ -9073,8 +9073,8 @@
       "imageAi": true,
       "card": "/media/place-galleria40-card.webp",
       "geo": [
-        30.0231,
-        30.9906
+        30.0168,
+        31.0012
       ],
       "zone": "west"
     }
