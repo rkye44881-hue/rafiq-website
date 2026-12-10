@@ -1362,6 +1362,18 @@ p,li,.sub,.meta,small{color:inherit}
 .wac-foot{display:grid;gap:4px;padding:0 14px 12px;text-align:center}
 .wac-human{background:none;border:0;color:#103F49;text-decoration:underline;font:inherit;font-size:.85rem;cursor:pointer;min-height:32px}
 .wac-foot small{color:#5A6A70;font-size:.74rem}
+/* chat box: larger close/back button, no iOS zoom on typing, full-screen sheet on phones */
+.wac{z-index:70}
+.wac-x.wac-back{font-size:.85rem;font-weight:700;background:#F7F5EF;color:#103F49;border-radius:999px;padding:6px 12px;min-height:36px;white-space:nowrap}
+.wac-x.wac-back:hover,.wac-x.wac-back:focus-visible{background:#DCCBB2}
+.wac-f textarea{font-size:16px}
+@media (max-width:980px){
+  html.wac-open,html.wac-open body{overflow:hidden;overscroll-behavior:none}
+  .wac.wac-ai{inset:0;top:0;bottom:auto;width:100%;height:var(--wac-h,100dvh);max-height:none;border-radius:0;border:0;display:flex;flex-direction:column;transform:none}
+  .wac.wac-ai .wac-h{padding-top:calc(12px + env(safe-area-inset-top,0px))}
+  .wac.wac-ai .wac-b{flex:1;max-height:none;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+  .wac.wac-ai .wac-foot{padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+}
 @media (max-width:980px){.wac{inset-inline:12px;width:auto;bottom:calc(86px + env(safe-area-inset-bottom,0px))}}
 @media (min-width:981px){.v2 .fab{display:flex;padding:14px;border-radius:50%}.v2 .fab span{display:none}}
 

@@ -347,6 +347,7 @@
   const toAI = () => {
     mode = "ai"; box.classList.add("wac-ai");
     box.querySelector(".wac-h b").textContent = A.t; box.querySelector(".wac-h small").textContent = A.s;
+    const x = box.querySelector(".wac-x"); x.textContent = "✕ " + A.back; x.classList.add("wac-back"); x.setAttribute("aria-label", A.back);
     body.textContent = ""; bubble("bot", A.hi); quick(A.q);
     ta.placeholder = A.ph; ta.setAttribute("aria-label", A.ph); goBtn.textContent = A.go;
     const foot = el("div", "wac-foot"); const h = el("button", "wac-human", A.human); h.type = "button";
@@ -377,8 +378,12 @@
   const send = t => { t = (t || "").trim(); if (!t) { ta.focus(); return; }
     if (mode === "ai") { if (busy) return; ta.value = ""; ask(t.slice(0, 700)); return; }
     wa(t); close(); };
-  const open = () => { check(); box.hidden = false; requestAnimationFrame(() => box.classList.add("on")); };
-  const close = () => { box.classList.remove("on"); setTimeout(() => { box.hidden = true; }, 200); };
+  /* on phones the box is a full-screen sheet: lock the page behind it and follow the keyboard */
+  const vv = window.visualViewport;
+  const fit = () => { if (vv && box.classList.contains("on")) box.style.setProperty("--wac-h", vv.height + "px"); };
+  if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); }
+  const open = () => { check(); box.hidden = false; document.documentElement.classList.add("wac-open"); requestAnimationFrame(() => { box.classList.add("on"); fit(); }); };
+  const close = () => { box.classList.remove("on"); document.documentElement.classList.remove("wac-open"); ta.blur(); setTimeout(() => { box.hidden = true; }, 200); };
   document.addEventListener("click", e => {
     const a = e.target.closest && e.target.closest(".fab, .m-bar .m-wa");
     if (a) { e.preventDefault(); box.hidden ? open() : close(); }
