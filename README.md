@@ -58,3 +58,11 @@ Every change saved in the dashboard is a commit on `main`, and Cloudflare rebuil
    - **الخدمات** و**السيارات** (ومنها ترفع صور العربيات)
    - **نصوص الموقع**: لكل لغة لوحدها
 4. عدّل واضغط **Save**. الموقع بيتحدّث لوحده خلال دقيقة تقريباً.
+
+## Website assistant (Claude)
+
+The chat box uses `functions/api/chat.js` (a Cloudflare Pages Function). It needs the secret
+`ANTHROPIC_API_KEY` in Cloudflare Pages → Settings → Variables and secrets (Production and Preview).
+Optional: `CLAUDE_MODEL` to change the model, `CHAT_DISABLED=1` to switch the assistant off
+(the box then works as the plain WhatsApp box). What the assistant knows comes from `content/*.json`
+plus the owner's facts in `functions/_lib/knowledge.js`.
