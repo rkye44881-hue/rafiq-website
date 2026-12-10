@@ -6,6 +6,7 @@ const { esc, ic, waLink } = require("./shared.js");
 const PP_LANGS = ["ar", "en", "fr", "de", "it"];
 const PP_UI = {
   ar: {
+    planSend: "ابعت على واتساب", planN: "في يومك: {n}", planRule: "يوم كامل بسعر ثابت: 10 ساعات أو 120 كم", zoneL: "المنطقة", zones: {"giza": "الجيزة والأهرامات", "downtown": "وسط البلد والزمالك والمنيل", "islamic": "القاهرة الإسلامية والقلعة", "oldcairo": "مصر القديمة", "east": "مصر الجديدة ومدينة نصر", "newcairo": "التجمع والقاهرة الجديدة", "west": "الشيخ زايد و6 أكتوبر", "capital": "العاصمة الإدارية", "outside": "برا القاهرة"},
     popBook: "احجز مشوار لهنا على واتساب",
     reviewed: "آخر مراجعة للمعلومات", locale: "ar-EG-u-nu-latn",
     guide: "دليل القاهرة والجيزة", home: "الرئيسية", duration: "مدة الزيارة", area: "المكان",
@@ -27,10 +28,11 @@ const PP_UI = {
     nearDenied: "المتصفح مش مسموحله يعرف مكانك. افتح إعدادات الموقع في المتصفح (علامة القفل جنب العنوان) واسمح بـ«الموقع الجغرافي»، وبعدين دوس تاني.", nearOff: "مقدرناش نحدد مكانك. اتأكد إن خدمة الموقع (GPS) شغالة على الموبايل، ولو فاتح اللينك من جوه تطبيق، افتحه في كروم أو سفاري ودوس تاني.",
     daysH: "أيام جاهزة", daysSub: "اختار يوم، تشوف مشواره على الخريطة بالترتيب، وتحجزه بضغطة واحدة.", dayFull: "يوم كامل مع سواق خاص: 10 ساعات أو 120 كم", dayBook: "احجز اليوم ده على واتساب", dayAdd: "حطه في يومي", dayAdded: "اتحط في يومي ✓", dayLine: "الخط بيبيّن ترتيب الأماكن، مش الطريق بالظبط.", dayMsg: "مرحبًا {B}، عايز أحجز اليوم ده مع سواق خاص: {d}", showAll: "كل الأماكن", nearBtn: "أقرب الأماكن ليا", nearBusy: "بنحدد مكانك…", nearErr: "مقدرناش نعرف مكانك. اسمح للمتصفح بالموقع وجرّب تاني.", nearH: "أقرب الأماكن لمكانك", nearKm: "حوالي {k} كم (خط مستقيم)", nearYou: "إنت هنا", mydayMap: "يومي على الخريطة", mydayNone: "لسه مضفتش أماكن ليومك. دوس «حطه في يومي» على أي يوم جاهز، أو «ضيف ليومي» في صفحة أي مزار.", mdOnMap: "شوف يومي على الخريطة", stops: "{n} أماكن",
     moreH: "أماكن ممكن تعجبك", moreSub: "أماكن تانية حلوة، مقسمة حسب نوعها. اختار القسم اللي يهمك.", all: "الكل",
-    groups: {"pharaonic": "آثار فرعونية", "islamic": "القاهرة الإسلامية", "coptic": "قبطي ومجمع الأديان", "museum": "قصور ومتاحف", "market": "أسواق", "landmark": "معالم ومناظر", "daytrip": "رحلات يوم برا القاهرة", "airport": "المطارات"},
-    types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "قبطي ومجمع الأديان", museum: "متحف", market: "سوق", airport: "مطار", landmark: "معلم", daytrip: "رحلة يوم" }
+    groups: {"pharaonic": "آثار فرعونية", "islamic": "القاهرة الإسلامية", "coptic": "قبطي ومجمع الأديان", "museum": "قصور ومتاحف", "market": "أسواق", "landmark": "معالم ومناظر", "daytrip": "رحلات يوم برا القاهرة", "airport": "المطارات", "shopping": "أماكن تسوق ومولات"},
+    types: { pharaonic: "آثار فرعونية", islamic: "القاهرة الإسلامية", coptic: "قبطي ومجمع الأديان", museum: "متحف", market: "سوق", airport: "مطار", landmark: "معلم", daytrip: "رحلة يوم", shopping: "تسوق" }
   },
   en: {
+    planSend: "Send on WhatsApp", planN: "In your day: {n}", planRule: "Full day at a fixed price: 10 hours or 120 km", zoneL: "Area", zones: {"giza": "Giza & Pyramids", "downtown": "Downtown, Zamalek & Manial", "islamic": "Islamic Cairo & Citadel", "oldcairo": "Old Cairo", "east": "Heliopolis & Nasr City", "newcairo": "New Cairo", "west": "Sheikh Zayed & 6th of October", "capital": "New Capital", "outside": "Outside Cairo"},
     popBook: "Book a ride here on WhatsApp",
     reviewed: "Information last reviewed", locale: "en-GB",
     guide: "Cairo & Giza guide", home: "Home", duration: "Visit time", area: "Where",
@@ -52,10 +54,11 @@ const PP_UI = {
     nearDenied: "Your browser is not allowed to know your location. Open the site settings (the lock next to the address), allow “Location”, then tap again.", nearOff: "We couldn't find your location. Make sure location (GPS) is on, and if you opened this link inside an app, open it in Chrome or Safari and tap again.",
     daysH: "Ready-made days", daysSub: "Pick a day, see its route on the map in order, and book it in one tap.", dayFull: "A full day with a private driver: 10 hours or 120 km", dayBook: "Book this day on WhatsApp", dayAdd: "Use as my day", dayAdded: "Set as my day ✓", dayLine: "The line shows the order of the places, not the exact road.", dayMsg: "Hello {B}, I'd like to book this day with a private driver: {d}", showAll: "All places", nearBtn: "Places near me", nearBusy: "Finding your location…", nearErr: "We couldn't get your location. Allow location in your browser and try again.", nearH: "Closest places to you", nearKm: "About {k} km (straight line)", nearYou: "You are here", mydayMap: "My day on the map", mydayNone: "You have not added places to your day yet. Tap “Use as my day” on a ready-made day, or “Add to my day” on any place page.", mdOnMap: "See my day on the map", stops: "{n} places",
     moreH: "More places you may like", moreSub: "Other great places, sorted by kind. Pick the section that interests you.", all: "All",
-    groups: {"pharaonic": "Ancient Egypt", "islamic": "Islamic Cairo", "coptic": "Coptic & Religions Complex", "museum": "Palaces & museums", "market": "Bazaars", "landmark": "Landmarks & views", "daytrip": "Day trips from Cairo", "airport": "Airports"},
-    types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Coptic & Religions Complex", museum: "Museum", market: "Bazaar", airport: "Airport", landmark: "Landmark", daytrip: "Day trip" }
+    groups: {"pharaonic": "Ancient Egypt", "islamic": "Islamic Cairo", "coptic": "Coptic & Religions Complex", "museum": "Palaces & museums", "market": "Bazaars", "landmark": "Landmarks & views", "daytrip": "Day trips from Cairo", "airport": "Airports", "shopping": "Shopping & malls"},
+    types: { pharaonic: "Ancient Egypt", islamic: "Islamic Cairo", coptic: "Coptic & Religions Complex", museum: "Museum", market: "Bazaar", airport: "Airport", landmark: "Landmark", daytrip: "Day trip", shopping: "Shopping" }
   },
   fr: {
+    planSend: "Envoyer sur WhatsApp", planN: "Dans votre journée : {n}", planRule: "Journée complète à prix fixe : 10 heures ou 120 km", zoneL: "Quartier", zones: {"giza": "Gizeh et pyramides", "downtown": "Centre-ville, Zamalek et Manial", "islamic": "Le Caire islamique et Citadelle", "oldcairo": "Vieux Caire", "east": "Héliopolis et Nasr City", "newcairo": "Nouveau Caire", "west": "Cheikh Zayed et 6-Octobre", "capital": "Nouvelle Capitale", "outside": "Hors du Caire"},
     popBook: "Réserver un trajet ici sur WhatsApp",
     reviewed: "Informations vérifiées en", locale: "fr-FR",
     guide: "Guide du Caire et de Gizeh", home: "Accueil", duration: "Durée de visite", area: "Où",
@@ -77,10 +80,11 @@ const PP_UI = {
     nearDenied: "Votre navigateur n'a pas le droit de connaître votre position. Ouvrez les paramètres du site (le cadenas à côté de l'adresse), autorisez « Position », puis touchez à nouveau.", nearOff: "Impossible de trouver votre position. Vérifiez que la localisation (GPS) est activée, et si vous avez ouvert ce lien dans une application, ouvrez-le dans Chrome ou Safari et touchez à nouveau.",
     daysH: "Journées toutes prêtes", daysSub: "Choisissez une journée, voyez son itinéraire dans l'ordre sur la carte et réservez-la en un geste.", dayFull: "Une journée complète avec chauffeur privé : 10 heures ou 120 km", dayBook: "Réserver cette journée sur WhatsApp", dayAdd: "En faire ma journée", dayAdded: "C'est ma journée ✓", dayLine: "La ligne montre l'ordre des lieux, pas la route exacte.", dayMsg: "Bonjour {B}, je souhaite réserver cette journée avec un chauffeur privé : {d}", showAll: "Tous les lieux", nearBtn: "Lieux près de moi", nearBusy: "Recherche de votre position…", nearErr: "Impossible d'obtenir votre position. Autorisez la localisation dans le navigateur et réessayez.", nearH: "Les lieux les plus proches de vous", nearKm: "Environ {k} km (à vol d'oiseau)", nearYou: "Vous êtes ici", mydayMap: "Ma journée sur la carte", mydayNone: "Vous n'avez pas encore ajouté de lieux. Touchez « En faire ma journée » sur une journée toute prête, ou « Ajouter à ma journée » sur la page d'un lieu.", mdOnMap: "Voir ma journée sur la carte", stops: "{n} lieux",
     moreH: "D'autres lieux qui pourraient vous plaire", moreSub: "D'autres beaux endroits, classés par type. Choisissez la rubrique qui vous intéresse.", all: "Tous",
-    groups: {"pharaonic": "Égypte ancienne", "islamic": "Le Caire islamique", "coptic": "Copte et complexe des religions", "museum": "Palais et musées", "market": "Bazars", "landmark": "Monuments et points de vue", "daytrip": "Excursions d'une journée", "airport": "Aéroports"},
-    types: { pharaonic: "Égypte ancienne", islamic: "Le Caire islamique", coptic: "Copte et complexe des religions", museum: "Musée", market: "Bazar", airport: "Aéroport", landmark: "Point de vue", daytrip: "Excursion" }
+    groups: {"pharaonic": "Égypte ancienne", "islamic": "Le Caire islamique", "coptic": "Copte et complexe des religions", "museum": "Palais et musées", "market": "Bazars", "landmark": "Monuments et points de vue", "daytrip": "Excursions d'une journée", "airport": "Aéroports", "shopping": "Shopping et centres commerciaux"},
+    types: { pharaonic: "Égypte ancienne", islamic: "Le Caire islamique", coptic: "Copte et complexe des religions", museum: "Musée", market: "Bazar", airport: "Aéroport", landmark: "Point de vue", daytrip: "Excursion", shopping: "Shopping" }
   },
   de: {
+    planSend: "Per WhatsApp senden", planN: "In Ihrem Tag: {n}", planRule: "Ganzer Tag zum Festpreis: 10 Stunden oder 120 km", zoneL: "Gegend", zones: {"giza": "Gizeh & Pyramiden", "downtown": "Innenstadt, Zamalek & Manial", "islamic": "Islamisches Kairo & Zitadelle", "oldcairo": "Alt-Kairo", "east": "Heliopolis & Nasr City", "newcairo": "Neu-Kairo", "west": "Scheich Zayed & 6. Oktober", "capital": "Neue Hauptstadt", "outside": "Außerhalb Kairos"},
     popBook: "Fahrt hierher per WhatsApp buchen",
     reviewed: "Angaben zuletzt geprüft", locale: "de-DE",
     guide: "Kairo- und Gizeh-Reiseführer", home: "Startseite", duration: "Besuchsdauer", area: "Wo",
@@ -102,10 +106,11 @@ const PP_UI = {
     nearDenied: "Ihr Browser darf Ihren Standort nicht abrufen. Öffnen Sie die Website-Einstellungen (das Schloss neben der Adresse), erlauben Sie „Standort“ und tippen Sie erneut.", nearOff: "Ihr Standort wurde nicht gefunden. Prüfen Sie, ob die Standortermittlung (GPS) eingeschaltet ist. Wenn Sie den Link in einer App geöffnet haben, öffnen Sie ihn in Chrome oder Safari und tippen Sie erneut.",
     daysH: "Fertige Tagestouren", daysSub: "Wählen Sie einen Tag, sehen Sie die Route der Reihe nach auf der Karte und buchen Sie ihn mit einem Tipp.", dayFull: "Ein ganzer Tag mit privatem Fahrer: 10 Stunden oder 120 km", dayBook: "Diesen Tag per WhatsApp buchen", dayAdd: "Als meinen Tag nehmen", dayAdded: "Ist mein Tag ✓", dayLine: "Die Linie zeigt die Reihenfolge der Orte, nicht die genaue Straße.", dayMsg: "Hallo {B}, ich möchte diesen Tag mit einem privaten Fahrer buchen: {d}", showAll: "Alle Orte", nearBtn: "Orte in meiner Nähe", nearBusy: "Standort wird gesucht…", nearErr: "Ihr Standort konnte nicht ermittelt werden. Erlauben Sie den Standort im Browser und versuchen Sie es erneut.", nearH: "Die nächsten Orte zu Ihnen", nearKm: "Etwa {k} km (Luftlinie)", nearYou: "Sie sind hier", mydayMap: "Mein Tag auf der Karte", mydayNone: "Sie haben Ihrem Tag noch keine Orte hinzugefügt. Tippen Sie bei einer fertigen Tagestour auf „Als meinen Tag nehmen“ oder auf einer Ortsseite auf „Zu meinem Tag“.", mdOnMap: "Meinen Tag auf der Karte ansehen", stops: "{n} Orte",
     moreH: "Weitere Orte, die Ihnen gefallen könnten", moreSub: "Weitere schöne Orte, nach Art sortiert. Wählen Sie den Bereich, der Sie interessiert.", all: "Alle",
-    groups: {"pharaonic": "Altes Ägypten", "islamic": "Islamisches Kairo", "coptic": "Koptisch & Religionskomplex", "museum": "Paläste & Museen", "market": "Basare", "landmark": "Wahrzeichen & Aussicht", "daytrip": "Tagesausflüge ab Kairo", "airport": "Flughäfen"},
-    types: { pharaonic: "Altes Ägypten", islamic: "Islamisches Kairo", coptic: "Koptisch & Religionskomplex", museum: "Museum", market: "Basar", airport: "Flughafen", landmark: "Wahrzeichen", daytrip: "Tagesausflug" }
+    groups: {"pharaonic": "Altes Ägypten", "islamic": "Islamisches Kairo", "coptic": "Koptisch & Religionskomplex", "museum": "Paläste & Museen", "market": "Basare", "landmark": "Wahrzeichen & Aussicht", "daytrip": "Tagesausflüge ab Kairo", "airport": "Flughäfen", "shopping": "Shopping & Einkaufszentren"},
+    types: { pharaonic: "Altes Ägypten", islamic: "Islamisches Kairo", coptic: "Koptisch & Religionskomplex", museum: "Museum", market: "Basar", airport: "Flughafen", landmark: "Wahrzeichen", daytrip: "Tagesausflug", shopping: "Shopping" }
   },
   it: {
+    planSend: "Invia su WhatsApp", planN: "Nella tua giornata: {n}", planRule: "Giornata intera a prezzo fisso: 10 ore o 120 km", zoneL: "Zona", zones: {"giza": "Giza e piramidi", "downtown": "Centro, Zamalek e Manial", "islamic": "Cairo islamica e Cittadella", "oldcairo": "Cairo vecchia", "east": "Eliopoli e Nasr City", "newcairo": "Nuovo Cairo", "west": "Sheikh Zayed e 6 Ottobre", "capital": "Nuova Capitale", "outside": "Fuori dal Cairo"},
     popBook: "Prenota una corsa qui su WhatsApp",
     reviewed: "Informazioni verificate a", locale: "it-IT",
     guide: "Guida del Cairo e di Giza", home: "Home", duration: "Durata della visita", area: "Dove",
@@ -127,8 +132,8 @@ const PP_UI = {
     nearDenied: "Il browser non ha il permesso di conoscere la tua posizione. Apri le impostazioni del sito (il lucchetto accanto all'indirizzo), consenti «Posizione» e tocca di nuovo.", nearOff: "Non siamo riusciti a trovare la tua posizione. Controlla che la localizzazione (GPS) sia attiva e, se hai aperto il link dentro un'app, aprilo in Chrome o Safari e tocca di nuovo.",
     daysH: "Giornate pronte", daysSub: "Scegli una giornata, vedi il percorso in ordine sulla mappa e prenotala con un tocco.", dayFull: "Una giornata intera con autista privato: 10 ore o 120 km", dayBook: "Prenota questa giornata su WhatsApp", dayAdd: "Usala come mia giornata", dayAdded: "È la mia giornata ✓", dayLine: "La linea mostra l'ordine dei luoghi, non la strada esatta.", dayMsg: "Buongiorno {B}, vorrei prenotare questa giornata con un autista privato: {d}", showAll: "Tutti i luoghi", nearBtn: "Luoghi vicino a me", nearBusy: "Ricerca della tua posizione…", nearErr: "Non siamo riusciti a trovare la tua posizione. Consenti la posizione nel browser e riprova.", nearH: "I luoghi più vicini a te", nearKm: "Circa {k} km (in linea d'aria)", nearYou: "Sei qui", mydayMap: "La mia giornata sulla mappa", mydayNone: "Non hai ancora aggiunto luoghi alla tua giornata. Tocca «Usala come mia giornata» su una giornata pronta, o «Aggiungi alla mia giornata» nella pagina di un luogo.", mdOnMap: "Vedi la mia giornata sulla mappa", stops: "{n} luoghi",
     moreH: "Altri luoghi che potrebbero piacerti", moreSub: "Altri bei posti, divisi per tipo. Scegli la sezione che ti interessa.", all: "Tutti",
-    groups: {"pharaonic": "Antico Egitto", "islamic": "Cairo islamica", "coptic": "Copto e Complesso delle religioni", "museum": "Palazzi e musei", "market": "Bazar", "landmark": "Simboli e panorami", "daytrip": "Gite di un giorno dal Cairo", "airport": "Aeroporti"},
-    types: { pharaonic: "Antico Egitto", islamic: "Cairo islamica", coptic: "Copto e Complesso delle religioni", museum: "Museo", market: "Bazar", airport: "Aeroporto", landmark: "Simbolo", daytrip: "Gita" }
+    groups: {"pharaonic": "Antico Egitto", "islamic": "Cairo islamica", "coptic": "Copto e Complesso delle religioni", "museum": "Palazzi e musei", "market": "Bazar", "landmark": "Simboli e panorami", "daytrip": "Gite di un giorno dal Cairo", "airport": "Aeroporti", "shopping": "Shopping e centri commerciali"},
+    types: { pharaonic: "Antico Egitto", islamic: "Cairo islamica", coptic: "Copto e Complesso delle religioni", museum: "Museo", market: "Bazar", airport: "Aeroporto", landmark: "Simbolo", daytrip: "Gita", shopping: "Shopping" }
   }
 };
 
@@ -138,10 +143,24 @@ const otherLangs = html => html;
 const mapsUrl = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q + ", Egypt");
 
 /* small shared script: "add to my day" (localStorage), service worker registration */
+/* owner 2026-12-10: GA4 event when a day plan is sent on WhatsApp (bar, my-day page, ready-made days) */
+const GA_PLAN = 'document.addEventListener("click",function(e){var w=e.target.closest&&e.target.closest("[data-ga-plan]");if(w&&window.gtag)gtag("event","whatsapp_day_plan_click",{source:w.getAttribute("data-ga-plan"),places_count:+w.getAttribute("data-count")||0,places:(w.getAttribute("data-names")||"").slice(0,100),tour_name:w.getAttribute("data-tour")||undefined})},true);';
 const PP_SCRIPT = '<script>(function(){var K="cv-myday";function g(){try{return JSON.parse(localStorage.getItem(K)||"[]")}catch(e){return[]}}function s(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}'
-  + 'function paint(){var a=g();document.querySelectorAll("[data-myday]").forEach(function(b){var on=a.indexOf(b.getAttribute("data-myday"))>-1;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);var t=b.querySelector(".t");if(t)t.textContent=on?b.getAttribute("data-on"):b.getAttribute("data-off")});document.querySelectorAll("[data-myday-count]").forEach(function(c){c.textContent=a.length?"("+a.length+")":""})}'
-  + 'document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-myday]");if(!b)return;var a=g(),k=b.getAttribute("data-myday"),i=a.indexOf(k);if(i>-1)a.splice(i,1);else a.push(k);s(a);paint()});paint();'
+  + 'function paint(){var a=g();document.querySelectorAll("[data-myday]").forEach(function(b){var on=a.indexOf(b.getAttribute("data-myday"))>-1;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);var t=b.querySelector(".t");if(t)t.textContent=on?b.getAttribute("data-on"):b.getAttribute("data-off")});document.querySelectorAll("[data-myday-count]").forEach(function(c){c.textContent=a.length?"("+a.length+")":""});'
+  + 'var pb=document.getElementById("cvPlan");if(pb){var N=JSON.parse(pb.getAttribute("data-n")),b=a.filter(function(k){return N[k]}),w=pb.querySelector(".cv-plan-wa"),nm=b.map(function(k){return N[k]});pb.hidden=!b.length;document.body.classList.toggle("has-plan",b.length>0);'
+  + 'pb.querySelector("b").textContent=pb.getAttribute("data-t").replace("{n}",b.length);w.href=pb.getAttribute("data-w")+encodeURIComponent(pb.getAttribute("data-m")+"\\n"+nm.map(function(x,i){return (i+1)+". "+x}).join("\\n")+"\\n\\n"+pb.getAttribute("data-r"));w.setAttribute("data-count",b.length);w.setAttribute("data-names",nm.join(" | "))}}'
+  + 'document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-myday]");if(!b)return;var a=g(),k=b.getAttribute("data-myday"),i=a.indexOf(k);if(i>-1)a.splice(i,1);else a.push(k);s(a);paint()});paint();' + GA_PLAN
   + 'if("serviceWorker" in navigator)window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})})();</script>';
+
+/* floating "my day" bar: count, the fixed-price rule, send on WhatsApp, open my day. Painted by PP_SCRIPT from localStorage. */
+function planBar(lang, c) {
+  const U = PP_UI[lang], set = c.settings, brand = lang === "ar" ? set.brand_ar : set.brand_latin;
+  const names = Object.fromEntries(c.placePages.places.map(p => [p.slug, p[lang].name]));
+  return '<div class="cv-plan" id="cvPlan" hidden data-n="' + esc(JSON.stringify(names)) + '" data-t="' + esc(U.planN) + '" data-r="' + esc(U.planRule) + '" data-m="' + esc(U.mdMsg.split("{B}").join(brand)) + '" data-w="' + esc("https://wa.me/" + String(set.whatsapp).replace(/\D/g, "") + "?text=") + '">'
+    + '<div class="cv-plan-tx"><b></b><small>' + esc(U.planRule) + '</small></div>'
+    + '<a class="cv-plan-wa" data-ga-plan="plan_bar" target="_blank" rel="noopener" href="#">' + ic("chat") + esc(U.planSend) + '</a>'
+    + '<a class="cv-plan-open" href="/' + lang + '/guide/my-day/">' + esc(U.myday) + '</a></div>';
+}
 
 function ppHead(lang, c, o) {
   const set = c.settings, ar = lang === "ar";
@@ -200,7 +219,7 @@ function renderPlacePage(lang, c, p, h) {
     + '<p class="pp-note">' + esc(p.official ? U.note : U.noteNoOfficial) + (p.official ? ' <a target="_blank" rel="noopener" href="' + esc(p.official) + '">' + esc(U.official) + '</a>' : '') + '</p>'
     + '<h2>' + esc(U.faq) + '</h2>' + T.faq.map(q => '<details class="pp-faq"><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>').join("")
     + '</article><aside class="pp-side"><div class="pp-cta"><h2>' + esc(U.ctaT.split("{p}").join(T.name)) + '</h2><p>' + esc(U.ctaP) + '</p><a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(wa) + '">' + ic("chat") + esc(U.ctaB) + '</a>' + (p.landing && c.landingPG ? '<a class="pp-landing" href="/' + lang + '/' + c.landingPG.slug + '/">' + esc(c.landingPG[lang].nav) + (ar ? ' ←' : ' →') + '</a>' : '') + '</div></aside></div></section>'
-    + (nearCards ? '<section class="sec pp-near"><div class="wrap"><h2>' + esc(U.near) + '</h2><div class="pp-cards">' + nearCards + '</div></div></section>' : '');
+    + (nearCards ? '<section class="sec pp-near"><div class="wrap"><h2>' + esc(U.near) + '</h2><div class="pp-cards">' + nearCards + '</div></div></section>' : '') + planBar(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide pp-page">' + otherLangs(h.header(path.slice(4))) + body + h.footer + h.waKit + '</div>' + h.analytics.body + PP_SCRIPT + '</body></html>';
 }
 
@@ -209,23 +228,23 @@ function renderMyDayPage(lang, c, h) {
   const path = "/" + lang + "/guide/my-day/";
   const data = c.placePages.places.map(p => ({ s: p.slug, n: p[lang].name, a: p[lang].area, d: p[lang].duration, u: ppUrl(lang, p.slug) }));
   const head = ppHead(lang, c, { title: U.mdTitle + " | " + brand, desc: U.mdIntro, path, noindex: true, alt: k => "/" + k + "/guide/my-day/", analyticsHead: h.analytics.head });
-  const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(U.guide) + '</p><h1>' + esc(U.mdTitle) + '</h1><p class="sub">' + esc(U.mdIntro) + '</p><p class="pp-saved">' + esc(U.mdSaved) + '</p></div></section>'
+  const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(U.guide) + '</p><h1>' + esc(U.mdTitle) + '</h1><p class="sub">' + esc(U.mdIntro) + '</p><p class="md-rule">' + ic("clock") + esc(U.planRule) + '</p><p class="pp-saved">' + esc(U.mdSaved) + '</p></div></section>'
     + '<section class="sec md-sec"><div class="wrap"><ol class="md-list" id="mdList"></ol><div class="md-empty" id="mdEmpty" hidden><p>' + esc(U.mdEmpty) + '</p><a class="v2-btn gold" href="/' + lang + '/guide/#top-places">' + esc(U.mdBrowse) + '</a></div>'
-    + '<div class="md-actions" id="mdActions" hidden><a class="v2-btn gold" id="mdSend" target="_blank" rel="noopener" href="#">' + ic("chat") + esc(U.mdSend) + '</a><a class="pp-btn" href="/' + lang + '/guide/map/#myday">' + ic("pin") + esc(U.mdOnMap) + '</a><button type="button" class="pp-btn" id="mdClear">' + esc(U.mdClear) + '</button></div>'
+    + '<div class="md-actions" id="mdActions" hidden><a class="v2-btn gold" id="mdSend" data-ga-plan="my_day" target="_blank" rel="noopener" href="#">' + ic("chat") + esc(U.mdSend) + '</a><a class="pp-btn" href="/' + lang + '/guide/map/#myday">' + ic("pin") + esc(U.mdOnMap) + '</a><button type="button" class="pp-btn" id="mdClear">' + esc(U.mdClear) + '</button></div>'
     + '<div class="md-install"><b>' + esc(U.install) + '</b><p>' + esc(U.installHow) + '</p></div></div></section>';
-  const js = '<script>(function(){var P=' + JSON.stringify(data).replace(/</g, "\\u003c") + ',K="cv-myday",W=' + JSON.stringify("https://wa.me/" + String(set.whatsapp).replace(/\D/g, "") + "?text=") + ',M=' + JSON.stringify(U.mdMsg.split("{B}").join(brand))
+  const js = '<script>(function(){var P=' + JSON.stringify(data).replace(/</g, "\\u003c") + ',K="cv-myday",W=' + JSON.stringify("https://wa.me/" + String(set.whatsapp).replace(/\D/g, "") + "?text=") + ',M=' + JSON.stringify(U.mdMsg.split("{B}").join(brand)) + ',R=' + JSON.stringify(U.planRule)
     + ',L=' + JSON.stringify({ up: U.mdUp, down: U.mdDown, rm: U.mdRemove }) + ';var by={};P.forEach(function(p){by[p.s]=p});'
     + 'function g(){try{return JSON.parse(localStorage.getItem(K)||"[]").filter(function(k){return by[k]})}catch(e){return[]}}function s(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}'
     + 'function e(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[c]})}'
     + 'function draw(){var a=g(),ol=document.getElementById("mdList");ol.innerHTML=a.map(function(k,i){var p=by[k];return "<li class=\\"md-item\\"><div><a href=\\""+p.u+"\\"><b>"+e(p.n)+"</b></a><small>"+e(p.a)+" · "+e(p.d)+"</small></div><div class=\\"md-btns\\"><button type=\\"button\\" data-i=\\""+i+"\\" data-m=\\"-1\\" aria-label=\\""+L.up+"\\">↑</button><button type=\\"button\\" data-i=\\""+i+"\\" data-m=\\"1\\" aria-label=\\""+L.down+"\\">↓</button><button type=\\"button\\" data-i=\\""+i+"\\" data-m=\\"0\\" aria-label=\\""+L.rm+"\\">✕</button></div></li>"}).join("");'
     + 'document.getElementById("mdEmpty").hidden=a.length>0;document.getElementById("mdActions").hidden=a.length===0;'
-    + 'document.getElementById("mdSend").href=W+encodeURIComponent(M+"\\n"+a.map(function(k,i){return (i+1)+". "+by[k].n}).join("\\n"))}'
+    + 'var sd=document.getElementById("mdSend");sd.href=W+encodeURIComponent(M+"\\n"+a.map(function(k,i){return (i+1)+". "+by[k].n}).join("\\n")+"\\n\\n"+R);sd.setAttribute("data-count",a.length);sd.setAttribute("data-names",a.map(function(k){return by[k].n}).join(" | "))}'
     + 'document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest("[data-m]");if(b){var a=g(),i=+b.getAttribute("data-i"),m=+b.getAttribute("data-m");if(m===0)a.splice(i,1);else{var j=i+m;if(j<0||j>=a.length)return;var t=a[i];a[i]=a[j];a[j]=t}s(a);draw();return}if(ev.target.id==="mdClear"){s([]);draw()}});draw();'
-    + 'if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(function(){})})();</script>';
+    + GA_PLAN + 'if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js").catch(function(){})})();</script>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide md-page">' + otherLangs(h.header("guide/my-day/")) + body + h.footer + h.waKit + '</div>' + h.analytics.body + js + '</body></html>';
 }
 
-const TYPE_COLORS = { pharaonic: "#9A4C26", islamic: "#103F49", coptic: "#7A5C99", museum: "#42766F", market: "#C9A04A", airport: "#3F6C8C", landmark: "#B0662E", daytrip: "#5E7D3A" };
+const TYPE_COLORS = { pharaonic: "#9A4C26", islamic: "#103F49", coptic: "#7A5C99", museum: "#42766F", market: "#C9A04A", airport: "#3F6C8C", landmark: "#B0662E", daytrip: "#5E7D3A", shopping: "#8C3B5E" };
 function renderMapPage(lang, c, h) {
   const U = PP_UI[lang], set = c.settings, ar = lang === "ar", brand = ar ? set.brand_ar : set.brand_latin;
   const path = "/" + lang + "/guide/map/", places = c.placePages.places.filter(p => p.geo);
@@ -235,16 +254,16 @@ function renderMapPage(lang, c, h) {
   const ld = { "@context": "https://schema.org", "@type": "ItemList", name: U.mapTitle, itemListElement: places.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "TouristAttraction", name: p[lang].name, url: base + ppUrl(lang, p.slug), geo: { "@type": "GeoCoordinates", latitude: p.geo[0], longitude: p.geo[1] } } })) };
   const tripLd = days.map(d => ({ "@context": "https://schema.org", "@type": "TouristTrip", name: d[lang][0], description: d[lang][1], url: base + path + "#day-" + d.id, inLanguage: lang,
     itinerary: { "@type": "ItemList", itemListElement: d.stops.map((s, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "TouristAttraction", name: bySlug[s][lang].name, url: base + ppUrl(lang, s) } })) } }));
-  const head = ppHead(lang, c, { title: U.mapTitle + " | " + brand, desc: U.mapDesc.replace("{n}", places.filter(p => p.type !== "airport").length), path, alt: k => "/" + k + "/guide/map/", ld: [ld].concat(tripLd), analyticsHead: h.analytics.head })
+  const head = ppHead(lang, c, { title: U.mapTitle + " | " + brand, desc: U.mapDesc.replace("{n}", places.filter(p => p.type !== "airport" && p.type !== "shopping").length), path, alt: k => "/" + k + "/guide/map/", ld: [ld].concat(tripLd), analyticsHead: h.analytics.head })
     .replace("</head>", '<link rel="stylesheet" href="/vendor/leaflet/leaflet.css"></head>');
   const types = Object.keys(U.types).filter(t => places.some(p => p.type === t));
   const data = places.map(p => ({ s: p.slug, t: p.type, n: p[lang].name, a: p[lang].area, d: p[lang].duration, u: ppUrl(lang, p.slug), i: p.card || "", g: p.geo, w: waLink(set.whatsapp, U.msg.split("{B}").join(brand).split("{p}").join(p[lang].name)) }));
-  const dayWa = d => waLink(set.whatsapp, U.dayMsg.split("{B}").join(brand).split("{d}").join(d[lang][0]) + "\n" + d.stops.map((s, i) => (i + 1) + ". " + bySlug[s][lang].name).join("\n"));
+  const dayWa = d => waLink(set.whatsapp, U.dayMsg.split("{B}").join(brand).split("{d}").join(d[lang][0]) + "\n" + d.stops.map((s, i) => (i + 1) + ". " + bySlug[s][lang].name).join("\n") + "\n\n" + U.planRule);
   const dayCards = days.map(d => '<article class="day-card" id="day-' + d.id + '"><h3>' + esc(d[lang][0]) + '</h3><p>' + esc(d[lang][1]) + '</p>'
     + '<ol class="day-stops">' + d.stops.map(s => '<li><a href="' + ppUrl(lang, s) + '">' + esc(bySlug[s][lang].name) + '</a></li>').join("") + '</ol>'
     + '<p class="day-full">' + ic("clock") + esc(U.dayFull) + '</p>'
     + '<div class="day-btns"><button type="button" class="pp-btn day-show" data-day="' + d.id + '">' + ic("pin") + esc(U.mapOn) + '</button>'
-    + '<a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(dayWa(d)) + '">' + ic("chat") + esc(U.dayBook) + '</a>'
+    + '<a class="v2-btn gold" target="_blank" rel="noopener" data-ga-plan="ready_day" data-tour="' + esc(d.en[0]) + '" data-count="' + d.stops.length + '" data-names="' + esc(d.stops.map(s => bySlug[s].en.name).join(" | ")) + '" href="' + esc(dayWa(d)) + '">' + ic("chat") + esc(U.dayBook) + '</a>'
     + '<button type="button" class="pp-btn day-use" data-day="' + d.id + '" data-done="' + esc(U.dayAdded) + '">' + ic("check") + '<span>' + esc(U.dayAdd) + '</span></button></div></article>').join("");
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(U.guide) + '</p><h1>' + esc(U.mapTitle) + '</h1><p class="sub">' + esc(U.mapIntro) + '</p></div></section>'
     + (days.length ? '<section class="sec days-sec" id="days"><div class="wrap"><h2>' + esc(U.daysH) + '</h2><p class="sub">' + esc(U.daysSub) + '</p><div class="day-cards">' + dayCards + '</div></div></section>' : '')
@@ -254,7 +273,7 @@ function renderMapPage(lang, c, h) {
     + '<div class="map-status" id="mapStatus" hidden><p><b id="mapStatusT"></b> <small id="mapStatusN"></small></p><button type="button" class="pp-btn" id="mapAll">' + esc(U.showAll) + '</button></div>'
     + '<div class="map-near" id="mapNearBox" hidden><h2>' + esc(U.nearH) + '</h2><ol id="mapNearList"></ol></div>'
     + '<div id="cvmap" class="cv-map" dir="ltr" role="region" aria-label="' + esc(U.mapTitle) + '"></div>'
-        + '<h2 class="map-list-h">' + esc(U.mapList) + '</h2><ol class="map-list">' + places.map(p => '<li data-t="' + p.type + '"><a href="' + ppUrl(lang, p.slug) + '"><i style="background:' + TYPE_COLORS[p.type] + '"></i><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + '</small></a></li>').join("") + '</ol></div></section>';
+        + '<h2 class="map-list-h">' + esc(U.mapList) + '</h2><ol class="map-list">' + places.map(p => '<li data-t="' + p.type + '"><a href="' + ppUrl(lang, p.slug) + '"><i style="background:' + TYPE_COLORS[p.type] + '"></i><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + '</small></a></li>').join("") + '</ol></div></section>' + planBar(lang, c);
   const S = { open: U.mapOpen, book: U.popBook, types: U.types, line: U.dayLine, stops: U.stops, near: U.nearBtn, busy: U.nearBusy, err: U.nearErr, denied: U.nearDenied, off: U.nearOff, km: U.nearKm, you: U.nearYou, myday: U.mydayMap, none: U.mydayNone, mdUrl: "/" + lang + "/guide/my-day/", mdLink: U.myday,
     days: Object.fromEntries(days.map(d => [d.id, { n: d[lang][0], s: d.stops }])) };
   const js = '<script src="/vendor/leaflet/leaflet.js"></script><script>(function(){var P=' + JSON.stringify(data).replace(/</g, "\\u003c") + ',C=' + JSON.stringify(TYPE_COLORS) + ',S=' + JSON.stringify(S).replace(/</g, "\\u003c") + ',TY=S.types,K="cv-myday";'
@@ -299,21 +318,31 @@ function renderMapPage(lang, c, h) {
 function topPlacesSection(lang, c) {
   if (!PP_LANGS.includes(lang) || !c.placePages) return "";
   const U = PP_UI[lang], all = c.placePages.places;
-  const card = p => '<a class="pp-card' + (p.card ? ' has-img' : '') + '" data-g="' + p.type + '" href="' + ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>';
+  /* owner 2026-12-10: every card has its own "+ add to my day" button (outside the link, so the card still opens the page) */
+  const card = p => '<div class="pp-item" data-z="' + (p.zone || "") + '"><a class="pp-card' + (p.card ? ' has-img' : '') + '" data-g="' + p.type + '" href="' + ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>'
+    + '<button type="button" class="pp-add pp-add-sm" data-myday="' + esc(p.slug) + '" data-on="' + esc(U.added) + '" data-off="+ ' + esc(U.add) + '" aria-pressed="false" aria-label="' + esc(U.add + ": " + p[lang].name) + '"><span class="t">+ ' + esc(U.add) + '</span></button></div>';
   const top = all.filter(p => p.top), more = all.filter(p => !p.top);
-  /* owner 2026-12-10: the 20 must-sees first, then "more places you may like" grouped by kind (tabs) */
-  const groups = Object.keys(U.groups).filter(g => more.some(p => p.type === g));
+  /* owner 2026-12-10: the 20 must-sees first, then "more places you may like" grouped by kind (tabs); airports last */
+  const groups = Object.keys(U.groups).filter(g => more.some(p => p.type === g)).sort((a, b) => (a === "airport") - (b === "airport"));
+  const zones = Object.keys(U.zones).filter(z => all.some(p => p.zone === z));
+  const zoneSec = '<div class="wrap pp-zones" id="ppZones"><span>' + esc(U.zoneL) + ':</span><button type="button" class="on" data-z="">' + esc(U.all) + '</button>'
+    + zones.map(z => '<button type="button" data-z="' + z + '">' + esc(U.zones[z]) + ' <span>' + all.filter(p => p.zone === z).length + '</span></button>').join("") + '</div>';
   const moreSec = more.length ? '<section class="sec pp-top pp-more" id="more-places"><div class="wrap"><h2>' + esc(U.moreH) + '</h2><p class="sub">' + esc(U.moreSub) + '</p>'
     + '<div class="pp-tabs"><button type="button" class="on" data-g="">' + esc(U.all) + ' <span>' + more.length + '</span></button>'
     + groups.map(g => '<button type="button" data-g="' + g + '"><i style="background:' + TYPE_COLORS[g] + '"></i>' + esc(U.groups[g]) + ' <span>' + more.filter(p => p.type === g).length + '</span></button>').join("") + '</div>'
     + groups.map(g => '<div class="pp-group" data-g="' + g + '"><h3>' + esc(U.groups[g]) + '</h3><div class="pp-cards">' + more.filter(p => p.type === g).map(card).join("") + '</div></div>').join("")
-    + '</div></section>'
-    + '<script>(function(){var s=document.getElementById("more-places");if(!s)return;var bs=s.querySelectorAll(".pp-tabs button"),gs=s.querySelectorAll(".pp-group");'
-    + 'for(var i=0;i<bs.length;i++)bs[i].addEventListener("click",function(){var g=this.getAttribute("data-g");for(var j=0;j<bs.length;j++)bs[j].classList.toggle("on",bs[j]===this);'
-    + 'for(var k=0;k<gs.length;k++)gs[k].classList.toggle("off",!!g&&gs[k].getAttribute("data-g")!==g)})})();</script>' : '';
-  return '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", top.length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><p><a class="pp-btn pp-maplink" href="/' + lang + '/guide/map/">' + esc(U.mapLink) + '</a></p><div class="pp-cards">'
+    + '</div></section>' : '';
+  /* tabs + area filter. ppSecs(): a section, group or tab with no visible card (search or area) steps aside */
+  const js = '<script>(function(){var s=document.getElementById("more-places"),bs=s?s.querySelectorAll(".pp-tabs button"):[],gs=s?s.querySelectorAll(".pp-group"):[];'
+    + 'function tab(b){var g=b.getAttribute("data-g");for(var j=0;j<bs.length;j++)bs[j].classList.toggle("on",bs[j]===b);for(var k=0;k<gs.length;k++)gs[k].classList.toggle("off",!!g&&gs[k].getAttribute("data-g")!==g)}'
+    + 'for(var i=0;i<bs.length;i++)bs[i].addEventListener("click",function(){tab(this)});'
+    + 'window.ppSecs=function(){[].forEach.call(document.querySelectorAll(".pp-top,.pp-group"),function(x){x.hidden=!x.querySelector(".pp-item:not([hidden]):not(.zoff)")});'
+    + '[].forEach.call(bs,function(b){var g=b.getAttribute("data-g"),el=g&&s.querySelector(".pp-group[data-g=\\""+g+"\\"]");b.hidden=!!el&&el.hidden})};'
+    + 'var zb=document.querySelectorAll("#ppZones button");[].forEach.call(zb,function(b){b.addEventListener("click",function(){var z=b.getAttribute("data-z");[].forEach.call(zb,function(x){x.classList.toggle("on",x===b)});'
+    + '[].forEach.call(document.querySelectorAll(".pp-item"),function(it){it.classList.toggle("zoff",!!z&&it.getAttribute("data-z")!==z)});if(bs[0])tab(bs[0]);ppSecs()})})})();</script>';
+  return zoneSec + '<section class="sec pp-top" id="top-places"><div class="wrap"><h2>' + esc(U.top.replace("{n}", top.length)) + '</h2><p class="sub">' + esc(U.topSub) + ' <a href="/' + lang + '/guide/my-day/">' + esc(U.myday) + ' <span data-myday-count></span></a></p><p><a class="pp-btn pp-maplink" href="/' + lang + '/guide/map/">' + esc(U.mapLink) + '</a></p><div class="pp-cards">'
     + top.map(card).join("")
-    + '</div></div></section>' + moreSec;
+    + '</div></div></section>' + moreSec + js + planBar(lang, c);
 }
 
 /* link from a place in the long guide list to its own page (matched by the English name in guide.json) */
