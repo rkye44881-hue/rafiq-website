@@ -342,25 +342,42 @@
   const scroll = () => { body.scrollTop = body.scrollHeight; };
   const bubble = (who, text) => { const p = el("p", "wac-msg" + (who === "user" ? " wac-me" : ""), text); body.appendChild(p); scroll(); return p; };
   const bookBtn = text => { const b = el("button", "wac-book", A.book); b.type = "button"; b.addEventListener("click", () => wa(text)); body.appendChild(b); scroll(); };
-  const quick = list => { const q = el("div", "wac-q"); list.forEach(t => { const b = el("button", null, t); b.type = "button"; b.addEventListener("click", () => send(t)); q.appendChild(b); }); body.appendChild(q); };
-  /* switch the box to the assistant */
+  const quick = list => { const q = el("div", "wac-q wac-chips"); list.forEach(t => { const b = el("button", null, t); b.type = "button"; b.addEventListener("click", () => send(t)); q.appendChild(b); }); form.before(q); };
+  /* switch the box to the assistant (new chat look: online avatar, quick-question chips above a pill composer with a round send button) */
+  const SEND_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.5.3 0 .2 0 .7-.1 1.3z"/></svg>';
   const toAI = () => {
     mode = "ai"; box.classList.add("wac-ai");
     box.querySelector(".wac-h b").textContent = A.t; box.querySelector(".wac-h small").textContent = A.s;
-    const x = box.querySelector(".wac-x"); x.textContent = "✕ " + A.back; x.classList.add("wac-back"); x.setAttribute("aria-label", A.back);
+    box.querySelector(".wac-av").classList.add("wac-live");
+    const x = box.querySelector(".wac-x"); x.innerHTML = '<span aria-hidden="true">✕</span> '; x.appendChild(document.createTextNode(A.back)); x.classList.add("wac-back"); x.setAttribute("aria-label", A.back);
     body.textContent = ""; bubble("bot", A.hi); quick(A.q);
-    ta.placeholder = A.ph; ta.setAttribute("aria-label", A.ph); goBtn.textContent = A.go;
-    const foot = el("div", "wac-foot"); const h = el("button", "wac-human", A.human); h.type = "button";
+    ta.placeholder = A.ph; ta.setAttribute("aria-label", A.ph); ta.rows = 1;
+    ta.setAttribute("autocomplete", "off"); ta.setAttribute("enterkeyhint", "send"); ta.setAttribute("autocapitalize", "sentences");
+    goBtn.innerHTML = SEND_SVG; goBtn.setAttribute("aria-label", A.go); goBtn.title = A.go; goBtn.classList.add("wac-go");
+    const foot = el("div", "wac-foot"); const h = el("button", "wac-human"); h.type = "button"; h.innerHTML = WA_SVG; h.appendChild(document.createTextNode(A.human));
     h.addEventListener("click", () => { const last = log.filter(m => m.role === "user").map(m => m.content).slice(-1)[0]; wa(last || ""); });
-    foot.appendChild(h); foot.appendChild(el("small", null, A.note)); form.after(foot);
+    foot.appendChild(el("small", null, A.note)); foot.appendChild(h); form.after(foot);
     body.setAttribute("aria-live", "polite");
   };
+  /* the message box grows with the text (up to 4 lines) instead of being a big empty box */
+  const grow = () => { if (mode !== "ai") return; ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 120) + "px"; };
+  ta.addEventListener("input", grow);
   const check = () => { if (checked) return; checked = true;
-    fetch("/api/chat", { headers: { accept: "application/json" } }).then(r => r.ok ? r.json() : null).then(j => { if (j && j.on && A.t) toAI(); }).catch(() => {}); };
+    fetch("/api/chat", { headers: { accept: "application/json" } }).then(r => r.ok ? r.json() : null).then(j => { if (j && j.on && A.t) { toAI(); askBtn(); } }).catch(() => {}); };
+  /* the assistant has its own button with a clear name; the WhatsApp buttons go straight to WhatsApp again */
+  const askBtn = () => {
+    if (document.querySelector(".wac-ask")) return;
+    const b = el("button", "wac-ask"); b.type = "button"; b.setAttribute("aria-haspopup", "dialog");
+    b.innerHTML = '<span class="wac-ask-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l1.9 5.1 5.1 1.9-5.1 1.9L12 16.5l-1.9-5.1L5 9.5l5.1-1.9zM18.5 14l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9zM6 15.5l.7 1.8 1.8.7-1.8.7L6 20.5l-.7-1.8-1.8-.7 1.8-.7z"/></svg></span>';
+    b.appendChild(el("span", "wac-ask-t", A.ask || A.t));
+    b.addEventListener("click", () => box.hidden ? open() : close());
+    box.before(b); requestAnimationFrame(() => b.classList.add("on"));
+  };
   const ask = async text => {
     log.push({ role: "user", content: text }); bubble("user", text);
-    const q = body.querySelector(".wac-q"); if (q) q.remove();
-    busy = true; goBtn.disabled = true; const w = bubble("bot", A.wait); w.classList.add("wac-wait");
+    const q = box.querySelector(".wac-q"); if (q) q.remove();
+    busy = true; goBtn.disabled = true; const w = bubble("bot", ""); w.classList.add("wac-wait"); w.setAttribute("aria-label", A.wait); w.innerHTML = "<i></i><i></i><i></i>";
     let reply = "", err = "";
     try {
       const r = await fetch("/api/chat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lang: box.dataset.lang, messages: log.slice(-12) }) });
@@ -376,7 +393,7 @@
     if (m && m[1].trim()) bookBtn(m[1].trim());
   };
   const send = t => { t = (t || "").trim(); if (!t) { ta.focus(); return; }
-    if (mode === "ai") { if (busy) return; ta.value = ""; ask(t.slice(0, 700)); return; }
+    if (mode === "ai") { if (busy) return; ta.value = ""; grow(); ask(t.slice(0, 700)); return; }
     wa(t); close(); };
   /* on phones the box is a full-screen sheet: the page behind it is frozen (iOS-safe body lock)
      and the sheet follows the visible area when the keyboard opens or closes */
@@ -388,18 +405,22 @@
     box.style.setProperty("--wac-top", (vv ? vv.offsetTop : 0) + "px");
     body.scrollTop = body.scrollHeight;
   };
-  if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); }
-  ta.addEventListener("focus", () => { setTimeout(fit, 50); setTimeout(fit, 350); });
-  ta.addEventListener("blur", () => { setTimeout(fit, 50); setTimeout(fit, 350); });
+  let raf = 0; const fitSoon = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; fit(); }); };
+  if (vv) { vv.addEventListener("resize", fitSoon); vv.addEventListener("scroll", fitSoon); }
+  const kb = on => document.documentElement.classList.toggle("wac-kb", on && phone());
+  ta.addEventListener("focus", () => { kb(true); setTimeout(fit, 50); setTimeout(fit, 350); });
+  ta.addEventListener("blur", () => { kb(false); setTimeout(fit, 50); setTimeout(fit, 350); });
   const lock = () => { if (locked || !phone()) return; locked = true; savedY = window.scrollY;
     const st = document.body.style; st.position = "fixed"; st.top = -savedY + "px"; st.left = "0"; st.right = "0"; st.width = "100%"; };
   const unlock = () => { if (!locked) return; locked = false;
     const st = document.body.style; st.position = st.top = st.left = st.right = st.width = ""; window.scrollTo({ top: savedY, behavior: "instant" }); };
-  const open = () => { check(); box.hidden = false; document.documentElement.classList.add("wac-open"); lock(); requestAnimationFrame(() => { box.classList.add("on"); fit(); }); };
-  const close = () => { ta.blur(); box.classList.remove("on"); document.documentElement.classList.remove("wac-open"); unlock(); setTimeout(() => { box.hidden = true; }, 200); };
+  const open = () => { check(); box.hidden = false; document.documentElement.classList.add("wac-open"); const k = document.querySelector(".wac-ask"); if (k) k.setAttribute("aria-expanded", "true"); lock(); requestAnimationFrame(() => { box.classList.add("on"); fit(); }); };
+  const close = () => { ta.blur(); const k = document.querySelector(".wac-ask"); if (k) k.setAttribute("aria-expanded", "false"); box.classList.remove("on"); document.documentElement.classList.remove("wac-open"); unlock(); setTimeout(() => { box.hidden = true; }, 200); };
   document.addEventListener("click", e => {
     const a = e.target.closest && e.target.closest(".fab, .m-bar .m-wa");
-    if (a) { e.preventDefault(); box.hidden ? open() : close(); }
+    if (!a) return;
+    if (mode === "ai") { document.dispatchEvent(new Event("wac-send")); return; }   // assistant on: WhatsApp buttons open WhatsApp directly
+    e.preventDefault(); box.hidden ? open() : close();
   });
   box.querySelector(".wac-x").addEventListener("click", close);
   box.querySelectorAll(".wac-q button").forEach(b => b.addEventListener("click", () => send(b.textContent)));
@@ -407,7 +428,7 @@
   ta.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(ta.value); } });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !box.hidden) close(); });
   /* warm up the check after the page settles, so the first click already shows the right box */
-  setTimeout(check, 2500);
+  setTimeout(check, 1200);
 })();
 
 /* FAQ tabs */
