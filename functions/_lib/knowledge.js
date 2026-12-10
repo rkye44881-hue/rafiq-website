@@ -22,6 +22,7 @@ const OWNER_FACTS = `
 - A full day includes: we come to the guest; free water; a clean car; a punctual driver; the driver always waits outside each place.
 - Airport pickups: Cairo International Terminals 1, 2, 3 and the Seasonal Terminal; Sphinx Airport too. One-way airport transfer in a sedan = $30. VIP meet & assist inside the airport costs extra (price on request).
 - Tour guide: available on request; the guide's price depends on the language and is agreed in advance (never quote a guide price).
+- Drivers and explaining sites (owner rule): by Egyptian rules our drivers are NOT allowed to give explanations or tours inside sites; explaining is done only by a tour guide licensed by the state (available on request). Do not promise an English-speaking driver. Say it briefly: the driver communicates with the guest by WhatsApp or translation apps, knows Cairo and Egypt very well, and will make the day easy and enjoyable; for explanations at the sites we can arrange a licensed tour guide in the guest's language (price by language, agreed in advance). Keep this to 2 or 3 short sentences.
 - Islamic & Coptic Cairo short tour (4-5 hours) = $60.
 - Prices are always in US dollars. The guest may pay the equivalent in Egyptian pounds or riyals at the day's exchange rate.
 - Payment: cash at the end of the day (for multi-day trips: end of each day, mid-period or end of trip). Card/Visa is accepted at the end of the day with a 5% fee.
