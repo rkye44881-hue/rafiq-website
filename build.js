@@ -82,9 +82,10 @@ for (const lang of LANGS) {
     .concat(encTopics(content.encyclopedia[lang]).filter(t => t.text.length || t.id.indexOf("ch-") === 0).map(t => ({ t: t.title, c: t.ch, x: t.text.join(" "), u: "/" + lang + "/guide/#" + t.id, k: "e" })));
   fs.writeFileSync(path.join(OUT, "assets", "search-" + lang + ".json"), JSON.stringify(items));
 }
-fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT, "src/nav.js"), "utf8"));
+const clockCard = "\n" + fs.readFileSync(path.join(ROOT, "src/clock-card.js"), "utf8");   /* tap the Cairo clock: time + weather card (all pages) */
+fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT, "src/nav.js"), "utf8") + clockCard);
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
-  fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8"));
+  fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8") + clockCard);
 fs.cpSync(path.join(ROOT, "public"), OUT, { recursive: true });
 // Drivers control panel (fleet/README.md): served at /fleet/, not linked from the site
 fs.cpSync(path.join(ROOT, "fleet/dashboard"), path.join(OUT, "fleet"), { recursive: true });
@@ -155,3 +156,5 @@ if (content.settings.tidio_script && content.settings.tidio_enabled !== false) {
   }
 }
 console.log("Built " + LANGS.length + " pages into dist/");
+/* the website assistant reads the guide from functions/_lib/guide-data.js; rebuild it from the same content */
+require("./functions/_lib/make-guide.js").make().then(n => console.log("Assistant guide index: " + n + " items"));
