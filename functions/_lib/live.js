@@ -10,22 +10,28 @@ export function cairoNow() {
 
 export const asksWeather = text => WEATHER_WORDS.test(text);
 
-export async function cairoWeather() {
+export async function cairoWeatherData() {
   try {
     const r = await fetch("https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=30.04&lon=31.24", {
       headers: { "user-agent": "CairoVoyageAssistant/1.0 https://cairovoyage.com", accept: "application/json" },
       cf: { cacheTtl: 1800, cacheEverything: true }
     });
-    if (!r.ok) return "";
+    if (!r.ok) return null;
     const j = await r.json();
     const ts = (j.properties && j.properties.timeseries) || [];
-    if (!ts.length) return "";
+    if (!ts.length) return null;
     const now = ts[0].data;
     const temp = now.instant.details.air_temperature;
     const sky = (now.next_1_hours && now.next_1_hours.summary.symbol_code) || (now.next_6_hours && now.next_6_hours.summary.symbol_code) || "";
     const next24 = ts.slice(0, 24).map(t => t.data.instant.details.air_temperature);
     let rain = 0;
     ts.slice(0, 24).forEach(t => { const n = t.data.next_1_hours; if (n && n.details) rain += n.details.precipitation_amount || 0; });
-    return `Cairo weather now (live forecast, MET Norway): ${Math.round(temp)}°C, sky: ${sky.replace(/_/g, " ")}. Next 24 hours: low ${Math.round(Math.min(...next24))}°C, high ${Math.round(Math.max(...next24))}°C, expected rain ${rain.toFixed(1)} mm.`;
-  } catch (e) { return ""; }
+    return { temp: Math.round(temp), sky, low: Math.round(Math.min(...next24)), high: Math.round(Math.max(...next24)), rain: Math.round(rain * 10) / 10 };
+  } catch (e) { return null; }
+}
+
+export async function cairoWeather() {
+  const w = await cairoWeatherData();
+  if (!w) return "";
+  return `Cairo weather now (live forecast, MET Norway): ${w.temp}°C, sky: ${w.sky.replace(/_/g, " ")}. Next 24 hours: low ${w.low}°C, high ${w.high}°C, expected rain ${w.rain} mm.`;
 }
