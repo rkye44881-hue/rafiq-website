@@ -1947,3 +1947,25 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #s-plan{padding-block:40px 8px}
 #s-plan .sec-head{margin-bottom:28px}
 @media (max-width:600px){#s-services{padding-bottom:32px}#s-plan{padding-block:16px 0}#s-plan .sec-head{margin-bottom:20px}}
+
+/* ---------- reviews: a slow moving strip (light blue + pink), pauses on hover/touch ---------- */
+.mq{position:relative;overflow:hidden;margin-inline:calc(50% - 50vw);padding:10px 0 18px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-track{display:flex;width:max-content;animation:mqMove calc(var(--n) * 8s) linear infinite}
+.mq:hover .mq-track,.mq:focus-within .mq-track,.mq:active .mq-track{animation-play-state:paused}
+@keyframes mqMove{to{transform:translateX(-50%)}}
+.mq-card{flex:none;width:340px;margin:0 14px 0 0;display:grid;gap:12px;align-content:start;padding:20px;border-radius:22px;
+  background:linear-gradient(155deg,#EEF8FF,#FFF1F6);border:1.5px solid #fff;box-shadow:0 14px 30px -20px rgba(62,142,216,.55),0 6px 16px -12px rgba(217,70,127,.35);transition:transform .3s}
+.mq-card:hover{transform:translateY(-4px) rotate(-.4deg)}
+#site .mq-card{direction:ltr;text-align:left}
+#site.ar .mq-card{direction:rtl;text-align:right}
+.mq-top{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center}
+.mq-top .v2-ta-dots{grid-column:2;font-size:.8rem;line-height:1}
+.mq-av{grid-row:span 2;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:1.1rem;
+  background:linear-gradient(135deg,hsl(calc(205 + var(--h) * .1),70%,58%),hsl(calc(330 + var(--h) * .05),65%,60%));box-shadow:0 6px 14px -6px rgba(217,70,127,.6)}
+.mq-card figcaption{display:grid;gap:1px}
+.mq-card figcaption b{color:#1F2A44}.mq-card figcaption small{color:#6B7590;font-size:.8rem}
+.mq-card blockquote{margin:0;color:#34405C;line-height:1.75;font-size:.93rem}
+.mq-card blockquote::before{content:"“";display:block;font:700 2.4rem/0.6 Georgia,serif;color:#D9467F;opacity:.5;margin-bottom:4px}
+@media (max-width:600px){.mq-card{width:280px;padding:16px}.mq-track{animation-duration:calc(var(--n) * 6.5s)}}
+@media (prefers-reduced-motion:reduce){.mq{-webkit-mask-image:none;mask-image:none;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:0}.mq-track{animation:none}.mq-card[aria-hidden]{display:none}.mq-card{scroll-snap-align:start}}
