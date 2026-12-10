@@ -6,6 +6,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { systemPrompt } from "../_lib/knowledge.js";
 import { guideExcerpts } from "../_lib/guide-search.js";
+import { cairoNow, asksWeather, cairoWeather } from "../_lib/live.js";
 
 const LANGS = { ar: "Arabic", en: "English", fr: "French", de: "German", it: "Italian" };
 const MAX_TURNS = 12;        // only the last 12 messages are sent to Claude
@@ -74,13 +75,13 @@ export async function onRequestPost({ request, env }) {
   // add the matching parts of our own Cairo guide (searched with the guest's last two messages)
   const asked = messages.filter(m => m.role === "user").slice(-2).map(m => m.content).join("\n");
   const found = guideExcerpts(asked, lang);
-  if (found) {
-    const last = messages[messages.length - 1];
-    messages[messages.length - 1] = { role: "user", content: [
-      { type: "text", text: last.content },
-      { type: "text", text: "<guide_excerpts>\n" + found + "\n</guide_excerpts>" }
-    ] };
-  }
+  // live facts for this message: Cairo time always, weather only when asked
+  const lastText = messages[messages.length - 1].content;
+  let live = "Cairo local date and time now: " + cairoNow() + ".";
+  if (asksWeather(lastText)) { const w = await cairoWeather(); live += "\n" + (w || "Live weather is not available right now."); }
+  const extra = [{ type: "text", text: "<live_info>\n" + live + "\n</live_info>" }];
+  if (found) extra.push({ type: "text", text: "<guide_excerpts>\n" + found + "\n</guide_excerpts>" });
+  messages[messages.length - 1] = { role: "user", content: [{ type: "text", text: lastText }, ...extra] };
 
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 45e3 });
   const today = new Date().toISOString().slice(0, 10);
