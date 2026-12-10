@@ -226,6 +226,30 @@ function siteHeader(lang, c, pagePath, extra) {
   return '<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/" aria-label="' + esc(ar ? set.brand_ar : set.brand_latin) + '">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a>' + cairoClock(lang)
     + '<nav class="nav" id="nav">' + navHead + navM + list + '<div class="nav-langs">' + langs + '</div></nav>' + langs + (extra || "") + menuButton(L) + '</div></header><script src="/assets/nav.js?v=' + c.version + '" defer></script>';
 }
+/* "Draw your day": a schematic Cairo map; visitors tap places in order, see the route and a rough time,
+   then send the plan on WhatsApp. x/y sit on a 600x420 grid, h = hours spent at the stop. */
+const PLAN_STOPS = [
+  { id: "air", x: 548, y: 62, h: 0.5, n: ["مطار القاهرة", "Cairo Airport", "Aéroport du Caire", "Flughafen Kairo", "Aeroporto del Cairo"] },
+  { id: "khan", x: 452, y: 176, h: 2, n: ["خان الخليلي", "Khan el-Khalili", "Khan el-Khalili", "Khan el-Khalili", "Khan el-Khalili"] },
+  { id: "azh", x: 506, y: 236, h: 1, n: ["حديقة الأزهر", "Al-Azhar Park", "Parc Al-Azhar", "Al-Azhar-Park", "Parco Al-Azhar"] },
+  { id: "cit", x: 432, y: 270, h: 1.5, n: ["قلعة صلاح الدين", "The Citadel", "La Citadelle", "Zitadelle", "Cittadella"] },
+  { id: "tah", x: 352, y: 158, h: 2, up: 1, n: ["المتحف المصري", "Egyptian Museum", "Musée égyptien", "Ägyptisches Museum", "Museo Egizio"] },
+  { id: "tow", x: 262, y: 112, h: 1, up: 1, n: ["برج القاهرة", "Cairo Tower", "Tour du Caire", "Kairoer Turm", "Torre del Cairo"] },
+  { id: "fel", x: 300, y: 214, h: 1, n: ["فلوكة في النيل", "Nile felucca", "Felouque sur le Nil", "Feluke auf dem Nil", "Feluca sul Nilo"] },
+  { id: "cop", x: 338, y: 290, h: 1.5, n: ["القاهرة القبطية", "Coptic Cairo", "Le Caire copte", "Koptisches Kairo", "Cairo copta"] },
+  { id: "nmec", x: 372, y: 340, h: 1.5, n: ["متحف الحضارة", "Civilization Museum", "Musée de la Civilisation", "Museum der Zivilisation", "Museo della Civiltà"] },
+  { id: "gem", x: 168, y: 214, h: 3, n: ["المتحف الكبير", "Grand Egyptian Museum", "Grand Musée égyptien", "Großes Ägypt. Museum", "Grande Museo Egizio"] },
+  { id: "pyr", x: 100, y: 276, h: 3, n: ["الأهرامات وأبو الهول", "Pyramids & Sphinx", "Pyramides et Sphinx", "Pyramiden & Sphinx", "Piramidi e Sfinge"] },
+  { id: "saq", x: 150, y: 372, h: 2, n: ["سقارة", "Saqqara", "Saqqarah", "Sakkara", "Saqqara"] }
+];
+const PLAN_UI = {
+  ar: { eyebrow: "خطط بنفسك", head: "ارسم يومك *على الخريطة*", intro: "اضغط على الأماكن التي تريد زيارتها بالترتيب، ونرسم لك الطريق ونحسب الوقت تقريبًا. بعدها أرسل خطتك لنا على واتساب.", plan: "خطتك", empty: "اختر أول مكان من الخريطة.", total: "الوقت التقريبي", hr: "ساعة", hrs: "ساعات", fits: "يكفيه يوم واحد مع السائق (10 ساعات).", over: "أطول من 10 ساعات: نقترح تقسيمه على يومين أو إضافة ساعات.", price: "اليوم مع السائق والسيارة يبدأ من ${p}", send: "أرسل خطتي على واتساب", reset: "ابدأ من جديد", remove: "إزالة", msg: "مرحبًا، أريد هذا اليوم معكم:", time: "الوقت التقريبي:", note: "الأوقات تقريبية وتتغير مع الزحام، والسائق يرتب معك الأنسب.", nile: "النيل" },
+  en: { eyebrow: "Plan it yourself", head: "Draw your day *on the map*", intro: "Tap the places you want to see, in your order. We draw the route and give you a rough time, then you send the plan to us on WhatsApp.", plan: "Your plan", empty: "Pick your first stop on the map.", total: "Rough time", hr: "hour", hrs: "hours", fits: "Fits in one day with a driver (10 hours).", over: "Longer than 10 hours: we suggest two days or extra hours.", price: "A day with car and driver starts at ${p}", send: "Send my plan on WhatsApp", reset: "Start again", remove: "Remove", msg: "Hello, I'd like this day with you:", time: "Rough time:", note: "Times are rough and change with traffic; your driver will suggest the best order.", nile: "Nile" },
+  fr: { eyebrow: "Planifiez vous-même", head: "Dessinez votre journée *sur la carte*", intro: "Touchez les lieux à visiter, dans votre ordre. Nous traçons l'itinéraire et estimons la durée, puis vous nous envoyez le plan sur WhatsApp.", plan: "Votre plan", empty: "Choisissez votre premier arrêt sur la carte.", total: "Durée estimée", hr: "heure", hrs: "heures", fits: "Tient en une journée avec chauffeur (10 heures).", over: "Plus de 10 heures : nous conseillons deux jours ou des heures en plus.", price: "La journée avec voiture et chauffeur dès ${p}", send: "Envoyer mon plan sur WhatsApp", reset: "Recommencer", remove: "Retirer", msg: "Bonjour, je voudrais cette journée avec vous :", time: "Durée estimée :", note: "Les durées sont indicatives et dépendent de la circulation ; votre chauffeur proposera le meilleur ordre.", nile: "Nil" },
+  de: { eyebrow: "Selbst planen", head: "Zeichnen Sie Ihren Tag *auf der Karte*", intro: "Tippen Sie die Orte in Ihrer Reihenfolge an. Wir zeichnen die Route und schätzen die Zeit, dann schicken Sie uns den Plan per WhatsApp.", plan: "Ihr Plan", empty: "Wählen Sie den ersten Halt auf der Karte.", total: "Ungefähre Dauer", hr: "Stunde", hrs: "Stunden", fits: "Passt in einen Tag mit Fahrer (10 Stunden).", over: "Länger als 10 Stunden: wir empfehlen zwei Tage oder Extrastunden.", price: "Ein Tag mit Auto und Fahrer ab ${p}", send: "Plan per WhatsApp senden", reset: "Neu beginnen", remove: "Entfernen", msg: "Hallo, ich möchte diesen Tag mit Ihnen:", time: "Ungefähre Dauer:", note: "Die Zeiten sind Schätzungen und hängen vom Verkehr ab; Ihr Fahrer schlägt die beste Reihenfolge vor.", nile: "Nil" },
+  it: { eyebrow: "Pianifica tu", head: "Disegna la tua giornata *sulla mappa*", intro: "Tocca i luoghi da visitare, nel tuo ordine. Disegniamo il percorso e stimiamo il tempo, poi ci invii il piano su WhatsApp.", plan: "Il tuo piano", empty: "Scegli la prima tappa sulla mappa.", total: "Tempo stimato", hr: "ora", hrs: "ore", fits: "Sta in una giornata con autista (10 ore).", over: "Più di 10 ore: consigliamo due giorni o ore extra.", price: "La giornata con auto e autista da ${p}", send: "Invia il mio piano su WhatsApp", reset: "Ricomincia", remove: "Rimuovi", msg: "Ciao, vorrei questa giornata con voi:", time: "Tempo stimato:", note: "I tempi sono indicativi e cambiano col traffico; l'autista ti proporrà l'ordine migliore.", nile: "Nilo" }
+};
+const PLAN_LANGS = ["ar", "en", "fr", "de", "it"];
 /* "Video of the week" (Arabic and English home pages only). The newest video whose start date has come is shown;
    once the list runs out it keeps cycling through the same videos every interval_days.
    The same rule runs in the browser (client.js), so the page stays right between builds. */
@@ -434,6 +458,29 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
 
   const weeklyList = (lang === "ar" || lang === "en") ? ((c.weekly || {}).videos || []).filter(v => v.visible !== false && v.lang === lang && v.start && v.video).sort((a, b) => a.start < b.start ? -1 : 1) : [];
   const weeklyNow = pickWeekly(weeklyList, cairoToday(), (c.weekly || {}).interval_days);
+  const planSec = () => {
+    const P = PLAN_UI[lang]; if (!P) return "";
+    const li = PLAN_LANGS.indexOf(lang);
+    const pr = (((c.prices || {})[lang] || {}).rows_hourly || []).map(r => parseInt(String(r[1]).replace(/\D/g, ""), 10)).filter(n => n > 0);
+    const from = pr.length ? Math.min.apply(null, pr) : 70;
+    const stops = PLAN_STOPS.map(s => ({ id: s.id, x: s.x, y: s.y, h: s.h, up: s.up, n: s.n[li] }));
+    const ui = { plan: P.plan, empty: P.empty, total: P.total, hr: P.hr, hrs: P.hrs, fits: P.fits, over: P.over, remove: P.remove, msg: P.msg, time: P.time, wa: waLink(set.whatsapp, "") };
+    return '<section class="sec pl-sec" id="s-plan" data-stops="' + esc(JSON.stringify(stops)) + '" data-ui="' + esc(JSON.stringify(ui)) + '"><div class="wrap">' + secHead({ eyebrow: P.eyebrow, title: P.head, intro: P.intro })
+      + '<div class="pl-box"><div class="pl-map"><svg class="pl-bg" viewBox="0 0 600 420" preserveAspectRatio="none" aria-hidden="true">'
+      + '<defs><linearGradient id="plg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4F3FF"/><stop offset="1" stop-color="#FFE6EF"/></linearGradient></defs>'
+      + '<rect width="600" height="420" fill="url(#plg)"/><path d="M0 300 Q60 250 120 240 L210 228" class="pl-desert"/>'
+      + '<path class="pl-nile" d="M286 -10 C270 60 300 100 284 150 C270 200 318 230 306 280 C296 330 320 380 312 430"/>'
+      + '<ellipse cx="282" cy="132" rx="9" ry="30" class="pl-isle"/><text x="320" y="410" class="pl-nl">' + esc(P.nile) + '</text>'
+      + '<path class="pl-road" d="M548 62 L452 176 L352 158 L262 112 M352 158 L300 214 L168 214 L100 276 M432 270 L338 290 L372 340 M452 176 L506 236 L432 270 M100 276 L150 372"/>'
+      + '<polyline class="pl-route" points=""/></svg>'
+      + '<svg class="pl-car" viewBox="0 0 200 110" aria-hidden="true"><path d="M18 70 Q16 50 34 46 L58 22 Q64 16 74 16 H140 Q150 16 156 24 L176 46 Q190 50 190 66 V80 Q190 86 184 86 H24 Q18 86 18 80Z" fill="#F48FB8" stroke="#1F2A44" stroke-width="6"/><path d="M66 26 H104 V46 H50Z M112 26 H140 Q146 26 150 32 L162 46 H112Z" fill="#DDF0FF" stroke="#1F2A44" stroke-width="5"/><circle cx="56" cy="86" r="17" fill="#1F2A44"/><circle cx="148" cy="86" r="17" fill="#1F2A44"/></svg>'
+      + stops.map(s => '<button type="button" class="pl-pin' + (s.up ? ' up' : '') + '" data-id="' + s.id + '" aria-pressed="false" style="left:' + (s.x / 6).toFixed(2) + '%;top:' + (s.y / 4.2).toFixed(2) + '%"><span class="pl-dot"></span><span class="pl-lb">' + esc(s.n) + '</span></button>').join("")
+      + '</div><div class="pl-panel"><h3>' + esc(P.plan) + '</h3><ol class="pl-list"><li class="pl-empty">' + esc(P.empty) + '</li></ol>'
+      + '<div class="pl-sum" hidden><span class="pl-t"></span><span class="pl-fit"></span></div>'
+      + '<p class="pl-price">' + esc(P.price.replace("{p}", from)) + '</p>'
+      + '<a class="pl-send" href="' + waLink(set.whatsapp, P.msg) + '" target="_blank" rel="noopener" aria-disabled="true">' + ic("chat") + esc(P.send) + '</a>'
+      + '<button type="button" class="pl-reset">' + esc(P.reset) + '</button><p class="pl-note">' + esc(P.note) + '</p></div></div></div></section>';
+  };
   const weeklySec = () => {
     if (!weeklyNow) return "";
     const W = WEEKLY_UI[lang], v = weeklyNow;
@@ -446,7 +493,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
       + '<a class="v2-btn gold" target="_blank" rel="noopener" href="' + wa(W.msg) + '">' + ic("chat") + esc(W.cta) + '</a> <a class="wv-all" href="/' + lang + '/videos/">' + esc(W.all) + (ar ? ' &larr;' : ' &rarr;') + '</a></div></div></div></section>';
   };
   const servicesSec = () => '<section class="sec" id="s-services"><div class="wrap">' + secHead(X.sections.services) + '<div class="svc-cards">'
-    + services.map(s => '<article class="svc-card' + (s.id === "yourday" ? " feat" : "") + '"><div class="svc-ph"><img src="' + ({ yourday: "/media/cards/car-jetour-t2.webp", driver: "/media/cards/car-geely-okavango.webp", airport: "/media/cards/car-hyundai-h1.webp", tours: "/media/cards/tour-giza-pyramids-night.webp", intercity: "/media/cards/tour-alexandria-qaitbay.webp" }[s.id] || "/media/hero-jetour-black.webp") + '" alt="" loading="lazy"></div><div class="ic">' + ic(SVC_ICONS[s.id] || "car") + '</div><h3>' + esc(s["title_" + lang]) + '</h3><p>' + esc(s["desc_" + lang]) + '</p><ul>' + (s["points_" + lang] || []).map(p => '<li>' + esc(p) + '</li>').join("") + '</ul>' + (s.id === "driver" ? '<a class="svc-more" href="/' + lang + '/private-driver-cairo/">' + DRIVER_LINK[lang] + '</a>' : '') + '<a class="go" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", s["title_" + lang])) + '">' + esc(L.serviceLink) + arrow + '</a></article>').join("")
+    + services.map(s => '<article class="svc-card' + (s.id === "yourday" ? " feat pk" : "") + '">' + (s.id === "yourday" ? '<span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span>' : '') + '<div class="svc-ph"><img src="' + ({ yourday: "/media/cards/car-jetour-t2.webp", driver: "/media/cards/car-geely-okavango.webp", airport: "/media/cards/car-hyundai-h1.webp", tours: "/media/cards/tour-giza-pyramids-night.webp", intercity: "/media/cards/tour-alexandria-qaitbay.webp" }[s.id] || "/media/hero-jetour-black.webp") + '" alt="" loading="lazy">' + (s.id === "yourday" ? '<div class="road" aria-hidden="true"></div><svg class="pk-car" aria-hidden="true" viewBox="0 0 200 110"><path d="M18 70 Q16 50 34 46 L58 22 Q64 16 74 16 H140 Q150 16 156 24 L176 46 Q190 50 190 66 V80 Q190 86 184 86 H24 Q18 86 18 80Z" fill="#F48FB8" stroke="#1F2A44" stroke-width="5"/><path d="M66 26 H104 V46 H50Z M112 26 H140 Q146 26 150 32 L162 46 H112Z" fill="#DDF0FF" stroke="#1F2A44" stroke-width="4"/><circle cx="56" cy="86" r="17" fill="#1F2A44"/><circle cx="148" cy="86" r="17" fill="#1F2A44"/></svg>' : '') + '</div><div class="ic">' + ic(SVC_ICONS[s.id] || "car") + '</div><h3>' + esc(s["title_" + lang]) + '</h3><p>' + esc(s["desc_" + lang]) + '</p><ul>' + (s["points_" + lang] || []).map(p => '<li>' + esc(p) + '</li>').join("") + '</ul>' + (s.id === "driver" ? '<a class="svc-more" href="/' + lang + '/private-driver-cairo/">' + DRIVER_LINK[lang] + '</a>' : '') + '<a class="go" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", s["title_" + lang])) + '">' + esc(L.serviceLink) + arrow + '</a></article>').join("")
     + '</div></div></section>';
 
   const cities = () => '<section class="sec dark-band" id="s-cities"><div class="wrap">' + secHead(X.sections.cities) + '<div class="cities">'
@@ -597,7 +644,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
 
   const body = offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + weeklySec() + v2Fleet() + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
+    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + planSec() + weeklySec() + v2Fleet() + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + (!sahel && !offersPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
