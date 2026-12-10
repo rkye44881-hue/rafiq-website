@@ -83,9 +83,10 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, "assets", "search-" + lang + ".json"), JSON.stringify(items));
 }
 const clockCard = "\n" + fs.readFileSync(path.join(ROOT, "src/clock-card.js"), "utf8");   /* tap the Cairo clock: time + weather card (all pages) */
-fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT, "src/nav.js"), "utf8") + clockCard);
+const calcJs = fs.readFileSync(path.join(ROOT, "src/calc.js"), "utf8");   /* price calculator (home + prices pages) */
+fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT, "src/nav.js"), "utf8") + clockCard + calcJs);
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
-  fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8") + clockCard);
+  fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8") + clockCard + calcJs);
 fs.cpSync(path.join(ROOT, "public"), OUT, { recursive: true });
 // Drivers control panel (fleet/README.md): served at /fleet/, not linked from the site
 fs.cpSync(path.join(ROOT, "fleet/dashboard"), path.join(OUT, "fleet"), { recursive: true });
