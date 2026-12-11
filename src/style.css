@@ -2130,3 +2130,53 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #s-faq{padding-top:64px !important}
 @media (max-width:600px){#s-faq{padding-top:40px !important}}
 #site .faq-grid .sec-head p:not(.eyebrow){color:#3A4A4F;font-size:1rem}
+
+/* ---------- art: line drawing, Cairo sky, hieroglyph name, mashrabiya ---------- */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.art-line{max-width:1200px;margin:0 auto;padding:8px 16px 0;color:#B8893A}
+.art-line svg{display:block;width:100%;height:auto;max-height:150px;overflow:visible}
+.art-line path{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke}
+.art-line.drawn path{transition:stroke-dashoffset 1.6s cubic-bezier(.45,.05,.2,1);transition-delay:calc(var(--i) * 70ms);stroke-dashoffset:0}
+.art-line.art-end{margin-top:24px}
+@media (max-width:600px){.art-line{padding-inline:8px}.art-line path{stroke-width:1.3}}
+
+.v2-hero{position:relative;isolation:isolate}
+.v2-hero > .v2-frame{position:relative;z-index:1}
+.sky{position:absolute;inset:0 0 auto 0;height:78%;z-index:0;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+.sky.on{opacity:1}
+.sky[data-sky="dawn"]{background:linear-gradient(180deg,rgba(255,196,170,.55),rgba(255,226,200,.25) 45%,rgba(247,245,239,0))}
+.sky[data-sky="day"]{background:linear-gradient(180deg,rgba(160,208,238,.45),rgba(205,230,245,.2) 45%,rgba(247,245,239,0))}
+.sky[data-sky="golden"]{background:linear-gradient(180deg,rgba(246,200,110,.5),rgba(250,224,170,.22) 45%,rgba(247,245,239,0))}
+.sky[data-sky="sunset"]{background:linear-gradient(180deg,rgba(236,130,110,.5),rgba(246,180,150,.28) 40%,rgba(247,245,239,0))}
+.sky[data-sky="night"]{background:linear-gradient(180deg,rgba(28,44,84,.42),rgba(60,78,120,.18) 45%,rgba(247,245,239,0))}
+.sky-sun,.sky-moon{position:absolute;top:26px;inset-inline-start:35%;width:56px;height:56px;border-radius:50%;opacity:0;transform:translateX(-50%)}
+@media (max-width:900px){.sky-sun,.sky-moon{inset-inline-start:auto;inset-inline-end:18px;transform:none;top:18px}.sky-sun{animation:none}}
+.sky[data-sky="dawn"] .sky-sun,.sky[data-sky="day"] .sky-sun,.sky[data-sky="golden"] .sky-sun,.sky[data-sky="sunset"] .sky-sun{opacity:1}
+.sky-sun{background:radial-gradient(circle,#FFE9A8 0 38%,rgba(255,214,120,.55) 40%,rgba(255,214,120,0) 70%);animation:skyGlow 6s ease-in-out infinite}
+.sky[data-sky="sunset"] .sky-sun{top:auto;bottom:14%;background:radial-gradient(circle,#FFB27A 0 38%,rgba(240,120,90,.5) 40%,rgba(240,120,90,0) 70%)}
+.sky[data-sky="dawn"] .sky-sun{top:auto;bottom:22%}
+.sky[data-sky="night"] .sky-moon{opacity:1;width:40px;height:40px;background:transparent;box-shadow:inset -10px 4px 0 0 #F3E3B8;filter:drop-shadow(0 0 8px rgba(243,227,184,.6))}
+.sky-stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:#F6E7C1;transform:scale(var(--s));animation:skyTwinkle 3.2s var(--d) ease-in-out infinite}
+@keyframes skyTwinkle{50%{opacity:.25}}
+@keyframes skyGlow{50%{transform:translateX(-50%) scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.sky-sun,.sky-stars i{animation:none}}
+
+.hg-sec{position:relative}
+.hg-box{max-width:760px;margin:0 auto;display:grid;justify-items:center;gap:18px;text-align:center}
+.hg-in input{width:min(420px,86vw);min-height:50px;padding:10px 22px;border-radius:999px;border:1.5px solid #DCCBB2;background:#fff;font:inherit;font-size:1.05rem;text-align:center;color:#103F49}
+.hg-in input:focus{outline:none;border-color:#B8893A;box-shadow:0 0 0 4px rgba(184,137,58,.18)}
+.hg-cart{position:relative;display:grid;justify-items:center;gap:10px;padding:26px 46px;min-width:220px;max-width:100%;border:3px solid #B8893A;border-radius:999px;background:linear-gradient(180deg,#FFFDF8,#F6EEDF);box-shadow:0 18px 40px -26px rgba(16,63,73,.45),inset 0 0 0 6px rgba(184,137,58,.12)}
+.hg-cart::after{content:"";position:absolute;inset-block:14px;right:-14px;width:3px;border-radius:3px;background:#B8893A}
+.hg-glyphs{font-family:Hiero,'Noto Sans Egyptian Hieroglyphs',serif;font-size:clamp(2rem,6vw,3.2rem);line-height:1.2;color:#103F49;letter-spacing:.06em;direction:ltr;word-break:break-all}
+.hg-name{margin:0;font-weight:700;color:#42766F;font-size:.95rem}
+.hg-save{min-height:44px;padding:10px 24px;border-radius:999px;border:0;cursor:pointer;font:inherit;font-weight:700;color:#fff;background:linear-gradient(90deg,#3E8ED8,#D9467F);box-shadow:0 10px 22px -10px rgba(217,70,127,.7)}
+.hg-note{margin:0;font-size:.8rem;color:#6B7590}
+
+/* mashrabiya: a faint lattice behind a few sections, with a slow soft shine */
+#s-reviews,#s-faq,#s-hiero{position:relative;isolation:isolate}
+#s-reviews::before,#s-faq::before,#s-hiero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23103F49' stroke-width='1.2'%3E%3Cpath d='M28 4l7 17 17 7-17 7-7 17-7-17-17-7 17-7z'/%3E%3Cpath d='M13 13h30v30H13z' transform='rotate(45 28 28)'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 0l8 8M56 0l-8 8M0 56l8-8M56 56l-8-8'/%3E%3C/g%3E%3C/svg%3E");background-size:56px 56px;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent)}
+#s-reviews::after,#s-faq::after,#s-hiero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(246,226,180,.35) 50%,transparent 60%);background-size:250% 100%;background-position:120% 0;animation:mshShine 11s ease-in-out infinite}
+@keyframes mshShine{60%,100%{background-position:-20% 0}}
+@media (prefers-reduced-motion:reduce){#s-reviews::after,#s-faq::after,#s-hiero::after{animation:none;opacity:0}}
