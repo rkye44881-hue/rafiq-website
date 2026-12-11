@@ -192,4 +192,4 @@ body.lo{overflow-x:clip;max-width:100%;position:relative}
 .lo-top{max-width:100%;box-sizing:border-box}
 .lo-brand{min-width:0;flex-shrink:1}.lo-lang,.lo-wa{flex-shrink:0}
 main,section,footer,.lo-ticker,.lo-hero{max-width:100%;overflow-x:clip}
-@media (max-width:440px){.lo-bt{display:none}.lo-top{gap:6px;padding:10px 10px}.lo-lang{gap:0}.lo-lang a{min-width:26px}}
+@media (max-width:440px){.lo-top{gap:6px;padding:10px 10px}.lo-brand{gap:6px;font-size:.8rem}.lo-logo{width:26px;height:26px}.lo-lang{gap:0}.lo-lang a{min-width:23px;font-size:.68rem}.lo-wa{padding:6px 10px;font-size:.74rem}}
