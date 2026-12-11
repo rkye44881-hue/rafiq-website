@@ -1,5 +1,18 @@
 [
   {
+    "n": "Flavio Carvalho",
+    "loc": null,
+    "d": "2026-12",
+    "src": "google",
+    "t": {
+      "ar": "كان محمد سائقًا لطيفًا. لقد سهّل عمله يومنا كثيرًا.",
+      "en": "Mohammed was a pleasant driver. Our day was so much easier due to his job.",
+      "fr": "Mohammed était un chauffeur agréable. Grâce à lui, notre journée a été bien plus facile.",
+      "de": "Mohammed war ein angenehmer Fahrer. Dank ihm war unser Tag viel einfacher.",
+      "it": "Mohammed è stato un autista piacevole. Grazie a lui la nostra giornata è stata molto più semplice."
+    }
+  },
+  {
     "n": "Debbie M",
     "loc": null,
     "d": "2026-11",
@@ -159,6 +172,123 @@
       "fr": "Ma première visite en Égypte, inoubliable avec Abu Khalid. Merci sincèrement pour l'accueil et l'attention pendant mes premières vacances au Caire.",
       "de": "Mein erster Besuch in Ägypten, unvergesslich mit Abu Khalid. Herzlichen Dank für den Empfang und die Betreuung in meinem ersten Urlaub in Kairo.",
       "it": "La mia prima visita in Egitto, indimenticabile con Abu Khalid. Grazie di cuore per l'accoglienza e la cura durante la mia prima vacanza al Cairo."
+    }
+  },
+  {
+    "n": "عبدالله الحربي",
+    "loc": null,
+    "d": "2022-01",
+    "src": "x",
+    "t": {
+      "ar": "أول مرة أنزل مصر وأبو خالد ما قصّر معي. نصيحة: لو أول مرة تنزل مصر راح تحبها مع أبو خالد، ولو مو أول مرة بتشوفها بشكل ثاني. بصراحة الرجل أمين وواضح، وتضمن إنك تقضي إجازتك وأنت مرتاح معاه.",
+      "en": "My first time in Egypt and Abu Khalid did everything for me. Tip: if it's your first visit you'll love Egypt with Abu Khalid, and if it isn't, you'll see it differently. Honestly, he is trustworthy and straightforward, and you can be sure of a relaxed holiday with him.",
+      "fr": "Ma première fois en Égypte et Abu Khalid s'est occupé de tout. Conseil : si c'est votre première visite, vous aimerez l'Égypte avec lui, et sinon, vous la verrez autrement. Honnêtement, il est fiable et transparent : vacances détendues garanties.",
+      "de": "Mein erstes Mal in Ägypten, und Abu Khalid hat sich um alles gekümmert. Tipp: Beim ersten Besuch werden Sie Ägypten mit ihm lieben, und sonst sehen Sie es mit anderen Augen. Ehrlich, zuverlässig und klar – ein entspannter Urlaub ist garantiert.",
+      "it": "Prima volta in Egitto e Abu Khalid si è occupato di tutto. Consiglio: se è la tua prima volta amerai l'Egitto con lui, altrimenti lo vedrai in modo diverso. Onesto e chiaro: vacanza rilassata garantita."
+    }
+  },
+  {
+    "n": "أنفال الغريب",
+    "loc": null,
+    "d": "2020-02",
+    "src": "x",
+    "t": {
+      "ar": "أقوى وأحسن سايق بمصر، ثقة وأمان ودمه خفيف.",
+      "en": "The best driver in Egypt: trustworthy, safe and great fun.",
+      "fr": "Le meilleur chauffeur d'Égypte : fiable, rassurant et plein d'humour.",
+      "de": "Der beste Fahrer in Ägypten: vertrauenswürdig, sicher und mit viel Humor.",
+      "it": "Il miglior autista d'Egitto: affidabile, sicuro e simpaticissimo."
+    }
+  },
+  {
+    "n": "Dr. Maher Idris",
+    "loc": null,
+    "d": "2020-02",
+    "src": "x",
+    "t": {
+      "ar": "انتهيت للتو من رحلتي للقاهرة مع سائق وسيارة من عند أبو خالد، والشهادة لله الرجل صادق وأمين خصوصًا في تسعيرته. السيارة اللي أرسلها لي كما وصف جديدة ونظيفة جدًا، والسائق محترم جدًا وخدوم جدًا. أوصي بشدة بالتعامل معه.",
+      "en": "I've just finished my trip to Cairo with a driver and car from Abu Khalid. Honestly, he is truthful and trustworthy, especially with his prices. The car he sent was exactly as described, new and very clean, and the driver was very respectful and helpful. I strongly recommend him.",
+      "fr": "Je viens de terminer mon voyage au Caire avec un chauffeur et une voiture d'Abu Khalid. Honnêtement, c'est un homme sincère et digne de confiance, surtout pour ses prix. La voiture était exactement comme décrite, neuve et très propre, et le chauffeur très respectueux et serviable. Je le recommande vivement.",
+      "de": "Ich habe gerade meine Reise nach Kairo mit Fahrer und Auto von Abu Khalid beendet. Ehrlich gesagt: ein aufrichtiger, vertrauenswürdiger Mann, gerade bei den Preisen. Das Auto war genau wie beschrieben, neu und sehr sauber, und der Fahrer sehr respektvoll und hilfsbereit. Sehr zu empfehlen.",
+      "it": "Ho appena concluso il mio viaggio al Cairo con autista e auto di Abu Khalid. Sinceramente è un uomo onesto e affidabile, soprattutto nei prezzi. L'auto era esattamente come descritta, nuova e pulitissima, e l'autista molto rispettoso e disponibile. Lo consiglio vivamente."
+    }
+  },
+  {
+    "n": "ياسمين",
+    "loc": null,
+    "d": "2020-01",
+    "src": "x",
+    "t": {
+      "ar": "سواق ومرشد سياحي راقٍ جدًا ومحترم، وما يقصّر معاك بأي حاجة نفسك تشوفها وتزورها، وينصحك بأفضل الأماكن الراقية والممتعة. خلّصنا معاه أفضل رحلة.",
+      "en": "A very classy, respectful driver and guide. He does everything to show you whatever you want to see and recommends the best, most enjoyable places. We had our best trip with him.",
+      "fr": "Un chauffeur-guide très distingué et respectueux. Il fait tout pour vous montrer ce que vous voulez voir et conseille les meilleurs endroits. Notre plus beau voyage.",
+      "de": "Ein sehr stilvoller, respektvoller Fahrer und Guide. Er zeigt Ihnen alles, was Sie sehen möchten, und empfiehlt die schönsten Orte. Unsere beste Reise.",
+      "it": "Un autista e guida molto raffinato e rispettoso. Fa di tutto per mostrarti ciò che vuoi vedere e consiglia i posti migliori. Il nostro viaggio più bello."
+    }
+  },
+  {
+    "n": "Ar_shm",
+    "loc": null,
+    "d": "2019-12",
+    "src": "x",
+    "t": {
+      "ar": "أبو خالد نعم الرجل والله، استمتعت بزيارة مصر معاه 6 أيام لا تُنسى. أنصح بالتعامل معاه، أمين وزكرت وفلاوي بعد.",
+      "en": "Abu Khalid is a wonderful man. I enjoyed six unforgettable days in Egypt with him. I recommend him: honest, generous and great company.",
+      "fr": "Abu Khalid est un homme formidable. Six jours inoubliables en Égypte avec lui. Je le recommande : honnête, généreux et de très bonne compagnie.",
+      "de": "Abu Khalid ist ein wunderbarer Mensch. Sechs unvergessliche Tage in Ägypten mit ihm. Sehr zu empfehlen: ehrlich, großzügig und tolle Gesellschaft.",
+      "it": "Abu Khalid è un uomo straordinario. Sei giorni indimenticabili in Egitto con lui. Lo consiglio: onesto, generoso e di ottima compagnia."
+    }
+  },
+  {
+    "n": "FAz",
+    "loc": null,
+    "d": "2019-11",
+    "src": "x",
+    "t": {
+      "ar": "والله العظيم من أجمل الرحلات لي بمصر مع السواق أبو خالد، راجل قمة الأخلاق والنصح، وخبرة كبيرة بالأماكن السياحية، والصراحة يجيب لك أفضل الأسعار.",
+      "en": "Truly one of my most beautiful trips to Egypt, with driver Abu Khalid: a man of great character who gives honest advice, knows the sights very well and gets you the best prices.",
+      "fr": "Sincèrement, l'un de mes plus beaux voyages en Égypte, avec le chauffeur Abu Khalid : un homme de grande valeur, de bon conseil, qui connaît très bien les sites et obtient les meilleurs prix.",
+      "de": "Ehrlich eine meiner schönsten Reisen nach Ägypten, mit Fahrer Abu Khalid: ein Mann mit Charakter und gutem Rat, der die Sehenswürdigkeiten bestens kennt und die besten Preise holt.",
+      "it": "Davvero uno dei miei viaggi più belli in Egitto, con l'autista Abu Khalid: un uomo di grande valore e buon consiglio, conosce benissimo i luoghi e trova i prezzi migliori."
+    }
+  },
+  {
+    "n": "تركي الزهراني",
+    "loc": null,
+    "d": "2019-10",
+    "src": "x",
+    "t": {
+      "ar": "شكرًا جزيلًا لك يا أبو خالد على هذه الرحلة الجميلة. للأمانة كنت متخوّف شوي من السفر لمصر، لكن بعد هذا الرجل راح أزور مصر أكثر من مرة. حتى إنه انتظرني خارج المطار حتى تأكد إني ركبت الطيارة.",
+      "en": "Thank you so much, Abu Khalid, for this lovely trip. To be honest I was a bit nervous about travelling to Egypt, but after this man I'll visit Egypt again and again. He even waited outside the airport until he was sure I had boarded my plane.",
+      "fr": "Merci infiniment, Abu Khalid, pour ce beau voyage. J'avoue que j'appréhendais un peu l'Égypte, mais grâce à lui j'y reviendrai plusieurs fois. Il a même attendu devant l'aéroport jusqu'à être sûr que j'avais embarqué.",
+      "de": "Vielen Dank, Abu Khalid, für diese schöne Reise. Ehrlich gesagt hatte ich etwas Bedenken vor Ägypten, aber nach ihm komme ich immer wieder. Er hat sogar vor dem Flughafen gewartet, bis er sicher war, dass ich im Flugzeug saß.",
+      "it": "Grazie mille, Abu Khalid, per questo bel viaggio. A dire il vero ero un po' preoccupato di andare in Egitto, ma dopo di lui ci tornerò più volte. Ha perfino aspettato fuori dall'aeroporto finché non era sicuro che fossi salito sull'aereo."
+    }
+  },
+  {
+    "n": "علي القرني",
+    "loc": null,
+    "d": "2019-07",
+    "src": "x",
+    "t": {
+      "ar": "تعاملت مع أبو خالد في القاهرة لمدة خمسة أيام تقريبًا، والشهادة لله: دقيق في مواعيده، سيارته جديدة ونظيفة من الداخل والخارج، رجل محترم ومؤدب، إنسان بشوش ومبتسم، واضح وصريح. أنصح بالتعامل معاه.",
+      "en": "I spent about five days in Cairo with Abu Khalid, and honestly: always on time, a new car clean inside and out, a respectful, polite man, cheerful and smiling, clear and straightforward. I recommend him.",
+      "fr": "Environ cinq jours au Caire avec Abu Khalid, et honnêtement : toujours ponctuel, voiture neuve et propre dedans comme dehors, homme respectueux et poli, souriant, clair et franc. Je le recommande.",
+      "de": "Etwa fünf Tage in Kairo mit Abu Khalid, und ehrlich: immer pünktlich, neues Auto, innen und außen sauber, respektvoll und höflich, freundlich und lächelnd, klar und direkt. Sehr zu empfehlen.",
+      "it": "Circa cinque giorni al Cairo con Abu Khalid e, sinceramente: sempre puntuale, auto nuova e pulita dentro e fuori, uomo rispettoso ed educato, sorridente, chiaro e diretto. Lo consiglio."
+    }
+  },
+  {
+    "n": "أبو حسن",
+    "loc": null,
+    "d": "2019-05",
+    "src": "x",
+    "t": {
+      "ar": "سواق ممتاز وخبير بالقاهرة والأماكن السياحية، وسيارة نظيفة جدًا. استمتعت بالرحلة معاك.",
+      "en": "An excellent driver who knows Cairo and its sights very well, with a very clean car. I enjoyed the trip with you.",
+      "fr": "Un excellent chauffeur qui connaît très bien Le Caire et ses sites, avec une voiture très propre. J'ai adoré ce voyage.",
+      "de": "Ein ausgezeichneter Fahrer, der Kairo und die Sehenswürdigkeiten bestens kennt, mit sehr sauberem Auto. Die Reise hat mir sehr gefallen.",
+      "it": "Un autista eccellente che conosce benissimo il Cairo e i suoi luoghi, con un'auto pulitissima. Ho adorato il viaggio."
     }
   }
 ]
