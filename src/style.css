@@ -2238,3 +2238,6 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
   .v2-ta-head .v2-btn{justify-self:center}
 }
 .mq-src{font-weight:700;color:#42766F;direction:ltr;unicode-bidi:isolate}
+/* link to the Cairo layover page under the airport booking form */
+.v2-terms-more{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px}
+.v2-terms-more .lo-link{color:#FFC24B !important;font-weight:800}

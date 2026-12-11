@@ -1,6 +1,433 @@
 {
   "posts": [
     {
+      "slug": "cairo-layover-guide",
+      "draft": false,
+      "date": "2026-12-11",
+      "cover": "/media/library/khafre-pyramid-giza.webp",
+      "cover_alt": {
+        "ar": "هرم خفرع في الجيزة",
+        "en": "Khafre's Pyramid at Giza",
+        "fr": "La pyramide de Khéphren à Gizeh",
+        "de": "Chephren-Pyramide in Gizeh",
+        "it": "La piramide di Chefren a Giza"
+      },
+      "keywords": [
+        "ترانزيت في القاهرة",
+        "Cairo layover",
+        "layover in Cairo",
+        "Cairo layover tour",
+        "Cairo airport to pyramids",
+        "Egypt transit visa",
+        "escale au Caire",
+        "Zwischenstopp Kairo",
+        "scalo al Cairo"
+      ],
+      "title": {
+        "ar": "ترانزيت في القاهرة: كيف تزور الأهرامات والمتحف الكبير بين رحلتين",
+        "en": "Cairo Layover Guide: How to See the Pyramids and the Grand Egyptian Museum Between Flights",
+        "fr": "Escale au Caire : voir les Pyramides et le Grand Musée égyptien entre deux vols",
+        "de": "Zwischenstopp in Kairo: Pyramiden und Großes Ägyptisches Museum zwischen zwei Flügen",
+        "it": "Scalo al Cairo: vedere le Piramidi e il Grande Museo Egizio tra due voli"
+      },
+      "excerpt": {
+        "ar": "دليل عملي للترانزيت في القاهرة: التأشيرة، والوقت اللازم، وماذا تزور في 6 أو 8 أو 10 ساعات، وكيف تعود للمطار في موعدك.",
+        "en": "A practical Cairo layover guide: the visa, how many hours you need, what to see in 6, 8 or 10 hours, and how to get back to the airport on time.",
+        "fr": "Guide pratique de l'escale au Caire : visa, durée nécessaire, que voir en 6, 8 ou 10 heures et comment revenir à l'heure.",
+        "de": "Praktischer Guide für den Zwischenstopp in Kairo: Visum, nötige Zeit, was in 6, 8 oder 10 Stunden passt und pünktlich zurück zum Flughafen.",
+        "it": "Guida pratica allo scalo al Cairo: visto, ore necessarie, cosa vedere in 6, 8 o 10 ore e come tornare in tempo."
+      },
+      "seo_title": {
+        "ar": "ترانزيت في القاهرة: دليل الخروج من المطار وزيارة الأهرامات",
+        "en": "Cairo Layover Guide: Leave the Airport & See the Pyramids",
+        "fr": "Escale au Caire : sortir de l'aéroport et voir les Pyramides",
+        "de": "Zwischenstopp Kairo: Flughafen verlassen & Pyramiden sehen",
+        "it": "Scalo al Cairo: uscire dall'aeroporto e vedere le Piramidi"
+      },
+      "body": {
+        "en": [
+          [
+            "p",
+            "A long connection at Cairo International Airport doesn't have to mean hours on a terminal bench. With 6 hours or more between flights, you can stand in front of the Pyramids of Giza, walk through the Grand Egyptian Museum or drink coffee in Khan el-Khalili, and still be back with time to spare. This guide explains what fits, how the visa works and how to plan the timing safely."
+          ],
+          [
+            "h2",
+            "Can you leave Cairo airport on a layover?"
+          ],
+          [
+            "p",
+            "Yes, as long as you can enter Egypt. Most travellers need an entry visa to pass through passport control. Many nationalities can buy a visa on arrival at the airport (USD 30, paid in cash) or apply in advance for an e-visa on Egypt's official portal. If you are flying EgyptAir on both legs, ask the airline about its free transit-visa programme for connecting passengers; its rules and dates have changed over time, so confirm them for your own booking."
+          ],
+          [
+            "p",
+            "Your checked luggage is usually sent straight to your final destination. Check this at your first check-in, so you only carry a small bag into the city."
+          ],
+          [
+            "h2",
+            "How long a layover do you need?"
+          ],
+          [
+            "p",
+            "We recommend at least 6 hours between landing and take-off. Allow about an hour after landing for passport control, the visa and getting to the arrivals hall. On the way back, leave the city 3 hours before departure, so you reach the airport about 2 hours before an international flight. Whatever is left in between is your time in Cairo."
+          ],
+          [
+            "p",
+            "Example: you land at 07:30 and fly out at 20:15. You meet your driver around 08:30 and head back to the airport at 17:15. That leaves almost 9 hours, enough for the Pyramids, the Grand Egyptian Museum and an hour in Khan el-Khalili."
+          ],
+          [
+            "h2",
+            "What fits in your layover"
+          ],
+          [
+            "p",
+            "4 to 6 free hours: stay close to the airport. Baron Palace in Heliopolis is about 15 to 20 minutes away; the Citadel of Saladin and Khan el-Khalili are about 35 to 50 minutes away. Finish with mint tea at El Fishawy café."
+          ],
+          [
+            "p",
+            "6 to 8 free hours: the classic layover. Drive to Giza (about 60 to 90 minutes from the airport, depending on traffic), see the Pyramids and the Sphinx, have lunch with a pyramid view, then visit the Grand Egyptian Museum right next to the plateau."
+          ],
+          [
+            "p",
+            "8 hours or more: add Khan el-Khalili or a felucca ride on the Nile at sunset before heading back."
+          ],
+          [
+            "h2",
+            "Why a private driver works best on a layover"
+          ],
+          [
+            "p",
+            "On a layover, time and peace of mind matter more than anything. A private driver meets you at arrivals, keeps your bags locked in the car all day, waits for you at every stop and knows how traffic moves at each hour, so he can choose the order that gets you back on time. With Cairo Voyage you pay at the end of the day, back at the airport, with no prepayment. The price is for the whole car, not per person, which makes it good value for families and small groups."
+          ],
+          [
+            "h2",
+            "Practical tips"
+          ],
+          [
+            "p",
+            "Carry your passport, some cash in US dollars or Egyptian pounds, and comfortable shoes. Entry tickets and meals are paid on the spot; your driver can recommend good restaurants near each site. Check opening hours for the museum and the pyramids on the day you travel, and keep your boarding pass or itinerary on your phone."
+          ],
+          [
+            "link",
+            "Plan your layover with our free calculator",
+            "/en/cairo-layover/"
+          ],
+          [
+            "link",
+            "Private driver prices in Cairo",
+            "/en/prices/"
+          ],
+          [
+            "cta",
+            "Send your flight times on WhatsApp"
+          ]
+        ],
+        "ar": [
+          [
+            "p",
+            "لا يعني الترانزيت الطويل في مطار القاهرة الدولي أن تقضي ساعات على مقعد في صالة الانتظار. إذا كان بين رحلتيك 6 ساعات أو أكثر، يمكنك أن تقف أمام أهرامات الجيزة، أو تتجول في المتحف المصري الكبير، أو تشرب قهوتك في خان الخليلي، ثم تعود للمطار في موعدك. في هذا الدليل نشرح ما يناسب وقتك، وكيف تعمل التأشيرة، وكيف تخطط للمواعيد بأمان."
+          ],
+          [
+            "h2",
+            "هل يمكن الخروج من مطار القاهرة أثناء الترانزيت؟"
+          ],
+          [
+            "p",
+            "نعم، بشرط أن تستطيع دخول مصر. معظم المسافرين يحتاجون تأشيرة دخول لعبور الجوازات. كثير من الجنسيات تحصل على تأشيرة عند الوصول في المطار (30 دولارًا نقدًا)، أو تقدّم مسبقًا على التأشيرة الإلكترونية من البوابة الرسمية. وإذا كانت رحلتاك على مصر للطيران، اسأل شركة الطيران عن برنامج تأشيرة الترانزيت المجانية؛ شروطه ومدته تغيّرت أكثر من مرة، فتأكد منها لحجزك."
+          ],
+          [
+            "p",
+            "الحقائب المشحونة غالبًا تُرسل مباشرة إلى وجهتك النهائية. تأكد من ذلك عند أول تسجيل وصول، لتخرج إلى المدينة بحقيبة صغيرة فقط."
+          ],
+          [
+            "h2",
+            "كم ساعة ترانزيت تحتاج؟"
+          ],
+          [
+            "p",
+            "ننصح بـ6 ساعات على الأقل بين الوصول والإقلاع. احسب حوالي ساعة بعد الهبوط للجوازات والتأشيرة والخروج لصالة الوصول. وفي العودة، نتحرك من المدينة قبل الإقلاع بـ3 ساعات، لتصل للمطار قبل الرحلة الدولية بحوالي ساعتين. وما بين ذلك هو وقتك في القاهرة."
+          ],
+          [
+            "p",
+            "مثال: تهبط 7:30 صباحًا وتقلع 8:15 مساءً. تقابل السائق حوالي 8:30، ونتحرك للمطار 5:15 عصرًا. يعني حوالي 9 ساعات، تكفي للأهرامات والمتحف الكبير وساعة في خان الخليلي."
+          ],
+          [
+            "h2",
+            "ماذا يناسب وقتك؟"
+          ],
+          [
+            "p",
+            "من 4 إلى 6 ساعات: ابقَ قريبًا من المطار. قصر البارون في مصر الجديدة على بعد 15 إلى 20 دقيقة، وقلعة صلاح الدين وخان الخليلي على بعد 35 إلى 50 دقيقة. واختم بشاي بالنعناع في مقهى الفيشاوي."
+          ],
+          [
+            "p",
+            "من 6 إلى 8 ساعات: الترانزيت الكلاسيكي. الطريق للجيزة من 60 إلى 90 دقيقة حسب الزحام، ثم الأهرامات وأبو الهول، وغداء بإطلالة على الأهرامات، ثم المتحف المصري الكبير المجاور للهضبة."
+          ],
+          [
+            "p",
+            "8 ساعات أو أكثر: أضف خان الخليلي، أو جولة بالفلوكة في النيل وقت الغروب قبل العودة."
+          ],
+          [
+            "h2",
+            "لماذا السائق الخاص هو الأنسب في الترانزيت؟"
+          ],
+          [
+            "p",
+            "في الترانزيت، الوقت والراحة أهم شيء. السائق الخاص ينتظرك في صالة الوصول، وحقائبك تبقى مقفولة في السيارة طوال اليوم، وينتظرك في كل مكان، ويعرف حركة الزحام في كل ساعة، فيختار الترتيب الذي يعيدك في موعدك. ومع رحلة القاهرة تدفع آخر اليوم بعد عودتك للمطار، دون أي دفع مقدم. والسعر للسيارة كلها وليس للفرد، فيكون مناسبًا للعائلات والمجموعات الصغيرة."
+          ],
+          [
+            "h2",
+            "نصائح عملية"
+          ],
+          [
+            "p",
+            "احمل جواز سفرك، وبعض النقود بالدولار أو الجنيه، وحذاءً مريحًا. تذاكر الدخول والطعام تُدفع في المكان، والسائق يرشّح لك مطاعم جيدة قرب كل مزار. تأكد من مواعيد فتح المتحف والأهرامات في يوم سفرك، واحتفظ ببطاقة الصعود أو خط رحلتك على هاتفك."
+          ],
+          [
+            "link",
+            "خطط لترانزيتك بالحاسبة المجانية",
+            "/ar/cairo-layover/"
+          ],
+          [
+            "link",
+            "أسعار السائق الخاص في القاهرة",
+            "/ar/prices/"
+          ],
+          [
+            "cta",
+            "أرسل مواعيد رحلتك على واتساب"
+          ]
+        ],
+        "fr": [
+          [
+            "p",
+            "Une longue correspondance à l'aéroport international du Caire ne veut pas dire des heures sur un banc. Avec 6 heures ou plus entre deux vols, vous pouvez voir les Pyramides de Gizeh, parcourir le Grand Musée égyptien ou prendre un café à Khan el-Khalili, et revenir largement à temps. Ce guide explique ce qui est faisable, comment fonctionne le visa et comment prévoir les horaires en toute sécurité."
+          ],
+          [
+            "h2",
+            "Peut-on sortir de l'aéroport du Caire pendant une escale ?"
+          ],
+          [
+            "p",
+            "Oui, si vous pouvez entrer en Égypte. La plupart des voyageurs ont besoin d'un visa pour passer le contrôle des passeports. De nombreuses nationalités peuvent acheter un visa à l'arrivée (30 USD en espèces) ou demander un e-visa à l'avance sur le portail officiel. Si vos deux vols sont avec EgyptAir, renseignez-vous sur son programme de visa de transit gratuit ; ses règles ont changé plusieurs fois, vérifiez-les pour votre réservation."
+          ],
+          [
+            "p",
+            "Les bagages en soute vont en général directement à destination finale. Vérifiez-le au premier enregistrement pour ne sortir qu'avec un petit sac."
+          ],
+          [
+            "h2",
+            "Quelle durée d'escale faut-il ?"
+          ],
+          [
+            "p",
+            "Nous conseillons au moins 6 heures entre l'atterrissage et le décollage. Comptez environ une heure pour le contrôle, le visa et la sortie. Au retour, nous quittons la ville 3 heures avant le départ pour être à l'aéroport environ 2 heures avant un vol international. Le temps restant est à vous."
+          ],
+          [
+            "p",
+            "Exemple : atterrissage à 07h30, départ à 20h15. Rendez-vous avec le chauffeur vers 08h30, retour vers l'aéroport à 17h15 : presque 9 heures, assez pour les Pyramides, le Grand Musée égyptien et une heure à Khan el-Khalili."
+          ],
+          [
+            "h2",
+            "Que faire selon votre temps"
+          ],
+          [
+            "p",
+            "4 à 6 heures : restez près de l'aéroport. Le palais du Baron à Héliopolis est à 15–20 minutes ; la Citadelle et Khan el-Khalili à 35–50 minutes. Terminez par un thé à la menthe au café El Fishawy."
+          ],
+          [
+            "p",
+            "6 à 8 heures : l'escale classique. Gizeh est à 60–90 minutes selon la circulation : Pyramides et Sphinx, déjeuner avec vue, puis le Grand Musée égyptien, juste à côté du plateau."
+          ],
+          [
+            "p",
+            "8 heures ou plus : ajoutez Khan el-Khalili ou une felouque sur le Nil au coucher du soleil."
+          ],
+          [
+            "h2",
+            "Pourquoi un chauffeur privé ?"
+          ],
+          [
+            "p",
+            "En escale, le temps et la tranquillité comptent avant tout. Le chauffeur vous attend à l'arrivée, garde vos bagages dans la voiture fermée toute la journée, vous attend à chaque étape et connaît la circulation heure par heure. Avec Cairo Voyage, vous payez en fin de journée, de retour à l'aéroport, sans prépaiement. Le prix est pour toute la voiture, pas par personne."
+          ],
+          [
+            "h2",
+            "Conseils pratiques"
+          ],
+          [
+            "p",
+            "Prenez votre passeport, des espèces en dollars ou en livres égyptiennes et de bonnes chaussures. Billets et repas se paient sur place ; le chauffeur vous conseille de bonnes adresses. Vérifiez les horaires du musée et des pyramides le jour même."
+          ],
+          [
+            "link",
+            "Calculez votre escale avec notre outil gratuit",
+            "/fr/cairo-layover/"
+          ],
+          [
+            "link",
+            "Tarifs du chauffeur privé au Caire",
+            "/fr/prices/"
+          ],
+          [
+            "cta",
+            "Envoyez vos horaires sur WhatsApp"
+          ]
+        ],
+        "de": [
+          [
+            "p",
+            "Ein langer Umstieg am internationalen Flughafen Kairo muss nicht Stunden auf einer Terminalbank bedeuten. Mit 6 Stunden oder mehr zwischen den Flügen können Sie vor den Pyramiden von Gizeh stehen, durch das Große Ägyptische Museum gehen oder im Khan el-Khalili Kaffee trinken und trotzdem rechtzeitig zurück sein. Dieser Guide zeigt, was passt, wie das Visum funktioniert und wie Sie die Zeiten sicher planen."
+          ],
+          [
+            "h2",
+            "Kann man den Flughafen Kairo beim Zwischenstopp verlassen?"
+          ],
+          [
+            "p",
+            "Ja, wenn Sie nach Ägypten einreisen dürfen. Die meisten Reisenden brauchen ein Visum für die Passkontrolle. Viele Nationalitäten erhalten ein Visum bei Ankunft (30 USD bar) oder beantragen vorab ein E-Visum über das offizielle Portal. Fliegen Sie beide Strecken mit EgyptAir, fragen Sie nach dem kostenlosen Transitvisum; die Regeln haben sich mehrfach geändert, bitte für Ihre Buchung prüfen."
+          ],
+          [
+            "p",
+            "Aufgegebenes Gepäck geht meist direkt zum Endziel. Prüfen Sie das beim ersten Check-in, damit Sie nur eine kleine Tasche mitnehmen."
+          ],
+          [
+            "h2",
+            "Wie lang muss der Zwischenstopp sein?"
+          ],
+          [
+            "p",
+            "Wir empfehlen mindestens 6 Stunden zwischen Landung und Abflug. Rechnen Sie etwa eine Stunde für Passkontrolle und Visum. Zurück fahren wir 3 Stunden vor Abflug los, damit Sie etwa 2 Stunden vor einem internationalen Flug am Flughafen sind. Die Zeit dazwischen gehört Ihnen."
+          ],
+          [
+            "p",
+            "Beispiel: Landung 07:30, Abflug 20:15. Treffen mit dem Fahrer gegen 08:30, Rückfahrt um 17:15 – fast 9 Stunden für Pyramiden, Großes Ägyptisches Museum und eine Stunde im Khan el-Khalili."
+          ],
+          [
+            "h2",
+            "Was in Ihre Zeit passt"
+          ],
+          [
+            "p",
+            "4 bis 6 Stunden: bleiben Sie in Flughafennähe. Der Baron-Palast in Heliopolis liegt 15–20 Minuten entfernt, Zitadelle und Khan el-Khalili 35–50 Minuten. Zum Abschluss Minztee im Café El Fishawy."
+          ],
+          [
+            "p",
+            "6 bis 8 Stunden: der Klassiker. Gizeh liegt je nach Verkehr 60–90 Minuten entfernt: Pyramiden und Sphinx, Mittagessen mit Pyramidenblick, dann das Große Ägyptische Museum direkt am Plateau."
+          ],
+          [
+            "p",
+            "8 Stunden oder mehr: dazu Khan el-Khalili oder eine Feluke auf dem Nil bei Sonnenuntergang."
+          ],
+          [
+            "h2",
+            "Warum ein Privatfahrer?"
+          ],
+          [
+            "p",
+            "Beim Zwischenstopp zählen Zeit und Ruhe. Der Fahrer erwartet Sie in der Ankunftshalle, Ihr Gepäck bleibt verschlossen im Auto, er wartet an jedem Halt und kennt den Verkehr zu jeder Stunde. Bei Cairo Voyage zahlen Sie am Ende des Tages am Flughafen, ohne Vorauszahlung. Der Preis gilt für das ganze Auto, nicht pro Person."
+          ],
+          [
+            "h2",
+            "Praktische Tipps"
+          ],
+          [
+            "p",
+            "Nehmen Sie Reisepass, etwas Bargeld in Dollar oder ägyptischen Pfund und bequeme Schuhe mit. Eintritt und Essen zahlen Sie vor Ort; der Fahrer empfiehlt gute Restaurants. Prüfen Sie die Öffnungszeiten von Museum und Pyramiden am Reisetag."
+          ],
+          [
+            "link",
+            "Zwischenstopp mit unserem kostenlosen Rechner planen",
+            "/de/cairo-layover/"
+          ],
+          [
+            "link",
+            "Preise für Privatfahrer in Kairo",
+            "/de/prices/"
+          ],
+          [
+            "cta",
+            "Flugzeiten per WhatsApp senden"
+          ]
+        ],
+        "it": [
+          [
+            "p",
+            "Una lunga coincidenza all'aeroporto internazionale del Cairo non significa ore su una panchina. Con 6 ore o più tra i voli puoi vedere le Piramidi di Giza, visitare il Grande Museo Egizio o bere un caffè al Khan el-Khalili, e tornare con largo anticipo. Questa guida spiega cosa si può fare, come funziona il visto e come pianificare gli orari in sicurezza."
+          ],
+          [
+            "h2",
+            "Si può uscire dall'aeroporto del Cairo durante uno scalo?"
+          ],
+          [
+            "p",
+            "Sì, se puoi entrare in Egitto. La maggior parte dei viaggiatori ha bisogno di un visto per il controllo passaporti. Molte nazionalità possono acquistare il visto all'arrivo (30 USD in contanti) o richiedere prima un e-visa sul portale ufficiale. Se entrambi i voli sono EgyptAir, chiedi del programma di visto di transito gratuito; le regole sono cambiate più volte, verificale per la tua prenotazione."
+          ],
+          [
+            "p",
+            "I bagagli da stiva di solito vanno direttamente alla destinazione finale. Verificalo al primo check-in, così esci solo con una borsa piccola."
+          ],
+          [
+            "h2",
+            "Quanto deve durare lo scalo?"
+          ],
+          [
+            "p",
+            "Consigliamo almeno 6 ore tra atterraggio e decollo. Calcola circa un'ora per passaporti e visto. Al ritorno partiamo dalla città 3 ore prima del volo, così arrivi in aeroporto circa 2 ore prima di un volo internazionale. Il tempo in mezzo è tuo."
+          ],
+          [
+            "p",
+            "Esempio: atterri alle 07:30 e riparti alle 20:15. Incontri l'autista verso le 08:30 e torniamo verso l'aeroporto alle 17:15: quasi 9 ore per Piramidi, Grande Museo Egizio e un'ora al Khan el-Khalili."
+          ],
+          [
+            "h2",
+            "Cosa fare in base al tempo"
+          ],
+          [
+            "p",
+            "Da 4 a 6 ore: resta vicino all'aeroporto. Il Palazzo del Barone a Heliopolis è a 15–20 minuti; la Cittadella e il Khan el-Khalili a 35–50 minuti. Chiudi con un tè alla menta al caffè El Fishawy."
+          ],
+          [
+            "p",
+            "Da 6 a 8 ore: lo scalo classico. Giza è a 60–90 minuti secondo il traffico: Piramidi e Sfinge, pranzo con vista, poi il Grande Museo Egizio accanto all'altopiano."
+          ],
+          [
+            "p",
+            "8 ore o più: aggiungi il Khan el-Khalili o una feluca sul Nilo al tramonto."
+          ],
+          [
+            "h2",
+            "Perché un autista privato?"
+          ],
+          [
+            "p",
+            "In scalo contano tempo e tranquillità. L'autista ti aspetta agli arrivi, tiene i bagagli chiusi in auto tutto il giorno, ti attende a ogni tappa e conosce il traffico ora per ora. Con Cairo Voyage paghi a fine giornata in aeroporto, senza anticipo. Il prezzo è per tutta l'auto, non a persona."
+          ],
+          [
+            "h2",
+            "Consigli pratici"
+          ],
+          [
+            "p",
+            "Porta passaporto, contanti in dollari o sterline egiziane e scarpe comode. Biglietti e pasti si pagano sul posto; l'autista ti consiglia buoni ristoranti. Controlla gli orari di museo e piramidi il giorno del viaggio."
+          ],
+          [
+            "link",
+            "Pianifica lo scalo con il nostro calcolatore gratuito",
+            "/it/cairo-layover/"
+          ],
+          [
+            "link",
+            "Prezzi dell'autista privato al Cairo",
+            "/it/prices/"
+          ],
+          [
+            "cta",
+            "Invia gli orari dei voli su WhatsApp"
+          ]
+        ]
+      }
+    },
+    {
       "slug": "egypt-in-december",
       "draft": false,
       "date": "2026-11-29",

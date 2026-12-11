@@ -1,0 +1,902 @@
+{
+ "ar": {
+  "seo_title": "ترانزيت في القاهرة: جولة خاصة من المطار للأهرامات والمتحف الكبير | رحلة القاهرة",
+  "seo_desc": "عندك ترانزيت في القاهرة من 6 ساعات أو أكثر؟ سائق خاص ينتظرك في صالة الوصول، يأخذك للأهرامات أو المتحف المصري الكبير أو خان الخليلي، ويعيدك للمطار في موعدك. حقائبك معك في السيارة، والدفع آخر اليوم. يبدأ من 70$ للسيارة.",
+  "kicker": "ترانزيت في القاهرة",
+  "h1a": "عندك ترانزيت في القاهرة؟",
+  "h1b": "حوّل ساعات الانتظار لأجمل يوم في رحلتك",
+  "sub": "سائق خاص ينتظرك في صالة الوصول، يأخذك للأهرامات أو المتحف الكبير أو خان الخليلي، ويعيدك للمطار قبل طائرتك بوقت كافٍ.",
+  "cta": "أرسل مواعيد رحلتك على واتساب",
+  "from": "يبدأ من 70$ للسيارة · حتى 10 ساعات",
+  "board": [
+   "الوجهة",
+   "الموعد",
+   "الحالة"
+  ],
+  "boardRows": [
+   [
+    "الأهرامات وأبو الهول",
+    "09:30",
+    "في الموعد"
+   ],
+   [
+    "المتحف المصري الكبير",
+    "12:00",
+    "في الموعد"
+   ],
+   [
+    "خان الخليلي",
+    "15:00",
+    "في الموعد"
+   ],
+   [
+    "العودة إلى المطار ✈",
+    "17:30",
+    "صعود"
+   ]
+  ],
+  "planT": "احسب يومك",
+  "planS": "اكتب موعد وصولك وموعد إقلاعك، ونحسب لك الوقت المتاح والبرنامج الأنسب.",
+  "land": "الوصول إلى القاهرة",
+  "dep": "إقلاع الرحلة التالية",
+  "calc": "احسب",
+  "rHave": "وقتك في القاهرة",
+  "rLeave": "نتحرك إلى المطار",
+  "rAirport": "في المطار قبل الإقلاع بساعتين",
+  "rPlan": "البرنامج المقترح",
+  "rShort": "الوقت قصير جدًا للخروج من المطار بأمان. ننصحك بالبقاء في المطار هذه المرة.",
+  "rLong": "أكثر من 10 ساعات: الساعات الإضافية بالاتفاق المسبق.",
+  "h": "س",
+  "m": "د",
+  "msg": "مرحبًا، عندي ترانزيت في القاهرة: الوصول {a}، والإقلاع {d}. أريد جولة مع سائق خاص.",
+  "mapT": "كل شيء قريب من المطار",
+  "mapS": "أوقات القيادة تقريبية وتتغير مع الزحام. نخطط اليوم بحيث تعود للمطار في موعدك.",
+  "places": [
+   "مطار القاهرة",
+   "قصر البارون",
+   "القلعة",
+   "خان الخليلي",
+   "المتحف المصري",
+   "المتحف الكبير",
+   "الأهرامات"
+  ],
+  "times": [
+   "",
+   "١٥ إلى ٢٠ د",
+   "٣٥ إلى ٥٠ د",
+   "٣٥ إلى ٥٠ د",
+   "٤٠ إلى ٦٠ د",
+   "٦٠ إلى ٨٠ د",
+   "٦٠ إلى ٩٠ د"
+  ],
+  "plansT": "اختر برنامجك حسب وقتك",
+  "plans": [
+   [
+    "A",
+    "ترانزيت قصير",
+    "4 – 6 ساعات",
+    [
+     "قصر البارون في مصر الجديدة",
+     "قلعة صلاح الدين وجامع محمد علي",
+     "خان الخليلي وقهوة في الفيشاوي"
+    ]
+   ],
+   [
+    "B",
+    "الكلاسيكي",
+    "6 – 8 ساعات",
+    [
+     "الأهرامات وأبو الهول",
+     "غداء بإطلالة على الأهرامات",
+     "المتحف المصري الكبير"
+    ]
+   ],
+   [
+    "C",
+    "يوم كامل",
+    "8 ساعات أو أكثر",
+    [
+     "الأهرامات وأبو الهول",
+     "المتحف المصري الكبير",
+     "خان الخليلي أو فلوكة في النيل وقت الغروب"
+    ]
+   ]
+  ],
+  "trustT": "اطمئن، أنت في أيدٍ أمينة",
+  "trustS": "نستقبل ضيوف الترانزيت منذ سنوات، وهذه طريقتنا في كل مرة:",
+  "trust": [
+   [
+    "🧳",
+    "حقائبك في أمان",
+    "تبقى في السيارة مع السائق طوال اليوم، فتتجول خفيفًا."
+   ],
+   [
+    "💵",
+    "الدفع آخر اليوم",
+    "لا مقدم ولا دفع مسبق. تحاسب بعد أن تعود للمطار."
+   ],
+   [
+    "✈️",
+    "نتابع رحلتك",
+    "السائق يتابع موعد وصول طائرتك، ولو تأخرت فهو في انتظارك."
+   ],
+   [
+    "⏰",
+    "عودة في الموعد",
+    "نتحرك من أي مكان في القاهرة قبل الإقلاع بـ3 ساعات، لتكون في المطار قبلها بساعتين."
+   ],
+   [
+    "💧",
+    "مياه في السيارة",
+    "مياه شرب مجانية طوال الرحلة، وسيارة نظيفة ومكيفة."
+   ],
+   [
+    "🍽️",
+    "نرشّح لك أين تأكل",
+    "التذاكر والطعام على حسابك، ونرشّح لك مطاعم مجربة وقريبة."
+   ]
+  ],
+  "priceT": "السعر واضح من البداية",
+  "priceB": "من 70$ للسيارة كلها، وليس للفرد",
+  "priceS": "حتى 10 ساعات، شامل السائق والبنزين والمياه. تذاكر المزارات والطعام على حسابك. الساعات الإضافية بالاتفاق.",
+  "visaT": "قبل أن تهبط الطائرة",
+  "visa": [
+   "تأكد أن جنسيتك يمكنها دخول مصر: تأشيرة عند الوصول (30$ نقدًا) أو تأشيرة إلكترونية من البوابة الرسمية. أرسل لنا جنسيتك ونساعدك تتأكد.",
+   "إذا كانت رحلتك على مصر للطيران، اسأل شركة الطيران عن برنامج تأشيرة الترانزيت المجانية؛ شروطه ومدته قد تتغير.",
+   "حقائبك الكبيرة غالبًا تُشحن مباشرة إلى وجهتك النهائية؛ تأكد من ذلك عند السفر.",
+   "خذ معك جواز السفر، وبعض النقود، وحذاءً مريحًا للمشي."
+  ],
+  "revT": "قالوا عنا",
+  "faqT": "أسئلة شائعة",
+  "faq": [
+   [
+    "هل أحتاج تأشيرة للخروج من المطار؟",
+    "نعم، تحتاج تأشيرة دخول. كثير من الجنسيات تحصل على تأشيرة عند الوصول (30$ نقدًا) أو تأشيرة إلكترونية. ركاب مصر للطيران قد يستفيدون من تأشيرة ترانزيت مجانية حسب شروط الشركة. أرسل لنا جنسيتك ونساعدك."
+   ],
+   [
+    "كم ساعة ترانزيت أحتاج لأخرج من المطار؟",
+    "ننصح بـ6 ساعات على الأقل بين الوصول والإقلاع. نحتاج حوالي ساعة للجوازات والتأشيرة، ونتحرك للمطار قبل الإقلاع بـ3 ساعات."
+   ],
+   [
+    "أين أترك حقائبي؟",
+    "في السيارة مع السائق، مقفولة وآمنة طوال اليوم. حقائبك الكبيرة غالبًا مشحونة لوجهتك النهائية."
+   ],
+   [
+    "ماذا لو تأخرت طائرتي؟",
+    "السائق يتابع رحلتك وينتظرك. ونعدّل البرنامج حسب الوقت المتبقي، دون أن نخاطر بموعد رحلتك التالية."
+   ],
+   [
+    "متى وكيف أدفع؟",
+    "آخر اليوم بعد عودتك للمطار، نقدًا بالدولار أو الجنيه أو اليورو. لا يوجد دفع مقدم."
+   ],
+   [
+    "هل السعر للفرد؟",
+    "لا، السعر للسيارة كلها. مناسب للعائلات والمجموعات الصغيرة. التذاكر والطعام على حسابك."
+   ]
+  ],
+  "finalT": "رحلتك القادمة فيها ترانزيت في القاهرة؟",
+  "finalS": "أرسل لنا موعد الوصول والإقلاع، ونرد عليك ببرنامج وسعر ثابت.",
+  "home": "الصفحة الرئيسية",
+  "art": "اقرأ دليلنا الكامل للترانزيت في القاهرة"
+ },
+ "en": {
+  "seo_title": "Cairo Layover Tour: Private Driver from Cairo Airport to the Pyramids & GEM | Cairo Voyage",
+  "seo_desc": "Layover in Cairo of 6 hours or more? A private driver meets you at arrivals, takes you to the Pyramids, the Grand Egyptian Museum or Khan el-Khalili, and gets you back to the airport on time. Luggage stays in the car, pay at the end of the day. From $70 per car.",
+  "kicker": "Cairo layover",
+  "h1a": "Layover in Cairo?",
+  "h1b": "Turn the wait into the best day of your trip",
+  "sub": "A private driver meets you at arrivals, takes you to the Pyramids, the Grand Egyptian Museum or Khan el-Khalili, and brings you back to the airport with time to spare.",
+  "cta": "Send your flight times on WhatsApp",
+  "from": "From $70 per car · up to 10 hours",
+  "board": [
+   "Destination",
+   "Time",
+   "Status"
+  ],
+  "boardRows": [
+   [
+    "Pyramids & Sphinx",
+    "09:30",
+    "On time"
+   ],
+   [
+    "Grand Egyptian Museum",
+    "12:00",
+    "On time"
+   ],
+   [
+    "Khan el-Khalili",
+    "15:00",
+    "On time"
+   ],
+   [
+    "Back to the airport ✈",
+    "17:30",
+    "Boarding"
+   ]
+  ],
+  "planT": "Plan your layover",
+  "planS": "Enter your arrival and departure times and we'll show your free time and the best plan.",
+  "land": "Landing in Cairo",
+  "dep": "Next flight departs",
+  "calc": "Calculate",
+  "rHave": "Your time in Cairo",
+  "rLeave": "We head to the airport at",
+  "rAirport": "At the airport 2 hours before take-off",
+  "rPlan": "Suggested plan",
+  "rShort": "That's too short to leave the airport safely. This time we'd rather you stay airside.",
+  "rLong": "More than 10 hours: extra hours by agreement.",
+  "h": "h",
+  "m": "min",
+  "msg": "Hello, I have a layover in Cairo: landing {a}, departing {d}. I'd like a private driver tour.",
+  "mapT": "Everything is close to the airport",
+  "mapS": "Drive times are approximate and depend on traffic. We plan the day so you're back on time.",
+  "places": [
+   "Cairo Airport",
+   "Baron Palace",
+   "The Citadel",
+   "Khan el-Khalili",
+   "Egyptian Museum",
+   "Grand Egyptian Museum",
+   "Pyramids"
+  ],
+  "times": [
+   "",
+   "15–20 min",
+   "35–50 min",
+   "35–50 min",
+   "40–60 min",
+   "60–80 min",
+   "60–90 min"
+  ],
+  "plansT": "Pick a plan that fits your time",
+  "plans": [
+   [
+    "A",
+    "Short layover",
+    "4 – 6 hours",
+    [
+     "Baron Palace in Heliopolis",
+     "Saladin Citadel & Muhammad Ali Mosque",
+     "Khan el-Khalili and coffee at El Fishawy"
+    ]
+   ],
+   [
+    "B",
+    "The classic",
+    "6 – 8 hours",
+    [
+     "Pyramids & Sphinx",
+     "Lunch with a pyramid view",
+     "Grand Egyptian Museum"
+    ]
+   ],
+   [
+    "C",
+    "Full day",
+    "8 hours or more",
+    [
+     "Pyramids & Sphinx",
+     "Grand Egyptian Museum",
+     "Khan el-Khalili or a Nile felucca at sunset"
+    ]
+   ]
+  ],
+  "trustT": "Relax, you're in safe hands",
+  "trustS": "We've been welcoming layover guests for years. This is how we do it, every time:",
+  "trust": [
+   [
+    "🧳",
+    "Your bags are safe",
+    "They stay in the car with your driver all day, so you explore light."
+   ],
+   [
+    "💵",
+    "Pay at the end of the day",
+    "No deposit, no prepayment. You pay once you're back at the airport."
+   ],
+   [
+    "✈️",
+    "We track your flight",
+    "Your driver follows your arrival; if you're late, he waits."
+   ],
+   [
+    "⏰",
+    "Back on time",
+    "We leave from anywhere in Cairo 3 hours before take-off, so you're at the airport 2 hours early."
+   ],
+   [
+    "💧",
+    "Water in the car",
+    "Free drinking water all day, in a clean, air-conditioned car."
+   ],
+   [
+    "🍽️",
+    "We'll tell you where to eat",
+    "Tickets and meals are on you; we recommend tried-and-tested places nearby."
+   ]
+  ],
+  "priceT": "Clear price from the start",
+  "priceB": "From $70 for the whole car, not per person",
+  "priceS": "Up to 10 hours, with driver, fuel and water. Entry tickets and meals are paid by you. Extra hours by agreement.",
+  "visaT": "Before you land",
+  "visa": [
+   "Check that your nationality can enter Egypt: visa on arrival ($30 cash) or an e-visa from the official portal. Send us your nationality and we'll help you check.",
+   "Flying EgyptAir? Ask the airline about its free transit-visa programme; its rules and dates can change.",
+   "Checked bags are usually sent straight to your final destination; confirm this when you check in.",
+   "Bring your passport, some cash and comfortable walking shoes."
+  ],
+  "revT": "What guests say",
+  "faqT": "Frequently asked questions",
+  "faq": [
+   [
+    "Do I need a visa to leave Cairo airport?",
+    "Yes, you need an entry visa. Many nationalities can get a visa on arrival ($30 cash) or an e-visa. EgyptAir passengers may qualify for a free transit visa under the airline's rules. Send us your nationality and we'll help."
+   ],
+   [
+    "How long a layover do I need?",
+    "We recommend at least 6 hours between landing and take-off. Allow about an hour for passport control and visa, and we leave for the airport 3 hours before departure."
+   ],
+   [
+    "Where do I leave my luggage?",
+    "In the car with your driver, locked and safe all day. Checked bags usually go straight to your final destination."
+   ],
+   [
+    "What if my flight is late?",
+    "Your driver tracks your flight and waits. We adjust the plan to the time left, never risking your next flight."
+   ],
+   [
+    "When and how do I pay?",
+    "At the end of the day, back at the airport, in cash (USD, EGP or EUR). No prepayment."
+   ],
+   [
+    "Is the price per person?",
+    "No, it's for the whole car, ideal for families and small groups. Tickets and meals are extra."
+   ]
+  ],
+  "finalT": "Got a layover in Cairo coming up?",
+  "finalS": "Send us your landing and departure times and we'll reply with a plan and a fixed price.",
+  "home": "Home",
+  "art": "Read our full Cairo layover guide"
+ },
+ "fr": {
+  "seo_title": "Escale au Caire : visite privée depuis l'aéroport aux Pyramides et au GEM | Cairo Voyage",
+  "seo_desc": "Une escale au Caire de 6 heures ou plus ? Un chauffeur privé vous attend à l'arrivée, vous emmène aux Pyramides, au Grand Musée égyptien ou à Khan el-Khalili, et vous ramène à l'aéroport à l'heure. Bagages dans la voiture, paiement en fin de journée. Dès 70 $ par voiture.",
+  "kicker": "Escale au Caire",
+  "h1a": "Une escale au Caire ?",
+  "h1b": "Faites de l'attente la plus belle journée du voyage",
+  "sub": "Un chauffeur privé vous attend à l'arrivée, vous emmène aux Pyramides, au Grand Musée égyptien ou à Khan el-Khalili, et vous ramène à l'aéroport avec de la marge.",
+  "cta": "Envoyez vos horaires sur WhatsApp",
+  "from": "Dès 70 $ par voiture · jusqu'à 10 heures",
+  "board": [
+   "Destination",
+   "Heure",
+   "Statut"
+  ],
+  "boardRows": [
+   [
+    "Pyramides et Sphinx",
+    "09:30",
+    "À l'heure"
+   ],
+   [
+    "Grand Musée égyptien",
+    "12:00",
+    "À l'heure"
+   ],
+   [
+    "Khan el-Khalili",
+    "15:00",
+    "À l'heure"
+   ],
+   [
+    "Retour à l'aéroport ✈",
+    "17:30",
+    "Embarquement"
+   ]
+  ],
+  "planT": "Calculez votre escale",
+  "planS": "Indiquez vos heures d'arrivée et de départ : nous calculons votre temps libre et le meilleur programme.",
+  "land": "Arrivée au Caire",
+  "dep": "Départ du vol suivant",
+  "calc": "Calculer",
+  "rHave": "Votre temps au Caire",
+  "rLeave": "Départ vers l'aéroport à",
+  "rAirport": "À l'aéroport 2 heures avant le décollage",
+  "rPlan": "Programme conseillé",
+  "rShort": "Trop court pour quitter l'aéroport en sécurité. Cette fois, mieux vaut rester en zone de transit.",
+  "rLong": "Plus de 10 heures : heures supplémentaires sur accord.",
+  "h": "h",
+  "m": "min",
+  "msg": "Bonjour, j'ai une escale au Caire : arrivée {a}, départ {d}. Je voudrais une visite avec chauffeur privé.",
+  "mapT": "Tout est proche de l'aéroport",
+  "mapS": "Temps de trajet indicatifs, selon la circulation. Nous organisons la journée pour que vous soyez de retour à l'heure.",
+  "places": [
+   "Aéroport du Caire",
+   "Palais du Baron",
+   "La Citadelle",
+   "Khan el-Khalili",
+   "Musée égyptien",
+   "Grand Musée égyptien",
+   "Pyramides"
+  ],
+  "times": [
+   "",
+   "15–20 min",
+   "35–50 min",
+   "35–50 min",
+   "40–60 min",
+   "60–80 min",
+   "60–90 min"
+  ],
+  "plansT": "Choisissez selon votre temps",
+  "plans": [
+   [
+    "A",
+    "Escale courte",
+    "4 – 6 heures",
+    [
+     "Palais du Baron à Héliopolis",
+     "Citadelle de Saladin et mosquée Mohamed Ali",
+     "Khan el-Khalili et café chez El Fishawy"
+    ]
+   ],
+   [
+    "B",
+    "Le classique",
+    "6 – 8 heures",
+    [
+     "Pyramides et Sphinx",
+     "Déjeuner avec vue sur les pyramides",
+     "Grand Musée égyptien"
+    ]
+   ],
+   [
+    "C",
+    "Journée complète",
+    "8 heures ou plus",
+    [
+     "Pyramides et Sphinx",
+     "Grand Musée égyptien",
+     "Khan el-Khalili ou felouque sur le Nil au coucher du soleil"
+    ]
+   ]
+  ],
+  "trustT": "Détendez-vous, vous êtes entre de bonnes mains",
+  "trustS": "Nous accueillons des voyageurs en escale depuis des années. Voici comment nous faisons, à chaque fois :",
+  "trust": [
+   [
+    "🧳",
+    "Vos bagages en sécurité",
+    "Ils restent dans la voiture avec le chauffeur toute la journée."
+   ],
+   [
+    "💵",
+    "Paiement en fin de journée",
+    "Ni acompte ni prépaiement : vous payez une fois de retour à l'aéroport."
+   ],
+   [
+    "✈️",
+    "Nous suivons votre vol",
+    "Le chauffeur suit votre arrivée et vous attend en cas de retard."
+   ],
+   [
+    "⏰",
+    "Retour à l'heure",
+    "Départ de n'importe où au Caire 3 heures avant le décollage, pour être à l'aéroport 2 heures avant."
+   ],
+   [
+    "💧",
+    "Eau à bord",
+    "Eau offerte toute la journée, voiture propre et climatisée."
+   ],
+   [
+    "🍽️",
+    "Nos adresses pour manger",
+    "Billets et repas à votre charge ; nous vous conseillons de bonnes adresses proches."
+   ]
+  ],
+  "priceT": "Un prix clair dès le départ",
+  "priceB": "Dès 70 $ pour toute la voiture, pas par personne",
+  "priceS": "Jusqu'à 10 heures, chauffeur, carburant et eau compris. Billets et repas à votre charge. Heures supplémentaires sur accord.",
+  "visaT": "Avant d'atterrir",
+  "visa": [
+   "Vérifiez que votre nationalité peut entrer en Égypte : visa à l'arrivée (30 $ en espèces) ou e-visa sur le portail officiel. Envoyez-nous votre nationalité, nous vous aidons à vérifier.",
+   "Vous volez avec EgyptAir ? Renseignez-vous sur son programme de visa de transit gratuit ; ses conditions peuvent changer.",
+   "Les bagages en soute vont en général directement à destination finale ; vérifiez-le à l'enregistrement.",
+   "Prenez votre passeport, un peu d'espèces et de bonnes chaussures."
+  ],
+  "revT": "Ils en parlent",
+  "faqT": "Questions fréquentes",
+  "faq": [
+   [
+    "Faut-il un visa pour sortir de l'aéroport du Caire ?",
+    "Oui, il faut un visa d'entrée. De nombreuses nationalités obtiennent un visa à l'arrivée (30 $ en espèces) ou un e-visa. Les passagers EgyptAir peuvent bénéficier d'un visa de transit gratuit selon les règles de la compagnie."
+   ],
+   [
+    "Quelle durée d'escale faut-il ?",
+    "Au moins 6 heures entre l'arrivée et le départ. Comptez environ une heure pour le contrôle et le visa ; nous repartons vers l'aéroport 3 heures avant le vol."
+   ],
+   [
+    "Où laisser mes bagages ?",
+    "Dans la voiture avec le chauffeur, fermée et en sécurité toute la journée."
+   ],
+   [
+    "Et si mon vol est en retard ?",
+    "Le chauffeur suit votre vol et vous attend. Nous adaptons le programme au temps restant, sans risquer votre vol suivant."
+   ],
+   [
+    "Quand et comment payer ?",
+    "En fin de journée, de retour à l'aéroport, en espèces (USD, EGP ou EUR). Pas de prépaiement."
+   ],
+   [
+    "Le prix est-il par personne ?",
+    "Non, il est pour toute la voiture, idéal pour les familles et petits groupes. Billets et repas en plus."
+   ]
+  ],
+  "finalT": "Une escale au Caire bientôt ?",
+  "finalS": "Envoyez-nous vos heures d'arrivée et de départ : nous répondons avec un programme et un prix fixe.",
+  "home": "Accueil",
+  "art": "Lire notre guide complet de l'escale au Caire"
+ },
+ "de": {
+  "seo_title": "Zwischenstopp in Kairo: Privatfahrer vom Flughafen zu den Pyramiden & GEM | Cairo Voyage",
+  "seo_desc": "Zwischenstopp in Kairo von 6 Stunden oder mehr? Ein Privatfahrer holt Sie in der Ankunftshalle ab, fährt Sie zu den Pyramiden, ins Große Ägyptische Museum oder zum Khan el-Khalili und bringt Sie pünktlich zurück. Gepäck bleibt im Auto, Bezahlung am Ende des Tages. Ab 70 $ pro Auto.",
+  "kicker": "Zwischenstopp in Kairo",
+  "h1a": "Zwischenstopp in Kairo?",
+  "h1b": "Machen Sie die Wartezeit zum schönsten Tag der Reise",
+  "sub": "Ein Privatfahrer erwartet Sie in der Ankunftshalle, fährt Sie zu den Pyramiden, ins Große Ägyptische Museum oder zum Khan el-Khalili und bringt Sie mit genug Zeit zurück zum Flughafen.",
+  "cta": "Flugzeiten per WhatsApp senden",
+  "from": "Ab 70 $ pro Auto · bis zu 10 Stunden",
+  "board": [
+   "Ziel",
+   "Zeit",
+   "Status"
+  ],
+  "boardRows": [
+   [
+    "Pyramiden & Sphinx",
+    "09:30",
+    "Planmäßig"
+   ],
+   [
+    "Großes Ägyptisches Museum",
+    "12:00",
+    "Planmäßig"
+   ],
+   [
+    "Khan el-Khalili",
+    "15:00",
+    "Planmäßig"
+   ],
+   [
+    "Zurück zum Flughafen ✈",
+    "17:30",
+    "Boarding"
+   ]
+  ],
+  "planT": "Zwischenstopp berechnen",
+  "planS": "Ankunfts- und Abflugzeit eingeben – wir zeigen Ihre freie Zeit und das passende Programm.",
+  "land": "Landung in Kairo",
+  "dep": "Abflug des Anschlussflugs",
+  "calc": "Berechnen",
+  "rHave": "Ihre Zeit in Kairo",
+  "rLeave": "Abfahrt zum Flughafen um",
+  "rAirport": "2 Stunden vor Abflug am Flughafen",
+  "rPlan": "Empfohlenes Programm",
+  "rShort": "Zu kurz, um den Flughafen sicher zu verlassen. Diesmal bleiben Sie besser im Transitbereich.",
+  "rLong": "Mehr als 10 Stunden: Extrastunden nach Absprache.",
+  "h": "Std.",
+  "m": "Min.",
+  "msg": "Hallo, ich habe einen Zwischenstopp in Kairo: Landung {a}, Abflug {d}. Ich möchte eine Tour mit Privatfahrer.",
+  "mapT": "Alles liegt nah am Flughafen",
+  "mapS": "Fahrzeiten sind Richtwerte und hängen vom Verkehr ab. Wir planen so, dass Sie pünktlich zurück sind.",
+  "places": [
+   "Flughafen Kairo",
+   "Baron-Palast",
+   "Zitadelle",
+   "Khan el-Khalili",
+   "Ägyptisches Museum",
+   "Großes Ägypt. Museum",
+   "Pyramiden"
+  ],
+  "times": [
+   "",
+   "15–20 Min.",
+   "35–50 Min.",
+   "35–50 Min.",
+   "40–60 Min.",
+   "60–80 Min.",
+   "60–90 Min."
+  ],
+  "plansT": "Wählen Sie nach Ihrer Zeit",
+  "plans": [
+   [
+    "A",
+    "Kurzer Stopp",
+    "4 – 6 Stunden",
+    [
+     "Baron-Palast in Heliopolis",
+     "Saladin-Zitadelle & Muhammad-Ali-Moschee",
+     "Khan el-Khalili und Kaffee im El Fishawy"
+    ]
+   ],
+   [
+    "B",
+    "Der Klassiker",
+    "6 – 8 Stunden",
+    [
+     "Pyramiden & Sphinx",
+     "Mittagessen mit Pyramidenblick",
+     "Großes Ägyptisches Museum"
+    ]
+   ],
+   [
+    "C",
+    "Ganzer Tag",
+    "8 Stunden oder mehr",
+    [
+     "Pyramiden & Sphinx",
+     "Großes Ägyptisches Museum",
+     "Khan el-Khalili oder Feluke auf dem Nil bei Sonnenuntergang"
+    ]
+   ]
+  ],
+  "trustT": "Entspannen Sie sich, Sie sind in guten Händen",
+  "trustS": "Wir empfangen seit Jahren Gäste im Zwischenstopp. So machen wir es, jedes Mal:",
+  "trust": [
+   [
+    "🧳",
+    "Gepäck in Sicherheit",
+    "Es bleibt den ganzen Tag im Auto beim Fahrer."
+   ],
+   [
+    "💵",
+    "Bezahlung am Ende des Tages",
+    "Keine Anzahlung, keine Vorauszahlung. Sie zahlen zurück am Flughafen."
+   ],
+   [
+    "✈️",
+    "Wir verfolgen Ihren Flug",
+    "Ihr Fahrer kennt Ihre Ankunft und wartet bei Verspätung."
+   ],
+   [
+    "⏰",
+    "Pünktlich zurück",
+    "Wir fahren 3 Stunden vor Abflug los, damit Sie 2 Stunden vorher am Flughafen sind."
+   ],
+   [
+    "💧",
+    "Wasser im Auto",
+    "Kostenloses Trinkwasser, sauberes klimatisiertes Auto."
+   ],
+   [
+    "🍽️",
+    "Unsere Restauranttipps",
+    "Eintritt und Essen zahlen Sie selbst; wir empfehlen bewährte Lokale in der Nähe."
+   ]
+  ],
+  "priceT": "Klarer Preis von Anfang an",
+  "priceB": "Ab 70 $ für das ganze Auto, nicht pro Person",
+  "priceS": "Bis zu 10 Stunden, inklusive Fahrer, Kraftstoff und Wasser. Eintritt und Essen zahlen Sie selbst. Extrastunden nach Absprache.",
+  "visaT": "Vor der Landung",
+  "visa": [
+   "Prüfen Sie, ob Ihre Nationalität einreisen darf: Visum bei Ankunft (30 $ bar) oder E-Visum über das offizielle Portal. Senden Sie uns Ihre Nationalität, wir helfen beim Prüfen.",
+   "Mit EgyptAir unterwegs? Fragen Sie nach dem kostenlosen Transitvisum der Airline; Bedingungen können sich ändern.",
+   "Aufgegebenes Gepäck geht meist direkt zum Endziel; bitte beim Check-in bestätigen.",
+   "Reisepass, etwas Bargeld und bequeme Schuhe mitnehmen."
+  ],
+  "revT": "Das sagen Gäste",
+  "faqT": "Häufige Fragen",
+  "faq": [
+   [
+    "Brauche ich ein Visum, um den Flughafen Kairo zu verlassen?",
+    "Ja, Sie brauchen ein Einreisevisum. Viele Nationalitäten erhalten ein Visum bei Ankunft (30 $ bar) oder ein E-Visum. EgyptAir-Passagiere können je nach Regeln der Airline ein kostenloses Transitvisum erhalten."
+   ],
+   [
+    "Wie lang muss der Zwischenstopp sein?",
+    "Mindestens 6 Stunden zwischen Landung und Abflug. Rechnen Sie etwa eine Stunde für Passkontrolle und Visum; wir fahren 3 Stunden vor Abflug zum Flughafen."
+   ],
+   [
+    "Wo bleibt mein Gepäck?",
+    "Im Auto beim Fahrer, verschlossen und sicher, den ganzen Tag."
+   ],
+   [
+    "Was, wenn mein Flug Verspätung hat?",
+    "Ihr Fahrer verfolgt den Flug und wartet. Wir passen das Programm an, ohne Ihren Anschlussflug zu riskieren."
+   ],
+   [
+    "Wann und wie bezahle ich?",
+    "Am Ende des Tages am Flughafen, bar (USD, EGP oder EUR). Keine Vorauszahlung."
+   ],
+   [
+    "Ist der Preis pro Person?",
+    "Nein, für das ganze Auto – ideal für Familien und kleine Gruppen. Eintritt und Essen extra."
+   ]
+  ],
+  "finalT": "Bald ein Zwischenstopp in Kairo?",
+  "finalS": "Senden Sie uns Landung und Abflug, wir antworten mit Programm und Festpreis.",
+  "home": "Startseite",
+  "art": "Unseren ganzen Kairo-Zwischenstopp-Guide lesen"
+ },
+ "it": {
+  "seo_title": "Scalo al Cairo: tour privato dall'aeroporto alle Piramidi e al GEM | Cairo Voyage",
+  "seo_desc": "Uno scalo al Cairo di 6 ore o più? Un autista privato ti aspetta agli arrivi, ti porta alle Piramidi, al Grande Museo Egizio o al Khan el-Khalili e ti riporta in aeroporto in orario. Bagagli in auto, paghi a fine giornata. Da 70 $ ad auto.",
+  "kicker": "Scalo al Cairo",
+  "h1a": "Uno scalo al Cairo?",
+  "h1b": "Trasforma l'attesa nel giorno più bello del viaggio",
+  "sub": "Un autista privato ti aspetta agli arrivi, ti porta alle Piramidi, al Grande Museo Egizio o al Khan el-Khalili e ti riporta in aeroporto con tutto il tempo necessario.",
+  "cta": "Invia gli orari dei voli su WhatsApp",
+  "from": "Da 70 $ ad auto · fino a 10 ore",
+  "board": [
+   "Destinazione",
+   "Orario",
+   "Stato"
+  ],
+  "boardRows": [
+   [
+    "Piramidi e Sfinge",
+    "09:30",
+    "In orario"
+   ],
+   [
+    "Grande Museo Egizio",
+    "12:00",
+    "In orario"
+   ],
+   [
+    "Khan el-Khalili",
+    "15:00",
+    "In orario"
+   ],
+   [
+    "Ritorno in aeroporto ✈",
+    "17:30",
+    "Imbarco"
+   ]
+  ],
+  "planT": "Calcola il tuo scalo",
+  "planS": "Inserisci gli orari di arrivo e partenza: ti mostriamo il tempo libero e il programma migliore.",
+  "land": "Arrivo al Cairo",
+  "dep": "Partenza del volo successivo",
+  "calc": "Calcola",
+  "rHave": "Il tuo tempo al Cairo",
+  "rLeave": "Partenza per l'aeroporto alle",
+  "rAirport": "In aeroporto 2 ore prima del decollo",
+  "rPlan": "Programma consigliato",
+  "rShort": "Troppo poco per lasciare l'aeroporto in sicurezza. Questa volta meglio restare in transito.",
+  "rLong": "Più di 10 ore: ore extra su accordo.",
+  "h": "h",
+  "m": "min",
+  "msg": "Ciao, ho uno scalo al Cairo: arrivo {a}, partenza {d}. Vorrei un tour con autista privato.",
+  "mapT": "Tutto è vicino all'aeroporto",
+  "mapS": "Tempi di guida indicativi, dipendono dal traffico. Organizziamo la giornata per riportarti in orario.",
+  "places": [
+   "Aeroporto del Cairo",
+   "Palazzo del Barone",
+   "Cittadella",
+   "Khan el-Khalili",
+   "Museo Egizio",
+   "Grande Museo Egizio",
+   "Piramidi"
+  ],
+  "times": [
+   "",
+   "15–20 min",
+   "35–50 min",
+   "35–50 min",
+   "40–60 min",
+   "60–80 min",
+   "60–90 min"
+  ],
+  "plansT": "Scegli in base al tuo tempo",
+  "plans": [
+   [
+    "A",
+    "Scalo breve",
+    "4 – 6 ore",
+    [
+     "Palazzo del Barone a Heliopolis",
+     "Cittadella di Saladino e moschea di Muhammad Ali",
+     "Khan el-Khalili e caffè da El Fishawy"
+    ]
+   ],
+   [
+    "B",
+    "Il classico",
+    "6 – 8 ore",
+    [
+     "Piramidi e Sfinge",
+     "Pranzo con vista sulle piramidi",
+     "Grande Museo Egizio"
+    ]
+   ],
+   [
+    "C",
+    "Giornata intera",
+    "8 ore o più",
+    [
+     "Piramidi e Sfinge",
+     "Grande Museo Egizio",
+     "Khan el-Khalili o feluca sul Nilo al tramonto"
+    ]
+   ]
+  ],
+  "trustT": "Rilassati, sei in buone mani",
+  "trustS": "Accogliamo viaggiatori in scalo da anni. Ecco come lavoriamo, ogni volta:",
+  "trust": [
+   [
+    "🧳",
+    "Bagagli al sicuro",
+    "Restano in auto con l'autista tutto il giorno."
+   ],
+   [
+    "💵",
+    "Paghi a fine giornata",
+    "Nessun acconto né pagamento anticipato: paghi al ritorno in aeroporto."
+   ],
+   [
+    "✈️",
+    "Seguiamo il tuo volo",
+    "L'autista segue il tuo arrivo e ti aspetta in caso di ritardo."
+   ],
+   [
+    "⏰",
+    "Ritorno puntuale",
+    "Partiamo da qualsiasi punto del Cairo 3 ore prima del decollo, così sei in aeroporto 2 ore prima."
+   ],
+   [
+    "💧",
+    "Acqua in auto",
+    "Acqua gratuita tutto il giorno, auto pulita e climatizzata."
+   ],
+   [
+    "🍽️",
+    "Dove mangiare",
+    "Biglietti e pasti a tuo carico; ti consigliamo locali provati e vicini."
+   ]
+  ],
+  "priceT": "Prezzo chiaro fin dall'inizio",
+  "priceB": "Da 70 $ per tutta l'auto, non a persona",
+  "priceS": "Fino a 10 ore, con autista, carburante e acqua. Biglietti e pasti a tuo carico. Ore extra su accordo.",
+  "visaT": "Prima di atterrare",
+  "visa": [
+   "Verifica che la tua nazionalità possa entrare in Egitto: visto all'arrivo (30 $ in contanti) o e-visa dal portale ufficiale. Inviaci la tua nazionalità e ti aiutiamo.",
+   "Voli con EgyptAir? Chiedi del suo programma di visto di transito gratuito; condizioni e date possono cambiare.",
+   "I bagagli da stiva di solito vanno direttamente alla destinazione finale; verificalo al check-in.",
+   "Porta passaporto, un po' di contanti e scarpe comode."
+  ],
+  "revT": "Dicono di noi",
+  "faqT": "Domande frequenti",
+  "faq": [
+   [
+    "Serve un visto per uscire dall'aeroporto del Cairo?",
+    "Sì, serve un visto d'ingresso. Molte nazionalità ottengono il visto all'arrivo (30 $ in contanti) o un e-visa. I passeggeri EgyptAir possono avere un visto di transito gratuito secondo le regole della compagnia."
+   ],
+   [
+    "Quanto deve durare lo scalo?",
+    "Almeno 6 ore tra arrivo e partenza. Calcola circa un'ora per passaporti e visto; partiamo per l'aeroporto 3 ore prima del volo."
+   ],
+   [
+    "Dove lascio i bagagli?",
+    "In auto con l'autista, chiusi e al sicuro tutto il giorno."
+   ],
+   [
+    "E se il volo è in ritardo?",
+    "L'autista segue il volo e ti aspetta. Adattiamo il programma senza rischiare il volo successivo."
+   ],
+   [
+    "Quando e come pago?",
+    "A fine giornata, in aeroporto, in contanti (USD, EGP o EUR). Nessun anticipo."
+   ],
+   [
+    "Il prezzo è a persona?",
+    "No, è per tutta l'auto: ideale per famiglie e piccoli gruppi. Biglietti e pasti a parte."
+   ]
+  ],
+  "finalT": "Hai uno scalo al Cairo in arrivo?",
+  "finalS": "Inviaci orari di arrivo e partenza: rispondiamo con programma e prezzo fisso.",
+  "home": "Home",
+  "art": "Leggi la nostra guida completa allo scalo al Cairo"
+ }
+}

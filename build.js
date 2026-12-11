@@ -3,7 +3,8 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderReview, renderReviewRedirect, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
+const { renderLayover } = require("./src/layover.js");
+const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderReview, renderReviewRedirect, analytics, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia, encTopics } = require("./src/encyclopedia.js");
 const ROOT = __dirname;
@@ -66,6 +67,8 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, "prices", "index.html"), renderPrices(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "terms"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "terms", "index.html"), renderTerms(lang, content));
+  fs.mkdirSync(path.join(OUT, lang, "cairo-layover"), { recursive: true });
+  fs.writeFileSync(path.join(OUT, lang, "cairo-layover", "index.html"), renderLayover(lang, content, analytics(lang, content.settings)));   /* layover / transit landing page */
   fs.mkdirSync(path.join(OUT, lang, "review"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "review", "index.html"), renderReview(lang, content));   /* QR target on the drivers' "rate your trip" cards */
   for (const post of blogPosts(content, lang)) {
@@ -90,6 +93,7 @@ fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
   fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8") + clockCard + calcJs);
 fs.cpSync(path.join(ROOT, "public"), OUT, { recursive: true });
+fs.writeFileSync(path.join(OUT, "assets", "layover.css"), fs.readFileSync(path.join(ROOT, "src/layover.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "layover.js"), fs.readFileSync(path.join(ROOT, "src/layover-client.js"), "utf8"));
 fs.mkdirSync(path.join(OUT, "review"), { recursive: true }); fs.writeFileSync(path.join(OUT, "review", "index.html"), renderReviewRedirect());
 // Drivers control panel (fleet/README.md): served at /fleet/, not linked from the site
 fs.cpSync(path.join(ROOT, "fleet/dashboard"), path.join(OUT, "fleet"), { recursive: true });
@@ -122,7 +126,7 @@ const base = (content.settings.site_url || "").replace(/\/$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + ["", "offers/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
+  + ["", "cairo-layover/", "offers/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
   + "\n" + LANGS.map(l => "  <url><loc>" + base + "/" + l + "/videos/</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + '/videos/"/>').join("") + "</url>").join("\n")
   + "\n</urlset>\n");
 { const pwa = require("./src/place-pages.js").pwaFiles(content); fs.writeFileSync(path.join(OUT, "manifest.webmanifest"), pwa.manifest); fs.writeFileSync(path.join(OUT, "sw.js"), pwa.sw); }
