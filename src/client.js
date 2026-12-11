@@ -550,3 +550,46 @@
   if (!still && "IntersectionObserver" in window) new IntersectionObserver(function (es) { var v = es[0].isIntersecting; if (v && !on) { on = true; t0 = performance.now(); requestAnimationFrame(tick); } else if (!v) on = false; }).observe(map);
   draw();
 })();
+
+/* Small touches: (1) the hero car card plays a short silent loop once the page has loaded,
+   (2) a thin road with a little car shows how far down the page you are,
+   (3) seasonal decorations (New Year, Ramadan, Eid) switch on by Cairo date. */
+(function () {
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var save = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ""));
+  var hero = document.querySelector(".v2-hero"); if (!hero) return;
+  var lang = (document.documentElement.lang || "en").slice(0, 2);
+
+  /* 1) hero loop */
+  var v = hero.querySelector(".v2-loop");
+  if (v && !still && !save) {
+    var start = function () {
+      v.src = v.getAttribute("data-src");
+      v.addEventListener("playing", function () { v.classList.add("on"); }, { once: true });
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+      if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting) { var q = v.play(); if (q && q.catch) q.catch(function () {}); } else v.pause(); }).observe(v);
+    };
+    var later = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1200); })(start, { timeout: 3000 }); };
+    if (document.readyState === "complete") later(); else window.addEventListener("load", later, { once: true });
+  }
+
+  /* 3) seasons, by Cairo date (?season=newyear|ramadan|eid to preview) */
+  var d; try { d = new Date(new Date().toLocaleString("en-US", { timeZone: "Africa/Cairo" })); } catch (e) { d = new Date(); }
+  var md = (d.getMonth() + 1) * 100 + d.getDate(), y = d.getFullYear();
+  var R = { 2027: [208, 309, 310, 312], 2028: [128, 226, 227, 229], 2029: [116, 214, 215, 217] }[y];   /* Ramadan start/end, Eid al-Fitr start/end (MMDD, approximate) */
+  var season = (location.search.match(/[?&]season=(\w+)/) || [])[1] || (md >= 1220 || md <= 107 ? "newyear" : R && md >= R[0] && md <= R[1] ? "ramadan" : R && md >= R[2] && md <= R[3] ? "eid" : "");
+  if (!season || season === "newyear" || season === "countdown") return;   /* New Year runs on every page (touches.js) */
+  var ny = d.getMonth() === 11 ? y + 1 : y;
+  var T = { newyear: { ar: "سنة سعيدة " + ny, en: "Happy New Year " + ny, fr: "Bonne année " + ny, de: "Frohes neues Jahr " + ny, it: "Buon anno " + ny },
+            ramadan: { ar: "رمضان كريم", en: "Ramadan Kareem", fr: "Ramadan Kareem", de: "Ramadan Kareem", it: "Ramadan Kareem" },
+            eid: { ar: "عيد مبارك", en: "Eid Mubarak", fr: "Aïd Moubarak", de: "Eid Mubarak", it: "Eid Mubarak" } }[season];
+  if (!T) return;
+  hero.classList.add("ss-" + season);
+  var chip = document.createElement("p"); chip.className = "ss-chip"; chip.textContent = T[lang] || T.en;
+  var copy = hero.querySelector(".v2-copy"); if (copy) copy.insertBefore(chip, copy.firstChild);
+  var deco = document.createElement("div"); deco.className = "ss-deco"; deco.setAttribute("aria-hidden", "true");
+  var lantern = '<svg viewBox="0 0 40 90"><path d="M20 0v14" stroke="#B8893A" stroke-width="1.5"/><path d="M13 14h14l-2 6H15z" fill="#B8893A"/><path d="M12 20h16l6 14-6 26H12L6 34z" fill="#F7C873" stroke="#8A5A1F" stroke-width="1.5"/><path d="M14 26h12l4 9-4 18H14l-4-18z" fill="#FFE9B0" opacity=".9"/><path d="M12 60h16l-3 6H15z" fill="#B8893A"/><path d="M20 66v8" stroke="#B8893A" stroke-width="2"/><circle cx="20" cy="76" r="2.5" fill="#B8893A"/></svg>';
+  if (season === "newyear") { var h = ""; for (var i = 0; i < 18; i++) h += '<i style="--x:' + Math.round(Math.random() * 100) + '%;--d:' + (Math.random() * 4).toFixed(2) + 's;--s:' + (0.6 + Math.random() * 0.8).toFixed(2) + ';--c:' + ["#F6C453", "#F48FB8", "#9FD3F7", "#ffffff"][i % 4] + '"></i>'; deco.innerHTML = h; }
+  else deco.innerHTML = '<span class="ln l1">' + lantern + '</span><span class="ln l2">' + lantern + '</span><span class="ln l3">' + lantern + '</span>';
+  hero.appendChild(deco);
+})();
