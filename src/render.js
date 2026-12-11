@@ -646,8 +646,12 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
       + '</div></section>';
   };
   /* small bar at the top of the home page while an offer is running (hidden by the browser once it ends) */
-  const live = offers.find(o => o.end >= today);
-  const offerStrip = live ? '<a class="of-strip" href="/' + lang + '/offers/" data-start="' + esc(live.start) + '" data-end="' + esc(live.end) + '"' + (live.start <= today ? '' : ' hidden') + '><span>' + esc(OU.strip.replace("{t}", live["title_" + lang]).replace("{p}", price(live.price))) + '</span><b>' + (ar ? "←" : "→") + '</b></a>' : '';
+  /* the running offer, else the next one; the browser switches between them on their dates without a rebuild */
+  const upcoming = offers.filter(o => o.end >= today).slice().sort((x, y) => x.start.localeCompare(y.start));
+  const live = upcoming.find(o => o.start <= today) || upcoming[0];
+  const stripText = o => OU.strip.replace("{t}", o["title_" + lang]).replace("{p}", price(o.price));
+  const stripList = upcoming.filter((o, i, a) => a.findIndex(x => x.start === o.start && x.end === o.end) === i).map(o => ({ s: o.start, e: o.end, t: stripText(o) }));
+  const offerStrip = live ? '<a class="of-strip" href="/' + lang + '/offers/" data-start="' + esc(live.start) + '" data-end="' + esc(live.end) + '" data-list="' + esc(JSON.stringify(stripList)) + '"' + (live.start <= today ? '' : ' hidden') + '><span>' + esc(stripText(live)) + '</span><b>' + (ar ? "←" : "→") + '</b></a>' : '';
 
   /* data the browser script needs for the explorer and booking form */
   const clientData = offersPg ? { lang, brand, whatsapp: set.whatsapp, labels: L, categories: [], places: {}, tours: [] } : sahel ? {
