@@ -249,7 +249,11 @@
   const D = (() => { try { return JSON.parse(document.getElementById("data").textContent); } catch (e) { return {}; } })();
   const digits = n => D.lang === "ar" ? String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]) : String(n);
   const strip = document.querySelector(".of-strip");
-  if (strip) strip.hidden = !(strip.dataset.start <= today && strip.dataset.end >= today);
+  if (strip) {
+    let pick = null; try { pick = JSON.parse(strip.dataset.list || "[]").find(o => o.s <= today && o.e >= today) || null; } catch (e) {}
+    if (pick) { strip.dataset.start = pick.s; strip.dataset.end = pick.e; const sp = strip.querySelector("span"); if (sp) sp.textContent = pick.t; }
+    strip.hidden = !(strip.dataset.start <= today && strip.dataset.end >= today);
+  }
   const now = document.getElementById("ofNow");
   if (!now) return;
   const past = document.getElementById("ofPast"), pastWrap = document.getElementById("ofPastWrap"), empty = document.getElementById("ofEmpty");
