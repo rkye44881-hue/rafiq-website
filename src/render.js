@@ -388,7 +388,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
     + '<div class="v2-happy"><span class="v2-faces">' + [1, 2, 3].map(i => '<img src="/media/home/client-' + i + '.webp" alt="" width="60" height="60">').join("") + '</span><span>' + cnt + '<small>' + esc(V.clients) + '</small></span>' + (set.tripadvisor_rating ? '<a class="v2-ta-chip" href="#s-reviews"><b>' + taNum(set.tripadvisor_rating) + '</b><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><small>' + esc(V5[lang].ta) + '</small></a>' : '') + '</div>'
     + '<h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p></div>'
     + '<div class="v2-cards">'
-    + '<a class="v2-card v2-small" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.gem)) + '">' + img("/media/home/card-jetour-gem.webp", V.gem) + corner + '</a>'
+    + '<a class="v2-card v2-small" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.gem)) + '">' + img("/media/home/card-jetour-gem.webp", V.gem) + '<video class="v2-loop" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" data-src="/media/home/hero-car-loop.mp4"></video>' + corner + '</a>'
     + '<div class="v2-map" aria-hidden="true">' + v2Route() + '<span class="v2-map-t">' + esc(V.map) + '</span></div>'
     + '<a class="v2-card v2-big" target="_blank" rel="noopener" href="' + wa(L.wa.place.replace("{p}", V.pyr)) + '">' + '<img src="/media/home/pyramids-card.webp" alt="' + esc(V.pyr) + '" width="720" height="700" fetchpriority="high">' + '<span class="v2-pill v2-pill-top">' + esc(V.pyr) + '</span>' + corner + '<span class="v2-pill v2-pill-bot">' + esc(V.send) + ' <i>' + (ar ? "&#8598;" : "&#8599;") + '</i></span></a>'
     + '</div></div></section>';

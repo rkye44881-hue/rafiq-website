@@ -1976,3 +1976,29 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #site.v2.ar .v2-head .eyebrow,#site.v2.ar .sec-head .eyebrow,#site.v2.ar .v2-ta-head .eyebrow{font-size:1rem;letter-spacing:0}
 #site.v2 .v2-head .eyebrow::before,#site.v2 .sec-head .eyebrow::before,#site.v2 .v2-ta-head .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:#D9467F;flex:none}
 #site.v2.ar .v2-head h2,#site.v2.ar .sec-head h2{line-height:1.45}
+
+/* ---------- small touches ---------- */
+/* hero car card: silent loop fades in over the photo once it plays */
+.v2-small{position:relative}
+.v2-loop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease;pointer-events:none;border-radius:inherit}
+.v2-loop.on{opacity:1}
+/* scroll road: a thin road at the top of the screen, the little car shows how far you are */
+.sr-road{position:fixed;inset-inline:0;top:0;height:4px;z-index:90;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(62,142,216,.25) 0 10px,transparent 10px 18px);opacity:0;transition:opacity .3s}
+.sr-road.on{opacity:1}
+.sr-fill{position:absolute;inset:0;background:linear-gradient(90deg,#3E8ED8,#D9467F);transform:scaleX(0);transform-origin:left}
+[dir="rtl"] .sr-fill{transform-origin:right}
+.sr-car{position:absolute;top:1px;inset-inline-start:0;width:28px;height:15px}
+@media (prefers-reduced-motion:reduce){.sr-car{display:none}}
+/* seasons */
+.ss-chip{display:inline-block;width:max-content;max-width:100%;justify-self:start;align-self:flex-start;margin:0 0 12px;padding:6px 16px;border-radius:999px;font-weight:700;font-size:.9rem;color:#fff;background:linear-gradient(90deg,#3E8ED8,#D9467F);box-shadow:0 8px 18px -10px rgba(217,70,127,.7)}
+.ss-ramadan .ss-chip,.ss-eid .ss-chip{background:linear-gradient(90deg,#103F49,#B8893A)}
+.v2-hero{position:relative}
+.ss-deco{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.ss-newyear .ss-deco i{position:absolute;top:-12px;left:var(--x);width:7px;height:7px;border-radius:2px;background:var(--c);opacity:0;transform:scale(var(--s));animation:ssFall 5.5s var(--d) ease-in 2 forwards}
+@keyframes ssFall{8%{opacity:.9}100%{opacity:0;transform:translateY(520px) rotate(540deg) scale(var(--s))}}
+.ss-deco .ln{position:absolute;top:0;width:34px;transform-origin:top center;animation:ssSwing 3.6s ease-in-out infinite;filter:drop-shadow(0 6px 10px rgba(184,137,58,.45))}
+.ss-deco .ln svg{display:block;width:100%}
+.ss-deco .l1{inset-inline-end:3%}.ss-deco .l2{inset-inline-end:11%;width:26px;animation-delay:-1.2s}.ss-deco .l3{inset-inline-end:36%;width:30px;animation-delay:-2.1s}
+@keyframes ssSwing{50%{transform:rotate(5deg)}0%,100%{transform:rotate(-5deg)}}
+@media (max-width:700px){.ss-deco .l3{display:none}.ss-deco .ln{width:24px}.ss-deco .l2{inset-inline-end:16%}}
+@media (prefers-reduced-motion:reduce){.ss-deco i{display:none}.ss-deco .ln{animation:none}}
