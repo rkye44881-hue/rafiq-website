@@ -2229,3 +2229,11 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .v2-f.dt-empty:focus-within .dt-ph{display:none}
 .v2-f.dt-empty:focus-within input[type="date"],.v2-f.dt-empty:focus-within input[type="date"]::-webkit-datetime-edit{color:inherit}
 .ar .v2-f .dt-ph{margin-right:30px}
+/* phones: the TripAdvisor score becomes a centred, full-width strip instead of a lone box on one side */
+@media (max-width:560px){
+  .v2-ta-score{justify-self:stretch;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 14px;padding:14px 18px;min-width:0;text-align:center;border-radius:20px}
+  .v2-ta-score b{font-size:2.6rem}
+  .v2-ta-head > div:not(.v2-ta-score){text-align:center}
+  .v2-ta-head > div .eyebrow{margin-inline:auto}
+  .v2-ta-head .v2-btn{justify-self:center}
+}
