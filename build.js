@@ -3,7 +3,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
+const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderReview, renderReviewRedirect, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia, encTopics } = require("./src/encyclopedia.js");
 const ROOT = __dirname;
@@ -66,6 +66,8 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, "prices", "index.html"), renderPrices(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "terms"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "terms", "index.html"), renderTerms(lang, content));
+  fs.mkdirSync(path.join(OUT, lang, "review"), { recursive: true });
+  fs.writeFileSync(path.join(OUT, lang, "review", "index.html"), renderReview(lang, content));   /* QR target on the drivers' "rate your trip" cards */
   for (const post of blogPosts(content, lang)) {
     fs.mkdirSync(path.join(OUT, lang, "blog", post.slug), { recursive: true });
     fs.writeFileSync(path.join(OUT, lang, "blog", post.slug, "index.html"), renderPost(lang, content, post));
@@ -88,6 +90,7 @@ fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
   fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8") + clockCard + calcJs);
 fs.cpSync(path.join(ROOT, "public"), OUT, { recursive: true });
+fs.mkdirSync(path.join(OUT, "review"), { recursive: true }); fs.writeFileSync(path.join(OUT, "review", "index.html"), renderReviewRedirect());
 // Drivers control panel (fleet/README.md): served at /fleet/, not linked from the site
 fs.cpSync(path.join(ROOT, "fleet/dashboard"), path.join(OUT, "fleet"), { recursive: true });
 fs.copyFileSync(path.join(ROOT, "fleet/firebase-config.json"), path.join(OUT, "fleet/firebase-config.json"));
