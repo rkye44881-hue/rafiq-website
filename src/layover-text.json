@@ -177,7 +177,12 @@
   "finalT": "رحلتك القادمة فيها ترانزيت في القاهرة؟",
   "finalS": "أرسل لنا موعد الوصول والإقلاع، ونرد عليك ببرنامج وسعر ثابت.",
   "home": "الصفحة الرئيسية",
-  "art": "اقرأ دليلنا الكامل للترانزيت في القاهرة"
+  "art": "اقرأ دليلنا الكامل للترانزيت في القاهرة",
+  "meet": "مقابلة السائق في صالة الوصول",
+  "back": "التحرك إلى المطار",
+  "dayT": "يومك خطوة بخطوة",
+  "land2": "الهبوط في مطار القاهرة",
+  "fly": "الإقلاع"
  },
  "en": {
   "seo_title": "Cairo Layover Tour: Private Driver from Cairo Airport to the Pyramids & GEM | Cairo Voyage",
@@ -357,7 +362,12 @@
   "finalT": "Got a layover in Cairo coming up?",
   "finalS": "Send us your landing and departure times and we'll reply with a plan and a fixed price.",
   "home": "Home",
-  "art": "Read our full Cairo layover guide"
+  "art": "Read our full Cairo layover guide",
+  "meet": "Meet your driver at arrivals",
+  "back": "Head back to the airport",
+  "dayT": "Your day, step by step",
+  "land2": "Landing at Cairo Airport",
+  "fly": "Take-off"
  },
  "fr": {
   "seo_title": "Escale au Caire : visite privée depuis l'aéroport aux Pyramides et au GEM | Cairo Voyage",
@@ -537,7 +547,12 @@
   "finalT": "Une escale au Caire bientôt ?",
   "finalS": "Envoyez-nous vos heures d'arrivée et de départ : nous répondons avec un programme et un prix fixe.",
   "home": "Accueil",
-  "art": "Lire notre guide complet de l'escale au Caire"
+  "art": "Lire notre guide complet de l'escale au Caire",
+  "meet": "Rencontre avec le chauffeur à l'arrivée",
+  "back": "Départ vers l'aéroport",
+  "dayT": "Votre journée, étape par étape",
+  "land2": "Atterrissage au Caire",
+  "fly": "Décollage"
  },
  "de": {
   "seo_title": "Zwischenstopp in Kairo: Privatfahrer vom Flughafen zu den Pyramiden & GEM | Cairo Voyage",
@@ -717,7 +732,12 @@
   "finalT": "Bald ein Zwischenstopp in Kairo?",
   "finalS": "Senden Sie uns Landung und Abflug, wir antworten mit Programm und Festpreis.",
   "home": "Startseite",
-  "art": "Unseren ganzen Kairo-Zwischenstopp-Guide lesen"
+  "art": "Unseren ganzen Kairo-Zwischenstopp-Guide lesen",
+  "meet": "Treffen mit dem Fahrer in der Ankunftshalle",
+  "back": "Rückfahrt zum Flughafen",
+  "dayT": "Ihr Tag, Schritt für Schritt",
+  "land2": "Landung in Kairo",
+  "fly": "Abflug"
  },
  "it": {
   "seo_title": "Scalo al Cairo: tour privato dall'aeroporto alle Piramidi e al GEM | Cairo Voyage",
@@ -897,6 +917,11 @@
   "finalT": "Hai uno scalo al Cairo in arrivo?",
   "finalS": "Inviaci orari di arrivo e partenza: rispondiamo con programma e prezzo fisso.",
   "home": "Home",
-  "art": "Leggi la nostra guida completa allo scalo al Cairo"
+  "art": "Leggi la nostra guida completa allo scalo al Cairo",
+  "meet": "Incontro con l'autista agli arrivi",
+  "back": "Partenza per l'aeroporto",
+  "dayT": "La tua giornata, passo dopo passo",
+  "land2": "Atterraggio al Cairo",
+  "fly": "Decollo"
  }
 }
