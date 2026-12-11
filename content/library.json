@@ -1222,6 +1222,40 @@
       }
     },
     {
+      "slug": "jetour-t2-gem-great-gate",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور T2 قدام البوابة العظيمة للمتحف المصري الكبير وقت الغروب",
+        "en": "Our Jetour T2 at the Great Gate of the Grand Egyptian Museum at sunset",
+        "fr": "Notre Jetour T2 devant la Grande Porte du Grand Musée égyptien au coucher du soleil",
+        "de": "Unser Jetour T2 vor dem Großen Tor des Großen Ägyptischen Museums bei Sonnenuntergang",
+        "it": "La nostra Jetour T2 davanti alla Grande Porta del Grande Museo Egizio al tramonto"
+      },
+      "place": "grand-egyptian-museum"
+    },
+    {
+      "slug": "jetour-cars-airport-driver",
+      "category": "cars",
+      "caption": {
+        "ar": "سواقنا مع عربيتين جيتور في المطار مستني الضيوف",
+        "en": "Our driver with two of our Jetour cars at the airport, waiting for guests",
+        "fr": "Notre chauffeur avec deux de nos Jetour à l'aéroport, en attendant les voyageurs",
+        "de": "Unser Fahrer mit zwei unserer Jetour-Autos am Flughafen, bereit für die Gäste",
+        "it": "Il nostro autista con due delle nostre Jetour in aeroporto, in attesa degli ospiti"
+      }
+    },
+    {
+      "slug": "jetour-t2-citadel-buses",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور T2 في ساحة قلعة صلاح الدين وسط أتوبيسات الرحلات",
+        "en": "Jetour T2 in the Saladin Citadel car park among the tour buses",
+        "fr": "Jetour T2 sur le parking de la citadelle de Saladin, parmi les bus touristiques",
+        "de": "Jetour T2 auf dem Parkplatz der Zitadelle von Saladin zwischen den Reisebussen",
+        "it": "Jetour T2 nel parcheggio della Cittadella di Saladino tra i pullman turistici"
+      }
+    },
+    {
       "slug": "library-video-4",
       "category": "cars",
       "type": "video",

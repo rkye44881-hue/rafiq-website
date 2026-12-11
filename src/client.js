@@ -252,7 +252,17 @@
   if (strip) {
     let pick = null; try { pick = JSON.parse(strip.dataset.list || "[]").find(o => o.s <= today && o.e >= today) || null; } catch (e) {}
     if (pick) { strip.dataset.start = pick.s; strip.dataset.end = pick.e; const sp = strip.querySelector("span"); if (sp) sp.textContent = pick.t; }
-    strip.hidden = !(strip.dataset.start <= today && strip.dataset.end >= today);
+    const offerOn = !!strip.dataset.start && strip.dataset.start <= today && strip.dataset.end >= today;
+    let lo = null; try { lo = JSON.parse(strip.dataset.lo || "null"); } catch (e) {}
+    strip.hidden = !offerOn && !lo;
+    const sp = strip.querySelector("span");
+    if (lo && sp) {
+      const items = (offerOn ? [{ t: sp.textContent, h: strip.getAttribute("href") }] : []).concat([lo]);
+      let k = 0; const show = i => { sp.textContent = items[i].t; strip.setAttribute("href", items[i].h); };
+      show(0);
+      let still = false; try { still = matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+      if (items.length > 1 && !still) setInterval(() => { sp.classList.add("of-fade"); setTimeout(() => { k = (k + 1) % items.length; show(k); sp.classList.remove("of-fade"); }, 300); }, 5000);
+    }
   }
   const now = document.getElementById("ofNow");
   if (!now) return;
