@@ -2181,11 +2181,21 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 @keyframes mshShine{60%,100%{background-position:-20% 0}}
 @media (prefers-reduced-motion:reduce){#s-reviews::after,#s-faq::after,#s-hiero::after{animation:none;opacity:0}}
 
-/* ---------- every card on the site: the same soft raised shadow; links lift a little on hover ---------- */
-:root{--card-sh:0 1px 2px rgba(16,63,73,.06),0 12px 28px -14px rgba(16,63,73,.28);--card-sh-up:0 2px 4px rgba(16,63,73,.07),0 22px 40px -16px rgba(16,63,73,.34)}
-#site :is(.bl-card,.nc-card,.pp-card,.v2-card,.v2-pc,.of-card,.svc-card,.vp-card,.ab-stat,.cc-form,.cc-res,.pl-map,.pl-panel,.pr,.tm-card,.wv-panel,.wv-media,.mq-card,.rev-card,.v2-bar,.day-card,.gcity,.cbox,.enc-cta,.gplace,.ig-card,.ta-card,.pt-wrap,.trust-box,.v2-map,.v2-ta-score,.calc,.v2-vid,.car,.city,.hg-cart,.faq-box,.v2-ta-card){box-shadow:var(--card-sh)}
+/* ---------- every card: a soft raised shadow tinted by the site colour it sits on ----------
+   sand (from the site gold) for light cards on cream; petrol green for dark cards on cream;
+   a deep shadow with a thin gold line for cards inside dark sections. */
+:root{
+  --sh-sand:0 1px 2px rgba(154,122,74,.12),0 14px 30px -16px rgba(154,122,74,.42);
+  --sh-sand-up:0 2px 4px rgba(154,122,74,.14),0 24px 44px -18px rgba(154,122,74,.5);
+  --sh-teal:0 2px 4px rgba(16,63,73,.12),0 18px 36px -16px rgba(16,63,73,.55);
+  --sh-teal-up:0 3px 6px rgba(16,63,73,.14),0 26px 48px -18px rgba(16,63,73,.62);
+  --sh-dark:0 0 0 1px rgba(220,203,178,.2),0 18px 40px -18px rgba(0,0,0,.6);
+  --sh-dark-up:0 0 0 1px rgba(220,203,178,.35),0 26px 50px -18px rgba(0,0,0,.7)}
+#site :is(.bl-card,.pp-card,.v2-card,.v2-pc,.of-card,.svc-card,.vp-card,.ab-stat,.cc-form,.pl-map,.pl-panel,.tm-card,.mq-card,.rev-card,.v2-bar,.day-card,.gcity,.gplace,.ig-card,.pt-wrap,.trust-box,.v2-map,.v2-vid,.car,.city,.hg-cart,.faq-box,.v2-ta-card){--sh:var(--sh-sand);--sh-up:var(--sh-sand-up);box-shadow:var(--sh)}
+#site :is(.cc-res,.enc-cta,.nc-card,.ta-card,.v2-ta-score,.wv-panel){--sh:var(--sh-teal);--sh-up:var(--sh-teal-up);box-shadow:var(--sh)}
+#site :is(.dark-band,.contact,.v2-wv .wv-panel) :is(.pr,.cbox,.calc,.wv-media,.svc-card,.city,.car){--sh:var(--sh-dark);--sh-up:var(--sh-dark-up);box-shadow:var(--sh)}
 @media (hover:hover){
   #site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city){transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
-  #site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city):hover{transform:translateY(-3px);box-shadow:var(--card-sh-up)}
+  #site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city):hover{transform:translateY(-3px);box-shadow:var(--sh-up)}
 }
 @media (prefers-reduced-motion:reduce){#site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city):hover{transform:none}}
