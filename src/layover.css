@@ -186,3 +186,10 @@ h1 span{display:block;margin-top:12px;font-size:.6em;line-height:1.25;background
 @media (max-width:600px){.lo-sec{padding:60px 0}.lo-top{padding:10px 12px;gap:8px}.lo-brand{font-size:.92rem}.lo-logo{width:28px;height:28px}.lo-wa{padding:7px 12px;font-size:.8rem}.lo-lang a{min-width:28px;min-height:30px;font-size:.72rem}.lo-lb{font-size:13px}.lo-tm{font-size:11.5px}.lo-pass-in,.lo-pass-out,.lo-day{padding:20px}.lo-price{padding:26px}.lo-skyline{height:110px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.lo-jet,.lo-mplane{display:none}}
 [dir=rtl] .lo-day li time,[dir=rtl] .lo-res b,[dir=rtl] .lo-row .tm{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700}
+/* iOS Safari: stop sideways drift on LTR pages */
+html{overflow-x:hidden;overflow-x:clip;max-width:100%}
+body.lo{overflow-x:clip;max-width:100%;position:relative}
+.lo-top{max-width:100%;box-sizing:border-box}
+.lo-brand{min-width:0;flex-shrink:1}.lo-lang,.lo-wa{flex-shrink:0}
+main,section,footer,.lo-ticker,.lo-hero{max-width:100%;overflow-x:clip}
+@media (max-width:440px){.lo-top{gap:6px;padding:10px 10px}.lo-brand{gap:6px;font-size:.8rem}.lo-logo{width:26px;height:26px}.lo-lang{gap:0}.lo-lang a{min-width:23px;font-size:.68rem}.lo-wa{padding:6px 10px;font-size:.74rem}}
