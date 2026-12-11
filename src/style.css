@@ -2180,3 +2180,12 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #s-reviews::after,#s-faq::after,#s-hiero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(246,226,180,.35) 50%,transparent 60%);background-size:250% 100%;background-position:120% 0;animation:mshShine 11s ease-in-out infinite}
 @keyframes mshShine{60%,100%{background-position:-20% 0}}
 @media (prefers-reduced-motion:reduce){#s-reviews::after,#s-faq::after,#s-hiero::after{animation:none;opacity:0}}
+
+/* ---------- every card on the site: the same soft raised shadow; links lift a little on hover ---------- */
+:root{--card-sh:0 1px 2px rgba(16,63,73,.06),0 12px 28px -14px rgba(16,63,73,.28);--card-sh-up:0 2px 4px rgba(16,63,73,.07),0 22px 40px -16px rgba(16,63,73,.34)}
+#site :is(.bl-card,.nc-card,.pp-card,.v2-card,.v2-pc,.of-card,.svc-card,.vp-card,.ab-stat,.cc-form,.cc-res,.pl-map,.pl-panel,.pr,.tm-card,.wv-panel,.wv-media,.mq-card,.rev-card,.v2-bar,.day-card,.gcity,.cbox,.enc-cta,.gplace,.ig-card,.ta-card,.pt-wrap,.trust-box,.v2-map,.v2-ta-score,.calc,.v2-vid,.car,.city,.hg-cart,.faq-box,.v2-ta-card){box-shadow:var(--card-sh)}
+@media (hover:hover){
+  #site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city){transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+  #site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city):hover{transform:translateY(-3px);box-shadow:var(--card-sh-up)}
+}
+@media (prefers-reduced-motion:reduce){#site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city):hover{transform:none}}
