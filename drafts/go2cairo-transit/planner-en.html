@@ -58,7 +58,7 @@ const dur=m=>Math.floor(m/60)+' '+T.h+(m%60?' '+(m%60)+' '+T.m:'');
 function go(){let a=mins($('a').value),d=mins($('d').value);if(d<=a)d+=1440;const tot=d-a,out=a+60,back=d-180,free=back-out;
 let i=free<120?0:free<240?1:free<360?2:free<480?3:4;
 $('f').textContent=free>0?dur(free):'0';$('o').textContent=fmt(out);$('b').textContent=fmt(back);
-const p1=60/tot*100,p3=180/tot*100,p2=Math.max(0,100-p1-p3);$('t1').style.width=p1+'%';$('t2').style.width=p2+'%';$('t3').style.width=p3+'%';
+const p1=60/tot*100,p3=180/tot*100,p2=Math.max(0,100-p1-p3);$('t1').style.width=p1+'%';$('t2').style.width=p2+'%';$('t3').style.width=p3+'%';['t1','t2','t3'].forEach(k=>{const e=$(k);e.style.color='';if(e.scrollWidth>e.clientWidth+1)e.style.color='transparent'});
 $('ph').textContent=T.p[i][0];$('pp').textContent=T.p[i][1];
 const msg=T.msg.replace('{a}',$('a').value).replace('{t}',$('t').value).replace('{d}',$('d').value).replace('{f}',free>0?dur(free):'0').replace('{p}',T.p[i][0]);
 $('w').href='https://wa.me/201201573544?text='+encodeURIComponent(msg);$('r').classList.add('on');}
