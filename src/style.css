@@ -2070,3 +2070,45 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 @keyframes ofShine{60%,100%{left:110%}}
 @media (prefers-reduced-motion:reduce){.ny-pill,.ny-spark,.of-strip.of-gold::after{animation:none}}
 @media (max-width:600px){.sr-car.party{width:46px;height:18px;top:-1px}}
+
+/* ---------- polish: headline first, one palette, solid phone bar ---------- */
+/* headline sits at the top of the hero copy now */
+.v2 .v2-copy h1{margin-top:0}
+.v2-price{margin-top:-8px;font-weight:600;color:#42766F}
+.v2-big img{object-fit:cover;object-position:50% 42%}
+
+/* one palette: site colours (petrol green, gold, cream) for surfaces; blue/pink stays only as small accents
+   (buttons, the cartoon car, the route, selected states) */
+#site .svc-card.feat.pk,.svc-card.feat.pk{background:linear-gradient(160deg,#FFFFFF 0%,#FBF8F2 55%,#F3EEE4 100%);border:1.5px solid #DCCBB2;color:#24343A;box-shadow:0 18px 40px -24px rgba(16,63,73,.35)}
+.svc-card.pk .b1{background:#9FD3F7;opacity:.22}.svc-card.pk .b2{background:#F48FB8;opacity:.18}
+.svc-card.pk .svc-ph{background:#103F49}
+#site .svc-card.feat.pk h3,.svc-card.feat.pk h3{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#103F49;animation:none}
+.svc-card.feat.pk p{color:#4A5560}
+.svc-card.feat.pk li{background:#fff;border:1px solid #DCCBB2;color:#103F49}
+.svc-card.feat.pk li:nth-child(2){color:#103F49;border-color:#DCCBB2}
+#site .svc-card.feat.pk .ic,.svc-card.feat.pk .ic{border:1.5px solid #DCCBB2}
+.pl-map{border:1.5px solid #DCCBB2;box-shadow:0 18px 40px -26px rgba(16,63,73,.4)}
+.pl-bg #plg stop:first-child{stop-color:#FBF8F2}.pl-bg #plg stop:last-child{stop-color:#F1EADD}
+.pl-desert{stroke:rgba(220,203,178,.55)}
+.pl-dot{border-color:#103F49}
+.pl-panel,.cc-form{background:#FFFFFF;border:1.5px solid #DCCBB2;box-shadow:0 18px 40px -28px rgba(16,63,73,.35)}
+.pl-panel h3,.cc-lb{color:#103F49}
+.pl-list li{border:1px solid #EFE6D8;box-shadow:none}
+.pl-sum{background:#F7F5EF}.pl-t{color:#103F49}
+.cc-res{background:linear-gradient(160deg,#103F49,#1B5360);border:1.5px solid #DCCBB2;color:#fff;box-shadow:0 18px 40px -24px rgba(16,63,73,.55)}
+.cc-tl,.cc-note{color:#DCCBB2}.cc-what{color:#fff}.cc-fix{color:#9FE0C6}
+.cc-price{background:linear-gradient(90deg,#F6E3B4,#DCCBB2);-webkit-background-clip:text;background-clip:text}
+.cc-tabs{box-shadow:inset 0 0 0 1px #DCCBB2;background:#F7F5EF}
+.cc-chip{border-color:#E4DACA}.cc-chip[aria-pressed="true"]{background:#FFF9F3}
+.cc-opt{border-color:#DCCBB2;color:#103F49}.cc-opt[aria-pressed="true"]{background:#103F49;border-color:#103F49;color:#fff}
+.cc-step{border-color:#DCCBB2}.cc-step button{background:#F7F5EF;color:#103F49}
+.mq-card{background:#FFFFFF;border:1px solid #DCCBB2;box-shadow:0 14px 30px -24px rgba(16,63,73,.45)}
+.mq-card figcaption b{color:#103F49}
+#site.v2 .v2-head .eyebrow::before,#site.v2 .sec-head .eyebrow::before,#site.v2 .v2-ta-head .eyebrow::before{background:#C9A36A}
+
+/* phone bottom bar: solid, so page text never shows through it */
+@media (max-width:899px){
+  #site:not(.v2) .m-bar{background:#103F49;border-top:1px solid rgba(220,203,178,.35);box-shadow:0 -10px 30px rgba(16,63,73,.18);-webkit-backdrop-filter:none;backdrop-filter:none}
+  #site:not(.v2) .m-bar a{background:#1B5360;color:#FFFFFF;border:1px solid rgba(220,203,178,.55);text-shadow:none}
+  #site:not(.v2) .m-bar .m-wa{background:#DCCBB2;color:#103F49;border-color:#DCCBB2}
+}
