@@ -5,6 +5,14 @@
    Preview: ?season=newyear, or ?season=countdown (midnight 20 seconds from now). */
 (function () {
   if (window.__cvTouches) return; window.__cvTouches = 1;
+  /* iPhone only applies :active styles when the page listens to touches */
+  document.addEventListener("touchstart", function () {}, { passive: true });
+  /* date fields: show a placeholder while empty */
+  var DPH = { ar: "اختر التاريخ", en: "Choose a date", fr: "Choisir une date", de: "Datum wählen", it: "Scegli una data" }[(document.documentElement.lang || "en").slice(0, 2)] || "Choose a date";
+  Array.prototype.forEach.call(document.querySelectorAll(".v2-f input[type=date]"), function (inp) {
+    var f = inp.closest(".v2-f"), ph = document.createElement("span"); ph.className = "dt-ph"; ph.setAttribute("aria-hidden", "true"); ph.textContent = DPH; inp.after(ph);
+    var sync = function () { f.classList.toggle("dt-empty", !inp.value); }; inp.addEventListener("input", sync); inp.addEventListener("change", sync); sync();
+  });
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var lang = (document.documentElement.lang || "en").slice(0, 2), ar = lang === "ar", rtl = document.documentElement.dir === "rtl";
   var ss = function (k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } };

@@ -226,6 +226,28 @@ function siteHeader(lang, c, pagePath, extra) {
   return '<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/" aria-label="' + esc(ar ? set.brand_ar : set.brand_latin) + '">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a>' + cairoClock(lang)
     + '<nav class="nav" id="nav">' + navHead + navM + list + '<div class="nav-langs">' + langs + '</div></nav>' + langs + (extra || "") + menuButton(L) + '</div></header><script src="/assets/nav.js?v=' + c.version + '" defer></script>';
 }
+/* Artistic touches on the home page: a gold line drawing of Cairo that draws itself as it scrolls into view,
+   and "your name in hieroglyphs" inside a royal cartouche. */
+const ART_PATHS = [
+  "M0 128H1200",
+  "M40 128L120 48L200 128", "M120 48L134 128", "M160 128L222 66L284 128", "M222 66L232 128", "M262 128L298 92L334 128",
+  "M380 128C382 100 378 80 384 62", "M384 62C370 56 360 60 352 70", "M384 62C396 52 410 54 418 64", "M384 62C378 48 372 44 362 42", "M384 62C392 46 402 42 412 42",
+  "M470 128V100H660V128", "M520 100C520 68 610 68 610 100", "M490 100C490 86 520 86 520 100", "M610 100C610 86 640 86 640 100", "M565 72V58", "M561 58H569",
+  "M480 100V40L484 28L488 40V100", "M642 100V40L646 28L650 40V100", "M477 60H491", "M639 60H653",
+  "M690 128C710 122 730 134 750 128S790 122 810 128S850 134 870 128S910 122 930 128",
+  "M760 112Q810 126 862 112", "M812 116V48", "M812 52L782 106L812 104", "M813 48Q852 70 858 106L815 104",
+  "M986 128C991 100 995 70 993 40", "M1014 128C1009 100 1005 70 1007 40", "M986 40H1014L1018 28H982Z", "M1000 28V6", "M993 96L1007 84M993 84L1007 96M994 66L1006 56M994 56L1006 66",
+  "M1126 50a16 16 0 1 0 -32 0a16 16 0 1 0 32 0", "M1050 70q6 -6 12 0q6 -6 12 0", "M1078 52q5 -5 10 0q5 -5 10 0"
+];
+const artLine = cls => '<div class="art-line' + (cls ? " " + cls : "") + '" aria-hidden="true"><svg viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax meet">'
+  + ART_PATHS.map((d, i) => '<path pathLength="1" style="--i:' + i + '" d="' + d + '"/>').join("") + '</svg></div>';
+const HIERO_UI = {
+  ar: { eyebrow: "هدية صغيرة", title: "اسمك *بالهيروغليفي*", intro: "اكتب اسمك بالعربي أو بالإنجليزي، ونكتبه لك بعلامات المصريين القدماء داخل خرطوش ملكي.", ph: "اكتب اسمك", def: "كليوباترا", save: "احفظ الصورة", note: "كتابة تقريبية بالأصوات، للمتعة." },
+  en: { eyebrow: "A small gift", title: "Your name *in hieroglyphs*", intro: "Type your name and we write it in the signs of the ancient Egyptians, inside a royal cartouche.", ph: "Type your name", def: "Cleopatra", save: "Save the image", note: "A sound-based spelling, just for fun." },
+  fr: { eyebrow: "Un petit cadeau", title: "Votre nom *en hiéroglyphes*", intro: "Tapez votre nom : nous l'écrivons avec les signes des anciens Égyptiens, dans un cartouche royal.", ph: "Votre prénom", def: "Cléopâtre", save: "Enregistrer l'image", note: "Transcription phonétique, pour le plaisir." },
+  de: { eyebrow: "Ein kleines Geschenk", title: "Ihr Name *in Hieroglyphen*", intro: "Geben Sie Ihren Namen ein – wir schreiben ihn mit den Zeichen der alten Ägypter in eine königliche Kartusche.", ph: "Ihr Name", def: "Kleopatra", save: "Bild speichern", note: "Lautliche Umschrift, nur zum Spaß." },
+  it: { eyebrow: "Un piccolo regalo", title: "Il tuo nome *in geroglifici*", intro: "Scrivi il tuo nome: lo scriviamo con i segni degli antichi Egizi, dentro un cartiglio reale.", ph: "Il tuo nome", def: "Cleopatra", save: "Salva l'immagine", note: "Trascrizione fonetica, solo per gioco." }
+};
 /* "Price calculator": airport, day with driver, or city-to-city. Prices come from content/prices.json,
    so a change in the CMS updates the calculator too. Intercity prices are the same for every car. */
 const CALC_UI = {
@@ -372,7 +394,7 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
       + '<div class="v2-fields">'
       + f("bk-from", B.from, '<input id="bk-from" type="text" placeholder="' + esc(B.fromPh) + '">', "pin")
       + f("bk-to", B.to, '<input id="bk-to" type="text" placeholder="' + esc(B.toPh) + '">', "route")
-      + f("bk-date", B.date, '<input id="bk-date" type="date">', "clock")
+      + f("bk-date", B.date, '<input id="bk-date" type="date">', "cal")
       + f("bk-time", B.time, '<input id="bk-time" type="time" value="09:00">', "clock")
       + f("bk-pax", B.pax, '<select id="bk-pax">' + [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14].map(n => '<option>' + n + '</option>').join("") + '</select>', "user")
       + f("bk-flight", V5[lang].flight, '<input id="bk-flight" type="text" autocomplete="off" placeholder="' + esc(V5[lang].flightPh) + '" data-lab="' + esc(V5[lang].flight) + '">', "plane")
@@ -409,7 +431,7 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
       + '<animate attributeName="opacity" dur="' + D + 's" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;.26;.29;.95;1"/></g>'
       + '</svg>';
   };
-  const v2Hero = () => '<section class="v2-hero" id="top"><div class="v2-frame">'
+  const v2Hero = () => '<section class="v2-hero" id="top"><div class="sky" aria-hidden="true"><i class="sky-sun"></i><i class="sky-moon"></i><span class="sky-stars"></span></div><div class="v2-frame">'
     + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
     + '<div class="v2-ctas"><a class="v2-btn dark" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
     + '<div class="v2-search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="v2q" type="search" autocomplete="off" placeholder="' + esc(V.searchPh) + '" aria-label="' + esc(V.searchPh) + '" data-empty="' + esc(V.searchWa) + '"><div class="v2-qr" id="v2qr" hidden></div></div>'
@@ -511,6 +533,11 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
       + '<a class="pl-send" href="' + waLink(set.whatsapp, P.msg) + '" target="_blank" rel="noopener" aria-disabled="true">' + ic("chat") + esc(P.send) + '</a>'
       + '<button type="button" class="pl-reset">' + esc(P.reset) + '</button><p class="pl-note">' + esc(P.note) + '</p></div></div></div></section>';
   };
+  const hieroSec = () => { const H = HIERO_UI[lang]; if (!H) return "";
+    return '<section class="sec hg-sec" id="s-hiero"><div class="wrap">' + secHead({ eyebrow: H.eyebrow, title: H.title, intro: H.intro })
+      + '<div class="hg-box"><label class="hg-in"><span class="sr-only">' + esc(H.ph) + '</span><input type="text" maxlength="18" autocomplete="off" spellcheck="false" placeholder="' + esc(H.ph) + '" value="' + esc(H.def) + '"></label>'
+      + '<div class="hg-cart" aria-live="polite"><div class="hg-glyphs" lang="egy"></div><p class="hg-name"></p></div>'
+      + '<button type="button" class="hg-save">' + esc(H.save) + '</button><p class="hg-note">' + esc(H.note) + '</p></div></div></section>'; };
   const weeklySec = () => {
     if (!weeklyNow) return "";
     const W = WEEKLY_UI[lang], v = weeklyNow;
@@ -674,7 +701,7 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
 
   const body = offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
+    : offerStrip + v2Hero() + v2Marquee() + artLine() + v2Places() + v2Book() + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + hieroSec() + stepsAndPromises() + artLine("art-end") + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + (!sahel && !offersPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';

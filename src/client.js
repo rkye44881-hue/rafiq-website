@@ -593,3 +593,57 @@
   else deco.innerHTML = '<span class="ln l1">' + lantern + '</span><span class="ln l2">' + lantern + '</span><span class="ln l3">' + lantern + '</span>';
   hero.appendChild(deco);
 })();
+
+/* Art: line drawing draws itself on view; Cairo sky by local Cairo time; name in hieroglyphs. */
+(function () {
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* 1) line drawings */
+  var lines = document.querySelectorAll(".art-line");
+  if (still || !("IntersectionObserver" in window)) Array.prototype.forEach.call(lines, function (l) { l.classList.add("drawn"); });
+  else { var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("drawn"); io.unobserve(e.target); } }); }, { threshold: 0.35 }); Array.prototype.forEach.call(lines, function (l) { io.observe(l); }); }
+
+  /* 2) sky over the hero, following the real time in Cairo (?sky=dawn|day|golden|sunset|night to preview) */
+  var sky = document.querySelector(".v2-hero .sky");
+  if (sky) {
+    var d; try { d = new Date(new Date().toLocaleString("en-US", { timeZone: "Africa/Cairo" })); } catch (e) { d = new Date(); }
+    var SUN = [[6.83, 17.25], [6.58, 17.67], [6.08, 18], [6.5, 19.25], [6, 19.58], [5.92, 19.92], [6.08, 19.92], [6.33, 19.58], [6.58, 19], [6.92, 18.42], [6.33, 17], [6.75, 16.92]][d.getMonth()];
+    var h = d.getHours() + d.getMinutes() / 60, up = SUN[0], down = SUN[1];
+    var ph = h < up - 0.5 || h > down + 0.75 ? "night" : h < up + 0.6 ? "dawn" : h < down - 1.5 ? "day" : h < down - 0.3 ? "golden" : "sunset";
+    var q = (location.search.match(/[?&]sky=(\w+)/) || [])[1]; if (/^(dawn|day|golden|sunset|night)$/.test(q || "")) ph = q;
+    sky.setAttribute("data-sky", ph);
+    if (ph === "night") { var s = ""; for (var i = 0; i < 34; i++) s += '<i style="left:' + (Math.random() * 100).toFixed(1) + '%;top:' + (Math.random() * 70).toFixed(1) + '%;--d:' + (Math.random() * 4).toFixed(2) + 's;--s:' + (0.5 + Math.random()).toFixed(2) + '"></i>'; sky.querySelector(".sky-stars").innerHTML = s; }
+    requestAnimationFrame(function () { sky.classList.add("on"); });
+  }
+
+  /* 3) name in hieroglyphs (sound-based, for fun) */
+  var hs = document.getElementById("s-hiero"); if (!hs) return;
+  var G = { a: "\u{1313F}", b: "\u{130C0}", c: "\u{133A1}", d: "\u{130A7}", e: "\u{131CB}", f: "\u{13191}", g: "\u{133BC}", h: "\u{13254}", i: "\u{131CB}", j: "\u{13193}", k: "\u{133A1}", l: "\u{130ED}", m: "\u{13153}", n: "\u{13216}", o: "\u{1336F}", p: "\u{132AA}", q: "\u{1320E}", r: "\u{1308B}", s: "\u{132F4}", t: "\u{133CF}", u: "\u{13171}", v: "\u{13191}", w: "\u{13171}", x: "\u{133A1}\u{132F4}", y: "\u{131CC}", z: "\u{13283}", sh: "\u{13219}", ch: "\u{1337F}", kh: "\u{1340D}", th: "\u{133CF}", ph: "\u{13191}", oo: "\u{13171}", ee: "\u{131CC}" };
+  var AR = { "ا": "a", "أ": "a", "إ": "i", "آ": "a", "ء": "a", "ؤ": "u", "ئ": "i", "ب": "b", "ت": "t", "ث": "t", "ج": "j", "ح": "h", "خ": "kh", "د": "d", "ذ": "d", "ر": "r", "ز": "z", "س": "s", "ش": "sh", "ص": "s", "ض": "d", "ط": "t", "ظ": "z", "ع": "a", "غ": "g", "ف": "f", "ق": "q", "ك": "k", "ل": "l", "م": "m", "ن": "n", "ه": "h", "ة": "t", "و": "w", "ي": "y", "ى": "a" };
+  var spell = function (name) {
+    var t = String(name).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[ً-ْ]/g, "");
+    t = t.replace(/[؀-ۿ]/g, function (ch) { return AR[ch] || ""; }).replace(/[^a-z]/g, "");
+    var out = "", i = 0;
+    while (i < t.length) { var two = t.substr(i, 2); if (G[two] && two.length === 2) { out += G[two]; i += 2; continue; } if (t[i] === t[i - 1]) { i++; continue; } out += G[t[i]] || ""; i++; }
+    return out;
+  };
+  var inp = hs.querySelector("input"), gl = hs.querySelector(".hg-glyphs"), nm = hs.querySelector(".hg-name");
+  var draw = function () { var v = inp.value.trim().slice(0, 18); gl.textContent = spell(v) || "\u{13010}"; nm.textContent = v; };
+  inp.addEventListener("input", draw); draw();
+  hs.querySelector(".hg-save").addEventListener("click", function () {
+    var glyphs = Array.from(gl.textContent), name = nm.textContent, W = 1080, H = 1080;
+    var go = function () {
+      var c = document.createElement("canvas"); c.width = W; c.height = H; var x = c.getContext("2d");
+      var g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#FBF8F2"); g.addColorStop(1, "#EFE6D8"); x.fillStyle = g; x.fillRect(0, 0, W, H);
+      var size = Math.min(110, 760 / Math.max(1, glyphs.length)), cw = Math.max(size * glyphs.length + 120, 320), ch = size + 120, cx = (W - cw) / 2, cy = 330;
+      x.strokeStyle = "#B8893A"; x.lineWidth = 8; x.beginPath(); var r = ch / 2;
+      x.moveTo(cx + r, cy); x.lineTo(cx + cw - r, cy); x.arc(cx + cw - r, cy + r, r, -Math.PI / 2, Math.PI / 2); x.lineTo(cx + r, cy + ch); x.arc(cx + r, cy + r, r, Math.PI / 2, Math.PI * 1.5); x.stroke();
+      x.beginPath(); x.moveTo(cx + cw + 18, cy + 10); x.lineTo(cx + cw + 18, cy + ch - 10); x.stroke();
+      x.fillStyle = "#103F49"; x.font = size + "px Hiero"; x.textBaseline = "middle"; x.textAlign = "center";
+      glyphs.forEach(function (s, i) { x.fillText(s, cx + 60 + size * (i + 0.5), cy + ch / 2); });
+      x.font = "700 64px Amiri, 'IBM Plex Sans Arabic', serif"; x.fillStyle = "#103F49"; x.fillText(name, W / 2, cy + ch + 120);
+      x.font = "600 34px Manrope, 'IBM Plex Sans Arabic', sans-serif"; x.fillStyle = "#42766F"; x.fillText("cairovoyage.com", W / 2, H - 90);
+      var a = document.createElement("a"); a.download = "name-hieroglyphs.png"; a.href = c.toDataURL("image/png"); document.body.appendChild(a); a.click(); a.remove();
+    };
+    if (document.fonts && document.fonts.load) document.fonts.load("100px Hiero", glyphs.join("")).then(go, go); else go();
+  });
+})();

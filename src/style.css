@@ -2130,3 +2130,110 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #s-faq{padding-top:64px !important}
 @media (max-width:600px){#s-faq{padding-top:40px !important}}
 #site .faq-grid .sec-head p:not(.eyebrow){color:#3A4A4F;font-size:1rem}
+
+/* ---------- art: line drawing, Cairo sky, hieroglyph name, mashrabiya ---------- */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.art-line{max-width:1200px;margin:0 auto;padding:8px 16px 0;color:#B8893A}
+.art-line svg{display:block;width:100%;height:auto;max-height:150px;overflow:visible}
+.art-line path{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke}
+.art-line.drawn path{transition:stroke-dashoffset 1.6s cubic-bezier(.45,.05,.2,1);transition-delay:calc(var(--i) * 70ms);stroke-dashoffset:0}
+.art-line.art-end{margin-top:24px}
+@media (max-width:600px){.art-line{padding-inline:8px}.art-line path{stroke-width:1.3}}
+
+.v2-hero{position:relative;isolation:isolate}
+.v2-hero > .v2-frame{position:relative;z-index:1}
+.sky{position:absolute;inset:0 0 auto 0;height:78%;z-index:0;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+.sky.on{opacity:1}
+.sky[data-sky="dawn"]{background:linear-gradient(180deg,rgba(255,196,170,.55),rgba(255,226,200,.25) 45%,rgba(247,245,239,0))}
+.sky[data-sky="day"]{background:linear-gradient(180deg,rgba(160,208,238,.45),rgba(205,230,245,.2) 45%,rgba(247,245,239,0))}
+.sky[data-sky="golden"]{background:linear-gradient(180deg,rgba(246,200,110,.5),rgba(250,224,170,.22) 45%,rgba(247,245,239,0))}
+.sky[data-sky="sunset"]{background:linear-gradient(180deg,rgba(236,130,110,.5),rgba(246,180,150,.28) 40%,rgba(247,245,239,0))}
+.sky[data-sky="night"]{background:linear-gradient(180deg,rgba(28,44,84,.42),rgba(60,78,120,.18) 45%,rgba(247,245,239,0))}
+.sky-sun,.sky-moon{position:absolute;top:26px;inset-inline-start:35%;width:56px;height:56px;border-radius:50%;opacity:0;transform:translateX(-50%)}
+@media (max-width:900px){.sky-sun,.sky-moon{inset-inline-start:auto;inset-inline-end:18px;transform:none;top:18px}.sky-sun{animation:none}}
+.sky[data-sky="dawn"] .sky-sun,.sky[data-sky="day"] .sky-sun,.sky[data-sky="golden"] .sky-sun,.sky[data-sky="sunset"] .sky-sun{opacity:1}
+.sky-sun{background:radial-gradient(circle,#FFE9A8 0 38%,rgba(255,214,120,.55) 40%,rgba(255,214,120,0) 70%);animation:skyGlow 6s ease-in-out infinite}
+.sky[data-sky="sunset"] .sky-sun{top:auto;bottom:14%;background:radial-gradient(circle,#FFB27A 0 38%,rgba(240,120,90,.5) 40%,rgba(240,120,90,0) 70%)}
+.sky[data-sky="dawn"] .sky-sun{top:auto;bottom:22%}
+.sky[data-sky="night"] .sky-moon{opacity:1;width:40px;height:40px;background:transparent;box-shadow:inset -10px 4px 0 0 #F3E3B8;filter:drop-shadow(0 0 8px rgba(243,227,184,.6))}
+.sky-stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:#F6E7C1;transform:scale(var(--s));animation:skyTwinkle 3.2s var(--d) ease-in-out infinite}
+@keyframes skyTwinkle{50%{opacity:.25}}
+@keyframes skyGlow{50%{transform:translateX(-50%) scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.sky-sun,.sky-stars i{animation:none}}
+
+.hg-sec{position:relative}
+.hg-box{max-width:760px;margin:0 auto;display:grid;justify-items:center;gap:18px;text-align:center}
+.hg-in input{width:min(420px,86vw);min-height:50px;padding:10px 22px;border-radius:999px;border:1.5px solid #DCCBB2;background:#fff;font:inherit;font-size:1.05rem;text-align:center;color:#103F49}
+.hg-in input:focus{outline:none;border-color:#B8893A;box-shadow:0 0 0 4px rgba(184,137,58,.18)}
+.hg-cart{position:relative;display:grid;justify-items:center;gap:10px;padding:26px 46px;min-width:220px;max-width:100%;border:3px solid #B8893A;border-radius:999px;background:linear-gradient(180deg,#FFFDF8,#F6EEDF);box-shadow:0 18px 40px -26px rgba(16,63,73,.45),inset 0 0 0 6px rgba(184,137,58,.12)}
+.hg-cart::after{content:"";position:absolute;inset-block:14px;right:-14px;width:3px;border-radius:3px;background:#B8893A}
+.hg-glyphs{font-family:Hiero,'Noto Sans Egyptian Hieroglyphs',serif;font-size:clamp(2rem,6vw,3.2rem);line-height:1.2;color:#103F49;letter-spacing:.06em;direction:ltr;word-break:break-all}
+.hg-name{margin:0;font-weight:700;color:#42766F;font-size:.95rem}
+.hg-save{min-height:44px;padding:10px 24px;border-radius:999px;border:0;cursor:pointer;font:inherit;font-weight:700;color:#fff;background:linear-gradient(90deg,#3E8ED8,#D9467F);box-shadow:0 10px 22px -10px rgba(217,70,127,.7)}
+.hg-note{margin:0;font-size:.8rem;color:#6B7590}
+
+/* mashrabiya: a faint lattice behind a few sections, with a slow soft shine */
+#s-reviews,#s-faq,#s-hiero{position:relative;isolation:isolate}
+#s-reviews::before,#s-faq::before,#s-hiero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23103F49' stroke-width='1.2'%3E%3Cpath d='M28 4l7 17 17 7-17 7-7 17-7-17-17-7 17-7z'/%3E%3Cpath d='M13 13h30v30H13z' transform='rotate(45 28 28)'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3Cpath d='M0 0l8 8M56 0l-8 8M0 56l8-8M56 56l-8-8'/%3E%3C/g%3E%3C/svg%3E");background-size:56px 56px;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent)}
+#s-reviews::after,#s-faq::after,#s-hiero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(246,226,180,.35) 50%,transparent 60%);background-size:250% 100%;background-position:120% 0;animation:mshShine 11s ease-in-out infinite}
+@keyframes mshShine{60%,100%{background-position:-20% 0}}
+@media (prefers-reduced-motion:reduce){#s-reviews::after,#s-faq::after,#s-hiero::after{animation:none;opacity:0}}
+
+/* ---------- every card: a soft raised shadow tinted by the site colour it sits on ----------
+   sand (from the site gold) for light cards on cream; petrol green for dark cards on cream;
+   a deep shadow with a thin gold line for cards inside dark sections. */
+:root{
+  --sh-sand:0 1px 2px rgba(154,122,74,.12),0 14px 30px -16px rgba(154,122,74,.42);
+  --sh-sand-up:0 2px 4px rgba(154,122,74,.14),0 24px 44px -18px rgba(154,122,74,.5);
+  --sh-teal:0 2px 4px rgba(16,63,73,.12),0 18px 36px -16px rgba(16,63,73,.55);
+  --sh-teal-up:0 3px 6px rgba(16,63,73,.14),0 26px 48px -18px rgba(16,63,73,.62);
+  --sh-dark:0 0 0 1px rgba(220,203,178,.2),0 18px 40px -18px rgba(0,0,0,.6);
+  --sh-dark-up:0 0 0 1px rgba(220,203,178,.35),0 26px 50px -18px rgba(0,0,0,.7)}
+#site :is(.bl-card,.pp-card,.v2-card,.v2-pc,.of-card,.svc-card,.vp-card,.ab-stat,.cc-form,.pl-map,.pl-panel,.tm-card,.mq-card,.rev-card,.v2-bar,.day-card,.gcity,.gplace,.ig-card,.pt-wrap,.trust-box,.v2-map,.v2-vid,.car,.city,.hg-cart,.faq-box,.v2-ta-card){--sh:var(--sh-sand);--sh-up:var(--sh-sand-up);box-shadow:var(--sh)}
+#site :is(.cc-res,.enc-cta,.nc-card,.ta-card,.v2-ta-score,.wv-panel){--sh:var(--sh-teal);--sh-up:var(--sh-teal-up);box-shadow:var(--sh)}
+#site :is(.dark-band,.contact,.v2-wv .wv-panel) :is(.pr,.cbox,.calc,.wv-media,.svc-card,.city,.car){--sh:var(--sh-dark);--sh-up:var(--sh-dark-up);box-shadow:var(--sh)}
+@media (hover:hover){
+  #site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city){transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+  #site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city):hover{transform:translateY(-3px);box-shadow:var(--sh-up)}
+}
+@media (prefers-reduced-motion:reduce){#site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city):hover{transform:none}}
+
+/* ---------- raised icons that change when pressed; blue/pink glow only on touch ---------- */
+#site .svc-card .ic,#site .v2-fl svg,#site .v2-corner svg{background:#fff;border:1.5px solid #DCCBB2;color:#103F49;
+  box-shadow:0 1px 1px rgba(154,122,74,.16),0 6px 14px -6px rgba(154,122,74,.55),inset 0 -2px 0 rgba(154,122,74,.12);transition:background .25s,color .25s,border-color .25s,box-shadow .25s,transform .25s}
+#site .v2-fl svg{width:24px;height:24px;padding:4px;border-radius:50%;box-sizing:border-box;flex:none}
+#site :is(.svc-card:active,.svc-card:focus-within) .ic,#site .v2-f:focus-within .v2-fl svg,#site .v2-f:active .v2-fl svg,#site :is(.v2-card,.v2-pc):active .v2-corner svg,#site .v2-corner:active svg{
+  background:linear-gradient(135deg,#3E8ED8,#D9467F);color:#fff;border-color:transparent;box-shadow:0 8px 18px -8px rgba(217,70,127,.7);animation:icPop .35s ease}
+@keyframes icPop{40%{transform:scale(1.18)}}
+#site :is(.bl-card,.nc-card,.pp-card,.v2-card,.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,.v2-vid,.car,.city,.mq-card,.rev-card):is(:active,:focus-visible){
+  box-shadow:var(--sh,0 0 0 transparent),0 0 0 2px rgba(255,255,255,.9),0 0 0 5px rgba(62,142,216,.2),0 12px 30px -8px rgba(217,70,127,.38)}
+@media (prefers-reduced-motion:reduce){#site .svc-card .ic,#site .v2-fl svg,#site .v2-corner svg{animation:none!important}}
+
+/* date field: a clear placeholder (iPhone shows an empty box otherwise) */
+.v2-f .dt-ph{grid-row:2;grid-column:1;align-self:center;pointer-events:none;color:#8A949A;font-size:.95rem}
+.v2-f input[type="date"]{grid-row:2;grid-column:1}
+.v2-f:not(.dt-empty) .dt-ph{display:none}
+.v2-f.dt-empty input[type="date"]{color:transparent}
+.v2-f.dt-empty input[type="date"]::-webkit-datetime-edit{color:transparent}
+
+/* phones: the assistant button becomes a small round button and the "to top" button is smaller,
+   so they cover less of the page */
+@media (max-width:600px){
+  .wac-ask{padding:6px !important;gap:0}
+  .wac-ask .wac-ask-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .wac-ask-ic{width:38px;height:38px}
+  .to-top{width:40px;height:40px}
+}
+.v2-f.dt-empty:focus-within .dt-ph{display:none}
+.v2-f.dt-empty:focus-within input[type="date"],.v2-f.dt-empty:focus-within input[type="date"]::-webkit-datetime-edit{color:inherit}
+.ar .v2-f .dt-ph{margin-right:30px}
+/* phones: the TripAdvisor score becomes a centred, full-width strip instead of a lone box on one side */
+@media (max-width:560px){
+  .v2-ta-score{justify-self:stretch;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 14px;padding:14px 18px;min-width:0;text-align:center;border-radius:20px}
+  .v2-ta-score b{font-size:2.6rem}
+  .v2-ta-head > div:not(.v2-ta-score){text-align:center}
+  .v2-ta-head > div .eyebrow{margin-inline:auto}
+  .v2-ta-head .v2-btn{justify-self:center}
+}

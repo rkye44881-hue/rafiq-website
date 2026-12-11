@@ -7,6 +7,7 @@ const arDigits = (n, lang) => lang==="ar" ? String(n).replace(/\d/g, d => "٠١�
 const waLink = (number, text) => "https://wa.me/" + String(number).replace(/\D/g,"") + "?text=" + encodeURIComponent(text);
 const prettyPhone = number => { const d = String(number).replace(/\D/g,""); return "+" + d.replace(/^(\d{2})(\d{3})(\d{3})(\d+)$/,"$1 $2 $3 $4"); };
 const IC = {
+  cal:'<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
   wheel:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 14.5V21M9.6 11.2 3.4 9.5M14.4 11.2l6.2-1.7"/>',
   plane:'<path d="M2.5 13.5 21 7.5l-1-2-7.5 2.2L7 3H5l3 5.5-4 1.2-2-1.5H1l1.5 5.3z"/><path d="M3 20h18"/>',
   compass:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',

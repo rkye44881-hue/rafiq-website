@@ -104,3 +104,14 @@
   src: url(/media/fonts/amiri-arabic-700-normal.woff2) format('woff2');
   unicode-range: U+0621-063A,U+0640-0652,U+0660-066C,U+0670,U+067E,U+0686,U+06A4,U+06AF,U+06CC,U+060C,U+061B,U+061F,U+200C-200F;
 }
+
+/* Egyptian hieroglyphs: Noto Sans Egyptian Hieroglyphs (SIL OFL 1.1, see noto-hiero-OFL.txt), subset to the
+   ~25 signs the "your name in hieroglyphs" box uses (11 KB). Only downloaded when those signs are on screen. */
+@font-face {
+  font-family: 'Hiero';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(/media/fonts/noto-hiero-subset.woff2) format('woff2');
+  unicode-range: U+13000-1342F;
+}
