@@ -1982,13 +1982,6 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .v2-small{position:relative}
 .v2-loop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease;pointer-events:none;border-radius:inherit}
 .v2-loop.on{opacity:1}
-/* scroll road: a thin road at the top of the screen, the little car shows how far you are */
-.sr-road{position:fixed;inset-inline:0;top:0;height:4px;z-index:90;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(62,142,216,.25) 0 10px,transparent 10px 18px);opacity:0;transition:opacity .3s}
-.sr-road.on{opacity:1}
-.sr-fill{position:absolute;inset:0;background:linear-gradient(90deg,#3E8ED8,#D9467F);transform:scaleX(0);transform-origin:left}
-[dir="rtl"] .sr-fill{transform-origin:right}
-.sr-car{position:absolute;top:1px;inset-inline-start:0;width:28px;height:15px}
-@media (prefers-reduced-motion:reduce){.sr-car{display:none}}
 /* seasons */
 .ss-chip{display:inline-block;width:max-content;max-width:100%;justify-self:start;align-self:flex-start;margin:0 0 12px;padding:6px 16px;border-radius:999px;font-weight:700;font-size:.9rem;color:#fff;background:linear-gradient(90deg,#3E8ED8,#D9467F);box-shadow:0 8px 18px -10px rgba(217,70,127,.7)}
 .ss-ramadan .ss-chip,.ss-eid .ss-chip{background:linear-gradient(90deg,#103F49,#B8893A)}
@@ -2047,3 +2040,33 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .cc-opt{display:inline-flex;align-items:center}
 .pl-x{width:32px;height:32px}
 .page-guide #s-price + .sec{padding-top:56px}@media (max-width:600px){.page-guide #s-price + .sec{padding-top:40px}}
+
+/* ---------- every page: scroll road + New Year ---------- */
+.sr-road{position:fixed;inset-inline:0;top:0;height:4px;z-index:90;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(62,142,216,.25) 0 10px,transparent 10px 18px);opacity:0;transition:opacity .3s}
+.sr-road.on{opacity:1}
+.sr-fill{position:absolute;inset:0;background:linear-gradient(90deg,#3E8ED8,#D9467F);transform:scaleX(0);transform-origin:left}
+[dir="rtl"] .sr-fill{transform-origin:right}
+.sr-car{position:absolute;top:1px;inset-inline-start:0;width:28px;height:15px}
+.sr-car.party{width:62px;height:24px;top:-3px}
+.sr-road.party .sr-fill{background:linear-gradient(90deg,#F6C453,#D9467F,#3E8ED8)}
+@media (prefers-reduced-motion:reduce){.sr-car{display:none}}
+.ny-pill{position:fixed;left:50%;transform:translateX(-50%);z-index:89;display:flex;align-items:center;gap:8px;padding:6px 8px 6px 16px;border-radius:999px;color:#1F2A44;font-weight:800;font-size:.92rem;white-space:nowrap;
+  background:linear-gradient(100deg,#FFF6DB,#FFE1EC 55%,#E2F2FF);border:1.5px solid #F6C453;box-shadow:0 12px 28px -14px rgba(217,70,127,.6);transition:opacity .35s,transform .35s;animation:nyIn .6s cubic-bezier(.2,.8,.2,1.2)}
+[dir="rtl"] .ny-pill{padding:6px 16px 6px 8px}
+.ny-pill.away{opacity:0;transform:translate(-50%,-14px);pointer-events:none}
+.ny-pill.cd{background:linear-gradient(100deg,#103F49,#2A5560);color:#FFE9B0;border-color:#F6C453;font-variant-numeric:tabular-nums}
+.ny-pill.boom{animation:nyBoom .8s ease 2}
+.ny-spark{width:16px;height:16px;flex:none;background:radial-gradient(circle,#F6C453 0 30%,transparent 32%),conic-gradient(from 0deg,#F6C453 0 6%,transparent 6% 25%,#F6C453 25% 31%,transparent 31% 50%,#F6C453 50% 56%,transparent 56% 75%,#F6C453 75% 81%,transparent 81%);border-radius:50%;animation:nySpin 3s linear infinite}
+.ny-x{width:28px;height:28px;border-radius:50%;border:0;background:rgba(31,42,68,.08);color:inherit;font-size:1.05rem;line-height:1;cursor:pointer}
+.ny-pill.cd .ny-x{background:rgba(255,255,255,.15)}
+@keyframes nyIn{from{opacity:0;transform:translate(-50%,-16px) scale(.9)}}
+@keyframes nyBoom{50%{transform:translateX(-50%) scale(1.12)}}
+@keyframes nySpin{to{transform:rotate(360deg)}}
+@media (max-width:600px){.ny-pill{font-size:.82rem}}
+.fw-canvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:88;pointer-events:none}
+.of-strip.of-gold{position:relative;overflow:hidden;background:linear-gradient(90deg,#B8893A,#F6C453 45%,#E8B04A 60%,#B8893A)!important;color:#1F2A44!important}
+.of-strip.of-gold b{color:#1F2A44!important}
+.of-strip.of-gold::after{content:"";position:absolute;top:0;bottom:0;width:30%;left:-35%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);animation:ofShine 3.2s ease-in-out infinite}
+@keyframes ofShine{60%,100%{left:110%}}
+@media (prefers-reduced-motion:reduce){.ny-pill,.ny-spark,.of-strip.of-gold::after{animation:none}}
+@media (max-width:600px){.sr-car.party{width:46px;height:18px;top:-1px}}

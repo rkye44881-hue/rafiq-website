@@ -573,26 +573,12 @@
     if (document.readyState === "complete") later(); else window.addEventListener("load", later, { once: true });
   }
 
-  /* 2) scroll road */
-  var road = document.createElement("div"); road.className = "sr-road"; road.setAttribute("aria-hidden", "true");
-  road.innerHTML = '<i class="sr-fill"></i><svg class="sr-car" viewBox="0 0 200 110"><path d="M18 70 Q16 50 34 46 L58 22 Q64 16 74 16 H140 Q150 16 156 24 L176 46 Q190 50 190 66 V80 Q190 86 184 86 H24 Q18 86 18 80Z" fill="#F48FB8" stroke="#1F2A44" stroke-width="8"/><path d="M66 26 H104 V46 H50Z M112 26 H140 Q146 26 150 32 L162 46 H112Z" fill="#DDF0FF" stroke="#1F2A44" stroke-width="6"/><circle cx="56" cy="86" r="18" fill="#1F2A44"/><circle cx="148" cy="86" r="18" fill="#1F2A44"/></svg>';
-  document.body.appendChild(road);
-  var fill = road.querySelector(".sr-fill"), car = road.querySelector(".sr-car"), ticking = false, rtl = document.documentElement.dir === "rtl";
-  var upd = function () {
-    ticking = false; var h = document.documentElement.scrollHeight - innerHeight, u = h > 0 ? Math.min(1, Math.max(0, scrollY / h)) : 0;
-    fill.style.transform = "scaleX(" + u + ")";
-    car.style.transform = "translateX(" + ((rtl ? -1 : 1) * u * (road.clientWidth - 30)) + "px)" + (rtl ? " scaleX(1)" : " scaleX(-1)");
-    road.classList.toggle("on", scrollY > 120);
-  };
-  addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
-  addEventListener("resize", upd); upd();
-
   /* 3) seasons, by Cairo date (?season=newyear|ramadan|eid to preview) */
   var d; try { d = new Date(new Date().toLocaleString("en-US", { timeZone: "Africa/Cairo" })); } catch (e) { d = new Date(); }
   var md = (d.getMonth() + 1) * 100 + d.getDate(), y = d.getFullYear();
   var R = { 2027: [208, 309, 310, 312], 2028: [128, 226, 227, 229], 2029: [116, 214, 215, 217] }[y];   /* Ramadan start/end, Eid al-Fitr start/end (MMDD, approximate) */
   var season = (location.search.match(/[?&]season=(\w+)/) || [])[1] || (md >= 1220 || md <= 107 ? "newyear" : R && md >= R[0] && md <= R[1] ? "ramadan" : R && md >= R[2] && md <= R[3] ? "eid" : "");
-  if (!season) return;
+  if (!season || season === "newyear" || season === "countdown") return;   /* New Year runs on every page (touches.js) */
   var ny = d.getMonth() === 11 ? y + 1 : y;
   var T = { newyear: { ar: "سنة سعيدة " + ny, en: "Happy New Year " + ny, fr: "Bonne année " + ny, de: "Frohes neues Jahr " + ny, it: "Buon anno " + ny },
             ramadan: { ar: "رمضان كريم", en: "Ramadan Kareem", fr: "Ramadan Kareem", de: "Ramadan Kareem", it: "Ramadan Kareem" },

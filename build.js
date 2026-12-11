@@ -83,7 +83,7 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, "assets", "search-" + lang + ".json"), JSON.stringify(items));
 }
 const clockCard = "\n" + fs.readFileSync(path.join(ROOT, "src/clock-card.js"), "utf8");   /* tap the Cairo clock: time + weather card (all pages) */
-const calcJs = fs.readFileSync(path.join(ROOT, "src/calc.js"), "utf8");   /* price calculator (home + prices pages) */
+const calcJs = fs.readFileSync(path.join(ROOT, "src/calc.js"), "utf8") + fs.readFileSync(path.join(ROOT, "src/touches.js"), "utf8");   /* + scroll road and seasonal celebration on every page */   /* price calculator (home + prices pages) */
 fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT, "src/nav.js"), "utf8") + clockCard + calcJs);
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
   fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8") + clockCard + calcJs);
