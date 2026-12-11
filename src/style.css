@@ -2074,7 +2074,7 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 /* ---------- polish: headline first, one palette, solid phone bar ---------- */
 /* headline sits at the top of the hero copy now */
 .v2 .v2-copy h1{margin-top:0}
-.v2-price{margin-top:-8px;font-weight:600;color:#42766F}
+.v2-copy .v2-price{margin-top:-8px;font-weight:600;color:#42766F}
 .v2-big img{object-fit:cover;object-position:50% 42%}
 
 /* one palette: site colours (petrol green, gold, cream) for surfaces; blue/pink stays only as small accents
@@ -2112,3 +2112,13 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
   #site:not(.v2) .m-bar a{background:#1B5360;color:#FFFFFF;border:1px solid rgba(220,203,178,.55);text-shadow:none}
   #site:not(.v2) .m-bar .m-wa{background:#DCCBB2;color:#103F49;border-color:#DCCBB2}
 }
+
+/* booking form: the price line sits clearly under the button, one item per line */
+#bk-price{margin:16px 0 0;display:grid;gap:4px;justify-items:start;font-size:.88rem;line-height:1.6;color:#4A5560}
+#bk-price[hidden]{display:none}
+#bk-price b{color:#103F49;font-size:1.02rem}
+#bk-price a{color:#42766F;font-weight:600;text-underline-offset:3px}
+/* date and time fields: keep their digits and letters in reading order on Arabic pages */
+.ar input[type="date"],.ar input[type="time"]{direction:ltr;text-align:right;unicode-bidi:isolate}
+/* section label pill never stretches with its column (FAQ side heading) */
+#site.v2 .v2-head .eyebrow,#site.v2 .sec-head .eyebrow,#site.v2 .v2-ta-head .eyebrow{align-self:flex-start;height:auto;min-height:0;flex:none}
