@@ -394,7 +394,7 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
       + '<div class="v2-fields">'
       + f("bk-from", B.from, '<input id="bk-from" type="text" placeholder="' + esc(B.fromPh) + '">', "pin")
       + f("bk-to", B.to, '<input id="bk-to" type="text" placeholder="' + esc(B.toPh) + '">', "route")
-      + f("bk-date", B.date, '<input id="bk-date" type="date">', "clock")
+      + f("bk-date", B.date, '<input id="bk-date" type="date">', "cal")
       + f("bk-time", B.time, '<input id="bk-time" type="time" value="09:00">', "clock")
       + f("bk-pax", B.pax, '<select id="bk-pax">' + [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14].map(n => '<option>' + n + '</option>').join("") + '</select>', "user")
       + f("bk-flight", V5[lang].flight, '<input id="bk-flight" type="text" autocomplete="off" placeholder="' + esc(V5[lang].flightPh) + '" data-lab="' + esc(V5[lang].flight) + '">', "plane")

@@ -2199,3 +2199,33 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
   #site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city):hover{transform:translateY(-3px);box-shadow:var(--sh-up)}
 }
 @media (prefers-reduced-motion:reduce){#site :is(a.bl-card,a.nc-card,a.pp-card,a.v2-card,a.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,a.v2-vid,.car,.city):hover{transform:none}}
+
+/* ---------- raised icons that change when pressed; blue/pink glow only on touch ---------- */
+#site .svc-card .ic,#site .v2-fl svg,#site .v2-corner svg{background:#fff;border:1.5px solid #DCCBB2;color:#103F49;
+  box-shadow:0 1px 1px rgba(154,122,74,.16),0 6px 14px -6px rgba(154,122,74,.55),inset 0 -2px 0 rgba(154,122,74,.12);transition:background .25s,color .25s,border-color .25s,box-shadow .25s,transform .25s}
+#site .v2-fl svg{width:24px;height:24px;padding:4px;border-radius:50%;box-sizing:border-box;flex:none}
+#site :is(.svc-card:active,.svc-card:focus-within) .ic,#site .v2-f:focus-within .v2-fl svg,#site .v2-f:active .v2-fl svg,#site :is(.v2-card,.v2-pc):active .v2-corner svg,#site .v2-corner:active svg{
+  background:linear-gradient(135deg,#3E8ED8,#D9467F);color:#fff;border-color:transparent;box-shadow:0 8px 18px -8px rgba(217,70,127,.7);animation:icPop .35s ease}
+@keyframes icPop{40%{transform:scale(1.18)}}
+#site :is(.bl-card,.nc-card,.pp-card,.v2-card,.v2-pc,.of-card,.svc-card,.vp-card,.tm-card,.day-card,.gplace,.ig-card,.v2-vid,.car,.city,.mq-card,.rev-card):is(:active,:focus-visible){
+  box-shadow:var(--sh,0 0 0 transparent),0 0 0 2px rgba(255,255,255,.9),0 0 0 5px rgba(62,142,216,.2),0 12px 30px -8px rgba(217,70,127,.38)}
+@media (prefers-reduced-motion:reduce){#site .svc-card .ic,#site .v2-fl svg,#site .v2-corner svg{animation:none!important}}
+
+/* date field: a clear placeholder (iPhone shows an empty box otherwise) */
+.v2-f .dt-ph{grid-row:2;grid-column:1;align-self:center;pointer-events:none;color:#8A949A;font-size:.95rem}
+.v2-f input[type="date"]{grid-row:2;grid-column:1}
+.v2-f:not(.dt-empty) .dt-ph{display:none}
+.v2-f.dt-empty input[type="date"]{color:transparent}
+.v2-f.dt-empty input[type="date"]::-webkit-datetime-edit{color:transparent}
+
+/* phones: the assistant button becomes a small round button and the "to top" button is smaller,
+   so they cover less of the page */
+@media (max-width:600px){
+  .wac-ask{padding:6px !important;gap:0}
+  .wac-ask .wac-ask-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .wac-ask-ic{width:38px;height:38px}
+  .to-top{width:40px;height:40px}
+}
+.v2-f.dt-empty:focus-within .dt-ph{display:none}
+.v2-f.dt-empty:focus-within input[type="date"],.v2-f.dt-empty:focus-within input[type="date"]::-webkit-datetime-edit{color:inherit}
+.ar .v2-f .dt-ph{margin-right:30px}
