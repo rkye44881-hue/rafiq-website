@@ -2122,3 +2122,11 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .ar input[type="date"],.ar input[type="time"]{direction:ltr;text-align:right;unicode-bidi:isolate}
 /* section label pill never stretches with its column (FAQ side heading) */
 #site.v2 .v2-head .eyebrow,#site.v2 .sec-head .eyebrow,#site.v2 .v2-ta-head .eyebrow{align-self:flex-start;height:auto;min-height:0;flex:none}
+
+/* section labels on dark sections (contact, dark bands): light pill so the word is readable */
+#site.v2 .dark-band .sec-head .eyebrow,#site.v2 .dark-band .v2-head .eyebrow,#site.v2 .contact .sec-head .eyebrow{background:rgba(220,203,178,.16);color:#EBD9B8;border:1px solid rgba(220,203,178,.35)}
+#site.v2 .dark-band .sec-head .eyebrow::before,#site.v2 .contact .sec-head .eyebrow::before{background:#DCCBB2}
+/* FAQ: breathing room under the dark band above, and a clearer intro line */
+#s-faq{padding-top:64px !important}
+@media (max-width:600px){#s-faq{padding-top:40px !important}}
+#site .faq-grid .sec-head p:not(.eyebrow){color:#3A4A4F;font-size:1rem}
