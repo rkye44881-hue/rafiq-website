@@ -226,6 +226,35 @@ function siteHeader(lang, c, pagePath, extra) {
   return '<header class="hdr" id="hdr"><div class="wrap"><a class="logo" href="/' + lang + '/" aria-label="' + esc(ar ? set.brand_ar : set.brand_latin) + '">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></a>' + cairoClock(lang)
     + '<nav class="nav" id="nav">' + navHead + navM + list + '<div class="nav-langs">' + langs + '</div></nav>' + langs + (extra || "") + menuButton(L) + '</div></header><script src="/assets/nav.js?v=' + c.version + '" defer></script>';
 }
+/* "Price calculator": airport, day with driver, or city-to-city. Prices come from content/prices.json,
+   so a change in the CMS updates the calculator too. Intercity prices are the same for every car. */
+const CALC_UI = {
+  ar: { eyebrow: "بدون مفاجآت", head: "احسب سعرك *في ثوانٍ*", intro: "اختر الخدمة والعربية، ويظهر لك السعر النهائي فورًا. السعر للعربية كاملة، شامل السائق والبنزين والضريبة.", tabs: ["توصيل مطار", "سواق باليوم", "سفر بين المدن"], car: "اختر العربية", seats: "مقاعد", trip: "الرحلة", ow: "ذهاب فقط", rt: "ذهاب وعودة", rtCity: "ذهاب وعودة مع المزارات", days: "عدد الأيام", day: "يوم", dayN: "أيام", zayed: "الشيخ زايد أو أكتوبر (+10$)", dest: "إلى أين؟", from: "من القاهرة", total: "السعر النهائي", fixed: "شامل السائق والبنزين والضريبة · السعر ثابت", book: "احجز بهذا السعر على واتساب", msg: "مرحبًا، أريد الحجز بهذا السعر:", airNote: "مطار القاهرة أو سفنكس.", dayNote: "اليوم = 10 ساعات أو 120 كم.", cityNote: "نفس السعر لأي عربية." },
+  en: { eyebrow: "No surprises", head: "Work out your price *in seconds*", intro: "Pick the service and the car and see the final price straight away. Prices are for the whole car, with driver, fuel and taxes.", tabs: ["Airport transfer", "Driver by the day", "City to city"], car: "Choose the car", seats: "seats", trip: "Trip", ow: "One way", rt: "Round trip", rtCity: "Round trip with sightseeing", days: "Days", day: "day", dayN: "days", zayed: "Sheikh Zayed or October (+$10)", dest: "Where to?", from: "From Cairo", total: "Final price", fixed: "Driver, fuel and taxes included · Fixed price", book: "Book at this price on WhatsApp", msg: "Hello, I'd like to book at this price:", airNote: "Cairo or Sphinx airport.", dayNote: "A day = 10 hours or 120 km.", cityNote: "Same price for any car." },
+  fr: { eyebrow: "Sans surprise", head: "Calculez votre prix *en quelques secondes*", intro: "Choisissez le service et la voiture, le prix final s'affiche aussitôt. Prix pour la voiture entière, chauffeur, carburant et taxes compris.", tabs: ["Transfert aéroport", "Chauffeur à la journée", "Ville à ville"], car: "Choisissez la voiture", seats: "places", trip: "Trajet", ow: "Aller simple", rt: "Aller-retour", rtCity: "Aller-retour avec visites", days: "Jours", day: "jour", dayN: "jours", zayed: "Cheikh Zayed ou 6-Octobre (+10 $)", dest: "Où allez-vous ?", from: "Depuis Le Caire", total: "Prix final", fixed: "Chauffeur, carburant et taxes compris · Prix fixe", book: "Réserver à ce prix sur WhatsApp", msg: "Bonjour, je voudrais réserver à ce prix :", airNote: "Aéroport du Caire ou Sphinx.", dayNote: "Une journée = 10 heures ou 120 km.", cityNote: "Même prix pour toutes les voitures." },
+  de: { eyebrow: "Keine Überraschungen", head: "Ihr Preis *in Sekunden*", intro: "Wählen Sie Leistung und Auto, der Endpreis erscheint sofort. Preise gelten für das ganze Auto, inklusive Fahrer, Kraftstoff und Steuern.", tabs: ["Flughafentransfer", "Fahrer pro Tag", "Stadt zu Stadt"], car: "Auto wählen", seats: "Sitze", trip: "Fahrt", ow: "Einfache Fahrt", rt: "Hin und zurück", rtCity: "Hin und zurück mit Besichtigung", days: "Tage", day: "Tag", dayN: "Tage", zayed: "Scheich Zayed oder 6. Oktober (+10 $)", dest: "Wohin?", from: "Ab Kairo", total: "Endpreis", fixed: "Fahrer, Kraftstoff und Steuern inklusive · Festpreis", book: "Zu diesem Preis per WhatsApp buchen", msg: "Hallo, ich möchte zu diesem Preis buchen:", airNote: "Flughafen Kairo oder Sphinx.", dayNote: "Ein Tag = 10 Stunden oder 120 km.", cityNote: "Gleicher Preis für jedes Auto." },
+  it: { eyebrow: "Nessuna sorpresa", head: "Calcola il tuo prezzo *in pochi secondi*", intro: "Scegli il servizio e l'auto e vedi subito il prezzo finale. Prezzi per l'auto intera, con autista, carburante e tasse.", tabs: ["Transfer aeroporto", "Autista a giornata", "Da città a città"], car: "Scegli l'auto", seats: "posti", trip: "Viaggio", ow: "Solo andata", rt: "Andata e ritorno", rtCity: "Andata e ritorno con visite", days: "Giorni", day: "giorno", dayN: "giorni", zayed: "Sheikh Zayed o 6 Ottobre (+10 $)", dest: "Dove vuoi andare?", from: "Dal Cairo", total: "Prezzo finale", fixed: "Autista, carburante e tasse inclusi · Prezzo fisso", book: "Prenota a questo prezzo su WhatsApp", msg: "Ciao, vorrei prenotare a questo prezzo:", airNote: "Aeroporto del Cairo o Sphinx.", dayNote: "Una giornata = 10 ore o 120 km.", cityNote: "Stesso prezzo per qualsiasi auto." }
+};
+const CALC_SEATS = [["Tipo", 4], ["T2", 5], ["X70", 7], ["X90", 7], ["Okavango", 7], ["H1", 7]];
+function calcSection(lang, c, set, secHead) {
+  const K = CALC_UI[lang], P = (c.prices || {})[lang]; if (!K || !P) return "";
+  const n = v => parseInt(String(v || "").replace(/\D/g, ""), 10) || 0;
+  const air = {}; (P.rows_air || []).forEach(r => { air[r[0]] = n(r[1]); });
+  const cars = (P.rows_hourly || []).map(r => ({ n: r[0], d: n(r[1]), a: air[r[0]] || 0, s: (CALC_SEATS.find(x => r[0].indexOf(x[0]) > -1) || [0, 0])[1] })).filter(x => x.d && x.a).sort((x, y) => x.d - y.d);
+  const inter = ((c.prices || {}).intercity || []).map(x => ({ n: x["name_" + lang] || x.name_en, ow: x.one_way, rt: x.round_trip || 0 }));
+  const ui = { seats: K.seats, ow: K.ow, rt: K.rt, rtCity: K.rtCity, day: K.day, dayN: K.dayN, tabs: K.tabs, msg: K.msg, from: K.from, zayed: K.zayed.replace(/\s*\(.*\)/, ""), wa: waLink(set.whatsapp, "") };
+  const chip = (cls, i, on, html) => '<button type="button" class="cc-chip ' + cls + '" data-i="' + i + '" aria-pressed="' + (on ? "true" : "false") + '">' + html + '</button>';
+  return '<section class="sec cc-sec" id="s-price" data-cars="' + esc(JSON.stringify(cars)) + '" data-inter="' + esc(JSON.stringify(inter)) + '" data-ui="' + esc(JSON.stringify(ui)) + '"><div class="wrap">' + secHead({ eyebrow: K.eyebrow, title: K.head, intro: K.intro })
+    + '<div class="cc-box"><div class="cc-form"><div class="cc-tabs" role="tablist">' + K.tabs.map((t, i) => '<button type="button" role="tab" class="cc-tab" data-t="' + i + '" aria-selected="' + (i ? "false" : "true") + '">' + ["✈", "🚗", "🛣"][i] + ' ' + esc(t) + '</button>').join("") + '</div>'
+    + '<div class="cc-grp cc-cars"><p class="cc-lb">' + esc(K.car) + '</p><div class="cc-chips">' + cars.map((x, i) => chip("car", i, i === 0, '<b>' + esc(x.n) + '</b><small>' + x.s + ' ' + esc(K.seats) + '</small>')).join("") + '</div></div>'
+    + '<div class="cc-grp cc-dest" hidden><p class="cc-lb">' + esc(K.dest) + ' <small>' + esc(K.from) + '</small></p><div class="cc-chips">' + inter.map((x, i) => chip("dest", i, i === 0, '<b>' + esc(x.n) + '</b>')).join("") + '</div></div>'
+    + '<div class="cc-grp cc-trip"><p class="cc-lb">' + esc(K.trip) + '</p><div class="cc-seg"><button type="button" class="cc-opt" data-v="ow" aria-pressed="true">' + esc(K.ow) + '</button><button type="button" class="cc-opt" data-v="rt" aria-pressed="false">' + esc(K.rt) + '</button></div></div>'
+    + '<div class="cc-grp cc-days" hidden><p class="cc-lb">' + esc(K.days) + '</p><div class="cc-step"><button type="button" class="cc-minus" aria-label="-">−</button><output class="cc-dn">1</output><button type="button" class="cc-plus" aria-label="+">+</button></div></div>'
+    + '<label class="cc-grp cc-zayed"><input type="checkbox" class="cc-z"> <span>' + esc(K.zayed) + '</span></label>'
+    + '</div><div class="cc-res"><p class="cc-tl">' + esc(K.total) + '</p><p class="cc-price" aria-live="polite">—</p><p class="cc-what"></p><p class="cc-fix">' + esc(K.fixed) + '</p>'
+    + '<p class="cc-note" data-n=\'' + esc(JSON.stringify([K.airNote, K.dayNote, K.cityNote])) + '\'>' + esc(K.airNote) + '</p>'
+    + '<a class="cc-book" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, K.msg) + '">' + ic("chat") + esc(K.book) + '</a></div></div></div></section>';
+}
 /* "Draw your day": a schematic Cairo map; visitors tap places in order, see the route and a rough time,
    then send the plan on WhatsApp. x/y sit on a 600x420 grid, h = hours spent at the stop. */
 const PLAN_STOPS = [
@@ -309,7 +338,7 @@ function renderPage(lang, c, page) {
   };
 
 /* hero: the fixed price in one line, under the buttons */
-const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر ثابت", en: "From $70 · 10 hours or 120 km · Fixed price", fr: "Dès 70 $ · 10 heures ou 120 km · Prix fixe", de: "Ab 70 $ · 10 Stunden oder 120 km · Festpreis", it: "Da 70 $ · 10 ore o 120 km · Prezzo fisso" };
+const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر ثابت", en: "From $60 · 10 hours or 120 km · Fixed price", fr: "Dès 60 $ · 10 heures ou 120 km · Prix fixe", de: "Ab 60 $ · 10 Stunden oder 120 km · Festpreis", it: "Da 60 $ · 10 ore o 120 km · Prezzo fisso" };
   const pills = '<div class="hero-pills">' + X.highlights.map((t, i) => '<span>' + ic(TRUST_ICONS[i % 4]) + esc(t) + '</span>').join("") + '</div>';
   const ctas = '<div class="ctas"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(X.hero.button_1) + '</a><a class="btn btn-ghost" href="#s-services">' + esc(X.hero.button_2) + '</a></div>';
   const heroText = '<div><p class="eyebrow">' + esc(X.hero.eyebrow) + '</p><h1>' + kinetic(md(X.hero.title)) + '</h1><p class="sub">' + esc(X.hero.subtitle) + '</p>' + ctas + '<p class="hero-price">' + esc(HERO_PRICE[lang]) + '</p>' + pills + '</div>';
@@ -645,7 +674,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
 
   const body = offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + planSec() + weeklySec() + v2Fleet() + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
+    : offerStrip + v2Hero() + v2Marquee() + v2Places() + v2Book() + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + stepsAndPromises() + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + (!sahel && !offersPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
@@ -1028,6 +1057,7 @@ function renderPrices(lang, c) {
     + '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script></head><body>';
   const hdr = siteHeader(lang, c, "prices/");
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(P.title) + '</h1><p class="sub">' + esc(P.intro) + '</p></div></section>'
+    + calcSection(lang, c, set, s => '<div class="sec-head"><p class="eyebrow">' + esc(s.eyebrow) + '</p><h2>' + md(s.title) + '</h2>' + (s.intro ? '<p>' + esc(s.intro) + '</p>' : '') + '</div>')
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(P.h_hourly) + '</h2>' + table(P.headers_hourly, P.rows_hourly)
     + '<h2 class="svc-h">' + esc(P.h_air) + '</h2>' + table(P.headers_air, P.rows_air)
     + '<ul class="svc-list">' + P.notes.map(n => '<li>' + esc(n) + '</li>').join("") + '</ul>'
