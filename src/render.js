@@ -1226,4 +1226,41 @@ const renderPlace = (lang, c, p) => PP.renderPlacePage(lang, c, p, ppHelpers(lan
 const renderMyDay = (lang, c) => PP.renderMyDayPage(lang, c, ppHelpers(lang, c));
 const renderGuideMap = (lang, c) => PP.renderMapPage(lang, c, ppHelpers(lang, c));
 
-module.exports = { renderLanding, renderPlace, renderMyDay, renderGuideMap, renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
+
+/* "Rate your trip" page: the QR on the drivers' cards opens /review/, which sends the visitor to their language.
+   Two big buttons (TripAdvisor, Google). Not indexed. Links live in settings, so cards never need reprinting. */
+const REVIEW_UI = {
+  ar: { t: "شكرًا لأنك سافرت معنا", s: "رأيك يفرق معنا كثيرًا ويساعد مسافرين غيرك على الاختيار بثقة. التقييم يأخذ دقيقة واحدة.", ta: "قيّمنا على TripAdvisor", g: "قيّمنا على Google", n: "اختر المنصة التي تفضّلها، وشكرًا من القلب.", wa: "عندك ملاحظة؟ راسلنا على واتساب" },
+  en: { t: "Thank you for travelling with us", s: "Your review means a lot to us and helps other travellers choose with confidence. It takes just one minute.", ta: "Review us on TripAdvisor", g: "Review us on Google", n: "Pick whichever you prefer. Thank you from the heart.", wa: "Something to tell us? Message us on WhatsApp" },
+  fr: { t: "Merci d'avoir voyagé avec nous", s: "Votre avis compte beaucoup pour nous et aide d'autres voyageurs à choisir en confiance. Cela prend une minute.", ta: "Donner un avis sur TripAdvisor", g: "Donner un avis sur Google", n: "Choisissez la plateforme que vous préférez. Merci du fond du cœur.", wa: "Une remarque ? Écrivez-nous sur WhatsApp" },
+  de: { t: "Danke, dass Sie mit uns gereist sind", s: "Ihre Bewertung bedeutet uns viel und hilft anderen Reisenden bei der Wahl. Es dauert nur eine Minute.", ta: "Auf TripAdvisor bewerten", g: "Auf Google bewerten", n: "Wählen Sie, was Ihnen lieber ist. Herzlichen Dank.", wa: "Eine Anmerkung? Schreiben Sie uns per WhatsApp" },
+  it: { t: "Grazie per aver viaggiato con noi", s: "La tua recensione conta molto per noi e aiuta altri viaggiatori a scegliere con fiducia. Ci vuole un minuto.", ta: "Recensiscici su TripAdvisor", g: "Recensiscici su Google", n: "Scegli quello che preferisci. Grazie di cuore.", wa: "Hai un suggerimento? Scrivici su WhatsApp" }
+};
+const reviewLinks = set => {
+  const m = String(set.tripadvisor_url || "").match(/-g(\d+)-d(\d+)-/);
+  return { ta: set.tripadvisor_review_url || (m ? "https://www.tripadvisor.com/UserReviewEdit-g" + m[1] + "-d" + m[2] : set.tripadvisor_url), g: set.google_review_url || set.maps_url };
+};
+function renderReview(lang, c) {
+  const ar = lang === "ar", U = REVIEW_UI[lang], set = c.settings, R = reviewLinks(set);
+  const brand = ar ? set.brand_ar : set.brand_latin;
+  const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L12 16.6l-5.3 2.9 1.1-5.9L3.4 9.5l6-.8z"/></svg>';
+  return '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+    + '<title>' + esc(U.t + " | " + brand) + '</title><meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
+    + '<link rel="stylesheet" href="/media/fonts/fonts.css"><style>'
+    + '*{box-sizing:border-box;margin:0;padding:0}body{min-height:100vh;display:grid;place-items:center;padding:28px 18px;background:radial-gradient(circle at 50% 0,#FBF6EC,#F1E9DA);font-family:"IBM Plex Sans Arabic",Manrope,sans-serif;color:#24343A}'
+    + '.rv{width:min(460px,100%);background:#fff;border:1.5px solid #DCCBB2;border-radius:30px;padding:34px 26px 26px;text-align:center;box-shadow:0 2px 6px rgba(154,122,74,.12),0 30px 60px -30px rgba(16,63,73,.45)}'
+    + '.rv-b{font-weight:800;color:#103F49;letter-spacing:.02em}.rv-st{display:flex;justify-content:center;gap:6px;margin:18px 0 10px}.rv-st svg{width:30px;height:30px;fill:#E8B04A}'
+    + 'h1{font:700 1.75rem/1.35 Amiri,"Cormorant Garamond",serif;color:#103F49;margin-bottom:10px}p{line-height:1.75;color:#4A5560}'
+    + '.rv a.bt{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;margin-top:14px;border-radius:999px;font-weight:700;font-size:1.05rem;text-decoration:none}'
+    + '.ta{background:#103F49;color:#fff}.go{background:#fff;color:#103F49;border:1.5px solid #DCCBB2}.bt i{width:12px;height:12px;border-radius:50%;background:#34E0A1}.go i{background:conic-gradient(#4285F4 0 25%,#34A853 0 50%,#FBBC05 0 75%,#EA4335 0)}'
+    + '.rv small{display:block;margin-top:16px;color:#6B7590}.rv .wa{display:inline-block;margin-top:14px;color:#42766F;font-weight:600}.lg{display:flex;justify-content:center;gap:12px;margin-top:20px;font-size:.85rem}.lg a{color:#6B7590;text-decoration:none}.lg a[aria-current]{color:#103F49;font-weight:800}'
+    + '</style></head><body><main class="rv"><div class="rv-b">' + esc(brand) + '</div><div class="rv-st">' + star.repeat(5) + '</div><h1>' + esc(U.t) + '</h1><p>' + esc(U.s) + '</p>'
+    + (R.ta ? '<a class="bt ta" href="' + esc(R.ta) + '" target="_blank" rel="noopener"><i></i>' + esc(U.ta) + '</a>' : '')
+    + (R.g ? '<a class="bt go" href="' + esc(R.g) + '" target="_blank" rel="noopener"><i></i>' + esc(U.g) + '</a>' : '')
+    + '<small>' + esc(U.n) + '</small><a class="wa" href="' + waLink(set.whatsapp, U.wa) + '" target="_blank" rel="noopener">' + esc(U.wa) + '</a>'
+    + '<nav class="lg">' + LANGS.map(k => '<a href="/' + k + '/review/"' + (k === lang ? ' aria-current="page"' : '') + '>' + { ar: "ع", en: "EN", fr: "FR", de: "DE", it: "IT" }[k] + '</a>').join("") + '</nav></main></body></html>';
+}
+const renderReviewRedirect = () => '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Review</title>'
+  + '<script>(function(){var L=["ar","en","fr","de","it"],w=(navigator.languages||[navigator.language||"en"]).map(function(x){return String(x).slice(0,2).toLowerCase()}),k="en";for(var i=0;i<w.length;i++){if(L.indexOf(w[i])>-1){k=w[i];break}}location.replace("/"+k+"/review/")})()</script></head>'
+  + '<body><p><a href="/ar/review/">العربية</a> · <a href="/en/review/">English</a> · <a href="/fr/review/">Français</a> · <a href="/de/review/">Deutsch</a> · <a href="/it/review/">Italiano</a></p></body></html>';
+module.exports = { renderReview, renderReviewRedirect, renderLanding, renderPlace, renderMyDay, renderGuideMap, renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
