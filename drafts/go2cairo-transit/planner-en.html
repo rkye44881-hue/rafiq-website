@@ -1,0 +1,66 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Cairo,system-ui,sans-serif;background:transparent;color:#F4F1E8}
+.w{position:relative;overflow:hidden;border-radius:22px;padding:28px 28px 24px;background:radial-gradient(120% 90% at 85% 0%,#22385a 0%,#15243A 45%,#0E1A2C 100%);border:1px solid rgba(232,185,35,.35)}
+.st{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 12% 20%,#fff8,transparent),radial-gradient(1px 1px at 72% 12%,#fff6,transparent),radial-gradient(1.5px 1.5px at 40% 70%,#fff5,transparent),radial-gradient(1px 1px at 90% 55%,#fff7,transparent),radial-gradient(1px 1px at 25% 88%,#fff5,transparent);pointer-events:none}
+.top{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;position:relative}
+.k{display:inline-block;color:#0E1A2C;background:#E8B923;font-weight:800;font-size:13px;padding:3px 12px;border-radius:99px;letter-spacing:.5px}
+h2{font-size:28px;line-height:1.3;margin:10px 0 6px;font-weight:800}
+.sub{font-size:15px;opacity:.85;line-height:1.7}
+.board{background:#070e18;border-radius:14px;padding:10px;border:1px solid #2a3b55;font-family:'Courier New',monospace}
+.row{display:grid;grid-template-columns:58px 1fr auto;gap:8px;align-items:center;padding:7px 6px;border-bottom:1px dashed #1e2c40}
+.row:last-child{border:0}
+.code{background:#111c2b;color:#E8B923;font-weight:700;text-align:center;border-radius:5px;padding:3px 0;letter-spacing:2px;animation:flip 3s infinite}
+.row:nth-child(2) .code{animation-delay:.4s}.row:nth-child(3) .code{animation-delay:.8s}.row:nth-child(4) .code{animation-delay:1.2s}
+@keyframes flip{0%,88%{transform:rotateX(0)}94%{transform:rotateX(90deg)}100%{transform:rotateX(0)}}
+.pl{font-family:Cairo,sans-serif;font-size:14px}
+.ss{font-family:Cairo,sans-serif;font-size:12px;color:#7ee08a}
+.row:last-child .ss{color:#E8B923;animation:blink 1.2s infinite}@keyframes blink{50%{opacity:.3}}
+.form{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:12px;margin-top:22px;position:relative}
+label{font-size:13px;opacity:.8;display:block;margin-bottom:5px}
+input,select{width:100%;height:46px;border-radius:12px;border:1px solid #33496b;background:#0b1626;color:#fff;font:600 17px Cairo,sans-serif;padding:0 12px;text-align:center;color-scheme:dark}
+button{height:46px;border:0;border-radius:12px;padding:0 26px;background:#E8B923;color:#0E1A2C;font:800 16px Cairo,sans-serif;cursor:pointer;align-self:end}
+button:hover{filter:brightness(1.08)}
+.res{margin-top:22px;display:none;position:relative}
+.res.on{display:block;animation:up .5s ease}@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.big{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.big b{font-size:44px;color:#E8B923;line-height:1}
+.big span{opacity:.85}
+.tl{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:14px 0 8px;border:1px solid #2a3b55}
+.tl div{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;padding:0 6px}
+.s1{background:#33496b}.s2{background:linear-gradient(90deg,#E8B923,#f3cf5a);color:#0E1A2C}.s3{background:#5a3a2a}
+.times{display:flex;justify-content:space-between;font-size:13px;opacity:.85;gap:8px;flex-wrap:wrap}
+.plan{margin-top:14px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;background:rgba(232,185,35,.08);border:1px solid rgba(232,185,35,.4);border-radius:16px;padding:14px 18px}
+.plan h3{color:#E8B923;font-size:19px}.plan p{font-size:15px;line-height:1.6}
+.wa{display:inline-flex;align-items:center;gap:8px;background:#128C7E;color:#fff;text-decoration:none;font-weight:800;border-radius:12px;padding:12px 18px;white-space:nowrap}
+.foot{margin-top:12px;font-size:12.5px;opacity:.7;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.price{color:#E8B923;opacity:1;font-weight:600}
+.planeT{position:absolute;top:18px;right:-40px;width:28px;fill:#E8B923;animation:fly 9s linear infinite;opacity:.8}
+@keyframes fly{from{transform:translateX(0) }to{transform:translateX(-1300px)}}
+@media(max-width:760px){.w{padding:20px 16px}.top{grid-template-columns:1fr}.form{grid-template-columns:1fr 1fr}.form .tm{grid-column:1/-1}button{grid-column:1/-1;width:100%}h2{font-size:23px}.plan{grid-template-columns:1fr}.wa{justify-content:center}.big b{font-size:38px}}
+</style></head><body><div class="w"><div class="st"></div>
+<svg class="planeT" viewBox="0 0 24 24" style="transform:scaleX(-1)"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" transform="rotate(-90 12 12)"/></svg>
+<div class="top"><div><span class="k">Transit board</span><h2>Plan your Cairo transit in 10 seconds</h2><p class="sub">Enter your arrival time and your next flight. We show how much time you really have outside the airport and the best plan for it.</p></div>
+<div class="board"><div class="row"><span class="code">CAI</span><span class="pl">Airport</span><span class="ss">Arrived</span></div><div class="row"><span class="code">GIZ</span><span class="pl">Pyramids</span><span class="ss">On time</span></div><div class="row"><span class="code">GEM</span><span class="pl">Grand Museum</span><span class="ss">On time</span></div><div class="row"><span class="code">CAI</span><span class="pl">Airport</span><span class="ss">Boarding</span></div></div></div>
+<div class="form"><div><label for="a">You land in Cairo</label><input id="a" type="time" value="08:00"></div><div><label for="d">Your next flight</label><input id="d" type="time" value="18:00"></div>
+<div class="tm"><label for="t">Terminal</label><select id="t"><option>Terminal 1</option><option>Terminal 2</option><option>Terminal 3</option><option>Seasonal</option></select></div><button id="go">Calculate</button></div>
+<div class="res" id="r"><div class="big"><span>Your time outside</span><b id="f"></b></div>
+<div class="tl"><div class="s1" id="t1">Passport</div><div class="s2" id="t2">Your tour with the driver</div><div class="s3" id="t3">Return & check-in</div></div>
+<div class="times"><span>You exit the airport: <b id="o"></b></span><span>We drive back: <b id="b"></b></span><span>At the airport 2 h before take-off</span></div>
+<div class="plan"><div><h3 id="ph"></h3><p id="pp"></p></div><a class="wa" id="w" target="_blank" rel="noopener">Send this plan on WhatsApp</a></div></div>
+<div class="foot"><span>Estimate: about 1 hour for passport control, and we leave for the airport 3 hours before take-off.</span><span class="price">Full day $70 for the whole car · No deposit · Pay at the end of the day</span></div></div>
+<script>
+const T={"h":"h","m":"m","p":[["Stay at the airport","Not enough time to go out and come back safely. Stay at the airport this time."],["A short tour near the airport","Baron Empain Palace and Heliopolis, about 15 minutes from the airport."],["The Pyramids","The Pyramids and the Sphinx, then back to the airport without rushing."],["Pyramids + Grand Museum","The Pyramids and the Sphinx + the Grand Egyptian Museum."],["The full day","Pyramids + Grand Egyptian Museum + Khan el-Khalili. Over 10 hours by agreement."]],"msg":"Hello, I have a transit in Cairo. Arrival {a} at {t}, next flight {d}. Free time about {f}. Plan: {p}."};
+const $=i=>document.getElementById(i);const mins=v=>{const[a,b]=v.split(':').map(Number);return a*60+b};const fmt=m=>{m=((m%1440)+1440)%1440;return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+const dur=m=>Math.floor(m/60)+' '+T.h+(m%60?' '+(m%60)+' '+T.m:'');
+function go(){let a=mins($('a').value),d=mins($('d').value);if(d<=a)d+=1440;const tot=d-a,out=a+60,back=d-180,free=back-out;
+let i=free<120?0:free<240?1:free<360?2:free<480?3:4;
+$('f').textContent=free>0?dur(free):'0';$('o').textContent=fmt(out);$('b').textContent=fmt(back);
+const p1=60/tot*100,p3=180/tot*100,p2=Math.max(0,100-p1-p3);$('t1').style.width=p1+'%';$('t2').style.width=p2+'%';$('t3').style.width=p3+'%';
+$('ph').textContent=T.p[i][0];$('pp').textContent=T.p[i][1];
+const msg=T.msg.replace('{a}',$('a').value).replace('{t}',$('t').value).replace('{d}',$('d').value).replace('{f}',free>0?dur(free):'0').replace('{p}',T.p[i][0]);
+$('w').href='https://wa.me/201201573544?text='+encodeURIComponent(msg);$('r').classList.add('on');}
+$('go').onclick=go;go();
+</script></body></html>
