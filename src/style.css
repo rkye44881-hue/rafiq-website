@@ -1969,3 +1969,10 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .mq-card blockquote::before{content:"“";display:block;font:700 2.4rem/0.6 Georgia,serif;color:#D9467F;opacity:.5;margin-bottom:4px}
 @media (max-width:600px){.mq-card{width:280px;padding:16px}.mq-track{animation-duration:calc(var(--n) * 6.5s)}}
 @media (prefers-reduced-motion:reduce){.mq{-webkit-mask-image:none;mask-image:none;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:0}.mq-track{animation:none}.mq-card[aria-hidden]{display:none}.mq-card{scroll-snap-align:start}}
+
+/* section labels ("أين نعمل" …): a clear pill with room above the heading, so the tanween/dots never touch it */
+#site.v2 .v2-head .eyebrow,#site.v2 .sec-head .eyebrow,#site.v2 .v2-ta-head .eyebrow{display:inline-flex;align-items:center;gap:8px;width:auto;
+  padding:5px 14px;margin:0 0 16px;border-radius:999px;background:rgba(66,118,111,.12);color:#2C5A54;font-weight:700;font-size:.8rem;line-height:1.4;opacity:1}
+#site.v2.ar .v2-head .eyebrow,#site.v2.ar .sec-head .eyebrow,#site.v2.ar .v2-ta-head .eyebrow{font-size:1rem;letter-spacing:0}
+#site.v2 .v2-head .eyebrow::before,#site.v2 .sec-head .eyebrow::before,#site.v2 .v2-ta-head .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:#D9467F;flex:none}
+#site.v2.ar .v2-head h2,#site.v2.ar .sec-head h2{line-height:1.45}
