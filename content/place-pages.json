@@ -7714,7 +7714,7 @@
       "slug": "city-stars",
       "match": "City Stars",
       "type": "shopping",
-      "image": "/media/place-city-stars.webp",
+      "image": "/media/city-stars/main.webp",
       "official": "",
       "maps": "Citystars Mall, Nasr City",
       "near": [
@@ -7873,7 +7873,7 @@
         "imageAlt": "L'ingresso dello Stars Centre a Citystars, Nasr City"
       },
       "imageTall": true,
-      "card": "/media/place-city-stars-card.webp",
+      "card": "/media/city-stars/card.webp",
       "geo": [
         30.0743,
         31.3468
