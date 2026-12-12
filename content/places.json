@@ -80,7 +80,11 @@
       "area_en": "Dokki",
       "governorate": "giza",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.03556,
+        31.21972
+      ]
     },
     {
       "name_ar": "متحف الفن المصري الحديث",
@@ -89,7 +93,11 @@
       "area_en": "Zamalek (Opera)",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04281,
+        31.22307
+      ]
     },
     {
       "name_ar": "متحف جاير أندرسون (بيت الكريتلية)",
@@ -98,7 +106,11 @@
       "area_en": "Sayeda Zeinab",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.0284,
+        31.2507
+      ]
     },
     {
       "name_ar": "متحف المركبات الملكية",
@@ -107,7 +119,11 @@
       "area_en": "Bulaq",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.05567,
+        31.23111
+      ]
     },
     {
       "name_ar": "المتحف الحربي القومي بالقلعة",
@@ -116,7 +132,11 @@
       "area_en": "Citadel",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.03092,
+        31.26256
+      ]
     },
     {
       "name_ar": "متحف إيمحتب بسقارة",
@@ -125,7 +145,11 @@
       "area_en": "Saqqara",
       "governorate": "giza",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        29.86983,
+        31.22485
+      ]
     },
     {
       "name_ar": "متحف أم كلثوم",
@@ -134,7 +158,11 @@
       "area_en": "Roda Island",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.00722,
+        31.22528
+      ]
     },
     {
       "name_ar": "متحف السكة الحديد",
@@ -143,7 +171,11 @@
       "area_en": "Ramses",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.06353,
+        31.24907
+      ]
     },
     {
       "name_ar": "متحف الخزف الإسلامي",
@@ -152,7 +184,11 @@
       "area_en": "Zamalek",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.0552,
+        31.2257
+      ]
     },
     {
       "name_ar": "متحف النسيج المصري",
@@ -161,7 +197,11 @@
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04997,
+        31.26138
+      ]
     },
     {
       "name_ar": "متحف طه حسين (رامتان)",
@@ -170,7 +210,11 @@
       "area_en": "Haram",
       "governorate": "giza",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.0049,
+        31.1851
+      ]
     },
     {
       "name_ar": "متحف أحمد شوقي (كرمة ابن هانئ)",
@@ -179,7 +223,128 @@
       "area_en": "Giza",
       "governorate": "giza",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.02139,
+        31.2175
+      ]
+    },
+    {
+      "name_ar": "متحف محمود مختار",
+      "name_en": "Mahmoud Mokhtar Museum",
+      "area_ar": "الجزيرة (الزمالك)",
+      "area_en": "Gezira (Zamalek)",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.0405,
+        31.2229
+      ]
+    },
+    {
+      "name_ar": "المتحف الزراعي المصري",
+      "name_en": "Agricultural Museum",
+      "area_ar": "الدقي",
+      "area_en": "Dokki",
+      "governorate": "giza",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.04667,
+        31.20889
+      ]
+    },
+    {
+      "name_ar": "متحف محمد ناجي",
+      "name_en": "Mohamed Nagy Museum",
+      "area_ar": "الهرم",
+      "area_en": "Haram",
+      "governorate": "giza",
+      "type": "",
+      "visible": true,
+      "geo": [
+        29.97694,
+        31.13265
+      ]
+    },
+    {
+      "name_ar": "متحف البريد",
+      "name_en": "Postal Museum",
+      "area_ar": "العتبة",
+      "area_en": "Attaba",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.05011,
+        31.24911
+      ]
+    },
+    {
+      "name_ar": "متحف الطفل بمصر الجديدة",
+      "name_en": "Children's Museum, Heliopolis",
+      "area_ar": "مصر الجديدة",
+      "area_en": "Heliopolis",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.10052,
+        31.33389
+      ]
+    },
+    {
+      "name_ar": "المتحف الجيولوجي المصري",
+      "name_en": "Egyptian Geological Museum",
+      "area_ar": "أثر النبي، مصر القديمة",
+      "area_en": "Athar El Nabi, Old Cairo",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        29.99619,
+        31.22872
+      ]
+    },
+    {
+      "name_ar": "المتحف القومي للشرطة",
+      "name_en": "Police Museum, Citadel",
+      "area_ar": "القلعة",
+      "area_en": "Citadel",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.03021,
+        31.25985
+      ]
+    },
+    {
+      "name_ar": "قصر عائشة فهمي (مجمع الفنون)",
+      "name_en": "Aisha Fahmy Palace",
+      "area_ar": "الزمالك",
+      "area_en": "Zamalek",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.059,
+        31.22501
+      ]
+    },
+    {
+      "name_ar": "بانوراما حرب أكتوبر",
+      "name_en": "October War Panorama",
+      "area_ar": "مدينة نصر",
+      "area_en": "Nasr City",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.07445,
+        31.30674
+      ]
     }
   ],
   "sites": [
@@ -209,7 +374,11 @@
       "area_en": "Saqqara",
       "governorate": "giza",
       "type": "pharaonic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        29.87601,
+        31.20965
+      ]
     },
     {
       "name_ar": "دهشور: الهرم المنحني والهرم الأحمر",
@@ -236,7 +405,11 @@
       "area_en": "Abusir",
       "governorate": "giza",
       "type": "pharaonic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        29.89778,
+        31.20333
+      ]
     },
     {
       "name_ar": "مسلة سنوسرت الأول",
@@ -245,7 +418,11 @@
       "area_en": "Matariya",
       "governorate": "cairo",
       "type": "pharaonic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.1294,
+        31.30748
+      ]
     },
     {
       "name_ar": "قلعة صلاح الدين",
@@ -281,7 +458,11 @@
       "area_en": "Gamaleya",
       "governorate": "cairo",
       "type": "islamic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.05553,
+        31.26342
+      ]
     },
     {
       "name_ar": "بيت السحيمي",
@@ -290,7 +471,11 @@
       "area_en": "Darb al-Asfar",
       "governorate": "cairo",
       "type": "islamic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.05222,
+        31.2625
+      ]
     },
     {
       "name_ar": "قصر الأمير بشتاك",
@@ -299,7 +484,11 @@
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
       "type": "islamic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.05056,
+        31.26139
+      ]
     },
     {
       "name_ar": "قصر الأمير طاز",
@@ -308,7 +497,11 @@
       "area_en": "Khalifa",
       "governorate": "cairo",
       "type": "islamic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.03194,
+        31.25333
+      ]
     },
     {
       "name_ar": "وكالة الغوري",
@@ -317,7 +510,11 @@
       "area_en": "Ghouriya",
       "governorate": "cairo",
       "type": "islamic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04572,
+        31.26089
+      ]
     },
     {
       "name_ar": "مقياس النيل بالروضة",
@@ -326,7 +523,11 @@
       "area_en": "Roda Island",
       "governorate": "cairo",
       "type": "islamic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.00693,
+        31.225
+      ]
     },
     {
       "name_ar": "سور مجرى العيون",
@@ -335,7 +536,11 @@
       "area_en": "Old Cairo",
       "governorate": "cairo",
       "type": "islamic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.02208,
+        31.23028
+      ]
     },
     {
       "name_ar": "الكنيسة المعلقة",
@@ -353,7 +558,11 @@
       "area_en": "Old Cairo",
       "governorate": "cairo",
       "type": "coptic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.00626,
+        31.23066
+      ]
     },
     {
       "name_ar": "كنيسة القديسة بربارة",
@@ -362,7 +571,11 @@
       "area_en": "Old Cairo",
       "governorate": "cairo",
       "type": "coptic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.00611,
+        31.23131
+      ]
     },
     {
       "name_ar": "دير مارجرجس",
@@ -371,7 +584,11 @@
       "area_en": "Old Cairo",
       "governorate": "cairo",
       "type": "coptic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.00682,
+        31.23139
+      ]
     },
     {
       "name_ar": "كنيسة أبي سيفين",
@@ -380,7 +597,11 @@
       "area_en": "Old Cairo",
       "governorate": "cairo",
       "type": "coptic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.01251,
+        31.23084
+      ]
     },
     {
       "name_ar": "حصن بابليون",
@@ -389,7 +610,11 @@
       "area_en": "Old Cairo",
       "governorate": "cairo",
       "type": "coptic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.00611,
+        31.22972
+      ]
     },
     {
       "name_ar": "شجرة مريم",
@@ -398,7 +623,11 @@
       "area_en": "Matariya",
       "governorate": "cairo",
       "type": "coptic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.12055,
+        31.30887
+      ]
     },
     {
       "name_ar": "كنيسة العذراء بالمعادي",
@@ -407,7 +636,11 @@
       "area_en": "Maadi",
       "governorate": "cairo",
       "type": "coptic",
-      "visible": true
+      "visible": true,
+      "geo": [
+        29.95241,
+        31.25606
+      ]
     },
     {
       "name_ar": "معبد بن عزرا",
@@ -425,7 +658,115 @@
       "area_en": "Downtown",
       "governorate": "cairo",
       "type": "jewish",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.05139,
+        31.24361
+      ]
+    },
+    {
+      "name_ar": "مدرسة وخانقاه السلطان برقوق",
+      "name_en": "Madrasa of Sultan Barquq",
+      "area_ar": "شارع المعز",
+      "area_en": "Al-Muizz Street",
+      "governorate": "cairo",
+      "type": "islamic",
+      "visible": true,
+      "geo": [
+        30.05011,
+        31.26099
+      ]
+    },
+    {
+      "name_ar": "خانقاه فرج بن برقوق",
+      "name_en": "Khanqah of Faraj ibn Barquq",
+      "area_ar": "قرافة المماليك",
+      "area_en": "Northern Cemetery",
+      "governorate": "cairo",
+      "type": "islamic",
+      "visible": true,
+      "geo": [
+        30.0491,
+        31.2788
+      ]
+    },
+    {
+      "name_ar": "قبة ومدرسة الصالح نجم الدين أيوب",
+      "name_en": "Mausoleum of al-Salih Ayyub",
+      "area_ar": "شارع المعز",
+      "area_en": "Al-Muizz Street",
+      "governorate": "cairo",
+      "type": "islamic",
+      "visible": true,
+      "geo": [
+        30.04914,
+        31.26133
+      ]
+    },
+    {
+      "name_ar": "سبيل وكتاب عبد الرحمن كتخدا",
+      "name_en": "Sabil-Kuttab of Abd al-Rahman Katkhuda",
+      "area_ar": "شارع المعز",
+      "area_en": "Al-Muizz Street",
+      "governorate": "cairo",
+      "type": "islamic",
+      "visible": true,
+      "geo": [
+        30.05072,
+        31.2616
+      ]
+    },
+    {
+      "name_ar": "مسجد ومدرسة الأشرف برسباي",
+      "name_en": "Madrasa of Sultan Barsbay",
+      "area_ar": "شارع المعز",
+      "area_en": "Al-Muizz Street",
+      "governorate": "cairo",
+      "type": "islamic",
+      "visible": true,
+      "geo": [
+        30.04744,
+        31.25785
+      ]
+    },
+    {
+      "name_ar": "وكالة بازرعة",
+      "name_en": "Wikala of Bazara'a",
+      "area_ar": "الجمالية",
+      "area_en": "Gamaleya",
+      "governorate": "cairo",
+      "type": "islamic",
+      "visible": true,
+      "geo": [
+        30.05056,
+        31.26278
+      ]
+    },
+    {
+      "name_ar": "بيت السناري",
+      "name_en": "Bayt al-Sinnari",
+      "area_ar": "السيدة زينب",
+      "area_en": "Sayeda Zeinab",
+      "governorate": "cairo",
+      "type": "islamic",
+      "visible": true,
+      "geo": [
+        30.0329,
+        31.242
+      ]
+    },
+    {
+      "name_ar": "الكاتدرائية المرقسية بالعباسية",
+      "name_en": "St. Mark's Coptic Orthodox Cathedral",
+      "area_ar": "العباسية",
+      "area_en": "Abbasiya",
+      "governorate": "cairo",
+      "type": "coptic",
+      "visible": true,
+      "geo": [
+        30.07222,
+        31.27556
+      ]
     }
   ],
   "mosques": [
@@ -463,7 +804,11 @@
       "area_en": "Al-Hussein",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04778,
+        31.26306
+      ]
     },
     {
       "name_ar": "مسجد ومدرسة السلطان حسن",
@@ -499,7 +844,11 @@
       "area_en": "Citadel",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.02915,
+        31.26095
+      ]
     },
     {
       "name_ar": "مسجد سليمان باشا الخادم",
@@ -508,7 +857,11 @@
       "area_en": "Citadel",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.03124,
+        31.26433
+      ]
     },
     {
       "name_ar": "مجموعة السلطان قلاوون",
@@ -517,7 +870,11 @@
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04953,
+        31.26097
+      ]
     },
     {
       "name_ar": "جامع الحاكم بأمر الله",
@@ -526,7 +883,11 @@
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.05444,
+        31.26389
+      ]
     },
     {
       "name_ar": "جامع الأقمر",
@@ -536,7 +897,11 @@
       "governorate": "cairo",
       "type": "",
       "visible": true,
-      "image": "/media/place-al-aqmar-mosque.webp"
+      "image": "/media/place-al-aqmar-mosque.webp",
+      "geo": [
+        30.05167,
+        31.26194
+      ]
     },
     {
       "name_ar": "مجموعة السلطان الغوري",
@@ -545,7 +910,11 @@
       "area_en": "Ghouriya",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04605,
+        31.25988
+      ]
     },
     {
       "name_ar": "جامع المؤيد شيخ",
@@ -554,7 +923,11 @@
       "area_en": "Bab Zuweila",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04306,
+        31.2575
+      ]
     },
     {
       "name_ar": "جامع الصالح طلائع",
@@ -563,7 +936,11 @@
       "area_en": "Bab Zuweila",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04222,
+        31.25778
+      ]
     },
     {
       "name_ar": "الجامع الأزرق (آق سنقر)",
@@ -572,7 +949,11 @@
       "area_en": "Darb al-Ahmar",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.03615,
+        31.26036
+      ]
     },
     {
       "name_ar": "مسجد محمد بك أبو الدهب",
@@ -581,7 +962,11 @@
       "area_en": "Al-Azhar",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04607,
+        31.26176
+      ]
     },
     {
       "name_ar": "مسجد السيدة زينب",
@@ -590,7 +975,11 @@
       "area_en": "Sayeda Zeinab",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.03167,
+        31.24194
+      ]
     },
     {
       "name_ar": "مسجد السيدة نفيسة",
@@ -599,7 +988,11 @@
       "area_en": "Khalifa",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.0225,
+        31.25214
+      ]
     },
     {
       "name_ar": "قبة ومسجد الإمام الشافعي",
@@ -608,7 +1001,11 @@
       "area_en": "Imam al-Shafi'i",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.0117,
+        31.25805
+      ]
     },
     {
       "name_ar": "جامع الظاهر بيبرس",
@@ -617,7 +1014,11 @@
       "area_en": "Al-Zaher",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.0623,
+        31.2634
+      ]
     },
     {
       "name_ar": "مجموعة السلطان قايتباي",
@@ -626,7 +1027,234 @@
       "area_en": "Mamluk Cemetery",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.0439,
+        31.2749
+      ]
+    },
+    {
+      "name_ar": "مسجد ألطنبغا المارداني",
+      "name_en": "Mosque of Amir al-Maridani",
+      "area_ar": "الدرب الأحمر",
+      "area_en": "Darb al-Ahmar",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.03974,
+        31.25922
+      ]
+    },
+    {
+      "name_ar": "مسجد قجماس الإسحاقي",
+      "name_en": "Mosque of Qijmas al-Ishaqi",
+      "area_ar": "الدرب الأحمر",
+      "area_en": "Darb al-Ahmar",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.04143,
+        31.25743
+      ]
+    },
+    {
+      "name_ar": "مسجد سنان باشا",
+      "name_en": "Mosque of Sinan Pasha",
+      "area_ar": "بولاق",
+      "area_en": "Bulaq",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.06211,
+        31.22949
+      ]
+    },
+    {
+      "name_ar": "مسجد المحمودية (محمود باشا)",
+      "name_en": "Mosque of Mahmud Pasha",
+      "area_ar": "القلعة",
+      "area_en": "Citadel",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.03161,
+        31.25772
+      ]
+    },
+    {
+      "name_ar": "مسجد الفتح",
+      "name_en": "Al-Fath Mosque",
+      "area_ar": "رمسيس",
+      "area_en": "Ramses",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.05985,
+        31.24606
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "name_ar": "كنيسة البازيليك",
+      "name_en": "Basilica of Our Lady of Heliopolis",
+      "area_ar": "مصر الجديدة",
+      "area_en": "Heliopolis",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.0936,
+        31.3252
+      ]
+    },
+    {
+      "name_ar": "كنيسة القديس يوسف",
+      "name_en": "St. Joseph's Church",
+      "area_ar": "وسط البلد",
+      "area_en": "Downtown",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.04765,
+        31.24391
+      ]
+    },
+    {
+      "name_ar": "كاتدرائية جميع القديسين",
+      "name_en": "All Saints' Cathedral",
+      "area_ar": "الزمالك",
+      "area_en": "Zamalek",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.058,
+        31.2237
+      ]
+    },
+    {
+      "name_ar": "ميدان التحرير",
+      "name_en": "Tahrir Square",
+      "area_ar": "وسط البلد",
+      "area_en": "Downtown",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.04444,
+        31.23583
+      ]
+    },
+    {
+      "name_ar": "كوبري قصر النيل",
+      "name_en": "Qasr al-Nil Bridge",
+      "area_ar": "وسط البلد",
+      "area_en": "Downtown",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.04375,
+        31.22946
+      ]
+    },
+    {
+      "name_ar": "ميدان طلعت حرب",
+      "name_en": "Talaat Harb Square",
+      "area_ar": "وسط البلد",
+      "area_en": "Downtown",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.04758,
+        31.23845
+      ]
+    },
+    {
+      "name_ar": "النصب التذكاري للجندي المجهول",
+      "name_en": "Unknown Soldier Memorial",
+      "area_ar": "مدينة نصر",
+      "area_en": "Nasr City",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.06537,
+        31.31379
+      ]
+    },
+    {
+      "name_ar": "جامعة القاهرة",
+      "name_en": "Cairo University",
+      "area_ar": "الجيزة",
+      "area_en": "Giza",
+      "governorate": "giza",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.0276,
+        31.21014
+      ]
+    },
+    {
+      "name_ar": "دار الكتب والوثائق القومية",
+      "name_en": "Egyptian National Library (Dar al-Kutub)",
+      "area_ar": "كورنيش بولاق",
+      "area_en": "Corniche, Bulaq",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.06639,
+        31.2275
+      ]
+    },
+    {
+      "name_ar": "محطة مصر (رمسيس)",
+      "name_en": "Ramses Station",
+      "area_ar": "رمسيس",
+      "area_en": "Ramses",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.06307,
+        31.24699
+      ]
+    },
+    {
+      "name_ar": "البرج الأيقوني",
+      "name_en": "Iconic Tower",
+      "area_ar": "العاصمة الإدارية الجديدة",
+      "area_en": "New Administrative Capital",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.01278,
+        31.69389
+      ]
+    },
+    {
+      "name_ar": "كورنيش المقطم",
+      "name_en": "Mokattam Corniche viewpoint",
+      "area_ar": "المقطم",
+      "area_en": "Mokattam",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.01256,
+        31.28169
+      ]
     }
   ],
   "malls": [
@@ -673,7 +1301,11 @@
       "area_en": "Heliopolis",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.0814,
+        31.3651
+      ]
     },
     {
       "name_ar": "أركان بلازا",
@@ -700,7 +1332,11 @@
       "area_en": "Katameya",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.01753,
+        31.41247
+      ]
     },
     {
       "name_ar": "ذا ووتر واي",
@@ -709,7 +1345,11 @@
       "area_en": "Fifth Settlement",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04131,
+        31.47546
+      ]
     },
     {
       "name_ar": "أمريكانا بلازا",
@@ -736,7 +1376,11 @@
       "area_en": "Cairo–Alex Desert Road",
       "governorate": "giza",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.06357,
+        31.02736
+      ]
     },
     {
       "name_ar": "فيرست مول",
@@ -745,7 +1389,11 @@
       "area_en": "Giza",
       "governorate": "giza",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.02416,
+        31.21707
+      ]
     },
     {
       "name_ar": "جنينة مول",
@@ -754,7 +1402,11 @@
       "area_en": "Nasr City",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.06082,
+        31.33221
+      ]
     },
     {
       "name_ar": "تيفولي دوم",
@@ -763,7 +1415,11 @@
       "area_en": "Heliopolis",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.08617,
+        31.34799
+      ]
     },
     {
       "name_ar": "صن سيتي مول",
@@ -772,7 +1428,11 @@
       "area_en": "Heliopolis",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.10258,
+        31.38636
+      ]
     },
     {
       "name_ar": "أوبن إير مول مدينتي",
@@ -781,7 +1441,11 @@
       "area_en": "Madinaty",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.10778,
+        31.62718
+      ]
     }
   ],
   "parks": [
@@ -801,7 +1465,11 @@
       "area_en": "Giza",
       "governorate": "giza",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.02917,
+        31.21306
+      ]
     },
     {
       "name_ar": "الحديقة اليابانية",
@@ -810,7 +1478,11 @@
       "area_en": "Helwan",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        29.84885,
+        31.34022
+      ]
     },
     {
       "name_ar": "حديقة الأسماك",
@@ -819,7 +1491,11 @@
       "area_en": "Zamalek",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.05657,
+        31.21762
+      ]
     },
     {
       "name_ar": "حديقة الميريلاند",
@@ -828,7 +1504,11 @@
       "area_en": "Heliopolis",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.09661,
+        31.3169
+      ]
     },
     {
       "name_ar": "الحديقة الدولية",
@@ -837,7 +1517,11 @@
       "area_en": "Nasr City",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04956,
+        31.33614
+      ]
     },
     {
       "name_ar": "فاميلي بارك",
@@ -846,7 +1530,11 @@
       "area_en": "Rehab",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.0826,
+        31.50253
+      ]
     },
     {
       "name_ar": "دريم بارك",
@@ -855,7 +1543,11 @@
       "area_en": "6th of October",
       "governorate": "giza",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        29.96695,
+        31.05986
+      ]
     },
     {
       "name_ar": "برج القاهرة",
@@ -873,7 +1565,11 @@
       "area_en": "Zamalek",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04245,
+        31.22353
+      ]
     },
     {
       "name_ar": "ممشى أهل مصر",
@@ -883,7 +1579,11 @@
       "governorate": "cairo",
       "type": "",
       "visible": true,
-      "image": "/media/place-nile-corniche-maspero.webp"
+      "image": "/media/place-nile-corniche-maspero.webp",
+      "geo": [
+        30.07131,
+        31.22676
+      ]
     },
     {
       "name_ar": "رحلة فلوكة في النيل",
@@ -919,7 +1619,37 @@
       "area_en": "Maadi",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        29.957,
+        31.317
+      ]
+    },
+    {
+      "name_ar": "حديقة الأندلس",
+      "name_en": "Andalusian Garden",
+      "area_ar": "الجزيرة، جنب كوبري قصر النيل",
+      "area_en": "Gezira, by Qasr al-Nil Bridge",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.04471,
+        31.22745
+      ]
+    },
+    {
+      "name_ar": "سكي إيجيبت",
+      "name_en": "Ski Egypt",
+      "area_ar": "مول مصر، 6 أكتوبر",
+      "area_en": "Mall of Egypt, 6th of October",
+      "governorate": "giza",
+      "type": "",
+      "visible": true,
+      "geo": [
+        29.9717,
+        31.01713
+      ]
     }
   ],
   "markets": [
@@ -940,7 +1670,11 @@
       "area_en": "Darb al-Ahmar",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.04225,
+        31.25752
+      ]
     },
     {
       "name_ar": "سوق الفسطاط",
@@ -949,7 +1683,11 @@
       "area_en": "Old Cairo",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.00906,
+        31.23142
+      ]
     },
     {
       "name_ar": "وكالة البلح",
@@ -958,7 +1696,11 @@
       "area_en": "Bulaq",
       "governorate": "cairo",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        30.05971,
+        31.22804
+      ]
     },
     {
       "name_ar": "مركز رمسيس ويصا واصف للفنون",
@@ -967,7 +1709,50 @@
       "area_en": "Harraniya",
       "governorate": "giza",
       "type": "",
-      "visible": true
+      "visible": true,
+      "geo": [
+        29.96915,
+        31.17604
+      ]
+    },
+    {
+      "name_ar": "سوق العتبة",
+      "name_en": "Al-Ataba Market",
+      "area_ar": "العتبة",
+      "area_en": "Attaba",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.05035,
+        31.25126
+      ]
+    },
+    {
+      "name_ar": "سور الأزبكية",
+      "name_en": "Azbakeya Book Market",
+      "area_ar": "العتبة",
+      "area_en": "Attaba",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.05235,
+        31.2468
+      ]
+    },
+    {
+      "name_ar": "شارع الموسكي",
+      "name_en": "Al-Muski Street",
+      "area_ar": "الأزهر",
+      "area_en": "Al-Azhar",
+      "governorate": "cairo",
+      "type": "",
+      "visible": true,
+      "geo": [
+        30.0486,
+        31.25634
+      ]
     }
   ]
 }

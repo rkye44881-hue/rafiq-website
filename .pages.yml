@@ -406,6 +406,12 @@
               "label": "ظاهر في الموقع",
               "type": "boolean",
               "default": true
+            },
+            {
+              "name": "geo",
+              "label": "الإحداثيات على الخريطة (خط العرض ثم خط الطول)",
+              "type": "number",
+              "list": true
             }
           ]
         },
@@ -491,6 +497,12 @@
               "label": "ظاهر في الموقع",
               "type": "boolean",
               "default": true
+            },
+            {
+              "name": "geo",
+              "label": "الإحداثيات على الخريطة (خط العرض ثم خط الطول)",
+              "type": "number",
+              "list": true
             }
           ]
         },
@@ -576,6 +588,103 @@
               "label": "ظاهر في الموقع",
               "type": "boolean",
               "default": true
+            },
+            {
+              "name": "geo",
+              "label": "الإحداثيات على الخريطة (خط العرض ثم خط الطول)",
+              "type": "number",
+              "list": true
+            }
+          ]
+        },
+        {
+          "name": "landmarks",
+          "label": "معالم المدينة",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "name_ar",
+              "label": "الاسم بالعربي",
+              "type": "string"
+            },
+            {
+              "name": "name_en",
+              "label": "الاسم بالإنجليزي (يظهر في الإنجليزي والفرنساوي والألماني)",
+              "type": "string"
+            },
+            {
+              "name": "area_ar",
+              "label": "المنطقة بالعربي",
+              "type": "string"
+            },
+            {
+              "name": "area_en",
+              "label": "المنطقة بالإنجليزي",
+              "type": "string"
+            },
+            {
+              "name": "governorate",
+              "label": "المحافظة",
+              "type": "select",
+              "options": {
+                "values": [
+                  {
+                    "value": "cairo",
+                    "label": "القاهرة"
+                  },
+                  {
+                    "value": "giza",
+                    "label": "الجيزة"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "type",
+              "label": "النوع (للأماكن الأثرية فقط)",
+              "type": "select",
+              "options": {
+                "values": [
+                  {
+                    "value": "",
+                    "label": "—"
+                  },
+                  {
+                    "value": "pharaonic",
+                    "label": "فرعوني"
+                  },
+                  {
+                    "value": "islamic",
+                    "label": "إسلامي"
+                  },
+                  {
+                    "value": "coptic",
+                    "label": "قبطي"
+                  },
+                  {
+                    "value": "jewish",
+                    "label": "يهودي"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "image",
+              "label": "صورة (اختياري)",
+              "type": "image"
+            },
+            {
+              "name": "visible",
+              "label": "ظاهر في الموقع",
+              "type": "boolean",
+              "default": true
+            },
+            {
+              "name": "geo",
+              "label": "الإحداثيات على الخريطة (خط العرض ثم خط الطول)",
+              "type": "number",
+              "list": true
             }
           ]
         },
@@ -661,6 +770,12 @@
               "label": "ظاهر في الموقع",
               "type": "boolean",
               "default": true
+            },
+            {
+              "name": "geo",
+              "label": "الإحداثيات على الخريطة (خط العرض ثم خط الطول)",
+              "type": "number",
+              "list": true
             }
           ]
         },
@@ -746,6 +861,12 @@
               "label": "ظاهر في الموقع",
               "type": "boolean",
               "default": true
+            },
+            {
+              "name": "geo",
+              "label": "الإحداثيات على الخريطة (خط العرض ثم خط الطول)",
+              "type": "number",
+              "list": true
             }
           ]
         },
@@ -831,6 +952,12 @@
               "label": "ظاهر في الموقع",
               "type": "boolean",
               "default": true
+            },
+            {
+              "name": "geo",
+              "label": "الإحداثيات على الخريطة (خط العرض ثم خط الطول)",
+              "type": "number",
+              "list": true
             }
           ]
         }

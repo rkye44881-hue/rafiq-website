@@ -117,6 +117,11 @@
       "description": "Cairo's great mosques, from Amr ibn al-As to Muhammad Ali."
     },
     {
+      "id": "landmarks",
+      "name": "City landmarks",
+      "description": "Famous squares, bridges, churches and buildings in Cairo and Giza."
+    },
+    {
       "id": "malls",
       "name": "Malls",
       "description": "Shopping, dining and cinemas across Cairo and Giza."

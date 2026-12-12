@@ -23,7 +23,7 @@ const GUIDE_NAV = { ar: ["الدليل السياحي", "الخريطة"], en: [
 const guideNavLinks = lang => '<a class="nav-guide" href="/' + lang + '/guide/">' + esc(GUIDE_NAV[lang][0]) + '</a>';
 const NAV_IDS = ["s-services", "s-explore", "s-cities", "s-fleet", "s-steps", "s-faq", "s-contact"];
 const SVC_ICONS = { driver: "wheel", airport: "plane", yourday: "compass", tours: "pyramid", intercity: "route" };
-const CAT_ICONS = { villages: "pin", hotels: "bed", restaurants: "fork", beaches: "wave", events: "music", trips: "route", museums: "museum", sites: "pyramid", mosques: "mosque", malls: "bag", parks: "tree", markets: "lamp", tours: "compass" };
+const CAT_ICONS = { villages: "pin", hotels: "bed", restaurants: "fork", beaches: "wave", events: "music", trips: "route", museums: "museum", sites: "pyramid", mosques: "mosque", landmarks: "pin", malls: "bag", parks: "tree", markets: "lamp", tours: "compass" };
 const CITY_SCENES = { cairo: "giza", alex: "alex", sahel: "sahel", egypt: "road" };
 const PROM_ICONS = ["tag", "clock", "car", "shield", "swap", "pin"];
 const TRUST_ICONS = ["pin", "route", "tag", "chat"];

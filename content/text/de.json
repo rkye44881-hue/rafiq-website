@@ -117,6 +117,11 @@
       "description": "Kairos große Moscheen, von Amr ibn al-As bis Muhammad Ali."
     },
     {
+      "id": "landmarks",
+      "name": "Wahrzeichen der Stadt",
+      "description": "Bekannte Plätze, Brücken, Kirchen und Gebäude in Kairo und Gizeh."
+    },
+    {
       "id": "malls",
       "name": "Einkaufszentren",
       "description": "Shopping, Restaurants und Kinos in Kairo und Gizeh."

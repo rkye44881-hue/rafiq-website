@@ -2280,3 +2280,12 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .hg-card b em{color:#FFC24B;font-style:normal}
 .hg-card-go{background:#FFC24B;color:#103F49;font-weight:800;border-radius:999px;padding:9px 18px}
 .page-hg .hg-sec{padding-top:clamp(28px,6vw,64px)}
+
+/* owner 2026-12-12: more places on the map and as cards (places without a page of their own) */
+.cv-pin-x span{width:15px;height:15px;border-width:2px}
+.cv-popgm{display:block;margin-top:6px;text-align:center;background:#103F49;color:#fff!important;border-radius:999px;padding:6px 12px;font-weight:600;font-size:.85rem;text-decoration:none}
+.pa-group{margin-top:18px}.pa-group.off{display:none}
+.pa-group h3{color:#103F49;margin:0}
+.pa-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pa-links a{display:inline-flex;align-items:center;gap:4px;font-size:.82rem;font-weight:700;color:#103F49;border:1px solid #DCCBB2;border-radius:999px;padding:4px 10px;text-decoration:none;background:#FBF7F0}
+.pa-links a svg{width:14px;height:14px}

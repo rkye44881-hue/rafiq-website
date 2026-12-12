@@ -117,6 +117,11 @@
       "description": "Les grandes mosquées du Caire, d'Amr ibn al-As à Méhémet-Ali."
     },
     {
+      "id": "landmarks",
+      "name": "Monuments de la ville",
+      "description": "Places, ponts, églises et bâtiments célèbres du Caire et de Gizeh."
+    },
+    {
       "id": "malls",
       "name": "Centres commerciaux",
       "description": "Boutiques, restaurants et cinémas au Caire et à Gizeh."
