@@ -242,11 +242,11 @@ const ART_PATHS = [
 const artLine = cls => '<div class="art-line' + (cls ? " " + cls : "") + '" aria-hidden="true"><svg viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax meet">'
   + ART_PATHS.map((d, i) => '<path pathLength="1" style="--i:' + i + '" d="' + d + '"/>').join("") + '</svg></div>';
 const HIERO_UI = {
-  ar: { eyebrow: "هدية صغيرة", title: "اسمك *بالهيروغليفي*", intro: "اكتب اسمك بالعربي أو بالإنجليزي، ونكتبه لك بعلامات المصريين القدماء داخل خرطوش ملكي.", ph: "اكتب اسمك", def: "كليوباترا", save: "احفظ الصورة", note: "كتابة تقريبية بالأصوات، للمتعة." },
-  en: { eyebrow: "A small gift", title: "Your name *in hieroglyphs*", intro: "Type your name and we write it in the signs of the ancient Egyptians, inside a royal cartouche.", ph: "Type your name", def: "Cleopatra", save: "Save the image", note: "A sound-based spelling, just for fun." },
-  fr: { eyebrow: "Un petit cadeau", title: "Votre nom *en hiéroglyphes*", intro: "Tapez votre nom : nous l'écrivons avec les signes des anciens Égyptiens, dans un cartouche royal.", ph: "Votre prénom", def: "Cléopâtre", save: "Enregistrer l'image", note: "Transcription phonétique, pour le plaisir." },
-  de: { eyebrow: "Ein kleines Geschenk", title: "Ihr Name *in Hieroglyphen*", intro: "Geben Sie Ihren Namen ein – wir schreiben ihn mit den Zeichen der alten Ägypter in eine königliche Kartusche.", ph: "Ihr Name", def: "Kleopatra", save: "Bild speichern", note: "Lautliche Umschrift, nur zum Spaß." },
-  it: { eyebrow: "Un piccolo regalo", title: "Il tuo nome *in geroglifici*", intro: "Scrivi il tuo nome: lo scriviamo con i segni degli antichi Egizi, dentro un cartiglio reale.", ph: "Il tuo nome", def: "Cleopatra", save: "Salva l'immagine", note: "Trascrizione fonetica, solo per gioco." }
+  ar: { eyebrow: "هدية صغيرة", title: "اسمك *بالهيروغليفي*", intro: "اكتب اسمك بالعربي أو بالإنجليزي، ونكتبه لك بعلامات المصريين القدماء داخل خرطوش ملكي.", ph: "اكتب اسمك", def: "كليوباترا", save: "احفظ الصورة", note: "كتابة تقريبية بالأصوات، للمتعة.", go: "جرّب الآن" },
+  en: { eyebrow: "A small gift", title: "Your name *in hieroglyphs*", intro: "Type your name and we write it in the signs of the ancient Egyptians, inside a royal cartouche.", ph: "Type your name", def: "Cleopatra", save: "Save the image", note: "A sound-based spelling, just for fun.", go: "Try it" },
+  fr: { eyebrow: "Un petit cadeau", title: "Votre nom *en hiéroglyphes*", intro: "Tapez votre nom : nous l'écrivons avec les signes des anciens Égyptiens, dans un cartouche royal.", ph: "Votre prénom", def: "Cléopâtre", save: "Enregistrer l'image", note: "Transcription phonétique, pour le plaisir.", go: "Essayer" },
+  de: { eyebrow: "Ein kleines Geschenk", title: "Ihr Name *in Hieroglyphen*", intro: "Geben Sie Ihren Namen ein – wir schreiben ihn mit den Zeichen der alten Ägypter in eine königliche Kartusche.", ph: "Ihr Name", def: "Kleopatra", save: "Bild speichern", note: "Lautliche Umschrift, nur zum Spaß.", go: "Ausprobieren" },
+  it: { eyebrow: "Un piccolo regalo", title: "Il tuo nome *in geroglifici*", intro: "Scrivi il tuo nome: lo scriviamo con i segni degli antichi Egizi, dentro un cartiglio reale.", ph: "Il tuo nome", def: "Cleopatra", save: "Salva l'immagine", note: "Trascrizione fonetica, solo per gioco.", go: "Provalo" }
 };
 /* "Price calculator": airport, day with driver, or city-to-city. Prices come from content/prices.json,
    so a change in the CMS updates the calculator too. Intercity prices are the same for every car. */
@@ -322,8 +322,8 @@ const pickWeekly = (list, today, every) => {
 
 function renderPage(lang, c, page) {
   page = page || "home";
-  const sahel = page === "sahel", offersPg = page === "offers";
-  const pagePath = sahel ? "north-coast/" : offersPg ? "offers/" : "";
+  const sahel = page === "sahel", offersPg = page === "offers", hieroPg = page === "hieroglyphs";
+  const pagePath = sahel ? "north-coast/" : offersPg ? "offers/" : hieroPg ? "hieroglyphs/" : "";
   const OU = OFFERS_UI[lang];
   const ar = lang === "ar";
   const L = c.labels[lang], X = c.text[lang], set = c.settings;
@@ -340,7 +340,7 @@ function renderPage(lang, c, page) {
 
   const header = () => {
     const logo = '<a class="logo" href="/' + lang + '/" aria-label="' + esc(ar ? set.brand_ar : set.brand_latin) + '">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span><span class="l2">' + esc(ar ? set.brand_latin.toUpperCase() : set.brand_ar) + '</span></a>';
-    const pre = (sahel || offersPg) ? "/" + lang + "/" : "";
+    const pre = (sahel || offersPg || hieroPg) ? "/" + lang + "/" : "";
     const sahelLinkText = N.nav;
     const sahelLink = '<a class="nav-sahel" href="/' + lang + '/north-coast/"' + (sahel ? ' aria-current="page"' : '') + '>' + esc(N.nav) + '</a>';
     const offersLink = '<a class="nav-sahel nav-offers" href="/' + lang + '/offers/"' + (offersPg ? ' aria-current="page"' : '') + '>' + esc(OU.nav) + '</a>';
@@ -434,6 +434,7 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
   const v2Hero = () => '<section class="v2-hero" id="top"><div class="sky" aria-hidden="true"><i class="sky-sun"></i><i class="sky-moon"></i><span class="sky-stars"></span></div><div class="v2-frame">'
     + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
     + '<div class="v2-ctas"><a class="v2-btn dark" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
+    + '<ul class="v2-trust">' + V.terms.map(t => '<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>' + esc(t) + '</li>').join("") + '</ul>'
     + '<div class="v2-search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="v2q" type="search" autocomplete="off" placeholder="' + esc(V.searchPh) + '" aria-label="' + esc(V.searchPh) + '" data-empty="' + esc(V.searchWa) + '"><div class="v2-qr" id="v2qr" hidden></div></div>'
     + '<p class="v2-guide-links"><a href="/' + lang + '/guide/">' + ic("list") + esc(GUIDE_HERO[lang][0]) + '</a><a href="/' + lang + '/guide/map/">' + ic("pin") + esc(GUIDE_HERO[lang][1]) + '</a></p>'
     + '<div class="v2-happy"><span class="v2-faces">' + [1, 2, 3].map(i => '<img src="/media/home/client-' + i + '.webp" alt="" width="60" height="60">').join("") + '</span><span>' + cnt + '<small>' + esc(V.clients) + '</small></span>' + (set.tripadvisor_rating ? '<a class="v2-ta-chip" href="#s-reviews"><b>' + taNum(set.tripadvisor_rating) + '</b><span class="v2-ta-dots" aria-hidden="true">●●●●●</span><small>' + esc(V5[lang].ta) + '</small></a>' : '') + '</div>'
@@ -547,6 +548,9 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
       + '<div class="hg-box"><label class="hg-in"><span class="sr-only">' + esc(H.ph) + '</span><input type="text" maxlength="18" autocomplete="off" spellcheck="false" placeholder="' + esc(H.ph) + '" value="' + esc(H.def) + '"></label>'
       + '<div class="hg-cart" aria-live="polite"><div class="hg-glyphs" lang="egy"></div><p class="hg-name"></p></div>'
       + '<button type="button" class="hg-save">' + esc(H.save) + '</button><p class="hg-note">' + esc(H.note) + '</p></div></div></section>'; };
+  /* home keeps a small card; the name tool itself lives on /<lang>/hieroglyphs/ (lighter home page) */
+  const hieroCard = () => { const H = HIERO_UI[lang]; if (!H) return "";
+    return '<section class="hg-home"><div class="wrap"><a class="hg-card" href="/' + lang + '/hieroglyphs/"><span class="hg-card-k">' + esc(H.eyebrow) + '</span><b>' + md(H.title) + '</b><span class="hg-card-go">' + esc(H.go) + ' ' + (ar ? "←" : "→") + '</span></a></div></section>'; };
   const weeklySec = () => {
     if (!weeklyNow) return "";
     const W = WEEKLY_UI[lang], v = weeklyNow;
@@ -680,7 +684,7 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
   };
 
   const base = (set.site_url || "").replace(/\/$/, "");
-  const seo = offersPg ? { title: OU.seoTitle, description: OU.seoDesc } : (sahel ? N.seo : X.seo) || {};
+  const seo = hieroPg ? { title: String(HIERO_UI[lang].title).replace(/\*/g, "") + " | " + brand, description: HIERO_UI[lang].intro } : offersPg ? { title: OU.seoTitle, description: OU.seoDesc } : (sahel ? N.seo : X.seo) || {};
   const path = pagePath;
   const desc = seo.description || X.hero.subtitle;
   const title = seo.title || (ar ? set.brand_ar + " | " : set.brand_latin + " | ") + X.hero.eyebrow;
@@ -709,17 +713,17 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
     + '<meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(desc) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + base + '/' + lang + '/' + path + '"><meta property="og:site_name" content="' + esc(set.brand_latin) + '"><meta property="og:locale" content="' + OG_LOCALE[lang] + '">' + ((sahel ? NC.hero_image : set.hero_image) ? '<meta property="og:image" content="' + esc(base + (sahel ? NC.hero_image : set.hero_image)) + '"><meta name="twitter:card" content="summary_large_image">' : '')
     + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
     
-    + (!sahel && !offersPg ? '<link rel="preload" as="image" href="/media/home/pyramids-card.webp" fetchpriority="high">' : '')
+    + (!sahel && !offersPg && !hieroPg ? '<link rel="preload" as="image" href="/media/home/pyramids-card.webp" fetchpriority="high">' : '')
     + '<style>' + inlineCss() + '</style>'
     + ld(business) + ((page === "home" && weeklyNow) ? ld({ "@context": "https://schema.org", "@type": "VideoObject", name: weeklyNow.title, description: weeklyNow.description, inLanguage: lang, thumbnailUrl: base + weeklyNow.poster, contentUrl: base + weeklyNow.video, uploadDate: weeklyNow.start + "T00:00:00+02:00", duration: "PT" + (weeklyNow.seconds || 30) + "S", publisher: { "@id": base + "/#business" } }) : '') + (offersPg ? ld({ "@context": "https://schema.org", "@type": "OfferCatalog", name: OU.title, url: base + "/" + lang + "/offers/", itemListElement: offers.filter(o => o.end >= today && o.price != null).map(o => ({ "@type": "Offer", name: o["title_" + lang], description: String(o["points_" + lang] || "").split("\n").join(" · "), price: o.price, priceCurrency: "USD", validFrom: o.start, validThrough: o.end, availability: "https://schema.org/InStock", url: base + "/" + lang + "/offers/" })) }) : ld(faqLd)) + analytics(lang, c.settings).head
     + '</head><body>';
 
-  const body = offersPg ? offersPage() + contact() : sahel
+  const body = hieroPg ? hieroSec() + contact() : offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + artLine() + v2Places() + v2Book() + loCard() + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + hieroSec() + stepsAndPromises() + artLine("art-end") + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
-  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
+    : offerStrip + v2Hero() + v2Marquee() + artLine() + v2Places() + v2Book() + loCard() + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + hieroCard() + stepsAndPromises() + artLine("art-end") + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
+  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : hieroPg ? " page-of page-hg" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
-    + (!sahel && !offersPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
+    + (!sahel && !offersPg && !hieroPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
 }
 
 /* ---------- one guide page: Cairo & Giza places, tips, services (no attraction prices) ---------- */

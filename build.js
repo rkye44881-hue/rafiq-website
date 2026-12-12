@@ -47,6 +47,8 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, "index.html"), renderPage(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "north-coast"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "north-coast", "index.html"), renderPage(lang, content, "sahel"));
+  fs.mkdirSync(path.join(OUT, lang, "hieroglyphs"), { recursive: true });
+  fs.writeFileSync(path.join(OUT, lang, "hieroglyphs", "index.html"), renderPage(lang, content, "hieroglyphs"));   /* name-in-hieroglyphs tool, moved off the home page */
   fs.mkdirSync(path.join(OUT, lang, "offers"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "offers", "index.html"), renderPage(lang, content, "offers"));
   fs.mkdirSync(path.join(OUT, lang, "guide"), { recursive: true });
@@ -126,7 +128,7 @@ const base = (content.settings.site_url || "").replace(/\/$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + ["", "cairo-layover/", "offers/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
+  + ["", "cairo-layover/", "offers/", "hieroglyphs/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
   + "\n" + LANGS.map(l => "  <url><loc>" + base + "/" + l + "/videos/</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + '/videos/"/>').join("") + "</url>").join("\n")
   + "\n</urlset>\n");
 { const pwa = require("./src/place-pages.js").pwaFiles(content); fs.writeFileSync(path.join(OUT, "manifest.webmanifest"), pwa.manifest); fs.writeFileSync(path.join(OUT, "sw.js"), pwa.sw); }
