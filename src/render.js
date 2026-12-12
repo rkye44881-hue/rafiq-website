@@ -164,8 +164,11 @@ function socials(set, lang) {
   const links = [["instagram_url", "Instagram"], ["tiktok_url", "TikTok"], ["facebook_url", "Facebook"], ["x_url", "X"]]
     .filter(([k]) => set[k])
     .map(([k, label]) => '<a href="' + esc(set[k]) + '" target="_blank" rel="noopener">' + label + '</a>').join("");
-  return links ? '<div class="soc"><span>' + FOLLOW[lang] + '</span>' + links + '</div>' : "";
+  return (links ? '<div class="soc"><span>' + FOLLOW[lang] + '</span>' + links + '</div>' : "") + touristBadge(lang);
 }
+/* Tourist.com "Tourist Friendly" award badge (owner's listing 114820); image served by badge.tourist.com (allowed in _headers img-src) */
+const TB_ALT = { ar: "Tourist Friendly – خصم حتى 10% مع Tourist Card", en: "Tourist Friendly – up to 10% off with Tourist Card", fr: "Tourist Friendly – jusqu'à 10 % de réduction avec la Tourist Card", de: "Tourist Friendly – bis zu 10 % Rabatt mit der Tourist Card", it: "Tourist Friendly – fino al 10% di sconto con la Tourist Card" };
+const touristBadge = (lang) => '<a class="tb-badge" href="https://tourist.com/p/114820?s=website" target="_blank" rel="noopener"><img src="https://badge.tourist.com/badge/114820.svg?variant=award&amp;theme=dark&amp;msg=discount&amp;lang=en&amp;v=2" width="132" height="156" alt="' + esc(TB_ALT[lang] || TB_ALT.en) + '" loading="lazy" decoding="async"></a>';
 
 /* ---------- monthly offers page: interface words per language ---------- */
 const OFFERS_UI = {

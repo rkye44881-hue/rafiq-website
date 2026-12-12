@@ -2289,3 +2289,6 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .pa-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .pa-links a{display:inline-flex;align-items:center;gap:4px;font-size:.82rem;font-weight:700;color:#103F49;border:1px solid #DCCBB2;border-radius:999px;padding:4px 10px;text-decoration:none;background:#FBF7F0}
 .pa-links a svg{width:14px;height:14px}
+
+.foot .tb-badge{display:inline-block;line-height:0}
+.foot .tb-badge img{border:0;width:132px;max-width:100%;height:auto}
