@@ -250,10 +250,13 @@ const TYPE_COLORS = { pharaonic: "#9A4C26", islamic: "#103F49", coptic: "#7A5C99
 const CAT_TYPE = { museums: "museum", mosques: "islamic", landmarks: "landmark", malls: "shopping", parks: "park", markets: "market" };
 const gmapsUrl = g => "https://www.google.com/maps/search/?api=1&query=" + g[0] + "," + g[1];
 function extraPlaces(lang, c) {
-  const pages = new Set(); ((c.placePages && c.placePages.places) || []).forEach(p => { pages.add(p.match); pages.add(p.en.name); });
+  const pages = new Set(), arN = new Set(), norm = s => String(s || "").replace(/[\u064B-\u0652]/g, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/\s*\(.*?\)\s*/g, " ").replace(/\s+/g, " ").trim();
+  ((c.placePages && c.placePages.places) || []).forEach(p => { pages.add(p.match); pages.add(p.en.name); if (p.ar) arN.add(norm(p.ar.name)); });
+  // Same places listed under another English name in places.json
+  ["Gayer-Anderson Museum", "Nilometer of Roda", "Downtown Mall Katameya", "Church of St. Sergius & Bacchus"].forEach(n => pages.add(n));
   const out = [];
   Object.keys(c.places || {}).forEach(cat => (c.places[cat] || []).forEach(p => {
-    if (!p.visible || !Array.isArray(p.geo) || p.geo.length !== 2 || pages.has(p.name_en)) return;
+    if (!p.visible || !Array.isArray(p.geo) || p.geo.length !== 2 || pages.has(p.name_en) || arN.has(norm(p.name_ar))) return;
     const t = cat === "sites" ? (p.type === "jewish" ? "coptic" : (p.type || "landmark")) : (CAT_TYPE[cat] || "landmark");
     out.push({ s: "x-" + p.name_en.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), cat, t, n: lang === "ar" ? p.name_ar : p.name_en, en: p.name_en, a: lang === "ar" ? p.area_ar : p.area_en, g: p.geo });
   }));
