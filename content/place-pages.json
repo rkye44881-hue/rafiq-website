@@ -7750,7 +7750,7 @@
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـسيتي ستارز بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "مدخل ستارز سنتر في سيتي ستارز، مدينة نصر"
       },
       "en": {
         "name": "Citystars",
@@ -7780,7 +7780,7 @@
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Citystars (until we photograph it ourselves)"
+        "imageAlt": "The Stars Centre entrance at Citystars, Nasr City"
       },
       "fr": {
         "name": "Citystars",
@@ -7810,7 +7810,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Citystars (en attendant nos propres photos)"
+        "imageAlt": "L'entrée du Stars Centre à Citystars, Nasr City"
       },
       "de": {
         "name": "Citystars",
@@ -7840,7 +7840,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Citystars (bis wir selbst fotografieren)"
+        "imageAlt": "Der Eingang des Stars Centre in Citystars, Nasr City"
       },
       "it": {
         "name": "Citystars",
@@ -7870,10 +7870,9 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Citystars (finché non lo fotografiamo noi)"
+        "imageAlt": "L'ingresso dello Stars Centre a Citystars, Nasr City"
       },
-      "imageTall": false,
-      "imageAi": true,
+      "imageTall": true,
       "card": "/media/place-city-stars-card.webp",
       "geo": [
         30.0743,
@@ -7881,14 +7880,6 @@
       ],
       "zone": "east",
       "gallery": [
-        {
-          "src": "/media/city-stars/entrance.webp",
-          "ar": "مدخل ستارز سنتر في سيتي ستارز، مدينة نصر",
-          "en": "The Stars Centre entrance at Citystars, Nasr City",
-          "fr": "L'entrée du Stars Centre à Citystars, Nasr City",
-          "de": "Der Eingang des Stars Centre in Citystars, Nasr City",
-          "it": "L'ingresso dello Stars Centre a Citystars, Nasr City"
-        },
         {
           "src": "/media/city-stars/facade.webp",
           "ar": "واجهة ستارز سنتر بالنخل وزخارف فرعونية زي قرص الشمس المجنح",
