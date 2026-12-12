@@ -7879,7 +7879,25 @@
         30.0743,
         31.3468
       ],
-      "zone": "east"
+      "zone": "east",
+      "gallery": [
+        {
+          "src": "/media/city-stars/entrance.webp",
+          "ar": "مدخل ستارز سنتر في سيتي ستارز، مدينة نصر",
+          "en": "The Stars Centre entrance at Citystars, Nasr City",
+          "fr": "L'entrée du Stars Centre à Citystars, Nasr City",
+          "de": "Der Eingang des Stars Centre in Citystars, Nasr City",
+          "it": "L'ingresso dello Stars Centre a Citystars, Nasr City"
+        },
+        {
+          "src": "/media/city-stars/facade.webp",
+          "ar": "واجهة ستارز سنتر بالنخل وزخارف فرعونية زي قرص الشمس المجنح",
+          "en": "The Stars Centre façade, with palm trees and Pharaonic touches like the winged sun disc",
+          "fr": "La façade du Stars Centre, avec ses palmiers et des touches pharaoniques comme le disque solaire ailé",
+          "de": "Die Fassade des Stars Centre mit Palmen und pharaonischen Details wie der geflügelten Sonnenscheibe",
+          "it": "La facciata dello Stars Centre, con palme e dettagli faraonici come il disco solare alato"
+        }
+      ]
     },
     {
       "slug": "downtown-katameya",
