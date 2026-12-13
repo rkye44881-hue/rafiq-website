@@ -1,0 +1,198 @@
+/* =====================================================================
+   v3 trial look for the home page (Dec 2026). Loaded after style.css,
+   only on the home pages (#site.v3). Text and markup stay as they are;
+   this file only changes how things look.
+   Idea: the arch of old Cairo doorways frames the photos; deep Nile green
+   carries the page; terracotta is kept for the "book" actions only.
+   ===================================================================== */
+#site.v3{
+  --nile:#0B2F37; --petrol:#103F49; --sage:#42766F; --sand:#DCCBB2; --sand-2:#EFE6D6; --papyrus:#F7F5EF;
+  --clay:#9A4C26; --clay-dk:#7E3D1E; --gold:#C9A04A; --ink:#24343A; --ink-soft:#4E5E63;
+  --hair:rgba(16,63,73,.14);
+  --r-ui:14px; --arch:999px 999px 18px 18px;
+  --f-h:"Cormorant Garamond",Georgia,serif; --f-b:"Manrope",system-ui,sans-serif;
+  background:var(--papyrus);color:var(--ink);font-family:var(--f-b)
+}
+#site.v3.ar{--f-h:"Amiri","IBM Plex Sans Arabic",serif;--f-b:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+
+/* one moment of motion only (the hero); sections no longer fade in one by one */
+#site.v3 .rv,.js-rv #site.v3 .rv{opacity:1;transform:none;transition:none}
+
+/* ---------- type scale (1.25 steps from a 17px body) ---------- */
+#site.v3 body,#site.v3 p,#site.v3 li{font-size:inherit}
+#site.v3 .sec-head h2,#site.v3 .v2-head h2,#site.v3 .v2-air-head h2,#site.v3 .svc-h,#site.v3 .bl-head h2,#site.v3 .v2-ta-head h2,#site.v3 .loh h2,#site.v3 .nc-tx h2{
+  font-family:var(--f-h);font-weight:700;color:var(--petrol);letter-spacing:0;line-height:1.15;font-size:clamp(2rem,3.6vw,3.05rem)}
+#site.v3.ar .sec-head h2,#site.v3.ar .v2-head h2,#site.v3.ar .v2-air-head h2,#site.v3.ar .svc-h,#site.v3.ar .bl-head h2,#site.v3.ar .v2-ta-head h2,#site.v3.ar .loh h2,#site.v3.ar .nc-tx h2{line-height:1.4}
+#site.v3 .sec-head p,#site.v3 .v2-head p{font-size:1.06rem;line-height:1.7;color:var(--ink-soft);max-width:58ch}
+/* small labels above headings: plain sage text, no pill, no caps */
+#site.v3 .eyebrow,#site.v3 .v2-eyebrow,#site.v3 .loh-k{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;
+  font-family:var(--f-b);font-size:.95rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--sage)}
+#site.v3 .eyebrow::before,#site.v3 .loh-k::before{display:none}
+
+/* ---------- section rhythm: papyrus / sand alternate, flat surfaces ---------- */
+#site.v3 .sec{padding-block:clamp(64px,8vw,112px)}
+#site.v3 :is(.blob,.pl-bg){display:none}
+#site.v3 :is(.bl-card,.pp-card,.v2-pc,.svc-card,.cc-form,.pl-map,.pl-panel,.mq-card,.v2-bar,.faq-box,.ex-cat,.cbox,.v2-ta-card){box-shadow:none}
+#site.v3 #s-services,#site.v3 #s-price,#site.v3 #s-explore{background:var(--papyrus)}
+#site.v3 #s-plan,#site.v3 #s-reviews,#site.v3 #s-faq,#site.v3 #s-blog{background:var(--sand-2)}
+#site.v3 #s-faq{padding-top:clamp(64px,8vw,112px)!important}
+
+/* ---------- buttons ---------- */
+#site.v3 :is(.v2-btn,.btn,.v2-fbook,.pl-send,.loh-btn,.v2-send){border-radius:999px;font-weight:700;letter-spacing:0;transition:background .2s,color .2s,border-color .2s;box-shadow:none}
+#site.v3 :is(.v2-btn.dark,.v2-btn.gold,.v2-fbook,.pl-send,.v2-send,.btn-acc){background:var(--clay);color:#fff;border-color:var(--clay)}
+#site.v3 :is(.v2-btn.dark,.v2-btn.gold,.v2-fbook,.pl-send,.v2-send,.btn-acc):hover{background:var(--clay-dk);border-color:var(--clay-dk);color:#fff;transform:none}
+#site.v3 a:focus-visible,#site.v3 button:focus-visible,#site.v3 input:focus-visible,#site.v3 select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* ---------- header: sits on the dark hero ---------- */
+#site.v3 .hdr{background:var(--nile)!important;color:var(--papyrus)!important;border-bottom:1px solid rgba(220,203,178,.16)!important;backdrop-filter:none}
+#site.v3 .hdr a,#site.v3 .hdr .nav a{color:rgba(247,245,239,.86)}
+#site.v3 .hdr .nav a:hover{color:#fff}
+#site.v3 .hdr .logo .l1{color:var(--papyrus)}
+#site.v3 .hdr .logo .l2{color:var(--sand)}
+#site.v3 .hdr .langs a{color:var(--papyrus);border-color:rgba(220,203,178,.35)}
+#site.v3 .menu-btn .mb-bars i{background:var(--papyrus)}
+#site.v3 .hdr-clock{color:var(--sand);border-color:rgba(220,203,178,.3);background:transparent}
+#site.v3 .hdr-clock small{color:var(--sand)}
+
+/* ---------- hero: Nile-green night, photos in arches ---------- */
+#site.v3 .v2-hero{position:relative;background:var(--nile);color:var(--papyrus);padding:clamp(28px,4vw,64px) clamp(16px,3vw,40px) clamp(40px,5vw,72px);overflow:hidden;isolation:isolate}
+/* a faint mashrabiya lattice behind the photos */
+#site.v3 .v2-hero::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.07;pointer-events:none;
+  background:
+    radial-gradient(circle at 50% 50%,transparent 9px,var(--sand) 9.5px,var(--sand) 10.5px,transparent 11px) 0 0/28px 28px,
+    linear-gradient(45deg,transparent 48%,var(--sand) 48% 52%,transparent 52%) 0 0/28px 28px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 75%);mask-image:linear-gradient(90deg,transparent 30%,#000 75%)}
+#site.v3.ar .v2-hero::before{-webkit-mask-image:linear-gradient(270deg,transparent 30%,#000 75%);mask-image:linear-gradient(270deg,transparent 30%,#000 75%)}
+#site.v3 .v2-hero .sky{opacity:.5}
+#site.v3 .v2-frame{max-width:1240px;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,80px);align-items:center;padding-bottom:0}
+#site.v3 .v2-copy{gap:22px}
+#site.v3 .v2-copy .v2-eyebrow{color:var(--sand)}
+#site.v3 .v2-copy h1{font-family:var(--f-h);color:var(--papyrus);font-size:clamp(3rem,6.2vw,5.6rem);line-height:1.02;font-weight:700;margin-top:0;letter-spacing:-.01em}
+#site.v3.ar .v2-copy h1{line-height:1.25;letter-spacing:0}
+#site.v3 .v2-copy h1 :is(em,strong){color:var(--gold)}
+#site.v3 .v2-copy .v2-price{display:inline-block;align-self:flex-start;color:var(--nile);background:var(--sand);padding:7px 16px;border-radius:999px;font-weight:700;font-size:.95rem}
+#site.v3 .v2-copy .v2-sub{color:rgba(247,245,239,.84);font-size:1.12rem;line-height:1.75;max-width:46ch}
+#site.v3 .v2-ctas{gap:12px}
+#site.v3 .v2-ctas .v2-btn{padding:15px 28px;font-size:1rem}
+#site.v3 .v2-ctas .v2-btn.line{background:transparent;color:var(--papyrus);border:1.5px solid rgba(220,203,178,.55)}
+#site.v3 .v2-ctas .v2-btn.line:hover{border-color:var(--papyrus);background:rgba(247,245,239,.06)}
+#site.v3 .v2-trust li{color:rgba(247,245,239,.86)}
+#site.v3 .v2-trust svg{stroke:var(--gold)}
+#site.v3 .v2-search{background:rgba(247,245,239,.97);border:0;border-radius:999px;box-shadow:none}
+#site.v3 .v2-guide-links a{color:var(--sand);border-color:rgba(220,203,178,.4)}
+#site.v3 .v2-happy{color:var(--papyrus);border-top:1px solid rgba(220,203,178,.18);padding-top:20px}
+#site.v3 .v2-happy b{color:var(--papyrus)}
+#site.v3 .v2-happy small{color:var(--sand)}
+#site.v3 .v2-faces img{border-color:var(--nile)}
+#site.v3 .v2-ta-chip{background:rgba(247,245,239,.08);border:1px solid rgba(220,203,178,.25);color:var(--papyrus)}
+#site.v3 .v2-ta-chip b{color:var(--papyrus)}
+#site.v3 .v2-ta-chip small{color:var(--sand)}
+
+/* the three hero tiles: a tall arch (pyramids), a smaller arch (car at the museum), the route as a paper ticket */
+#site.v3 .v2-cards{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:auto auto;gap:18px;min-height:0;align-items:end}
+#site.v3 .v2-card{box-shadow:none;border:0}
+#site.v3 .v2-big{grid-column:2;grid-row:1/span 2;aspect-ratio:3/4.4;border-radius:var(--arch);border:0}
+#site.v3 .v2-small{grid-column:1;grid-row:1;aspect-ratio:3/3.6;border-radius:var(--arch)}
+#site.v3 .v2-card::before{inset:10px;border:1.5px solid rgba(201,160,74,.9);border-radius:999px 999px 10px 10px}
+#site.v3 .v2-corner{display:none}
+#site.v3 .v2-pill{background:rgba(11,47,55,.82);color:var(--papyrus);border:0;backdrop-filter:blur(6px)}
+#site.v3 .v2-pill-top{top:auto;bottom:70px}
+#site.v3 .v2-pill-bot{background:var(--clay);color:#fff}
+#site.v3 .v2-map{grid-column:1;grid-row:2;aspect-ratio:auto;height:230px;border-radius:var(--r-ui);border:0;background:var(--papyrus)}
+#site.v3 .v2-map::after{background:radial-gradient(ellipse 80% 70% at 50% 50%,transparent 40%,var(--papyrus) 95%)}
+#site.v3 .v2-map-t{color:var(--petrol)}
+
+/* the hero's one entrance: the arches rise into place */
+@media (prefers-reduced-motion:no-preference){
+  #site.v3 .v2-big{animation:v3rise 1s cubic-bezier(.2,.7,.2,1) both}
+  #site.v3 .v2-small{animation:v3rise 1s .15s cubic-bezier(.2,.7,.2,1) both}
+  #site.v3 .v2-map{animation:v3rise 1s .3s cubic-bezier(.2,.7,.2,1) both}
+}
+@keyframes v3rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+
+/* ---------- moving words strip: straight, quiet, on sand ---------- */
+#site.v3 .v2-marquee{transform:none;margin:0;background:var(--sand);padding:14px 0;border-block:1px solid rgba(16,63,73,.12)}
+#site.v3 .v2-mq-w{color:var(--petrol)}
+#site.v3 .v2-ankh{color:var(--clay)}
+#site.v3 .art-line{display:none}
+
+/* ---------- where we work: arch cards ---------- */
+#site.v3 .v2-places{background:var(--papyrus)}
+#site.v3 .v2-pc{border:0;border-radius:var(--arch);box-shadow:none}
+#site.v3 .v2-pc::before{content:"";position:absolute;inset:8px;border:1.5px solid rgba(247,245,239,.75);border-radius:999px 999px 12px 12px;z-index:1;pointer-events:none}
+#site.v3 .v2-pc::after{background:linear-gradient(0deg,rgba(11,47,55,.85),rgba(11,47,55,0) 50%)}
+#site.v3 .v2-pc-go{display:none}
+#site.v3 .v2-pc-tx{inset-inline:22px;bottom:22px}
+#site.v3 .v2-pc-tx b{font-family:var(--f-h);font-size:1.6rem;font-weight:700}
+
+/* ---------- airport booking band ---------- */
+#site.v3 .v2-air .v2-bar{border-radius:var(--r-ui);border:1px solid var(--hair)}
+#site.v3 .v2-air .v2-f{border-radius:10px}
+#site.v3 .v2-tabs button[aria-pressed="true"]{background:var(--petrol);color:#fff}
+
+/* ---------- services ---------- */
+#site.v3 .svc-card{border:1px solid var(--hair);border-radius:var(--r-ui);background:#fff}
+#site.v3 .svc-card.feat{background:var(--petrol)}
+#site.v3 .svc-card.feat.pk h3{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--papyrus);animation:none}
+#site.v3 .svc-card.feat.pk .go{background:var(--clay)}
+
+/* ---------- plan / map / price calculator: brand colours instead of the blue-pink gradient ---------- */
+#site.v3 .pl-pin[aria-pressed="true"] .pl-dot,#site.v3 .pl-n{background:var(--clay)}
+#site.v3 .pl-map,#site.v3 .pl-panel,#site.v3 .cc-form{border:1px solid var(--hair);border-radius:var(--r-ui)}
+#site.v3 .cc-tab[aria-selected="true"],#site.v3 .cc-tab[aria-pressed="true"]{background:var(--petrol);color:#fff}
+#site.v3 .cc-res{background:var(--petrol);border-radius:var(--r-ui)}
+#site.v3 .cc-res :is(a,button){background:var(--clay)!important;color:#fff}
+
+/* ---------- reviews ---------- */
+#site.v3 .mq-card{background:#fff;border:1px solid var(--hair);border-radius:var(--r-ui)}
+#site.v3 .v2-ta-score{background:var(--petrol);border-radius:var(--r-ui)}
+
+/* ---------- FAQ, contact, explore ---------- */
+#site.v3 .faq-box{background:transparent;border:0}
+#site.v3 .faq-tabs button[aria-selected="true"],#site.v3 .faq-tabs button[aria-pressed="true"]{background:var(--petrol);color:#fff}
+#site.v3 .ex-cat{border:1px solid var(--hair);border-radius:var(--r-ui);background:#fff}
+#site.v3 .dark-band{background:var(--nile)}
+#site.v3 .cbox{border-radius:var(--r-ui);border:1px solid rgba(220,203,178,.22);background:rgba(247,245,239,.04)}
+
+/* ---------- blog cards ---------- */
+#site.v3 .bl-card{border:1px solid var(--hair);border-radius:var(--r-ui);overflow:hidden;background:#fff}
+
+/* ---------- footer ---------- */
+#site.v3 .foot{background:var(--nile);border-top:3px solid var(--gold)}
+
+/* ---------- phones ---------- */
+@media (max-width:900px){
+  #site.v3 .v2-frame{grid-template-columns:1fr}
+  #site.v3 .v2-copy h1{font-size:clamp(2.7rem,11vw,3.6rem)}
+  #site.v3 .v2-cards{grid-template-columns:1fr 1fr}
+  #site.v3 .v2-big{grid-column:1/-1;grid-row:1;aspect-ratio:4/4.6}
+  #site.v3 .v2-small{grid-column:1;grid-row:2;aspect-ratio:3/3.8}
+  #site.v3 .v2-map{grid-column:2;grid-row:2;height:auto;aspect-ratio:3/3.8}
+  #site.v3 .v2-pill-top{bottom:64px}
+  #site.v3 .v2-pc{border-radius:999px 999px 14px 14px}
+}
+@media (max-width:640px){
+  #site.v3 .v2-pc-tx b{font-size:1.2rem}
+  #site.v3 .v2-pc-tx{inset-inline:14px;bottom:14px}
+}
+
+/* ---------- headings and text on the dark bands ---------- */
+#site.v3 :is(.dark-band,.v2-air,.loh,.nc-card,.nc-promo,.v2-wv .wv-panel) :is(h2,h3,.svc-h,.sec-head h2,.v2-air-head h2,.loh h2,.nc-tx h2){color:var(--papyrus)}
+#site.v3 :is(.dark-band,.v2-air,.loh,.nc-card,.nc-promo) :is(h2,h3) :is(em,strong){color:var(--gold)}
+#site.v3 :is(.dark-band,.v2-air,.loh,.nc-card) :is(.eyebrow,.loh-k){color:var(--sand)}
+#site.v3 .dark-band .sec-head p{color:rgba(247,245,239,.78)}
+#site.v3 .foot .logo .l1,#site.v3 .foot .logo b{color:var(--papyrus)}
+#site.v3 .foot .logo .l2{color:var(--sand)}
+#site.v3 :is(.loh-btn,.hg-card-go){background:var(--clay);color:#fff;border-color:var(--clay)}
+#site.v3 .loh-pr b{color:var(--gold)}
+
+/* hero fixes */
+#site.v3 .v2-map{height:auto;aspect-ratio:1/1}
+#site.v3 .v2-small{aspect-ratio:1/1.08}
+#site.v3 .v2-pill{text-transform:none;letter-spacing:0}
+@media (max-width:900px){
+  #site.v3 .v2-small,#site.v3 .v2-map{aspect-ratio:3/3.9}
+}
+#site.v3 .v2-route{inset:8px 8px 58px;height:calc(100% - 66px)}
+#site.v3 .v2-mq-w{text-transform:none;letter-spacing:0}
+#site.v3 .hdr .wrap>.menu-btn{background:transparent!important;border-color:rgba(220,203,178,.4)!important}
