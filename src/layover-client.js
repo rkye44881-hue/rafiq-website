@@ -47,5 +47,10 @@
     day.innerHTML = rows.map(function (r, i) { return '<li style="--k:' + i + '"' + (r[2] ? ' class="air"' : '') + '><time>' + hhmm(r[0]) + '</time><i></i><span>' + (r[2] ? "✈ " : "") + esc(r[1]) + '</span></li>'; }).join("");
     document.getElementById("loWA").href = L.wa + encodeURIComponent(L.msg.replace("{a}", a.value).replace("{d}", d.value));
   };
-  a.addEventListener("input", run); d.addEventListener("input", run); a.addEventListener("change", run); d.addEventListener("change", run); run();
+  Array.prototype.forEach.call(pass.querySelectorAll(".lo-tp"), function (tp) {
+    var hi = tp.querySelector("input"), sh = tp.querySelector(".lo-th"), sm = tp.querySelector(".lo-tm2");
+    var upd = function () { hi.value = sh.value + ":" + sm.value; run(); };
+    sh.addEventListener("change", upd); sm.addEventListener("change", upd);
+  });
+  run();
 })();

@@ -9,6 +9,15 @@ const P = [[540, 66], [462, 116], [392, 246], [362, 156], [300, 214], [156, 150]
 const PLANE = '<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>';
 const SKYLINE = require("./skyline.js").skyline("nile");
 
+/* Time picker drawn by the page itself (two selects, 24-hour), so the digits and words follow the page's language, not the visitor's phone. */
+function tpick(id, hour, ar) {
+  const dg = s => ar ? String(s).replace(/\d/g, x => "٠١٢٣٤٥٦٧٨٩"[x]) : String(s);
+  const two = n => ("0" + n).slice(-2);
+  const hs = Array.from({ length: 24 }, (_, h) => '<option value="' + two(h) + '"' + (h === hour ? ' selected' : '') + '>' + dg(two(h)) + '</option>').join("");
+  const ms = Array.from({ length: 12 }, (_, k) => '<option value="' + two(k * 5) + '"' + (k === 0 ? ' selected' : '') + '>' + dg(two(k * 5)) + '</option>').join("");
+  return '<span class="lo-tp" dir="ltr"><select class="lo-th" aria-label="hour">' + hs + '</select><b>:</b><select class="lo-tm2" aria-label="minutes">' + ms + '</select><input type="hidden" id="' + id + '" value="' + two(hour) + ':00"></span>';
+}
+
 function renderLayover(lang, c, analytics) {
   const L = T[lang], ar = lang === "ar", set = c.settings;
   const base = (set.site_url || "").replace(/\/$/, ""), url = base + "/" + lang + "/cairo-layover/";
@@ -41,7 +50,7 @@ function renderLayover(lang, c, analytics) {
   const ticker = '<div class="lo-ticker" aria-hidden="true"><div class="lo-tk">' + tick + tick + tick + '</div></div>';
   const plan = '<section class="lo-sec" id="lo-plan"><div class="lo-wrap"><div class="lo-head rv"><p class="lo-kick"><span class="dot"></span>01</p><h2>' + esc(L.planT) + '</h2><p class="lo-lead">' + esc(L.planS) + '</p></div>'
     + '<div class="lo-pass glass rv d1" data-l=\'' + esc(JSON.stringify({ h: L.h, m: L.m, short: L.rShort, long: L.rLong, msg: L.msg, wa: waLink(set.whatsapp, ""), meet: L.meet, back: L.back, land: L.land2, fly: L.fly, names: L.plans.map(p => p[1]), stops: L.plans.map(p => p[3]) })) + '\'>'
-    + '<div class="lo-pass-in"><div class="lo-pass-brand"><span>BOARDING PASS</span><span>CAI</span></div><label><span>' + esc(L.land) + '</span><input type="time" id="loA" value="08:00"></label><div class="lo-arrow" aria-hidden="true"><i></i><svg viewBox="0 0 24 24">' + PLANE + '</svg><i></i></div><label><span>' + esc(L.dep) + '</span><input type="time" id="loD" value="19:00"></label></div>'
+    + '<div class="lo-pass-in"><div class="lo-pass-brand"><span>BOARDING PASS</span><span>CAI</span></div><label><span>' + esc(L.land) + '</span>' + tpick("loA", 8, ar) + '</label><div class="lo-arrow" aria-hidden="true"><i></i><svg viewBox="0 0 24 24">' + PLANE + '</svg><i></i></div><label><span>' + esc(L.dep) + '</span>' + tpick("loD", 19, ar) + '</label></div>'
     + '<div class="lo-pass-out" aria-live="polite"><div class="lo-res"><span>' + esc(L.rHave) + '</span><b id="loH">—</b></div><div class="lo-res"><span>' + esc(L.rLeave) + '</span><b id="loL">—</b></div><div class="lo-res"><span>' + esc(L.rAirport) + '</span><b id="loP">—</b></div>'
     + '<div class="lo-bar" aria-hidden="true"><i id="loBar"></i></div><p class="lo-sug"><span>' + esc(L.rPlan) + '</span><b id="loS">—</b></p></div></div>'
     + '<div class="lo-day glass rv d2"><h3>' + esc(L.dayT) + '</h3><ol id="loDay"></ol><a class="lo-btn amber full" id="loWA" target="_blank" rel="noopener" href="' + wa(L.msg) + '">' + esc(L.cta) + '</a></div></div></section>';
