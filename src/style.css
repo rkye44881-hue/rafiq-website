@@ -2266,7 +2266,8 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 @media (max-width:760px){.loh{grid-template-columns:1fr;padding:24px 20px;gap:20px}.loh-pic{aspect-ratio:4/3;transform:none!important;order:-1}.loh-pic img{object-position:50% 70%}}
 @media (prefers-reduced-motion:reduce){.loh-plane{animation:none;left:auto;right:24px}}
 /* top strip: offer and layover take turns */
-.of-strip span{transition:opacity .3s}.of-strip span.of-fade{opacity:0}
+/* rotating offer text slides up out of the strip instead of fading, so the text never drops to low contrast (PageSpeed flagged the fade) */
+.of-strip{overflow:hidden}.of-strip span{display:inline-block;transition:transform .3s}.of-strip span.of-fade{transform:translateY(-160%)}
 
 /* trust line under the hero buttons (same terms as the booking card) */
 .v2-trust{list-style:none;margin:-6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.86rem;font-weight:600;color:#24343A}
