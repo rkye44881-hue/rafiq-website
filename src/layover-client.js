@@ -54,3 +54,13 @@
   });
   run();
 })();
+/* video: load only when tapped */
+(function () {
+  var b = document.querySelector(".lo-vbtn"); if (!b) return;
+  b.addEventListener("click", function () {
+    var v = document.createElement("video");
+    v.src = b.getAttribute("data-src"); v.controls = true; v.autoplay = true; v.playsInline = true; v.setAttribute("playsinline", "");
+    v.poster = b.querySelector("img").currentSrc || b.querySelector("img").src;
+    b.replaceWith(v); var p = v.play(); if (p && p.catch) p.catch(function () {});
+  });
+})();
