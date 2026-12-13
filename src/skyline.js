@@ -77,7 +77,7 @@ function skyline(variant) {
   const city = '<g id="lskCity"><g class="sk-body" filter="url(#lskGlow)">' + CITY + '</g>' + COURSES + '<g class="sk-win" filter="url(#lskGlow)">' + WINS + '</g></g>';
   const under = lan
     ? '<rect x="0" y="206" width="1200" height="54" fill="#060f1c"/><path class="sk-shore" d="M0 206.5H1200"/><g class="sk-lans" filter="url(#lskGlow)">' + lanterns() + '</g>'
-    : '<rect x="0" y="206" width="1200" height="54" fill="url(#lskWater)"/><use href="#lskCity" transform="matrix(1 0 0 -1 0 412)" mask="url(#lskMask)" opacity=".7"/><path class="sk-shore" d="M0 206.5H1200"/>'
+    : '<rect x="0" y="206" width="1200" height="54" fill="url(#lskWater)"/><g mask="url(#lskMask)"><use href="#lskCity" transform="matrix(1 0 0 -1 0 412)"/></g><path class="sk-shore" d="M0 206.5H1200"/>'
       + '<g class="sk-ripple">' + [[380, 216, 60], [560, 222, 90], [700, 214, 50], [820, 230, 70], [180, 226, 80], [1000, 220, 90], [480, 240, 40], [640, 246, 60], [1120, 238, 50], [260, 244, 50]].map((q, k) => '<path class="rp' + (k % 3) + '" d="M' + q[0] + ' ' + q[1] + 'h' + q[2] + '"/>').join("") + '</g>';
   return '<svg class="lo-skyline' + (lan ? " lan" : " nile") + '" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' + defs + city + under + '</svg>';
 }
