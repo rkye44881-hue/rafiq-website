@@ -7,7 +7,7 @@ const T = require("./layover-text.json");
 const LANGS = ["ar", "en", "fr", "de", "it"];
 const P = [[540, 66], [462, 116], [392, 246], [362, 156], [300, 214], [156, 150], [80, 272]];
 const PLANE = '<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>';
-const SKYLINE = '<svg class="lo-skyline" viewBox="0 0 1200 160" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 160V132h60l70-74 70 74h20l52-54 52 54h30l30-30 30 30h40V112h14V70l6-10 6 10v42h8V90q30-34 60 0v22h8V70l6-10 6 10v42h16v20h70v-30h10l8-60h6l8 60h10v30h60V118q18-26 36 0v14h40l40-24 40 24h80V100h10V48h4V20h4v28h4v52h10v32h120V120h40v40z" fill="#061019"/></svg>';
+const SKYLINE = require("./skyline.js").skyline("nile");
 
 function renderLayover(lang, c, analytics) {
   const L = T[lang], ar = lang === "ar", set = c.settings;
@@ -36,7 +36,7 @@ function renderLayover(lang, c, analytics) {
     + '<div class="lo-ctas"><a class="lo-btn amber" href="#lo-plan">' + esc(L.planT) + arrow + '</a><a class="lo-btn glass" target="_blank" rel="noopener" href="' + waGen + '">' + esc(L.cta) + '</a></div><p class="lo-from"><b>$70</b> · ' + esc(L.from.replace(/^[^·]*·\s*/, "")) + '</p></div>'
     + '<div class="lo-board glass rv d1" role="table" aria-label="' + esc(L.kicker) + '"><div class="lo-board-top"><span>CAI ✈ DEPARTURES</span><span class="lo-clock" id="loClock">--:--</span></div><div class="lo-board-h" role="row">' + L.board.map(b => '<span role="columnheader">' + esc(b) + '</span>').join("") + '</div>'
     + L.boardRows.map((r, i) => '<div class="lo-row' + (i === L.boardRows.length - 1 ? " last" : "") + '" role="row"><span class="fl" role="cell" data-t="' + esc(r[0]) + '">' + esc(r[0]) + '</span><span class="fl tm" role="cell" data-t="' + r[1] + '">' + r[1] + '</span><span class="st" role="cell">' + esc(r[2]) + '</span></div>').join("") + '</div></div>'
-    + SKYLINE + '<div class="lo-runway" aria-hidden="true"></div></section>';
+    + SKYLINE + '</section>';
   const tick = L.boardRows.map(r => '<span>✈ CAI → ' + esc(r[0].replace(" ✈", "")) + ' · ' + r[1] + ' · <b>' + esc(r[2]) + '</b></span>').join("");
   const ticker = '<div class="lo-ticker" aria-hidden="true"><div class="lo-tk">' + tick + tick + tick + '</div></div>';
   const plan = '<section class="lo-sec" id="lo-plan"><div class="lo-wrap"><div class="lo-head rv"><p class="lo-kick"><span class="dot"></span>01</p><h2>' + esc(L.planT) + '</h2><p class="lo-lead">' + esc(L.planS) + '</p></div>'
