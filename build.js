@@ -95,6 +95,7 @@ fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
   fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8") + clockCard + calcJs);
 fs.cpSync(path.join(ROOT, "public"), OUT, { recursive: true });
+fs.writeFileSync(path.join(OUT, "assets", "motion.js"), fs.readFileSync(path.join(ROOT, "src/motion.js"), "utf8"));   /* home page motion (GSAP + Lenis, loaded after the page) */
 fs.writeFileSync(path.join(OUT, "assets", "layover.css"), fs.readFileSync(path.join(ROOT, "src/layover.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "layover.js"), fs.readFileSync(path.join(ROOT, "src/layover-client.js"), "utf8"));
 fs.mkdirSync(path.join(OUT, "review"), { recursive: true }); fs.writeFileSync(path.join(OUT, "review", "index.html"), renderReviewRedirect());
 // Drivers control panel (fleet/README.md): served at /fleet/, not linked from the site
