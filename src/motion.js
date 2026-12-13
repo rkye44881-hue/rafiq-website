@@ -20,7 +20,10 @@
     /* route card: gold line drawn behind the car, places light up when the car reaches them */
     + ".v2-route path.v2-r-done{fill:none;stroke:#C9A04A;stroke-width:2.2;stroke-linecap:round}"
     + ".v2-route .v2-r-ic path{transition:fill .5s}.v2-route .v2-r-ic.on path{fill:#F3DFA8}"
-    + ".mw{display:inline}";
+    + ".mw{display:inline}.mo-dot{display:inline-block}"
+    + ".mo-line{position:absolute;pointer-events:none;background:#C9A04A;opacity:.7;inset-inline-start:0;top:0;height:2px;width:100%;transform:scaleX(var(--p,0));transform-origin:var(--o,right)}"
+    + "html:not([dir=rtl]) .mo-line{--o:left}"
+    + "@media (max-width:760px){.mo-line{display:none}}";
   document.head.appendChild(css);
 
   var load = function (src) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = src + (V ? "?" + V : ""); s.onload = ok; s.onerror = no; document.head.appendChild(s); }); };
@@ -124,6 +127,57 @@
       if (!words.length) return;
       gsap.from(words, { opacity: 0, filter: "blur(6px)", duration: 0.7, stagger: 0.09, ease: "power2.out", clearProps: "filter,opacity",
         scrollTrigger: { trigger: h, start: "top 88%", once: true } });
+    });
+
+    /* ---- 6. place cards (Cairo, Alexandria, ...): rise in softly as they come into view ---- */
+    var pcs = document.querySelectorAll(".v2-mosaic .v2-pc");
+    if (pcs.length) gsap.from(pcs, { opacity: 0, y: 40, duration: 0.8, stagger: 0.12, ease: "power2.out", clearProps: "opacity,transform",
+      scrollTrigger: { trigger: ".v2-mosaic", start: "top 85%", once: true } });
+
+    /* ---- 7. booking steps: appear one after another, joined by a gold line (desktop: across, phone: down) ---- */
+    var steps = document.querySelector("#s-steps .steps");
+    if (steps) {
+      var st = steps.querySelectorAll(".step"), line = document.createElement("span");
+      line.className = "mo-line"; line.setAttribute("aria-hidden", "true"); steps.style.position = "relative"; steps.appendChild(line);
+      gsap.timeline({ scrollTrigger: { trigger: steps, start: "top 80%", once: true } })
+        .fromTo(line, { "--p": 0 }, { "--p": 1, duration: 1.4, ease: "power1.inOut" }, 0)
+        .from(st, { opacity: 0, y: 26, duration: 0.6, stagger: 0.4, ease: "power2.out", clearProps: "opacity,transform" }, 0)
+        .from(steps.querySelectorAll(".step .n"), { scale: 0.4, duration: 0.6, stagger: 0.4, ease: "back.out(2.2)", clearProps: "transform" }, 0);
+    }
+
+    /* ---- 8. price calculator: the new price rolls in and the result box glows gold for a moment ---- */
+    var price = document.querySelector(".cc-price"), res = document.querySelector(".cc-res");
+    if (price && res) new MutationObserver(function () {
+      if (!price.classList.contains("pop")) return;
+      gsap.fromTo(price, { yPercent: -18 }, { yPercent: 0, duration: 0.5, ease: "back.out(2)", overwrite: true });
+      gsap.fromTo(res, { boxShadow: "0 0 0 0 rgba(201,160,74,.55)" }, { boxShadow: "0 0 0 14px rgba(201,160,74,0)", duration: 0.9, ease: "power2.out", clearProps: "boxShadow", overwrite: true });
+    }).observe(price, { attributes: true, attributeFilter: ["class"] });
+
+    /* ---- 9. book buttons lean a little toward the mouse (computer only) ---- */
+    if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      [].forEach.call(document.querySelectorAll(".v2-btn, .v2-send, .v2-fbook, .cc-book"), function (b) {
+        var mx = gsap.quickTo(b, "x", { duration: 0.5, ease: "power3.out" }), my = gsap.quickTo(b, "y", { duration: 0.5, ease: "power3.out" });
+        b.addEventListener("mousemove", function (e) { var r = b.getBoundingClientRect(); mx((e.clientX - r.left - r.width / 2) * 0.25); my((e.clientY - r.top - r.height / 2) * 0.35); });
+        b.addEventListener("mouseleave", function () { mx(0); my(0); });
+      });
+    }
+
+    /* ---- 10. the big pyramids photo in the hero moves slower than the page (depth). Uses the separate
+       translate/scale properties so the existing hover zoom still works ---- */
+    var big = document.querySelector(".v2-big img");
+    if (big) {
+      big.style.scale = "1.1";
+      var pr = { v: 0 };
+      gsap.to(pr, { v: 1, ease: "none", onUpdate: function () { big.style.translate = "0 " + (pr.v * 9 - 3).toFixed(2) + "%"; },
+        scrollTrigger: { trigger: ".v2-big", start: "clamp(top bottom)", end: "bottom top", scrub: true } });
+    }
+
+    /* ---- 11. TripAdvisor rating: the five dots fill one by one ---- */
+    [].forEach.call(document.querySelectorAll(".v2-ta-score .v2-ta-dots, .v2-ta-chip .v2-ta-dots"), function (d) {
+      var t = d.textContent; d.textContent = "";
+      var dots = t.split("").map(function (ch) { var s = document.createElement("span"); s.className = "mo-dot"; s.textContent = ch; d.appendChild(s); return s; });
+      gsap.from(dots, { opacity: 0.15, scale: 0.3, duration: 0.45, stagger: 0.14, ease: "back.out(3)", clearProps: "opacity,transform",
+        scrollTrigger: { trigger: d, start: "top 92%", once: true } });
     });
 
     /* the fleet tabs and other sections change height: keep trigger positions right */
