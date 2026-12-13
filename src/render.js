@@ -726,7 +726,7 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
     : offerStrip + v2Hero() + v2Marquee() + artLine() + v2Places() + v2Book() + loCard() + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + hieroCard() + stepsAndPromises() + artLine("art-end") + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : hieroPg ? " page-of page-hg" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
-    + (!sahel && !offersPg && !hieroPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
+    + (!sahel && !offersPg && !hieroPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + (!sahel && !offersPg && !hieroPg ? '<script src="/assets/motion.js?v=' + c.version + '" defer></script>' : '') + clientsScript + '</body></html>';
 }
 
 /* ---------- one guide page: Cairo & Giza places, tips, services (no attraction prices) ---------- */
