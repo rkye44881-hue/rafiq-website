@@ -58,11 +58,11 @@ function lanterns() {
   const out = [], cols = ["#FFC24B", "#FF6FA3", "#5AA9FF", "#3BE8A8"];
   let i = 0;
   for (let x = 37.5; x < 1200; x += 75) {
-    const t = (x % 300) / 300, y = 214 + 48 * t * (1 - t);
-    out.push('<g class="sk-lan" style="animation-delay:-' + (i * 0.7 % 4).toFixed(1) + 's"><path class="sk-str" d="M' + x + ' ' + y.toFixed(1) + 'v8"/><use href="#lskFan" x="' + x + '" y="' + (y + 8).toFixed(1) + '" fill="' + cols[i % 4] + '"/></g>');
+    const t = (x % 300) / 300, y = 208 + 40 * t * (1 - t);
+    out.push('<g class="sk-lan" style="animation-delay:-' + (i * 0.7 % 4).toFixed(1) + 's"><path class="sk-str" d="M' + x + ' ' + y.toFixed(1) + 'v4"/><use href="#lskFan" x="' + x + '" y="' + (y + 4).toFixed(1) + '" fill="' + cols[i % 4] + '"/></g>');
     i++;
   }
-  return '<path class="sk-wire" d="M0 214Q150 238 300 214T600 214T900 214T1200 214"/>' + out.join("");
+  return '<path class="sk-wire" d="M0 208Q150 228 300 208T600 208T900 208T1200 208"/>' + out.join("");
 }
 
 function skyline(variant) {
