@@ -51,7 +51,7 @@ const _fs = require("fs"), _path = require("path");
 const smSet = src => { if (!/^\/media\/home\/[\w-]+\.webp$/.test(src)) return ""; const sm = src.replace(/\.webp$/, "-sm.webp"); if (!_fs.existsSync(_path.join(__dirname, "..", sm))) return ""; return ' srcset="' + sm + ' 400w, ' + src + ' 760w" sizes="(max-width: 640px) 50vw, 440px"'; };
 /* speed: the whole stylesheet inlined in the home pages, so the first paint does not wait for another download */
 let _css = null;
-const inlineCss = () => { if (_css === null) _css = _fs.readFileSync(_path.join(__dirname, "style.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n").replace(/\n+/g, "\n").trim() + "\n" + _fs.readFileSync(_path.join(__dirname, "..", "media/fonts/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n") + "\n" + _fs.readFileSync(_path.join(__dirname, "v3.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"); return _css; };
+const inlineCss = () => { if (_css === null) _css = _fs.readFileSync(_path.join(__dirname, "style.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n").replace(/\n+/g, "\n").trim() + "\n" + _fs.readFileSync(_path.join(__dirname, "..", "media/fonts/fonts.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"); return _css; };
 function analytics(lang, set) {
   const id = (set.ga_id || "").trim();
   const pixel = (set.tiktok_pixel_id || "").replace(/[^A-Za-z0-9]/g, "");
@@ -724,7 +724,7 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
   const body = hieroPg ? hieroSec() + contact() : offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
     : offerStrip + v2Hero() + v2Marquee() + artLine() + v2Places() + v2Book() + loCard() + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + hieroCard() + stepsAndPromises() + artLine("art-end") + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
-  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : hieroPg ? " page-of page-hg" : " v2 v3") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
+  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : hieroPg ? " page-of page-hg" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + (!sahel && !offersPg && !hieroPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
 }
