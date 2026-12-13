@@ -88,8 +88,12 @@
       var txt = el.textContent, arab = /[٠-٩]/.test(txt), plus = /\+/.test(txt);
       var n = parseInt(txt.replace(/[٠-٩]/g, function (d) { return AR.indexOf(d); }).replace(/\D/g, ""), 10); if (!n) return;
       var show = function (v) { var s = String(Math.round(v)); if (arab) s = s.replace(/\d/g, function (d) { return AR[d]; }); el.textContent = s + (plus ? "+" : ""); };
+      /* Arabic digits have different widths: hold the box at the final number's width so nothing next to it moves */
+      var w = el.getBoundingClientRect().width;
+      if (getComputedStyle(el).display === "inline") el.style.display = "inline-block";
+      el.style.width = w + "px"; el.style.whiteSpace = "nowrap"; el.style.fontVariantNumeric = "tabular-nums";
       var o = { v: 0 }; show(0);
-      gsap.to(o, { v: n, duration: 2, ease: "power2.out", onUpdate: function () { show(o.v); }, onComplete: function () { el.textContent = txt; },
+      gsap.to(o, { v: n, duration: 3.2, ease: "power1.out", onUpdate: function () { show(o.v); }, onComplete: function () { el.textContent = txt; },
         scrollTrigger: { trigger: el, start: "top 92%", once: true } });
     });
 
