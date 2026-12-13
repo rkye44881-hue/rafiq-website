@@ -208,3 +208,19 @@ body.lo{overflow-x:clip;max-width:100%;position:relative}
 .lo-brand{min-width:0;flex-shrink:1}.lo-lang,.lo-wa{flex-shrink:0}
 main,section,footer,.lo-ticker,.lo-hero{max-width:100%;overflow-x:clip}
 @media (max-width:440px){.lo-top{gap:6px;padding:10px 10px}.lo-brand{gap:6px;font-size:.8rem}.lo-logo{width:26px;height:26px}.lo-lang{gap:0}.lo-lang a{min-width:23px;font-size:.68rem}.lo-wa{padding:6px 10px;font-size:.74rem}}
+/* video: layover day in 30 seconds */
+.lo-vgrid{display:grid;grid-template-columns:1.1fr 360px;gap:56px;align-items:center}
+.lo-vl{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.lo-vl li{display:flex;align-items:center;gap:12px;font-weight:700}
+.lo-vl li::before{content:"✈";display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(255,194,75,.14);color:var(--amber);font-size:16px;flex:none}
+[dir=rtl] .lo-vl li::before{transform:scaleX(-1)}
+.lo-phone{position:relative;justify-self:center;width:340px;max-width:80vw;aspect-ratio:9/16;border-radius:38px;padding:10px;background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.04));box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.12),0 0 60px -10px rgba(255,194,75,.25)}
+.lo-vbtn,.lo-phone video{display:block;width:100%;height:100%;border:0;padding:0;border-radius:30px;overflow:hidden;background:#000;cursor:pointer;position:relative}
+.lo-vbtn img{width:100%;height:100%;object-fit:cover;display:block}
+.lo-play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--amber);display:grid;place-items:center;box-shadow:0 0 0 0 rgba(255,194,75,.6);animation:loPulse 2s infinite}
+.lo-play svg{width:38px;height:38px;fill:var(--n0);margin-inline-start:4px}
+[dir=rtl] .lo-play svg{margin:0 0 0 4px}
+.lo-vlab{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);padding:8px 16px;border-radius:999px;background:rgba(6,13,24,.75);color:#fff;font-weight:700;font-size:.85rem;white-space:nowrap}
+@keyframes loPulse{0%{box-shadow:0 0 0 0 rgba(255,194,75,.55)}70%{box-shadow:0 0 0 22px rgba(255,194,75,0)}100%{box-shadow:0 0 0 0 rgba(255,194,75,0)}}
+@media (max-width:900px){.lo-vgrid{grid-template-columns:1fr;gap:32px}.lo-vtx{text-align:center}.lo-vl{justify-items:center}}
+@media (prefers-reduced-motion:reduce){.lo-play{animation:none}}
