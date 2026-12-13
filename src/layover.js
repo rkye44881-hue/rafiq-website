@@ -7,7 +7,7 @@ const T = require("./layover-text.json");
 const LANGS = ["ar", "en", "fr", "de", "it"];
 const P = [[540, 66], [462, 116], [392, 246], [362, 156], [300, 214], [156, 150], [80, 272]];
 const PLANE = '<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>';
-const SKYLINE = require("./skyline.js").skyline("nile");
+const SKYLINE = require("./skyline.js").skyline("lanterns");
 
 function renderLayover(lang, c, analytics) {
   const L = T[lang], ar = lang === "ar", set = c.settings;
