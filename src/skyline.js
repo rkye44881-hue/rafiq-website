@@ -71,7 +71,7 @@ function skyline(variant) {
     + '<linearGradient id="lskSil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11264a"/><stop offset="1" stop-color="#07111f"/></linearGradient>'
     + (lan
       ? '<g id="lskFan"><path d="M-3 0h6l4 5v14l-4 5h-6l-4-5V5z" opacity=".9"/><path d="M-3 24h6l-3 5z"/><path d="M-1 0v-3h2v3z"/><path d="M-4 9h8M-4 15h8" stroke="#0b1728" stroke-width="1" opacity=".5"/></g>'
-      : '<linearGradient id="lskFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="lskMask"><rect x="0" y="206" width="1200" height="54" fill="url(#lskFade)"/></mask>'
+      : '<linearGradient id="lskFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="lskMask"><rect x="0" y="206" width="1200" height="54" fill="url(#lskFade)"/></mask>'
         + '<linearGradient id="lskWater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2140"/><stop offset="1" stop-color="#050c17"/></linearGradient>')
     + '</defs>';
   const city = '<g id="lskCity"><g class="sk-body" filter="url(#lskGlow)">' + CITY + '</g>' + COURSES + '<g class="sk-win" filter="url(#lskGlow)">' + WINS + '</g></g>';
