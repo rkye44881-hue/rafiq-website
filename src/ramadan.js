@@ -5,6 +5,7 @@
 const { esc, waLink, arDigits } = require("./shared.js");
 const { founderCard } = require("./founder-card.js");
 const UI = require("./ramadan-ui.json");
+const { imsakiya } = require("./prayer.js");
 const LANGS = ["ar", "en", "fr", "de", "it"];
 
 /* deterministic pseudo-random so every build is the same */
@@ -53,6 +54,25 @@ const ICONS = [
 ];
 const STAR8 = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l3 5.5L21 5l-1.5 6L23 12l-3.5 1L21 19l-6-1.5L12 23l-3-5.5L3 19l1.5-6L1 12l3.5-1L3 5l6 1.5z" fill="currentColor"/></svg>';
 
+
+/* prayer-time helpers: 12-hour with ص/م in Arabic, AM/PM in English, 24-hour in fr/de/it */
+const PR_IC = [
+  '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 24h24" stroke="#E8C56A" stroke-width="2" stroke-linecap="round"/><path d="M18 6a6 6 0 1 0 5 9 7 7 0 1 1-5-9z" fill="#E8C56A"/><circle cx="9" cy="9" r="1.2" fill="#FFE7A3"/></svg>',
+  '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 22a8 8 0 0 1 16 0z" fill="#F6B14A"/><path d="M4 22h24M16 8v3M7 12l2 2M25 12l-2 2" stroke="#F6B14A" stroke-width="2" stroke-linecap="round"/></svg>',
+  '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="6" fill="#F6DA8B"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4M7 7l3 3M22 22l3 3M25 7l-3 3M10 22l-3 3" stroke="#F6DA8B" stroke-width="2" stroke-linecap="round"/></svg>',
+  '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="20" cy="14" r="6" fill="#F0B65A"/><path d="M4 26h24" stroke="#E8C56A" stroke-width="2" stroke-linecap="round"/><path d="M6 26l6-8 5 8" fill="#C9A04A"/></svg>',
+  '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 22a7 7 0 0 1 14 0z" fill="#F08A4B"/><path d="M4 22h24M8 26h16" stroke="#F08A4B" stroke-width="2" stroke-linecap="round"/></svg>',
+  '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 5a8 8 0 1 0 8 13 10 10 0 1 1-8-13z" fill="#E8C56A"/><circle cx="24" cy="8" r="1.3" fill="#FFE7A3"/><circle cx="27" cy="14" r="1" fill="#FFE7A3"/></svg>'
+];
+function fmtTime(h, lang, U) {
+  let t = Math.round(h * 60); let H = Math.floor(t / 60) % 24, M = t % 60;
+  const two = n => (n < 10 ? "0" : "") + n;
+  let s;
+  if (lang === "ar" || lang === "en") { const pm = H >= 12; let h12 = H % 12; if (h12 === 0) h12 = 12; s = h12 + ":" + two(M) + " " + (pm ? U.pm : U.am); }
+  else s = H + ":" + two(M);
+  return lang === "ar" ? s.replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]) : s;
+}
+
 function renderRamadan(lang, c, analytics) {
   const LP = c.landingRamadan, T = LP[lang], U = UI[lang], ar = lang === "ar", set = c.settings;
   const D = c.driverPage[lang];
@@ -89,6 +109,22 @@ function renderRamadan(lang, c, analytics) {
   const day = '<section class="rm-sec" id="rm-day"><div class="rm-wrap"><div class="rm-head rv"><span class="rm-orn">' + STAR8 + '</span><h2>' + esc(U.dayT) + '</h2><p>' + esc(U.dayS) + '</p></div><div class="rm-arches">'
     + T.plan.map((p, k) => '<article class="rm-arch a' + k + ' rv d' + (k + 1) + '"><div class="rm-arch-ic">' + ICONS[k] + '</div><span class="rm-arch-tag">' + esc(U.icons[k]) + '</span><h3>' + esc(p[0]) + '</h3><p>' + esc(p[1]) + '</p></article>').join("") + '</div></div></section>';
 
+  /* iftar / imsak card + prayer times for Cairo + the full 30-day timetable */
+  const IMS = imsakiya();
+  const KEYS = ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"];
+  const dg = n => ar ? String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]) : String(n);
+  const dateLb = r => dg(r.d) + " " + U.months[r.m - 1];
+  const d1 = IMS[0];
+  const tdata = IMS.map(r => [r.y, r.m, r.d].concat(["imsak"].concat(KEYS).map(k => Math.round(r.t[k] * 60))));
+  const times = '<section class="rm-sec rm-times" id="rm-times"><div class="rm-wrap"><div class="rm-head rv"><span class="rm-orn">' + STAR8 + '</span><h2>' + esc(U.imT) + '</h2><p>' + esc(U.imS) + '</p></div>'
+    + '<div class="rm-tgrid" data-times="' + esc(JSON.stringify(tdata)) + '" data-lang="' + lang + '" data-am="' + esc(U.am) + '" data-pm="' + esc(U.pm) + '" data-today="' + esc(U.today) + '" data-months="' + esc(JSON.stringify(U.months)) + '">'
+    + '<div class="rm-ifcard rv"><div class="rm-iflamp">' + lantern("f6", "rmGlass") + '</div><p class="rm-ifday" data-day>' + esc(U.day1) + ' · ' + esc(dateLb(d1)) + '</p><h3>' + esc(U.ifT) + '</h3>'
+    + '<div class="rm-ifrow"><div class="rm-ifbox im"><span>' + esc(U.imsak) + '</span><b data-k="imsak">' + esc(fmtTime(d1.t.imsak, lang, U)) + '</b></div><div class="rm-ifbox ift"><span>' + esc(U.iftar) + '</span><b data-k="maghrib">' + esc(fmtTime(d1.t.maghrib, lang, U)) + '</b></div></div>'
+    + '<p class="rm-ifcd" data-cd hidden data-ti="' + esc(U.toIftar) + '" data-tm="' + esc(U.toImsak) + '"></p></div>'
+    + '<div class="rm-prcard rv d1"><h3>' + esc(U.prT) + '</h3><ul class="rm-prlist">' + KEYS.map((k, i) => '<li data-p="' + k + '"><span class="rm-pric">' + PR_IC[i] + '</span><span class="rm-prn">' + esc(U.pn[i]) + '</span><b data-k="' + k + '">' + esc(fmtTime(d1.t[k], lang, U)) + '</b></li>').join("") + '</ul><p class="rm-next" data-next hidden data-lb="' + esc(U.next) + '"></p></div></div>'
+    + '<details class="rm-imtab rv"><summary>' + esc(U.show) + '</summary><div class="rm-tabwrap"><table><thead><tr>' + U.th.map(h => '<th>' + esc(h) + '</th>').join("") + '</tr></thead><tbody>'
+    + IMS.map(r => '<tr data-date="' + r.y + '-' + String(r.m).padStart(2, "0") + '-' + String(r.d).padStart(2, "0") + '"><td>' + dg(r.day) + '</td><td>' + esc(dateLb(r)) + '</td><td>' + esc(fmtTime(r.t.imsak, lang, U)) + '</td><td>' + esc(fmtTime(r.t.fajr, lang, U)) + '</td><td>' + esc(fmtTime(r.t.maghrib, lang, U)) + '</td><td>' + esc(fmtTime(r.t.isha, lang, U)) + '</td></tr>').join("")
+    + '</tbody></table></div></details></div></section>';
   const places = (LP.links || []).map(s => (c.placePages.places.find(p => p.slug === s) || null)).filter(Boolean);
   const placesSec = places.length ? '<section class="rm-sec rm-night"><div class="rm-wrap"><div class="rm-head rv"><span class="rm-orn">' + STAR8 + '</span><h2>' + esc(U.placesT) + '</h2></div><div class="rm-places">'
     + places.map((p, k) => '<a class="rm-place rv d' + (k % 4 + 1) + '" href="/' + lang + '/guide/' + p.slug + '/"><span class="rm-frame">' + (p.card ? '<img src="' + esc(p.card) + '" alt="' + esc(p[lang].name) + '" width="400" height="300" loading="lazy" decoding="async">' : '') + '</span><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + '</small></a>').join("") + '</div></div></section>' : '';
@@ -105,7 +141,7 @@ function renderRamadan(lang, c, analytics) {
   const fin = '<section class="rm-sec rm-fin"><div class="rm-wrap rv"><div class="rm-finlamp">' + lantern("f5", "rmGlass") + '</div><h2>' + esc(U.finT) + '</h2><p>' + esc(U.finS) + '</p><a class="rm-btn gold big" target="_blank" rel="noopener" href="' + waMain + '">' + esc(T.cta) + '</a><p class="rm-home"><a href="/' + lang + '/">' + esc(U.home) + arrow + '</a></p></div></section>';
   const foot = '<footer class="rm-foot"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span><span dir="ltr">+' + esc(String(set.whatsapp).replace(/\D/g, "")) + '</span></footer>';
 
-  return head + DEFS + top + '<main>' + hero + band + day + placesSec + price + eid + founderCard(lang, set, set.clients_count, true) + faq + fin + '</main>' + foot
+  return head + DEFS + top + '<main>' + hero + band + times + day + placesSec + price + eid + founderCard(lang, set, set.clients_count, true) + faq + fin + '</main>' + foot
     + '<script src="/assets/ramadan.js?v=' + c.version + '" defer></script>' + analytics.body + '</body></html>';
 }
 module.exports = { renderRamadan };
