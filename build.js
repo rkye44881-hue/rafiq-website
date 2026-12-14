@@ -79,6 +79,16 @@ for (const lang of LANGS) {
   }
 }
 
+/* page explainer videos (media/pv): inject a tap-to-play section into the main pages */
+{
+  const { PV, injectPageVideo } = require("./src/page-video.js");
+  const pvBase = (content.settings.site_url || "https://cairovoyage.com").replace(/\/$/, "");
+  for (const lang of LANGS) for (const key of Object.keys(PV)) {
+    const f = path.join(OUT, lang, PV[key].dir, "index.html");
+    if (fs.existsSync(f) && fs.existsSync(path.join(ROOT, "media", "pv", key + "-" + (lang === "ar" ? "ar" : "en") + ".mp4"))) fs.writeFileSync(f, injectPageVideo(fs.readFileSync(f, "utf8"), lang, key, pvBase));
+  }
+}
+
 /* the stylesheet ships without comments and line breaks (smaller download, same rules) */
 fs.writeFileSync(path.join(OUT, "assets/style.css"), fs.readFileSync(path.join(ROOT, "src/style.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n").replace(/\n+/g, "\n").trim());
 fs.copyFileSync(path.join(ROOT, "src/guide-search.js"), path.join(OUT, "assets/guide-search.js"));
