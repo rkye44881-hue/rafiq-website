@@ -100,7 +100,7 @@ function renderGulf(lang, c, analytics) {
     + '<div class="gf-sea" aria-hidden="true"><div class="gf-dhowwrap">' + dhow + '</div><svg class="gf-waves" viewBox="0 0 1200 80" preserveAspectRatio="none"><path class="w1" d="M0 30q50-20 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V80H0z" fill="#13807A"/><path class="w2" d="M0 44q50-18 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V80H0z" fill="#0D3B57"/></svg></div></section>';
   const foot = '<footer class="gf-foot"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span><span dir="ltr">+' + esc(String(set.whatsapp).replace(/\D/g, "")) + '</span></footer>';
 
-  return head + top + '<main>' + hero + sadu + day + why + placesSec + price + founderCard(lang, set, set.clients_count) + faq + fin + '</main>' + foot
+  return head + top + '<main>' + hero + sadu + day + why + placesSec + price + founderCard(lang, set, set.clients_count, false, true) + faq + fin + '</main>' + foot
     + '<script src="/assets/gulf.js?v=' + c.version + '" defer></script>' + analytics.body + '</body></html>';
 }
 module.exports = { renderGulf };

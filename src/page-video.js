@@ -23,12 +23,13 @@ const CSS = '<style>.pv-sec{padding:56px 0}.pv-wrap{max-width:1100px;margin:0 au
 const JS = '<script>(function(){document.querySelectorAll(".pv-b").forEach(function(b){b.addEventListener("click",function(){var v=document.createElement("video");v.src=b.getAttribute("data-src");v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute("playsinline","");var i=b.querySelector("img");v.poster=i.currentSrc||i.src;b.replaceWith(v);var p=v.play();if(p&&p.catch)p.catch(function(){})})})})();</script>';
 function injectPageVideo(html, lang, key, base) {
   const P = PV[key], U = UI[lang] || UI.en, vl = lang === "ar" ? "ar" : "en";
-  const src = "/media/pv/" + key + "-" + vl + ".mp4", post = "/media/pv/" + key + "-" + vl + "-poster.webp", sm = "/media/pv/" + key + "-" + vl + "-poster-sm.webp";
+  const src = "/media/pv/" + key + "-" + vl + ".mp4", post = "/media/pv/" + key + "-" + vl + "-poster.webp", sm = "/media/pv/" + key + "-" + vl + "-poster-sm.webp", md = "/media/pv/" + key + "-" + vl + "-poster-m.webp";
   const title = U.t(P[lang] || P.en);
   const ld = { "@context": "https://schema.org", "@type": "VideoObject", name: title + " | Cairo Voyage", description: U.s, thumbnailUrl: [base + post], uploadDate: "2026-12-14", duration: "PT24S", contentUrl: base + src, inLanguage: vl };
-  const sec = CSS + '<section class="pv-sec"><div class="pv-wrap"><div class="pv-tx"><span class="pv-k">' + esc(U.k) + '</span><h2>' + esc(title) + '</h2><p>' + esc(U.s) + '</p></div><div class="pv-ph"><button class="pv-b" type="button" data-src="' + src + '" aria-label="' + esc(U.p) + '"><img src="' + post + '" srcset="' + sm + ' 360w, ' + post + ' 720w" sizes="300px" width="720" height="1280" alt="' + esc(title) + '" loading="lazy" decoding="async"><span class="pv-pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="pv-lb">' + esc(U.p) + ' · 0:24</span></button></div></div></section>' + JS;
-  const i = html.indexOf("</section>");
+  const sec = '<section class="pv-sec"><div class="pv-wrap"><div class="pv-tx"><span class="pv-k">' + esc(U.k) + '</span><h2>' + esc(title) + '</h2><p>' + esc(U.s) + '</p></div><div class="pv-ph"><button class="pv-b" type="button" data-src="' + src + '" aria-label="' + esc(U.p) + '"><img src="' + md + '" srcset="' + sm + ' 360w, ' + md + ' 540w" sizes="300px" width="540" height="960" alt="' + esc(title) + '" loading="lazy" decoding="async"><span class="pv-pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="pv-lb">' + esc(U.p) + ' · 0:24</span></button></div></div></section>' + JS;
+  let i = html.indexOf("</section>");
   if (i < 0) return html;
+  if (key !== "home") { const j = html.indexOf("</section>", i + 10); if (j > 0) i = j; }
   html = html.slice(0, i + 10) + sec + html.slice(i + 10);
   return html.replace("</head>", '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + "</script></head>");
 }

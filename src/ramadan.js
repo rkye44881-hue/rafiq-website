@@ -141,7 +141,7 @@ function renderRamadan(lang, c, analytics) {
   const fin = '<section class="rm-sec rm-fin"><div class="rm-wrap rv"><div class="rm-finlamp">' + lantern("f5", "rmGlass") + '</div><h2>' + esc(U.finT) + '</h2><p>' + esc(U.finS) + '</p><a class="rm-btn gold big" target="_blank" rel="noopener" href="' + waMain + '">' + esc(T.cta) + '</a><p class="rm-home"><a href="/' + lang + '/">' + esc(U.home) + arrow + '</a></p></div></section>';
   const foot = '<footer class="rm-foot"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span><span dir="ltr">+' + esc(String(set.whatsapp).replace(/\D/g, "")) + '</span></footer>';
 
-  return head + DEFS + top + '<main>' + hero + band + times + day + placesSec + price + eid + founderCard(lang, set, set.clients_count, true) + faq + fin + '</main>' + foot
+  return head + DEFS + top + '<main>' + hero + band + times + day + placesSec + price + eid + founderCard(lang, set, set.clients_count, true, true) + faq + fin + '</main>' + foot
     + '<script src="/assets/ramadan.js?v=' + c.version + '" defer></script>' + analytics.body + '</body></html>';
 }
 module.exports = { renderRamadan };

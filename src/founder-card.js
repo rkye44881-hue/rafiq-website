@@ -18,11 +18,11 @@ function guestsNow(set) {
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo" }).format(new Date());
   return base + Math.max(0, Math.floor((Date.parse(today) - Date.parse(start)) / 864e5)) * per;
 }
-function founderCard(lang, set, _guests, dark) {
+function founderCard(lang, set, _guests, dark, inlineCss) {
   const T = FC[lang] || FC.en;
   const n = arDigits(guestsNow(set), lang) + "+";
   const attrs = ' data-clients="' + (+set.clients_count || 887) + '" data-cstart="' + esc(set.clients_start_date || "") + '" data-cper="' + (+(set.clients_per_day || 0)) + '"';
-  return CSS + '<section class="fc-sec"><div class="wrap"><div class="fc' + (dark ? " dk" : "") + '"><div class="fc-ph"><img src="/media/about-ramadan.webp" width="800" height="1000" alt="' + esc(T.n + " · " + T.r) + '" loading="lazy" decoding="async"></div><div><span class="fc-k">' + esc(T.k) + '</span><h2>' + esc(T.n) + '</h2><p class="fc-r">' + esc(T.r) + '</p><ul class="fc-st">'
+  return (inlineCss ? CSS : '') + '<section class="fc-sec"><div class="wrap"><div class="fc' + (dark ? " dk" : "") + '"><div class="fc-ph"><img src="/media/about-ramadan-sm.webp" width="400" height="500" alt="' + esc(T.n + " · " + T.r) + '" loading="lazy" decoding="async"></div><div><span class="fc-k">' + esc(T.k) + '</span><h2>' + esc(T.n) + '</h2><p class="fc-r">' + esc(T.r) + '</p><ul class="fc-st">'
     + T.s.map(s => '<li><b' + (s[0] === "{n}" ? attrs : "") + '>' + esc(s[0].replace("{n}", n)) + '</b><span>' + esc(s[1]) + '</span></li>').join("") + '</ul><p class="fc-p">' + esc(T.p) + '</p><div class="fc-a"><a class="fc-wa" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, T.m) + '">' + WA_ICON + esc(T.b) + '</a><a class="fc-lk" href="/' + lang + '/about/">' + esc(T.l) + (lang === "ar" ? " ←" : " →") + '</a></div></div></div></div></section>' + SCRIPT;
 }
-module.exports = { founderCard };
+module.exports = { founderCard, FOUNDER_CSS: CSS.replace(/^<style>|<\/style>$/g, "") };
