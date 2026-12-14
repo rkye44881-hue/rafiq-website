@@ -115,6 +115,7 @@ fs.writeFileSync(path.join(OUT, "assets/app.js"),
 fs.cpSync(path.join(ROOT, "public"), OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, "assets", "gulf.css"), fs.readFileSync(path.join(ROOT, "src/gulf.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "gulf.js"), fs.readFileSync(path.join(ROOT, "src/gulf-client.js"), "utf8"));
 fs.writeFileSync(path.join(OUT, "assets", "ramadan.css"), fs.readFileSync(path.join(ROOT, "src/ramadan.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "ramadan.js"), fs.readFileSync(path.join(ROOT, "src/ramadan-client.js"), "utf8"));
+fs.writeFileSync(path.join(OUT, "assets", "motion.js"), fs.readFileSync(path.join(ROOT, "src/motion.js"), "utf8"));   /* home page motion (GSAP + Lenis, loaded after the page) */
 fs.writeFileSync(path.join(OUT, "assets", "layover.css"), fs.readFileSync(path.join(ROOT, "src/layover.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "layover.js"), fs.readFileSync(path.join(ROOT, "src/layover-client.js"), "utf8"));
 fs.mkdirSync(path.join(OUT, "review"), { recursive: true }); fs.writeFileSync(path.join(OUT, "review", "index.html"), renderReviewRedirect());
 // Drivers control panel (fleet/README.md): served at /fleet/, not linked from the site
