@@ -374,12 +374,35 @@
     ta.placeholder = A.ph; ta.setAttribute("aria-label", A.ph); ta.rows = 1;
     ta.setAttribute("autocomplete", "off"); ta.setAttribute("enterkeyhint", "send"); ta.setAttribute("autocapitalize", "sentences");
     goBtn.innerHTML = SEND_SVG; goBtn.setAttribute("aria-label", A.go); goBtn.title = A.go; goBtn.classList.add("wac-go");
+    micBtn();
     /* WhatsApp-style layout: the composer is the last thing at the bottom; "talk to a person" is a small green WhatsApp button in the header */
     const h = el("button", "wac-human wac-top-wa"); h.type = "button"; h.innerHTML = WA_SVG; h.setAttribute("aria-label", A.human); h.title = A.human;
     h.addEventListener("click", () => { const last = log.filter(m => m.role === "user").map(m => m.content).slice(-1)[0]; wa(last || ""); });
     x.before(h);
     const foot = el("div", "wac-foot"); foot.appendChild(el("small", null, A.note)); form.before(foot);
     body.setAttribute("aria-live", "polite");
+  };
+  /* voice typing: tap the mic, speak, and the words appear in the box (browser speech recognition, free; hidden where the browser has none) */
+  const MIC_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11z"/></svg>';
+  const MIC = { ar: ["اضغط واتكلم", "بسمعك... اضغط تاني للإيقاف", "اسمح للموقع باستخدام المايك من إعدادات المتصفح"], en: ["Tap and speak", "Listening... tap again to stop", "Please allow the microphone in your browser settings"], fr: ["Appuyez et parlez", "J'écoute... appuyez pour arrêter", "Autorisez le micro dans les réglages du navigateur"], de: ["Tippen und sprechen", "Ich höre zu... zum Stoppen tippen", "Bitte das Mikrofon in den Browser-Einstellungen erlauben"], it: ["Tocca e parla", "Ti ascolto... tocca per fermare", "Consenti il microfono nelle impostazioni del browser"] };
+  const MIC_LANG = { ar: "ar-EG", en: "en-US", fr: "fr-FR", de: "de-DE", it: "it-IT" };
+  const micBtn = () => {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!SR || form.querySelector(".wac-mic")) return;
+    const T = MIC[box.dataset.lang] || MIC.en; const ph = ta.placeholder;
+    const m = el("button", "wac-mic"); m.type = "button"; m.innerHTML = MIC_SVG; m.setAttribute("aria-label", T[0]); m.title = T[0];
+    let rec = null, base = "";
+    const stop = () => { if (rec) { try { rec.stop(); } catch (e) {} } };
+    const done = () => { rec = null; m.classList.remove("on"); m.setAttribute("aria-pressed", "false"); ta.placeholder = ph; };
+    m.addEventListener("click", () => {
+      if (rec) { stop(); return; }
+      rec = new SR(); rec.lang = MIC_LANG[box.dataset.lang] || "en-US"; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+      base = ta.value.trim() ? ta.value.trim() + " " : "";
+      rec.onresult = e => { let t = ""; for (let i = 0; i < e.results.length; i++) t += e.results[i][0].transcript; ta.value = base + t; grow(); };
+      rec.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed") { done(); ta.placeholder = T[2]; setTimeout(() => { ta.placeholder = ph; }, 5000); } };
+      rec.onend = () => { done(); if (ta.value.trim()) ta.focus(); };
+      try { rec.start(); m.classList.add("on"); m.setAttribute("aria-pressed", "true"); ta.placeholder = T[1]; } catch (e) { done(); }
+    });
+    goBtn.before(m);
   };
   /* the message box grows with the text (up to 4 lines) instead of being a big empty box */
   const grow = () => { if (mode !== "ai") return; ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 120) + "px"; };
