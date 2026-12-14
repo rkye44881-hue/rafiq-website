@@ -355,6 +355,11 @@
   const el = (tag, cls, txt) => { const n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; };
   const scroll = () => { body.scrollTop = body.scrollHeight; };
   const bubble = (who, text) => { const p = el("p", "wac-msg" + (who === "user" ? " wac-me" : ""), text); body.appendChild(p); scroll(); return p; };
+  /* Omar's replies: links to our own site become tappable (other text stays plain text) */
+  const linkBubble = text => { const p = bubble("bot", ""); const re = /https:\/\/(?:www\.)?cairovoyage\.com\/[^\s<>"'،)\]]*/g; let i = 0, m;
+    while ((m = re.exec(text))) { const u = m[0].replace(/[.,!?:;؟،]+$/, ""); p.appendChild(document.createTextNode(text.slice(i, m.index)));
+      const a = el("a", "wac-link", u.replace(/^https:\/\/(www\.)?/, "")); a.href = u; a.target = "_blank"; a.rel = "noopener"; p.appendChild(a); i = m.index + u.length; re.lastIndex = i; }
+    p.appendChild(document.createTextNode(text.slice(i))); scroll(); return p; };
   const bookBtn = text => { const b = el("button", "wac-book", A.book); b.type = "button"; b.addEventListener("click", () => wa(text)); body.appendChild(b); scroll(); };
   const quick = list => { const q = el("div", "wac-q wac-chips"); list.forEach(t => { const b = el("button", null, t); b.type = "button"; b.addEventListener("click", () => send(t)); q.appendChild(b); }); form.before(q); };
   /* switch the box to the assistant (new chat look: online avatar, quick-question chips above a pill composer with a round send button) */
@@ -403,7 +408,7 @@
     log.push({ role: "assistant", content: reply });
     const m = reply.match(/\[\[\s*BOOK:\s*([\s\S]*?)\]\]/);
     const shown = reply.replace(/\[\[\s*BOOK:[\s\S]*?\]\]/g, "").trim();
-    if (shown) bubble("bot", shown);
+    if (shown) linkBubble(shown);
     if (m && m[1].trim()) bookBtn(m[1].trim());
   };
   const send = t => { t = (t || "").trim(); if (!t) { ta.focus(); return; }
