@@ -4,6 +4,8 @@
 const fs = require("fs");
 const path = require("path");
 const { renderLayover } = require("./src/layover.js");
+const { renderRamadan } = require("./src/ramadan.js");
+const { renderGulf } = require("./src/gulf.js");
 const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderReview, renderReviewRedirect, analytics, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia, encTopics } = require("./src/encyclopedia.js");
@@ -25,6 +27,8 @@ const content = {
   library: read("content/library.json").photos,
   driverPage: read("content/service-driver.json"),
   landingPG: read("content/landing-pyramids-gem.json"),
+  landingRamadan: read("content/landing-ramadan.json"),
+  landingFamilies: read("content/landing-families.json"),
   reviews: read("content/reviews.json").reviews,
   tripadvisor: read("content/tripadvisor.json"),
   /* {clients} in the About text is filled from settings.clients_count (one number for the whole site) */
@@ -59,6 +63,10 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, "private-driver-cairo", "index.html"), renderDriverPage(lang, content));
   fs.mkdirSync(path.join(OUT, lang, content.landingPG.slug), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, content.landingPG.slug, "index.html"), renderLanding(lang, content));
+  fs.mkdirSync(path.join(OUT, lang, content.landingRamadan.slug), { recursive: true });   /* Ramadan 2027: its own page design */
+  fs.writeFileSync(path.join(OUT, lang, content.landingRamadan.slug, "index.html"), renderRamadan(lang, content, analytics(lang, content.settings)));
+  fs.mkdirSync(path.join(OUT, lang, content.landingFamilies.slug), { recursive: true });   /* Gulf and Arab families: its own page design */
+  fs.writeFileSync(path.join(OUT, lang, content.landingFamilies.slug, "index.html"), renderGulf(lang, content, analytics(lang, content.settings)));
   fs.mkdirSync(path.join(OUT, lang, "reviews"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "reviews", "index.html"), renderReviews(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "about"), { recursive: true });
@@ -79,6 +87,16 @@ for (const lang of LANGS) {
   }
 }
 
+/* page explainer videos (media/pv): inject a tap-to-play section into the main pages */
+{
+  const { PV, injectPageVideo } = require("./src/page-video.js");
+  const pvBase = (content.settings.site_url || "https://cairovoyage.com").replace(/\/$/, "");
+  for (const lang of LANGS) for (const key of Object.keys(PV)) {
+    const f = path.join(OUT, lang, PV[key].dir, "index.html");
+    if (fs.existsSync(f) && fs.existsSync(path.join(ROOT, "media", "pv", key + "-" + (lang === "ar" ? "ar" : "en") + ".mp4"))) fs.writeFileSync(f, injectPageVideo(fs.readFileSync(f, "utf8"), lang, key, pvBase));
+  }
+}
+
 /* the stylesheet ships without comments and line breaks (smaller download, same rules) */
 fs.writeFileSync(path.join(OUT, "assets/style.css"), fs.readFileSync(path.join(ROOT, "src/style.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n").replace(/\n+/g, "\n").trim());
 fs.copyFileSync(path.join(ROOT, "src/guide-search.js"), path.join(OUT, "assets/guide-search.js"));
@@ -95,6 +113,8 @@ fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
   fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8") + clockCard + calcJs);
 fs.cpSync(path.join(ROOT, "public"), OUT, { recursive: true });
+fs.writeFileSync(path.join(OUT, "assets", "gulf.css"), fs.readFileSync(path.join(ROOT, "src/gulf.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "gulf.js"), fs.readFileSync(path.join(ROOT, "src/gulf-client.js"), "utf8"));
+fs.writeFileSync(path.join(OUT, "assets", "ramadan.css"), fs.readFileSync(path.join(ROOT, "src/ramadan.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "ramadan.js"), fs.readFileSync(path.join(ROOT, "src/ramadan-client.js"), "utf8"));
 fs.writeFileSync(path.join(OUT, "assets", "motion.js"), fs.readFileSync(path.join(ROOT, "src/motion.js"), "utf8"));   /* home page motion (GSAP + Lenis, loaded after the page) */
 fs.writeFileSync(path.join(OUT, "assets", "layover.css"), fs.readFileSync(path.join(ROOT, "src/layover.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "layover.js"), fs.readFileSync(path.join(ROOT, "src/layover-client.js"), "utf8"));
 fs.mkdirSync(path.join(OUT, "review"), { recursive: true }); fs.writeFileSync(path.join(OUT, "review", "index.html"), renderReviewRedirect());
@@ -129,7 +149,7 @@ const base = (content.settings.site_url || "").replace(/\/$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + ["", "cairo-layover/", "offers/", "hieroglyphs/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
+  + ["", "cairo-layover/", "ramadan-private-driver-cairo/", "family-private-driver-cairo/", "offers/", "hieroglyphs/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
   + "\n" + LANGS.map(l => "  <url><loc>" + base + "/" + l + "/videos/</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + '/videos/"/>').join("") + "</url>").join("\n")
   + "\n</urlset>\n");
 { const pwa = require("./src/place-pages.js").pwaFiles(content); fs.writeFileSync(path.join(OUT, "manifest.webmanifest"), pwa.manifest); fs.writeFileSync(path.join(OUT, "sw.js"), pwa.sw); }
