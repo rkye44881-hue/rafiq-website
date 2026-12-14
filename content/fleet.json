@@ -1,22 +1,6 @@
 {
   "cars": [
     {
-      "id": "sedan",
-      "seats": 3,
-      "bags": 2,
-      "image": "/media/car-fiat-tipo.webp",
-      "name_ar": "سيدان · فيات تيبو",
-      "desc_ar": "للمشاوير اليومية واستقبال المطار.",
-      "name_en": "Sedan · Fiat Tipo",
-      "desc_en": "City rides and airport transfers.",
-      "name_fr": "Berline · Fiat Tipo",
-      "desc_fr": "Trajets en ville et aéroport.",
-      "name_de": "Limousine · Fiat Tipo",
-      "desc_de": "Stadtfahrten und Flughafentransfers.",
-      "name_it": "Berlina · Fiat Tipo",
-      "desc_it": "Giri in città e transfer aeroportuali."
-    },
-    {
       "id": "suv",
       "seats": 4,
       "bags": 4,
@@ -65,7 +49,7 @@
     },
     {
       "id": "van",
-      "seats": 7,
+      "seats": 8,
       "bags": 7,
       "image": "/media/car-hyundai-h1.webp",
       "name_ar": "فان · هيونداي H1",
