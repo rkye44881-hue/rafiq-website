@@ -211,10 +211,42 @@ function menuDrawer(lang, c, pre) {
     it: { book: ["Prenota un'auto", "Scegli viaggio e orario, prezzo fisso"], items: [["Servizi di trasporto", "Corse, giornata, tra città"], ["La nostra flotta", "SUV, berlina, familiare"], ["Transfer aeroporto", "Da e per l'aeroporto del Cairo"], ["Chi siamo", "Abu Khalid e il suo team"], ["FAQ", "Tutto quello che serve sapere"], ["Contatti", "WhatsApp, telefono, e-mail"]], more: "Anche sul sito", call: "Chiama", reviews: "Recensioni", prices: "Prezzi" } }[lang];
   const mmLinks = [pre + "#s-services", pre + "#s-fleet", pre + "#s-book", "/" + lang + "/about/", pre + "#s-faq", pre + "#s-contact"];
   const mmIcons = ["route", "car", "plane", "user", "list", "chat"];
-  const navM = '<div class="nav-m">'
+  /* the menu drawer: liquid-glass background with slowly moving colour, a tile for every special page drawn in that page's own look */
+  const MT = {
+    lo: { h: "/cairo-layover/", ar: ["ترانزيت في القاهرة", "الأهرامات قبل طيارتك"], en: ["Cairo layover", "Pyramids before your flight"], fr: ["Escale au Caire", "Les Pyramides avant le vol"], de: ["Zwischenstopp Kairo", "Pyramiden vor dem Abflug"], it: ["Scalo al Cairo", "Piramidi prima del volo"] },
+    rm: { h: "/ramadan-private-driver-cairo/", ar: ["رمضان في القاهرة", "من الفطار للسحور"], en: ["Ramadan in Cairo", "Iftar to suhoor"], fr: ["Ramadan au Caire", "De l'iftar au sohour"], de: ["Ramadan in Kairo", "Vom Iftar bis Suhur"], it: ["Ramadan al Cairo", "Dall'iftar al suhur"] },
+    gf: { h: "/family-private-driver-cairo/", ar: ["العائلات الخليجية", "حيّاكم في القاهرة"], en: ["Gulf families", "One car for the family"], fr: ["Familles du Golfe", "Une voiture pour tous"], de: ["Familien vom Golf", "Ein Auto für alle"], it: ["Famiglie del Golfo", "Un'auto per tutti"] },
+    of: { h: "/offers/", ar: ["العروض", "عرض جديد كل شهر"], en: ["Offers", "A new deal every month"], fr: ["Offres", "Une offre par mois"], de: ["Angebote", "Jeden Monat neu"], it: ["Offerte", "Ogni mese una nuova"] },
+    nc: { h: "/north-coast/", ar: ["الساحل الشمالي", "صيفك على مزاجك"], en: ["North Coast", "Summer by the sea"], fr: ["Côte nord", "L'été à la mer"], de: ["Nordküste", "Sommer am Meer"], it: ["Costa nord", "L'estate al mare"] },
+    pg: { h: "/pyramids-gem-private-driver/", ar: ["الأهرامات والمتحف", "يوم كامل بسواق"], en: ["Pyramids & GEM", "A full day with a driver"], fr: ["Pyramides et GEM", "Une journée avec chauffeur"], de: ["Pyramiden & GEM", "Ein Tag mit Fahrer"], it: ["Piramidi e GEM", "Una giornata con autista"] },
+    pr: { h: "/prices/", ar: ["الأسعار", "من ٦٠$ لليوم"], en: ["Prices", "From $60 a day"], fr: ["Tarifs", "Dès 60 $ la journée"], de: ["Preise", "Ab 60 $ pro Tag"], it: ["Prezzi", "Da 60 $ al giorno"] },
+    vd: { h: "/videos/", ar: ["فيديوهاتنا", "شوف قبل ما تركب"], en: ["Videos", "See before you ride"], fr: ["Vidéos", "Voir avant de partir"], de: ["Videos", "Vorher ansehen"], it: ["Video", "Guarda prima"] },
+    rv: { h: "/reviews/", ar: ["آراء الضيوف", "فيديوهات حقيقية"], en: ["Reviews", "Real guest videos"], fr: ["Avis", "De vraies vidéos"], de: ["Bewertungen", "Echte Gästevideos"], it: ["Recensioni", "Video veri"] },
+    ga: { h: "/gallery/", ar: ["معرض الصور", "صور حقيقية من رحلاتنا"], en: ["Photo gallery", "Real photos from our trips"], fr: ["Galerie", "Photos de nos trajets"], de: ["Galerie", "Echte Fotos"], it: ["Galleria", "Foto vere"] },
+    hg: { h: "/hieroglyphs/", ar: ["اسمك بالهيروغليفي", "جرّبها دلوقتي"], en: ["Your name in hieroglyphs", "Try it"], fr: ["Votre nom en hiéroglyphes", "Essayez"], de: ["Ihr Name in Hieroglyphen", "Ausprobieren"], it: ["Il tuo nome in geroglifici", "Provalo"] },
+    gd: { h: "/guide/", ar: ["دليل الأماكن", "القاهرة ومصر"], en: ["Places guide", "Cairo and Egypt"], fr: ["Guide des lieux", "Le Caire et l'Égypte"], de: ["Ortsführer", "Kairo und Ägypten"], it: ["Guida ai luoghi", "Il Cairo e l'Egitto"] }
+  };
+  const MT_ART = {
+    lo: '<span class="mt-stars"></span><span class="mt-plane">✈</span>',
+    rm: '<svg class="mt-moon" viewBox="0 0 40 40"><path d="M22 4a14 14 0 1 0 12 20A16 16 0 1 1 22 4z" fill="#E8C56A"/></svg><svg class="mt-fan" viewBox="0 0 20 52"><path d="M10 0v10" stroke="#E8C56A" stroke-width="1.2"/><path d="M6 12h8l3 6v16l-3 6H6l-3-6V18z" fill="#F0A93B" stroke="#E8C56A" stroke-width="1.4"/><circle cx="10" cy="26" r="4" fill="#FFF3CF" opacity=".8"/><path d="M7 40h6l-3 7z" fill="#E8C56A"/></svg>',
+    gf: '<svg class="mt-palm" viewBox="0 0 40 60"><path d="M20 60c1-16 0-30 2-40" stroke="#5B3A22" stroke-width="3" fill="none"/><g class="fr" fill="#2F6B4F"><path d="M22 20c-6-4-14-4-20 2 6-2 12-2 20-2z"/><path d="M22 20c6-5 14-6 18-2-6-1-12 0-18 2z"/><path d="M22 20c-2-8-10-12-16-10 6 2 11 5 16 10z"/><path d="M22 20c2-8 9-13 15-12-6 3-11 7-15 12z"/></g></svg><span class="mt-sadu"></span>',
+    of: '<span class="mt-pct">%</span>',
+    nc: '<svg class="mt-wave" viewBox="0 0 200 30" preserveAspectRatio="none"><path d="M0 15q12-10 25 0t25 0 25 0 25 0 25 0 25 0 25 0 25 0V30H0z" fill="rgba(255,255,255,.35)"/></svg>',
+    pg: '<svg class="mt-pyr" viewBox="0 0 70 40"><circle class="sun" cx="54" cy="10" r="5" fill="#FFD27A"/><path d="M2 40L22 10l20 30z" fill="#E2BF84"/><path d="M22 10l20 30H30z" fill="#C79A5A"/><path d="M34 40l12-16 12 16z" fill="#D8B074"/></svg>',
+    pr: '<span class="mt-coin">$</span>',
+    vd: '<span class="mt-play"><i></i></span>',
+    rv: '<span class="mt-stars5">★★★★★</span>',
+    ga: '<img class="mt-img" src="/media/library/jetour-t2-gem-great-gate-sm.webp" alt="" loading="lazy" decoding="async">',
+    hg: '<span class="mt-cart">☥ ✦ ☥</span>',
+    gd: '<svg class="mt-comp" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"/><g class="nd"><path d="M20 6l4 14h-8z" fill="#FF8A65"/><path d="M20 34l-4-14h8z" fill="#fff"/></g></svg>'
+  };
+  const MT_ORDER = ["lo", "rm", "gf", "of", "nc", "pg", "pr", "vd", "rv", "ga", "hg", "gd"];
+  const MT_H = { ar: "صفحات مميزة", en: "Featured pages", fr: "Pages à découvrir", de: "Besondere Seiten", it: "Pagine speciali" }[lang];
+  const tiles = '<p class="mm-more-h"><span>✦</span>' + esc(MT_H) + '<span>✦</span></p><div class="mt-grid">' + MT_ORDER.map((k, i) => '<a class="mt mt-' + k + '" href="/' + lang + MT[k].h + '" style="--d:' + i + '"><span class="mt-art" aria-hidden="true">' + MT_ART[k] + '</span><span class="mt-tx"><b>' + esc(MT[k][lang][0]) + '</b><small>' + esc(MT[k][lang][1]) + '</small></span></a>').join("") + '</div>';
+  const navM = '<div class="nav-m"><span class="mm-glass" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></span>'
     + '<a class="mm-book" href="' + pre + '#s-book"><span class="mm-book-tx"><b>' + esc(MM.book[0]) + '</b><small>' + esc(MM.book[1]) + '</small></span><span class="mm-book-go" aria-hidden="true">' + (ar ? "&larr;" : "&rarr;") + '</span></a>'
-    + '<div class="mm-grid">' + MM.items.map((it, i) => '<a class="mm-card" href="' + mmLinks[i] + '" style="--d:' + (i + 1) + '"><span class="mm-ic">' + ic(mmIcons[i]) + '</span><b>' + esc(it[0]) + '</b><small>' + esc(it[1]) + '</small></a>').join("") + '</div>'
-    + '<p class="mm-more-h"><span>☥</span>' + esc(MM.more) + '<span>☥</span></p><div class="mm-more">' + ('<a href="/' + lang + '/cairo-layover/">' + esc({ ar: "ترانزيت في القاهرة", en: "Cairo layover", fr: "Escale au Caire", de: "Zwischenstopp Kairo", it: "Scalo al Cairo" }[lang]) + '</a>') + ('<a href="/' + lang + '/ramadan-private-driver-cairo/">' + esc({ ar: "سواق في رمضان", en: "Ramadan driver", fr: "Chauffeur pour le Ramadan", de: "Fahrer im Ramadan", it: "Autista nel Ramadan" }[lang]) + '</a>') + ('<a href="/' + lang + '/family-private-driver-cairo/">' + esc({ ar: "سواق للعائلات", en: "Family driver", fr: "Chauffeur pour familles", de: "Fahrer für Familien", it: "Autista per famiglie" }[lang]) + '</a>') + (HIERO_UI[lang] ? '<a href="/' + lang + '/hieroglyphs/">' + esc(HIERO_UI[lang].title.replace(/\*/g, "")) + '</a>' : "") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + '<a href="/' + lang + '/offers/">' + esc(OU.nav) + '</a><a href="/' + lang + '/prices/">' + esc(MM.prices) + '</a><a href="/' + lang + '/north-coast/">' + esc(sahelLinkText) + '</a><a href="/' + lang + '/reviews/">' + esc(MM.reviews) + '</a><a href="/' + lang + '/terms/">' + esc(TERMS_LINK[lang]) + '</a><a href="/' + lang + '/guide/">' + esc(GUIDE_UI[lang].title) + '</a></div>'
+    + tiles
+    + '<p class="mm-more-h"><span>✦</span>' + esc(MM.more) + '<span>✦</span></p><div class="mm-grid">' + MM.items.map((it, i) => '<a class="mm-card" href="' + mmLinks[i] + '" style="--d:' + (i + 1) + '"><span class="mm-ic">' + ic(mmIcons[i]) + '</span><b>' + esc(it[0]) + '</b><small>' + esc(it[1]) + '</small></a>').join("") + '</div>'
     + '<div class="mm-cta"><a class="mm-wa" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a><a class="mm-call" href="tel:+' + esc(set.whatsapp) + '">' + esc(MM.call) + '</a></div></div>';
   return { MM, navM, mmLinks };
 }
