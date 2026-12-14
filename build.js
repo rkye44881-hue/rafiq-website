@@ -4,6 +4,8 @@
 const fs = require("fs");
 const path = require("path");
 const { renderLayover } = require("./src/layover.js");
+const { renderRamadan } = require("./src/ramadan.js");
+const { renderGulf } = require("./src/gulf.js");
 const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderReview, renderReviewRedirect, analytics, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia, encTopics } = require("./src/encyclopedia.js");
@@ -61,10 +63,10 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, "private-driver-cairo", "index.html"), renderDriverPage(lang, content));
   fs.mkdirSync(path.join(OUT, lang, content.landingPG.slug), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, content.landingPG.slug, "index.html"), renderLanding(lang, content));
-  for (const LPx of [content.landingRamadan, content.landingFamilies]) {   /* Ramadan 2027 and Gulf-families landing pages */
-    fs.mkdirSync(path.join(OUT, lang, LPx.slug), { recursive: true });
-    fs.writeFileSync(path.join(OUT, lang, LPx.slug, "index.html"), renderLanding(lang, content, LPx));
-  }
+  fs.mkdirSync(path.join(OUT, lang, content.landingRamadan.slug), { recursive: true });   /* Ramadan 2027: its own page design */
+  fs.writeFileSync(path.join(OUT, lang, content.landingRamadan.slug, "index.html"), renderRamadan(lang, content, analytics(lang, content.settings)));
+  fs.mkdirSync(path.join(OUT, lang, content.landingFamilies.slug), { recursive: true });   /* Gulf and Arab families: its own page design */
+  fs.writeFileSync(path.join(OUT, lang, content.landingFamilies.slug, "index.html"), renderGulf(lang, content, analytics(lang, content.settings)));
   fs.mkdirSync(path.join(OUT, lang, "reviews"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "reviews", "index.html"), renderReviews(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "about"), { recursive: true });
@@ -111,6 +113,8 @@ fs.writeFileSync(path.join(OUT, "assets/nav.js"), fs.readFileSync(path.join(ROOT
 fs.writeFileSync(path.join(OUT, "assets/app.js"),
   fs.readFileSync(path.join(ROOT, "src/shared.js"), "utf8") + "\n" + fs.readFileSync(path.join(ROOT, "src/client.js"), "utf8") + clockCard + calcJs);
 fs.cpSync(path.join(ROOT, "public"), OUT, { recursive: true });
+fs.writeFileSync(path.join(OUT, "assets", "gulf.css"), fs.readFileSync(path.join(ROOT, "src/gulf.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "gulf.js"), fs.readFileSync(path.join(ROOT, "src/gulf-client.js"), "utf8"));
+fs.writeFileSync(path.join(OUT, "assets", "ramadan.css"), fs.readFileSync(path.join(ROOT, "src/ramadan.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "ramadan.js"), fs.readFileSync(path.join(ROOT, "src/ramadan-client.js"), "utf8"));
 fs.writeFileSync(path.join(OUT, "assets", "layover.css"), fs.readFileSync(path.join(ROOT, "src/layover.css"), "utf8")); fs.writeFileSync(path.join(OUT, "assets", "layover.js"), fs.readFileSync(path.join(ROOT, "src/layover-client.js"), "utf8"));
 fs.mkdirSync(path.join(OUT, "review"), { recursive: true }); fs.writeFileSync(path.join(OUT, "review", "index.html"), renderReviewRedirect());
 // Drivers control panel (fleet/README.md): served at /fleet/, not linked from the site
