@@ -2294,3 +2294,17 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 
 .foot .tb-badge{display:inline-block;line-height:0}
 .foot .tb-badge img{border:0;width:132px;max-width:100%;height:auto}
+
+/* ---------- Omar chat, WhatsApp-style bottom (12-14): composer at the very bottom, WhatsApp button in the header ---------- */
+.wac-ai .wac-h .wac-x.wac-back{margin-inline-start:0}
+.wac-ai .wac-top-wa{margin-inline-start:auto;flex:none;width:38px;height:38px;min-height:38px;padding:0;border-radius:50%;display:grid;place-items:center;background:#25D366;color:#fff;border:0;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.wac-ai .wac-top-wa svg{width:22px;height:22px}
+.wac-ai .wac-top-wa:hover,.wac-ai .wac-top-wa:focus-visible{background:#1EBE5A;color:#fff}
+.wac-ai .wac-foot{display:block;padding:0 14px 4px;text-align:center;background:#F3EEE4}
+.wac-ai .wac-foot small{font-size:.68rem;color:#7A878C}
+.wac-ai .wac-f{margin:0 10px 10px}
+@media (max-width:980px){
+  .wac.wac-ai .wac-foot{padding-bottom:4px}
+  .wac.wac-ai .wac-f{margin-bottom:calc(8px + env(safe-area-inset-bottom,0px))}
+  html.wac-open.wac-kb .wac.wac-ai .wac-f{margin-bottom:6px}
+}

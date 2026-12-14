@@ -374,9 +374,11 @@
     ta.placeholder = A.ph; ta.setAttribute("aria-label", A.ph); ta.rows = 1;
     ta.setAttribute("autocomplete", "off"); ta.setAttribute("enterkeyhint", "send"); ta.setAttribute("autocapitalize", "sentences");
     goBtn.innerHTML = SEND_SVG; goBtn.setAttribute("aria-label", A.go); goBtn.title = A.go; goBtn.classList.add("wac-go");
-    const foot = el("div", "wac-foot"); const h = el("button", "wac-human"); h.type = "button"; h.innerHTML = WA_SVG; h.appendChild(document.createTextNode(A.human));
+    /* WhatsApp-style layout: the composer is the last thing at the bottom; "talk to a person" is a small green WhatsApp button in the header */
+    const h = el("button", "wac-human wac-top-wa"); h.type = "button"; h.innerHTML = WA_SVG; h.setAttribute("aria-label", A.human); h.title = A.human;
     h.addEventListener("click", () => { const last = log.filter(m => m.role === "user").map(m => m.content).slice(-1)[0]; wa(last || ""); });
-    foot.appendChild(el("small", null, A.note)); foot.appendChild(h); form.after(foot);
+    x.before(h);
+    const foot = el("div", "wac-foot"); foot.appendChild(el("small", null, A.note)); form.before(foot);
     body.setAttribute("aria-live", "polite");
   };
   /* the message box grows with the text (up to 4 lines) instead of being a big empty box */
