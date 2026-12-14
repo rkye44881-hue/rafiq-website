@@ -25,6 +25,8 @@ const content = {
   library: read("content/library.json").photos,
   driverPage: read("content/service-driver.json"),
   landingPG: read("content/landing-pyramids-gem.json"),
+  landingRamadan: read("content/landing-ramadan.json"),
+  landingFamilies: read("content/landing-families.json"),
   reviews: read("content/reviews.json").reviews,
   tripadvisor: read("content/tripadvisor.json"),
   /* {clients} in the About text is filled from settings.clients_count (one number for the whole site) */
@@ -59,6 +61,10 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, "private-driver-cairo", "index.html"), renderDriverPage(lang, content));
   fs.mkdirSync(path.join(OUT, lang, content.landingPG.slug), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, content.landingPG.slug, "index.html"), renderLanding(lang, content));
+  for (const LPx of [content.landingRamadan, content.landingFamilies]) {   /* Ramadan 2027 and Gulf-families landing pages */
+    fs.mkdirSync(path.join(OUT, lang, LPx.slug), { recursive: true });
+    fs.writeFileSync(path.join(OUT, lang, LPx.slug, "index.html"), renderLanding(lang, content, LPx));
+  }
   fs.mkdirSync(path.join(OUT, lang, "reviews"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "reviews", "index.html"), renderReviews(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "about"), { recursive: true });
@@ -138,7 +144,7 @@ const base = (content.settings.site_url || "").replace(/\/$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + ["", "cairo-layover/", "offers/", "hieroglyphs/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
+  + ["", "cairo-layover/", "ramadan-private-driver-cairo/", "family-private-driver-cairo/", "offers/", "hieroglyphs/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
   + "\n" + LANGS.map(l => "  <url><loc>" + base + "/" + l + "/videos/</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + '/videos/"/>').join("") + "</url>").join("\n")
   + "\n</urlset>\n");
 { const pwa = require("./src/place-pages.js").pwaFiles(content); fs.writeFileSync(path.join(OUT, "manifest.webmanifest"), pwa.manifest); fs.writeFileSync(path.join(OUT, "sw.js"), pwa.sw); }

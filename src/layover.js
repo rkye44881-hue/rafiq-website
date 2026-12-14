@@ -3,6 +3,7 @@
    route, a departure board, a layover planner that builds the day with times, a map of drive times, plans,
    passport-stamp trust points, visa notes and FAQ (FAQPage + Service schema). */
 const { esc, waLink } = require("./shared.js");
+const { founderCard } = require("./founder-card.js");
 const T = require("./layover-text.json");
 const LANGS = ["ar", "en", "fr", "de", "it"];
 const P = [[540, 66], [462, 116], [392, 246], [362, 156], [300, 214], [156, 150], [80, 272]];
@@ -67,6 +68,6 @@ function renderLayover(lang, c, analytics) {
   const visa = '<section class="lo-sec"><div class="lo-wrap lo-two"><div class="rv"><div class="lo-head"><p class="lo-kick"><span class="dot"></span>05</p><h2>' + esc(L.visaT) + '</h2></div><ul class="lo-check">' + L.visa.map(v => '<li class="glass">' + esc(v) + '</li>').join("") + '</ul></div>'
     + '<div class="lo-faqs rv d1"><div class="lo-head"><p class="lo-kick"><span class="dot"></span>06</p><h2>' + esc(L.faqT) + '</h2></div>' + L.faq.map(([q, a]) => '<details class="glass"><summary>' + esc(q) + '</summary><p>' + esc(a) + '</p></details>').join("") + '<p class="lo-art"><a href="/' + lang + '/blog/cairo-layover-guide/">' + esc(L.art) + arrow + '</a></p></div></div></section>';
   const fin = '<section class="lo-sec lo-final"><div class="lo-wrap rv"><svg class="lo-takeoff" viewBox="0 0 24 24" aria-hidden="true">' + PLANE + '</svg><h2>' + esc(L.finalT) + '</h2><p class="lo-lead">' + esc(L.finalS) + '</p><a class="lo-btn amber big" target="_blank" rel="noopener" href="' + waGen + '">' + esc(L.cta) + '</a><p class="lo-home"><a href="/' + lang + '/">' + esc(L.home) + '</a> · <a href="/' + lang + '/prices/">' + ({ ar: "الأسعار", en: "Prices", fr: "Tarifs", de: "Preise", it: "Prezzi" }[lang]) + '</a> · <a href="/' + lang + '/reviews/">' + ({ ar: "آراء العملاء", en: "Reviews", fr: "Avis", de: "Bewertungen", it: "Recensioni" }[lang]) + '</a></p></div></section>';
-  return head + sky + top + '<main>' + hero + ticker + plan + map + plans + trust + price + visa + fin + '</main><script src="/assets/layover.js?v=' + c.version + '" defer></script>' + analytics.body + '</body></html>';
+  return head + sky + top + '<main>' + hero + ticker + plan + map + plans + trust + founderCard(lang, set, set.clients_count, true) + price + visa + fin + '</main><script src="/assets/layover.js?v=' + c.version + '" defer></script>' + analytics.body + '</body></html>';
 }
 module.exports = { renderLayover, LAYOVER_TEXT: T };

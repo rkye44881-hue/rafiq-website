@@ -3,6 +3,7 @@
 /* headline words that rise in one after another (each word wrapped at build time, CSS does the motion) */
 const kinetic = html => { let i = 0; return html.split(/(<[^>]+>)/).map(part => part.startsWith("<") ? part : part.split(/(\s+)/).map(w => w && !/^\s+$/.test(w) ? '<span class="kw" style="--i:' + (i++) + '">' + w + '</span>' : w).join("")).join(""); };
 const { esc, md, arDigits, waLink, prettyPhone, ic, scene, carSvg, skyline, rMark } = require("./shared.js");
+const { founderCard } = require("./founder-card.js");
 const PP = require("./place-pages.js");
 
 const LANGS = ["ar", "en", "fr", "de", "it"];
@@ -213,7 +214,7 @@ function menuDrawer(lang, c, pre) {
   const navM = '<div class="nav-m">'
     + '<a class="mm-book" href="' + pre + '#s-book"><span class="mm-book-tx"><b>' + esc(MM.book[0]) + '</b><small>' + esc(MM.book[1]) + '</small></span><span class="mm-book-go" aria-hidden="true">' + (ar ? "&larr;" : "&rarr;") + '</span></a>'
     + '<div class="mm-grid">' + MM.items.map((it, i) => '<a class="mm-card" href="' + mmLinks[i] + '" style="--d:' + (i + 1) + '"><span class="mm-ic">' + ic(mmIcons[i]) + '</span><b>' + esc(it[0]) + '</b><small>' + esc(it[1]) + '</small></a>').join("") + '</div>'
-    + '<p class="mm-more-h"><span>☥</span>' + esc(MM.more) + '<span>☥</span></p><div class="mm-more">' + ('<a href="/' + lang + '/cairo-layover/">' + esc({ ar: "ترانزيت في القاهرة", en: "Cairo layover", fr: "Escale au Caire", de: "Zwischenstopp Kairo", it: "Scalo al Cairo" }[lang]) + '</a>') + (HIERO_UI[lang] ? '<a href="/' + lang + '/hieroglyphs/">' + esc(HIERO_UI[lang].title.replace(/\*/g, "")) + '</a>' : "") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + '<a href="/' + lang + '/offers/">' + esc(OU.nav) + '</a><a href="/' + lang + '/prices/">' + esc(MM.prices) + '</a><a href="/' + lang + '/north-coast/">' + esc(sahelLinkText) + '</a><a href="/' + lang + '/reviews/">' + esc(MM.reviews) + '</a><a href="/' + lang + '/terms/">' + esc(TERMS_LINK[lang]) + '</a><a href="/' + lang + '/guide/">' + esc(GUIDE_UI[lang].title) + '</a></div>'
+    + '<p class="mm-more-h"><span>☥</span>' + esc(MM.more) + '<span>☥</span></p><div class="mm-more">' + ('<a href="/' + lang + '/cairo-layover/">' + esc({ ar: "ترانزيت في القاهرة", en: "Cairo layover", fr: "Escale au Caire", de: "Zwischenstopp Kairo", it: "Scalo al Cairo" }[lang]) + '</a>') + ('<a href="/' + lang + '/ramadan-private-driver-cairo/">' + esc({ ar: "سواق في رمضان", en: "Ramadan driver", fr: "Chauffeur pour le Ramadan", de: "Fahrer im Ramadan", it: "Autista nel Ramadan" }[lang]) + '</a>') + ('<a href="/' + lang + '/family-private-driver-cairo/">' + esc({ ar: "سواق للعائلات", en: "Family driver", fr: "Chauffeur pour familles", de: "Fahrer für Familien", it: "Autista per famiglie" }[lang]) + '</a>') + (HIERO_UI[lang] ? '<a href="/' + lang + '/hieroglyphs/">' + esc(HIERO_UI[lang].title.replace(/\*/g, "")) + '</a>' : "") + ('<a href="/' + lang + '/videos/">' + esc(WEEKLY_UI[lang].nav) + '</a>') + '<a href="/' + lang + '/offers/">' + esc(OU.nav) + '</a><a href="/' + lang + '/prices/">' + esc(MM.prices) + '</a><a href="/' + lang + '/north-coast/">' + esc(sahelLinkText) + '</a><a href="/' + lang + '/reviews/">' + esc(MM.reviews) + '</a><a href="/' + lang + '/terms/">' + esc(TERMS_LINK[lang]) + '</a><a href="/' + lang + '/guide/">' + esc(GUIDE_UI[lang].title) + '</a></div>'
     + '<div class="mm-cta"><a class="mm-wa" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a><a class="mm-call" href="tel:+' + esc(set.whatsapp) + '">' + esc(MM.call) + '</a></div></div>';
   return { MM, navM, mmLinks };
 }
@@ -723,7 +724,7 @@ const HERO_PRICE = { ar: "من 60$ · 10 ساعات أو 120 كم · السعر 
 
   const body = hieroPg ? hieroSec() + contact() : offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + artLine() + v2Places() + v2Book() + loCard() + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + hieroCard() + stepsAndPromises() + artLine("art-end") + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
+    : offerStrip + v2Hero() + v2Marquee() + artLine() + v2Places() + v2Book() + loCard() + founderCard(lang, set, clientsNow(set)) + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + hieroCard() + stepsAndPromises() + artLine("art-end") + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : hieroPg ? " page-of page-hg" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + (!sahel && !offersPg && !hieroPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + clientsScript + '</body></html>';
@@ -860,6 +861,7 @@ function renderDriverPage(lang, c) {
   const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(T.h1) + '</h1><p class="sub">' + esc(T.intro) + '</p></div></section>'
     + '<section class="sec"><div class="wrap">' + table + '<h2 class="svc-h">' + esc(T.includes_title) + '</h2><ul class="svc-list">' + T.includes.map(x => '<li>' + esc(x) + '</li>').join("") + '</ul>'
     + trustBox(lang, c)
+    + '</div></section>' + founderCard(lang, set, clientsNow(set)) + '<section class="sec"><div class="wrap">'
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(T.msg) + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>'
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.faq_title) + '</h2>' + T.faq.map(f => '<details class="gcity"><summary><span>' + esc(f[0]) + '</span></summary><p class="gp-h" style="padding:14px 18px">' + esc(f[1]) + '</p></details>').join("") + '</div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
@@ -869,8 +871,8 @@ function renderDriverPage(lang, c) {
 }
 
 /* ---------- landing page: Pyramids + Grand Egyptian Museum day with a private driver (owner 2026-12-10) ---------- */
-function renderLanding(lang, c) {
-  const ar = lang === "ar", LP = c.landingPG, T = LP[lang], set = c.settings, D = c.driverPage[lang];
+function renderLanding(lang, c, LPx) {
+  const ar = lang === "ar", LP = LPx || c.landingPG, T = LP[lang], set = c.settings, D = c.driverPage[lang];
   const brand = ar ? set.brand_ar : set.brand_latin;
   const base = (set.site_url || "").replace(/\/$/, "");
   const slug = LP.slug + "/", url = base + "/" + lang + "/" + slug;
@@ -891,9 +893,9 @@ function renderLanding(lang, c) {
     + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + analytics(lang, set).head
     + '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script></head><body>';
   const hdr = siteHeader(lang, c, slug);
-  const table = '<div class="pt-wrap"><table class="pt"><thead><tr>' + D.headers.slice(0, 3).map(h => '<th scope="col">' + esc(h) + '</th>').join("") + '</tr></thead><tbody>'
-    + D.rows.map(r => '<tr>' + r.slice(0, 3).map((v, i) => i === 1 ? '<td class="pt-price">' + esc(v) + '</td>' : '<td>' + esc(v) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div><p class="pt-offer">' + esc(T.priceNote) + '</p>';
-  const links = ["giza-pyramids", "grand-egyptian-museum"].map(s => (c.placePages.places.find(p => p.slug === s) || null)).filter(Boolean)
+  const table = '<div class="pt-wrap"><table class="pt"><thead><tr>' + D.headers.slice(0, LP.noSeats ? 2 : 3).map(h => '<th scope="col">' + esc(h) + '</th>').join("") + '</tr></thead><tbody>'
+    + D.rows.map(r => '<tr>' + r.slice(0, LP.noSeats ? 2 : 3).map((v, i) => i === 1 ? '<td class="pt-price">' + esc(v) + '</td>' : '<td>' + esc(v) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div><p class="pt-offer">' + esc(T.priceNote) + '</p>';
+  const links = (LP.links || ["giza-pyramids", "grand-egyptian-museum"]).map(s => (c.placePages.places.find(p => p.slug === s) || null)).filter(Boolean)
     .map(p => '<a class="pp-card has-img" href="' + PP.ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + '</small></a>').join("");
   const body = '<section class="sec guide-hero lp-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(T.h1) + '</h1><p class="sub">' + esc(T.intro) + '</p>'
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waUrl + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>'
@@ -901,6 +903,7 @@ function renderLanding(lang, c) {
     + '<h2 class="svc-h">' + esc(T.pricesTitle) + '</h2>' + table
     + '<h2 class="svc-h">' + esc(T.includesTitle) + '</h2><ul class="svc-list">' + T.includes.map(x => '<li>' + esc(x) + '</li>').join("") + '</ul>'
     + trustBox(lang, c)
+    + '</div></section>' + founderCard(lang, set, clientsNow(set)) + '<section class="sec"><div class="wrap">'
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waUrl + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>'
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.faqTitle) + '</h2>' + T.faq.map(f => '<details class="gcity"><summary><span>' + esc(f[0]) + '</span></summary><p class="gp-h" style="padding:14px 18px">' + esc(f[1]) + '</p></details>').join("")
     + (links ? '<h2 class="svc-h">' + esc(T.linksTitle) + '</h2><div class="pp-cards">' + links + '</div>' : '') + '</div></section>';
