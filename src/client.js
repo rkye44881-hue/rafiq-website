@@ -349,7 +349,10 @@
 (function () {
   const box = document.getElementById("wac"); if (!box) return;
   const ta = box.querySelector("textarea"), body = box.querySelector(".wac-b"), form = box.querySelector(".wac-f"), goBtn = form.querySelector("button");
-  const wa = t => { document.dispatchEvent(new Event("wac-send")); window.open("https://wa.me/" + box.dataset.n + (t ? "?text=" + encodeURIComponent(t) : ""), "_blank", "noopener"); };
+  /* GA4 (12-14): WhatsApp opened from the chat box or Omar is a window.open, which GA does not see as a link click, so we send it ourselves */
+  const ga = (n, p) => { if (window.gtag) gtag("event", n, p || {}); };
+  let asked = 0;
+  const wa = t => { document.dispatchEvent(new Event("wac-send")); ga("whatsapp_click", { source: mode === "ai" ? "omar" : "chat_box", lang: box.dataset.lang }); window.open("https://wa.me/" + box.dataset.n + (t ? "?text=" + encodeURIComponent(t) : ""), "_blank", "noopener"); };
   let mode = "wa", checked = false, busy = false; const log = []; let A = {};
   try { A = JSON.parse(box.dataset.ai || "{}"); } catch (e) {}
   const el = (tag, cls, txt) => { const n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; };
@@ -420,6 +423,7 @@
   };
   const ask = async text => {
     log.push({ role: "user", content: text }); bubble("user", text);
+    asked++; ga(asked === 1 ? "omar_chat_start" : "omar_message", { lang: box.dataset.lang, n: asked });
     const q = box.querySelector(".wac-q"); if (q) q.remove();
     busy = true; goBtn.disabled = true; const w = bubble("bot", ""); w.classList.add("wac-wait"); w.setAttribute("aria-label", A.wait); w.innerHTML = "<i></i><i></i><i></i>";
     let reply = "", err = "";

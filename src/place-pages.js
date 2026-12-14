@@ -183,8 +183,9 @@ function renderPlacePage(lang, c, p, h) {
   const all = c.placePages.places, bySlug = Object.fromEntries(all.map(x => [x.slug, x]));
   const path = ppUrl(lang, p.slug);
   const rev = p.reviewed || c.placePages.reviewed || ""; /* owner 2026-12-10: show when the facts were last checked */
-  const title = T.name + " | " + U.titleSfx + " | " + brand;
-  const desc = U.descTpl.split("{p}").join(T.name).split("{a}").join(T.area).split("{B}").join(brand);
+  /* SEO 12-14: a page can set its own search title/description (seoTitle/seoDesc) to match what people search for */
+  const title = (T.seoTitle || T.name + " | " + U.titleSfx) + " | " + brand;
+  const desc = T.seoDesc || U.descTpl.split("{p}").join(T.name).split("{a}").join(T.area).split("{B}").join(brand);
   const wa = waLink(set.whatsapp, U.msg.split("{B}").join(brand).split("{p}").join(T.name));
   const ld = [
     { "@context": "https://schema.org", "@type": "TouristAttraction", name: T.name, alternateName: p[ar ? "en" : "ar"].name, description: T.intro[0], url: base + path, inLanguage: lang,

@@ -6683,6 +6683,8 @@
       ],
       "ar": {
         "name": "مقياس النيل بالروضة",
+        "seoTitle": "جزيرة الروضة: مقياس النيل وإيه اللي تشوفه هناك",
+        "seoDesc": "جزيرة الروضة في نص النيل بالقاهرة، وفي طرفها الجنوبي مقياس النيل اللي اتبنى سنة 861. إيه اللي تشوفه، مدة الزيارة، نصايح، وأماكن قريبة.",
         "area": "الطرف الجنوبي لجزيرة الروضة",
         "duration": "حوالي نص ساعة",
         "intro": [
@@ -6702,6 +6704,10 @@
         ],
         "faq": [
           [
+            "جزيرة الروضة فين؟",
+            "جزيرة في النيل في نص القاهرة، قصاد مصر القديمة. قصر المنيل في الجزء الشمالي منها، ومقياس النيل وقصر المانسترلي في طرفها الجنوبي."
+          ],
+          [
             "كانوا بيستخدموه في إيه؟",
             "لقياس ارتفاع فيضان النيل كل سنة، وعلى أساسه بيستعدوا للفيضان ويحددوا الضرايب على الأرض الزراعية."
           ],
@@ -6714,6 +6720,8 @@
       },
       "en": {
         "name": "Roda Island Nilometer",
+        "seoTitle": "Roda Island, Cairo: the Nilometer, what to see and tips",
+        "seoDesc": "Roda Island sits in the Nile in central Cairo. At its southern tip is the Nilometer, built in 861 AD. What to see, how long to stay, tips and what is nearby.",
         "area": "Southern tip of Roda Island",
         "duration": "About 30 minutes",
         "intro": [
@@ -6732,6 +6740,10 @@
           "The Manasterly Palace sits right next to it on the Nile"
         ],
         "faq": [
+          [
+            "What is Roda Island?",
+            "An island in the Nile in central Cairo, across the river from Old Cairo. Manial Palace is in its northern part, and the Nilometer and the Manasterly Palace are at its southern tip."
+          ],
           [
             "What was it used for?",
             "To measure the height of the Nile flood each year, so people could prepare for it and set taxes on farmland."
@@ -7382,6 +7394,8 @@
       ],
       "ar": {
         "name": "مول العرب",
+        "seoTitle": "مول العرب 6 أكتوبر: محلات وسينما ومطاعم",
+        "seoDesc": "مول العرب في مدينة 6 أكتوبر من أكبر مولات غرب القاهرة. فيه إيه، تقعد قد إيه، نصايح، ومولات قريبة منه.",
         "area": "6 أكتوبر",
         "duration": "من ساعتين لـ4 ساعات",
         "intro": [
@@ -7406,12 +7420,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
         "imageAlt": "صورة مؤقتة لـمول العرب بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Mall of Arabia",
+        "seoTitle": "Mall of Arabia, 6th of October: shops, cinema and restaurants",
+        "seoDesc": "Mall of Arabia in 6th of October City is one of the largest malls in west Cairo. What is inside, how long to stay, tips and malls nearby.",
         "area": "6th of October",
         "duration": "2 to 4 hours",
         "intro": [
@@ -7436,6 +7456,10 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
         "imageAlt": "Temporary Cairo Voyage placeholder image for Mall of Arabia (until we photograph it ourselves)"
@@ -7553,6 +7577,8 @@
       ],
       "ar": {
         "name": "كايرو فستيفال سيتي مول",
+        "seoTitle": "كايرو فستيفال سيتي مول التجمع: ايكيا وسينما ومطاعم",
+        "seoDesc": "كايرو فستيفال سيتي مول على الطريق الدائري في التجمع، فيه ماركات عالمية وايكيا وسينما ومطاعم في الهوا الطلق. تقعد قد إيه ونصايح.",
         "area": "الطريق الدائري، القاهرة الجديدة (التجمع)",
         "duration": "من ساعتين لـ4 ساعات",
         "intro": [
@@ -7577,12 +7603,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
         "imageAlt": "صورة مؤقتة لـكايرو فستيفال سيتي مول بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Cairo Festival City Mall",
+        "seoTitle": "Cairo Festival City Mall, New Cairo: IKEA, cinema, restaurants",
+        "seoDesc": "Cairo Festival City Mall is on the Ring Road in New Cairo, with international brands, IKEA, a cinema and open-air restaurants. How long to stay and tips.",
         "area": "Ring Road, New Cairo",
         "duration": "2 to 4 hours",
         "intro": [
@@ -7607,6 +7639,10 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
         "imageAlt": "Temporary Cairo Voyage placeholder image for Cairo Festival City Mall (until we photograph it ourselves)"
@@ -7724,6 +7760,8 @@
       ],
       "ar": {
         "name": "سيتي ستارز",
+        "seoTitle": "سيتي ستارز مدينة نصر: محلات وسينما ومطاعم",
+        "seoDesc": "سيتي ستارز من أكبر مولات القاهرة، في مدينة نصر جنب مصر الجديدة. فيه إيه، تقعد قد إيه، نصايح، وأماكن قريبة.",
         "area": "مدينة نصر، جنب مصر الجديدة",
         "duration": "من ساعتين لـ4 ساعات",
         "intro": [
@@ -7748,12 +7786,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
         "imageAlt": "مدخل ستارز سنتر في سيتي ستارز، مدينة نصر"
       },
       "en": {
         "name": "Citystars",
+        "seoTitle": "Citystars Mall, Nasr City: shops, cinema and restaurants",
+        "seoDesc": "Citystars is one of the biggest malls in Cairo, in Nasr City next to Heliopolis. What is inside, how long to stay, tips and places nearby.",
         "area": "Nasr City, next to Heliopolis",
         "duration": "2 to 4 hours",
         "intro": [
@@ -7778,6 +7822,10 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
         "imageAlt": "The Stars Centre entrance at Citystars, Nasr City"
@@ -7904,6 +7952,8 @@
       ],
       "ar": {
         "name": "داون تاون مول",
+        "seoTitle": "داون تاون مول التجمع: مطاعم وكافيهات ومحلات",
+        "seoDesc": "داون تاون مول مفتوح في شارع التسعين بالتجمع الخامس، ومعروف بالمطاعم والكافيهات. تقعد قد إيه، نصايح، ومولات قريبة.",
         "area": "شارع التسعين، التجمع الخامس",
         "duration": "من ساعة لـ3 ساعات",
         "intro": [
@@ -7928,12 +7978,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
         "imageAlt": "صورة مؤقتة لـداون تاون مول بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Downtown Katameya",
+        "seoTitle": "Downtown Katameya Mall, New Cairo: restaurants, cafés and shops",
+        "seoDesc": "Downtown Katameya is an open-air mall on 90th Street in the Fifth Settlement, known for its restaurants and cafés. How long to stay, tips and malls nearby.",
         "area": "90th Street, Fifth Settlement",
         "duration": "1 to 3 hours",
         "intro": [
@@ -7958,6 +8014,10 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
         "imageAlt": "Temporary Cairo Voyage placeholder image for Downtown Katameya (until we photograph it ourselves)"
@@ -8075,6 +8135,8 @@
       ],
       "ar": {
         "name": "ديستريكت 5",
+        "seoTitle": "ديستريكت 5 التجمع: محلات ومطاعم وكافيهات",
+        "seoDesc": "ديستريكت 5 من ماركيز في القطامية الجديدة بالتجمع. فيه إيه، تقعد قد إيه، نصايح، ومولات قريبة منه.",
         "area": "القطامية الجديدة، التجمع",
         "duration": "من ساعة لـ3 ساعات",
         "intro": [
@@ -8099,12 +8161,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
         "imageAlt": "صورة مؤقتة لـديستريكت 5 بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "District 5",
+        "seoTitle": "District 5, New Cairo: shops, restaurants and cafés",
+        "seoDesc": "District 5 by Marakez is in New Katameya, New Cairo. What is in its retail area, how long to stay, tips and malls nearby.",
         "area": "New Katameya, New Cairo",
         "duration": "1 to 3 hours",
         "intro": [
@@ -8129,6 +8197,10 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
         "imageAlt": "Temporary Cairo Voyage placeholder image for District 5 (until we photograph it ourselves)"
@@ -8246,6 +8318,8 @@
       ],
       "ar": {
         "name": "بوينت 90 مول",
+        "seoTitle": "بوينت 90 مول التجمع الخامس: محلات ومطاعم وكافيهات",
+        "seoDesc": "بوينت 90 مول في شارع التسعين الجنوبي بالتجمع الخامس، قريب من الجامعة الأمريكية. فيه إيه، تقعد قد إيه، ونصايح.",
         "area": "شارع التسعين الجنوبي، التجمع الخامس",
         "duration": "من ساعة لـ3 ساعات",
         "intro": [
@@ -8270,12 +8344,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
         "imageAlt": "صورة مؤقتة لـبوينت 90 مول بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Point 90 Mall",
+        "seoTitle": "Point 90 Mall, Fifth Settlement: shops, restaurants and cafés",
+        "seoDesc": "Point 90 Mall is on South 90th Street in the Fifth Settlement, near the American University in Cairo. What is inside, how long to stay and tips.",
         "area": "South 90th Street, Fifth Settlement",
         "duration": "1 to 3 hours",
         "intro": [
@@ -8300,6 +8380,10 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
         "imageAlt": "Temporary Cairo Voyage placeholder image for Point 90 Mall (until we photograph it ourselves)"
@@ -8417,6 +8501,8 @@
       ],
       "ar": {
         "name": "أركان بلازا",
+        "seoTitle": "أركان بلازا الشيخ زايد: مول مفتوح فيه مطاعم ومحلات",
+        "seoDesc": "أركان بلازا مول مفتوح على محور 26 يوليو في الشيخ زايد. فيه إيه، تقعد قد إيه، نصايح، ومولات قريبة منه.",
         "area": "محور 26 يوليو، الشيخ زايد",
         "duration": "من ساعة لـ3 ساعات",
         "intro": [
@@ -8441,12 +8527,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
         "imageAlt": "صورة مؤقتة لـأركان بلازا بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Arkan Plaza",
+        "seoTitle": "Arkan Plaza, Sheikh Zayed: open-air mall, restaurants, shops",
+        "seoDesc": "Arkan Plaza is an open-air mall on the 26th of July Corridor in Sheikh Zayed. What you find there, how long to stay, tips and malls nearby.",
         "area": "26th of July Corridor, Sheikh Zayed",
         "duration": "1 to 3 hours",
         "intro": [
@@ -8471,6 +8563,10 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
         "imageAlt": "Temporary Cairo Voyage placeholder image for Arkan Plaza (until we photograph it ourselves)"
@@ -8759,6 +8855,8 @@
       ],
       "ar": {
         "name": "كابيتال بيزنس بارك",
+        "seoTitle": "كابيتال بيزنس بارك الشيخ زايد: مطاعم وكافيهات ومحلات",
+        "seoDesc": "كابيتال بيزنس بارك في أول الشيخ زايد على محور 26 يوليو. فيه إيه، تقعد قد إيه، نصايح، ومولات قريبة منه.",
         "area": "أول الشيخ زايد، محور 26 يوليو",
         "duration": "من ساعة لساعتين",
         "intro": [
@@ -8783,12 +8881,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
         "imageAlt": "صورة مؤقتة لـكابيتال بيزنس بارك بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Capital Business Park",
+        "seoTitle": "Capital Business Park, Sheikh Zayed: restaurants, cafés and shops",
+        "seoDesc": "Capital Business Park is at the entrance of Sheikh Zayed on the 26th of July Corridor. What you find there, how long to stay, tips and malls nearby.",
         "area": "Entrance of Sheikh Zayed, 26th of July Corridor",
         "duration": "1 to 2 hours",
         "intro": [
@@ -8813,6 +8917,10 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
         "imageAlt": "Temporary Cairo Voyage placeholder image for Capital Business Park (until we photograph it ourselves)"
