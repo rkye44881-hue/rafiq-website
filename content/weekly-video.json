@@ -35,6 +35,17 @@
       "added": "2026-12-08"
     },
     {
+      "lang": "en",
+      "start": "2026-12-15",
+      "title": "Our guests, in their own words",
+      "description": "Filmed in our car by one of our guests in Cairo. We pick you up from your hotel, the driver waits outside each place, and a full day starts at $70 for 10 hours or 120 km.",
+      "video": "/media/weekly/en-guest-review.mp4",
+      "poster": "/media/weekly/en-guest-review-poster.webp",
+      "seconds": 30,
+      "visible": true,
+      "added": "2026-12-15"
+    },
+    {
       "lang": "ar",
       "start": "2026-12-22",
       "title": "القاهرة الإسلامية مع سواقك الخاص",
