@@ -384,23 +384,34 @@
   };
   /* voice typing: tap the mic, speak, and the words appear in the box (browser speech recognition, free; hidden where the browser has none) */
   const MIC_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11z"/></svg>';
-  const MIC = { ar: ["اضغط واتكلم", "بسمعك... اضغط تاني للإيقاف", "اسمح للموقع باستخدام المايك من إعدادات المتصفح"], en: ["Tap and speak", "Listening... tap again to stop", "Please allow the microphone in your browser settings"], fr: ["Appuyez et parlez", "J'écoute... appuyez pour arrêter", "Autorisez le micro dans les réglages du navigateur"], de: ["Tippen und sprechen", "Ich höre zu... zum Stoppen tippen", "Bitte das Mikrofon in den Browser-Einstellungen erlauben"], it: ["Tocca e parla", "Ti ascolto... tocca per fermare", "Consenti il microfono nelle impostazioni del browser"] };
+  const MIC = { ar: ["اضغط واتكلم", "بسمعك... اضغط تاني للإيقاف", "اسمح للموقع باستخدام المايك من إعدادات المتصفح", "المايك ما سمعش حاجة، اضغط تاني واتكلم"], en: ["Tap and speak", "Listening... tap again to stop", "Please allow the microphone in your browser settings", "Didn't catch that, tap the mic and try again"], fr: ["Appuyez et parlez", "J'écoute... appuyez pour arrêter", "Autorisez le micro dans les réglages du navigateur", "Je n'ai rien entendu, appuyez à nouveau"], de: ["Tippen und sprechen", "Ich höre zu... zum Stoppen tippen", "Bitte das Mikrofon in den Browser-Einstellungen erlauben", "Nichts gehört, bitte nochmal tippen"], it: ["Tocca e parla", "Ti ascolto... tocca per fermare", "Consenti il microfono nelle impostazioni del browser", "Non ho sentito, tocca di nuovo"] };
   const MIC_LANG = { ar: "ar-EG", en: "en-US", fr: "fr-FR", de: "de-DE", it: "it-IT" };
   const micBtn = () => {
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!SR || form.querySelector(".wac-mic")) return;
     const T = MIC[box.dataset.lang] || MIC.en; const ph = ta.placeholder;
     const m = el("button", "wac-mic"); m.type = "button"; m.innerHTML = MIC_SVG; m.setAttribute("aria-label", T[0]); m.title = T[0];
-    let rec = null, base = "";
-    const stop = () => { if (rec) { try { rec.stop(); } catch (e) {} } };
-    const done = () => { rec = null; m.classList.remove("on"); m.setAttribute("aria-pressed", "false"); ta.placeholder = ph; };
+    /* iOS Safari quirks: a session can hang without ever firing onend/onerror, and the keyboard's own
+       dictation can hold the mic. So: fresh instance every tap, ignore events from old instances,
+       never wait on onend to unlock the button, watchdog timers, and no auto-focus on touch screens. */
+    let rec = null, base = "", dog = 0, cap = 0, gotSome = false;
+    const touch = matchMedia("(pointer: coarse)").matches;
+    const clear = () => { clearTimeout(dog); clearTimeout(cap); dog = cap = 0; };
+    const kill = r => { if (!r) return; r.onresult = r.onerror = r.onend = r.onstart = r.onspeechend = null; try { r.abort(); } catch (e) {} };
+    const done = (r, focus) => { if (r && r !== rec) return; const old = rec; rec = null; clear(); kill(old); m.classList.remove("on"); m.setAttribute("aria-pressed", "false"); ta.placeholder = ph; if (focus && !touch && ta.value.trim()) ta.focus(); };
+    const say = msg => { ta.placeholder = msg; setTimeout(() => { if (!rec) ta.placeholder = ph; }, 4000); };
     m.addEventListener("click", () => {
-      if (rec) { stop(); return; }
-      rec = new SR(); rec.lang = MIC_LANG[box.dataset.lang] || "en-US"; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
-      base = ta.value.trim() ? ta.value.trim() + " " : "";
-      rec.onresult = e => { let t = ""; for (let i = 0; i < e.results.length; i++) t += e.results[i][0].transcript; ta.value = base + t; grow(); };
-      rec.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed") { done(); ta.placeholder = T[2]; setTimeout(() => { ta.placeholder = ph; }, 5000); } };
-      rec.onend = () => { done(); if (ta.value.trim()) ta.focus(); };
-      try { rec.start(); m.classList.add("on"); m.setAttribute("aria-pressed", "true"); ta.placeholder = T[1]; } catch (e) { done(); }
+      if (rec) { const r = rec; try { r.stop(); } catch (e) {} setTimeout(() => done(r, true), 700); m.classList.remove("on"); return; }
+      if (document.activeElement === ta) ta.blur();
+      const r = rec = new SR(); r.lang = MIC_LANG[box.dataset.lang] || "en-US"; r.interimResults = true; r.continuous = false; r.maxAlternatives = 1;
+      base = ta.value.trim() ? ta.value.trim() + " " : ""; gotSome = false;
+      r.onresult = e => { if (r !== rec) return; gotSome = true; clearTimeout(dog); let t = "", fin = false; for (let i = 0; i < e.results.length; i++) { t += e.results[i][0].transcript; if (e.results[i].isFinal) fin = true; } ta.value = base + t; grow();
+        if (fin) { try { r.stop(); } catch (x) {} setTimeout(() => done(r, true), 500); } };
+      r.onerror = e => { if (r !== rec) return; const er = e && e.error; done(r); if (er === "not-allowed" || er === "service-not-allowed") say(T[2]); else if (er && er !== "aborted" && er !== "no-speech") say(T[3]); };
+      r.onend = () => done(r, true);
+      /* nothing heard for 8 s -> unlock; any session longer than 20 s -> close it */
+      dog = setTimeout(() => { if (r === rec && !gotSome) { done(r); say(T[3]); } }, 8000);
+      cap = setTimeout(() => done(r, true), 20000);
+      try { r.start(); m.classList.add("on"); m.setAttribute("aria-pressed", "true"); ta.placeholder = T[1]; } catch (e) { done(r); say(T[3]); }
     });
     goBtn.before(m);
   };
