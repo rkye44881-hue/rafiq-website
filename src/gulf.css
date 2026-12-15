@@ -14,7 +14,7 @@ h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans Arabic",Manrope,sans-serif;font-
 .gf-brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;white-space:nowrap;min-width:0;color:var(--gulf)}
 .gf-logo{width:36px;height:36px;border-radius:12px;background:#fff;display:grid;place-items:center;box-shadow:0 4px 12px -6px rgba(13,59,87,.5)}.gf-logo svg{width:28px;height:28px}
 .gf-lang{display:flex;gap:2px;margin-inline-start:auto;flex-shrink:0}.gf-lang a{min-width:30px;min-height:32px;display:grid;place-items:center;border-radius:999px;text-decoration:none;font-size:.75rem;font-weight:800;color:var(--muted)}.gf-lang a[aria-current]{background:var(--gulf);color:#fff}
-.gf-wa{flex-shrink:0;padding:8px 14px;border-radius:999px;background:#25D366;color:#fff;font-weight:800;text-decoration:none;font-size:.84rem}
+.gf-wa{flex-shrink:0;padding:8px 14px;border-radius:999px;background:#15803D;color:#fff;font-weight:800;text-decoration:none;font-size:.84rem}
 /* hero */
 .gf-hero{position:relative;overflow:hidden;padding:110px 0 270px;background:linear-gradient(180deg,#9CC9D8 0%,#F4D9A8 46%,#F6C27C 72%,#E9A55A 100%)}
 .gf-sun{position:absolute;left:50%;top:28%;width:240px;height:240px;margin-left:-120px;border-radius:50%;background:radial-gradient(circle,#FFF4D6 0%,#FFD98A 38%,rgba(255,180,80,0) 70%);animation:gfSun 8s ease-in-out infinite}
