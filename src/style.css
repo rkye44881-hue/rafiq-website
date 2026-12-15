@@ -2432,3 +2432,19 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .wac-ai .wac-f .wac-mic.on{background:#D93F3F;color:#fff;animation:wacMic 1.2s ease-in-out infinite}
 @keyframes wacMic{0%,100%{box-shadow:0 0 0 0 rgba(217,63,63,.45)}50%{box-shadow:0 0 0 8px rgba(217,63,63,0)}}
 @media (prefers-reduced-motion:reduce){.wac-ai .wac-f .wac-mic.on{animation:none}}
+/* desktop header must never push the language switch off screen: tighter links, and the two extra pages
+   (hieroglyphs, videos) leave the top bar on narrower desktops (they stay in the phone menu and on the pages). 2026-12-15 */
+@media (min-width:981px){.nav-list{gap:14px}.nav{font-size:.84rem}.nav-list a[href$="/hieroglyphs/"],.nav-list a[href$="/videos/"]{display:none}}
+@media (min-width:981px) and (max-width:1440px){.nav-list a[href$="#s-faq"],.nav-list a[href$="#s-contact"]{display:none}.hdr .wrap{gap:14px}}
+@media (min-width:981px) and (max-width:1120px){.nav-list a[href$="/about/"],.nav-list a[href$="#s-fleet"]{display:none}.nav-list{gap:11px}.nav{font-size:.8rem}.lt .logo .l1{font-size:.85rem;letter-spacing:.08em}}
+/* blog index (2026-12-15): dark header like the articles, newest article large, then 3 columns */
+.bl-ix{padding:44px 0 40px}
+.bl-ix+section.sec{padding-top:32px}
+.bl-card{display:flex;flex-direction:column}
+.bl-txt{display:flex;flex-direction:column;flex:1}
+.bl-txt .bl-more{margin-top:auto}
+.bl-card h2{font-size:1.18rem}
+.bl-card p{font-size:.95rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (min-width:640px){.bl-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.bl-grid{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:820px){.bl-feat{grid-column:1/-1;flex-direction:row;align-items:stretch}.bl-feat figure{flex:0 0 56%;aspect-ratio:auto;min-height:340px}.bl-feat .bl-txt{justify-content:center;padding:18px 14px}.bl-feat h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}.bl-feat p{-webkit-line-clamp:4;font-size:1.02rem}.bl-feat .bl-more{margin-top:6px}}

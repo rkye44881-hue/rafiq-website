@@ -1080,14 +1080,15 @@ function blogFoot(lang, c) {
 function renderBlog(lang, c) {
   const B = BLOG_UI[lang], set = c.settings, base = (set.site_url || "").replace(/\/$/, "");
   const posts = blogPosts(c, lang);
-  const cards = posts.map(p => {
-    const t = p.title[lang], ex = p.excerpt[lang];
-    return '<a class="bl-card" href="/' + lang + '/blog/' + esc(p.slug) + '/"><figure><img src="' + esc(p.cover) + '" alt="' + esc(p.cover_alt[lang]) + '" width="720" height="480" loading="lazy"></figure><div class="bl-meta"><time>' + esc(p.date) + '</time></div><h2>' + esc(t) + '</h2><p>' + esc(ex) + '</p><span class="bl-more">' + esc(B.more) + ' →</span></a>';
+  const cards = posts.map((p, i) => {
+    const t = p.title[lang], ex = p.excerpt[lang], sm = coverSm(p.cover), wd = /^\/media\/blog\//.test(p.cover) ? [480, 720] : [360, 800];
+    const mins = Math.max(2, Math.round(postWords(p.body[lang]) / 220));
+    return '<a class="bl-card' + (i === 0 ? ' bl-feat' : '') + '" href="/' + lang + '/blog/' + esc(p.slug) + '/"><figure><img src="' + esc(i === 0 || !sm ? p.cover : sm) + '"' + (sm ? ' srcset="' + esc(sm) + ' ' + wd[0] + 'w, ' + esc(p.cover) + ' ' + wd[1] + 'w" sizes="' + (i === 0 ? '(max-width: 820px) 100vw, 640px' : '(max-width: 640px) 100vw, 380px') + '"' : '') + ' alt="' + esc(p.cover_alt[lang]) + '" width="720" height="480"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async"></figure><div class="bl-txt"><div class="bl-meta"><time datetime="' + esc(p.date) + '">' + esc(p.date) + '</time> · ' + mins + ' ' + esc(B.min) + '</div><h2>' + esc(t) + '</h2><p>' + esc(ex) + '</p><span class="bl-more">' + esc(B.more) + ' →</span></div></a>';
   }).join("");
   const title = B.seoTitle, desc = B.seoDesc;
   const head = blogHead(lang, c, title, desc, "blog/", '<script type="application/ld+json">' + JSON.stringify({ "@context": "https://schema.org", "@type": "Blog", name: B.name, inLanguage: lang, url: base + "/" + lang + "/blog/" }).replace(/</g, "\\u003c") + '</script>');
   return head + '<div id="site" class="' + (lang === "ar" ? "ar" : "lt") + ' page-guide">' + blogHeader(lang, c)
-    + '<section class="sec guide-hero bl-hero"><div class="wrap"><p class="eyebrow">' + esc(set.brand_latin) + '</p><h1>' + esc(B.name) + '</h1><p class="sub">' + esc(B.intro) + '</p></div></section>'
+    + '<header class="bl-top bl-ix"><div class="wrap"><p class="eyebrow">' + esc(set.brand_latin) + '</p><h1>' + esc(B.name) + '</h1><p class="sub">' + esc(B.intro) + '</p></div></header>'
     + '<section class="sec"><div class="wrap">' + (cards ? '<div class="bl-grid">' + cards + '</div>' : '<p class="rev-empty">' + esc(B.soon) + '</p>') + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, B.cta) + '">' + ic("chat") + esc(B.cta) + '</a></p></div></section>'
     + blogFoot(lang, c) + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
