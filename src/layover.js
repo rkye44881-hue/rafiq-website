@@ -2,6 +2,7 @@
 /* Cairo layover / transit landing page. Its own world: a night sky with glass panels, a plane flying a dotted
    route, a departure board, a layover planner that builds the day with times, a map of drive times, plans,
    passport-stamp trust points, visa notes and FAQ (FAQPage + Service schema). */
+const inlineStyle = require("./inline-css.js");
 const { esc, waLink } = require("./shared.js");
 const { founderCard } = require("./founder-card.js");
 const T = require("./layover-text.json");
@@ -38,7 +39,7 @@ function renderLayover(lang, c, analytics) {
     + '<title>' + esc(L.seo_title) + '</title><meta name="description" content="' + esc(L.seo_desc) + '">'
     + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/cairo-layover/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/cairo-layover/"><link rel="canonical" href="' + url + '">'
     + '<meta property="og:title" content="' + esc(L.seo_title) + '"><meta property="og:description" content="' + esc(L.seo_desc) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + base + '/media/library/pyramids-of-giza.webp">'
-    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#070F1C"><link rel="stylesheet" href="/media/fonts/fonts.css"><link rel="stylesheet" href="/assets/layover.css?v=' + c.version + '">'
+    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#070F1C">' + inlineStyle("layover")
     + '<script>document.documentElement.classList.add("js")</script>' + analytics.head + ld(faqLd) + ld(svcLd) + ld(vidLd) + '</head><body class="lo">';
   const sky = '<div class="lo-sky" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>';
   const top = '<header class="lo-top"><a class="lo-brand" href="/' + lang + '/"><span class="lo-logo">✈</span><span class="lo-bt">' + esc(brand) + '</span></a><nav class="lo-lang" aria-label="Language">' + LANGS.map(k => '<a href="/' + k + '/cairo-layover/"' + (k === lang ? ' aria-current="page"' : '') + '>' + { ar: "ع", en: "EN", fr: "FR", de: "DE", it: "IT" }[k] + '</a>').join("") + '</nav><a class="lo-wa" target="_blank" rel="noopener" href="' + waGen + '">WhatsApp</a></header>';

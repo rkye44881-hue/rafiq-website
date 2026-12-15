@@ -2,6 +2,7 @@
 /* Family driver page for Gulf and Arab families. Its own world, inspired by the Arabian Gulf (UAE, Qatar, Saudi Arabia):
    golden dunes, wind towers and minarets, a falcon in flight, a camel caravan, swaying palms, Sadu weaving bands,
    a dallah with rising steam, majlis-style cards and a dhow on the waves. Text: content/landing-families.json + gulf-ui.json. */
+const inlineStyle = require("./inline-css.js");
 const { esc, waLink } = require("./shared.js");
 const { founderCard } = require("./founder-card.js");
 const UI = require("./gulf-ui.json");
@@ -69,7 +70,7 @@ function renderGulf(lang, c, analytics) {
     + '<title>' + esc(T.title) + '</title><meta name="description" content="' + esc(T.description) + '">'
     + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/' + slug + '">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/' + slug + '"><link rel="canonical" href="' + url + '">'
     + '<meta property="og:title" content="' + esc(T.title) + '"><meta property="og:description" content="' + esc(T.description) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + base + LP.image + '">'
-    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#F3E6CF"><link rel="stylesheet" href="/media/fonts/fonts.css"><link rel="stylesheet" href="/assets/gulf.css?v=' + c.version + '">'
+    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#F3E6CF">' + inlineStyle("gulf")
     + '<script>document.documentElement.classList.add("js")</script>' + analytics.head + ld(faqLd) + ld(svcLd) + '</head><body class="gf">'
     + '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gfBrass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2D58A"/><stop offset=".5" stop-color="#C69B3C"/><stop offset="1" stop-color="#8D6A26"/></linearGradient></defs></svg>';
 

@@ -2,6 +2,7 @@
 /* Ramadan 2027 landing page. Its own world: a night sky over Cairo's domes and minarets, swinging fanous lanterns,
    a glowing crescent, Islamic star patterns, a live countdown to Ramadan, mihrab-arch cards with moving icons
    (sunset, the iftar cannon, Taraweeh, the mesaharaty drum), Eid fireworks. Text: content/landing-ramadan.json + ramadan-ui.json. */
+const inlineStyle = require("./inline-css.js");
 const { esc, waLink, arDigits } = require("./shared.js");
 const { founderCard } = require("./founder-card.js");
 const UI = require("./ramadan-ui.json");
@@ -90,7 +91,7 @@ function renderRamadan(lang, c, analytics) {
     + '<title>' + esc(T.title) + '</title><meta name="description" content="' + esc(T.description) + '">'
     + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/' + slug + '">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/' + slug + '"><link rel="canonical" href="' + url + '">'
     + '<meta property="og:title" content="' + esc(T.title) + '"><meta property="og:description" content="' + esc(T.description) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + base + LP.image + '">'
-    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#061A20"><link rel="stylesheet" href="/media/fonts/fonts.css"><link rel="stylesheet" href="/assets/ramadan.css?v=' + c.version + '">'
+    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#061A20">' + inlineStyle("ramadan")
     + '<script>document.documentElement.classList.add("js")</script>' + analytics.head + ld(faqLd) + ld(svcLd) + '</head><body class="rm">';
 
   const top = '<header class="rm-top"><a class="rm-brand" href="/' + lang + '/"><span class="rm-logo">' + crescent + '</span><span class="rm-bt">' + esc(brand) + '</span></a><nav class="rm-lang" aria-label="Language">'
