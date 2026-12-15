@@ -1057,7 +1057,7 @@ const BLOG_UI = {
   de: { name: "Aus Kairo", soon: "Artikel auf Deutsch folgen bald.", more: "Artikel lesen", back: "Alle Artikel", min: "Min. Lesezeit", cta: "Privatfahrer per WhatsApp buchen", seoTitle: "Aus Kairo | Cairo Voyage Blog", seoDesc: "Praktische Tipps für Kairo, Gizeh und die Nordküste mit privatem Fahrer: Routen, Zeiten und lokale Hinweise für Ihre Reise.", locale: "de_DE", intro: "Praktische Tipps für Kairo, Gizeh und die Nordküste." },
   it: { name: "Dal Cairo", soon: "Gli articoli in italiano arrivano presto.", more: "Leggi l'articolo", back: "Tutti gli articoli", min: "min di lettura", cta: "Prenota un autista su WhatsApp", seoTitle: "Dal Cairo | Blog Cairo Voyage", seoDesc: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord con un autista privato: itinerari, orari e suggerimenti locali.", locale: "it_IT", intro: "Consigli pratici per visitare il Cairo, Giza e la Costa Nord." }
 };
-const blogPosts = (c, lang) => (c.blog || []).filter(p => p.body && p.body[lang] && (!p.draft || c.previewDrafts));
+const blogPosts = (c, lang) => (c.blog || []).filter(p => p.body && p.body[lang] && ((!p.draft && !(c.today && p.date > c.today)) || c.previewDrafts)).slice().sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : 0);
 function blogHead(lang, c, title, desc, path, extra) {
   const set = c.settings, base = (set.site_url || "").replace(/\/$/, "");
   return '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (lang === "ar" ? "rtl" : "ltr") + '" data-site="' + (lang === "ar" ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
@@ -1099,24 +1099,56 @@ const RELATED_UI = {
   de: { title: "Als Nächstes lesen", links: [["private-driver-cairo/", "Privatfahrer in Kairo"], ["prices/", "Alle Preise"], ["north-coast/", "Die Nordküste"], ["gallery/", "Fotogalerie"]] },
   it: { title: "Continua a leggere", links: [["private-driver-cairo/", "Autista privato al Cairo"], ["prices/", "Tutti i prezzi"], ["north-coast/", "La Costa Nord"], ["gallery/", "Galleria"]] }
 };
+/* article extras: short answer box, key facts, comparison table, tip, list, FAQ (all plain HTML + CSS, no script) */
+const POST_UI = {
+  ar: { answer: "الإجابة المختصرة", toc: "في المقال ده", faq: "أسئلة بتتسأل كتير", tip: "نصيحة" },
+  en: { answer: "Short answer", toc: "In this article", faq: "Questions people ask", tip: "Tip" },
+  fr: { answer: "En bref", toc: "Dans cet article", faq: "Questions fréquentes", tip: "Conseil" },
+  de: { answer: "Kurz gesagt", toc: "In diesem Artikel", faq: "Häufige Fragen", tip: "Tipp" },
+  it: { answer: "In breve", toc: "In questo articolo", faq: "Domande frequenti", tip: "Consiglio" }
+};
+const postWords = body => body.reduce((n, b) => n + JSON.stringify(b.slice(1)).split(/\s+/).length, 0);
+/* the small cover (-sm.webp, 360 px wide) is served to phones when it exists */
+const coverSm = cover => { try { const p = require("path"), f = p.join(__dirname, "..", cover.replace(/\.webp$/, "-sm.webp")); return /\.webp$/.test(cover) && require("fs").existsSync(f) ? cover.replace(/\.webp$/, "-sm.webp") : ""; } catch (e) { return ""; } };
 function renderPost(lang, c, post) {
-  const B = BLOG_UI[lang], set = c.settings, base = (set.site_url || "").replace(/\/$/, "");
-  const t = post.title[lang], ex = post.excerpt[lang];
-  const blocks = post.body[lang].map(b => {
-    if (b[0] === "h2") return '<h2>' + esc(b[1]) + '</h2>';
+  const B = BLOG_UI[lang], U = POST_UI[lang], set = c.settings, base = (set.site_url || "").replace(/\/$/, "");
+  const t = post.title[lang], ex = post.excerpt[lang], body = post.body[lang];
+  const h2s = body.filter(b => b[0] === "h2");
+  let hi = 0, faqLd = null;
+  const blocks = body.map(b => {
+    if (b[0] === "h2") return (hi === 0 ? '<!--TOC-->' : '') + '<h2 id="s' + (++hi) + '">' + esc(b[1]) + '</h2>';
     if (b[0] === "p") return '<p>' + esc(b[1]) + '</p>';
+    if (b[0] === "answer") return '<div class="bl-answer"><p class="bl-k">' + esc(U.answer) + '</p><p>' + esc(b[1]) + '</p></div>';
+    if (b[0] === "facts") return '<dl class="bl-facts">' + b[1].map(f => '<div><dt>' + esc(f[0]) + '</dt><dd>' + esc(f[1]) + '</dd></div>').join("") + '</dl>';
+    if (b[0] === "table") return '<div class="bl-tw"><table class="bl-table"><thead><tr>' + b[1].map(h => '<th scope="col">' + esc(h) + '</th>').join("") + '</tr></thead><tbody>' + b[2].map(row => '<tr>' + row.map((v, i) => i === 0 ? '<th scope="row">' + esc(v) + '</th>' : '<td data-l="' + esc(b[1][i]) + '">' + esc(v) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div>';
+    if (b[0] === "tip") return '<aside class="bl-tip"><p class="bl-k">' + esc(U.tip) + '</p><p>' + esc(b[1]) + '</p></aside>';
+    if (b[0] === "list") return '<ul class="bl-list">' + b[1].map(i => '<li>' + esc(i) + '</li>').join("") + '</ul>';
+    if (b[0] === "steps") return '<ol class="bl-steps">' + b[1].map(i => '<li>' + esc(i) + '</li>').join("") + '</ol>';
+    if (b[0] === "faq") { faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: b[1].map(q => ({ "@type": "Question", name: q[0], acceptedAnswer: { "@type": "Answer", text: q[1] } })) };
+      return '<h2 id="s-faq">' + esc(U.faq) + '</h2><div class="bl-faq">' + b[1].map(q => '<details><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>').join("") + '</div>'; }
     if (b[0] === "video") return '<figure class="bl-video"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="' + esc(b[1]) + '" controls playsinline preload="metadata"' + (post.video && post.video.poster ? ' poster="' + esc(post.video.poster) + '"' : '') + '></video></figure>';
-    if (b[0] === "img") { const w = b[3] || 900, h = b[4] || 1200; return '<figure class="bl-img"><img src="' + esc(b[1]) + '" alt="' + esc(b[2]) + '" loading="lazy" width="' + w + '" height="' + h + '"><figcaption>' + esc(b[2]) + '</figcaption></figure>'; }
+    if (b[0] === "img") { const w = b[3] || 900, h = b[4] || 1200; return '<figure class="bl-img"><img src="' + esc(b[1]) + '" alt="' + esc(b[2]) + '" loading="lazy" decoding="async" width="' + w + '" height="' + h + '"><figcaption>' + esc(b[2]) + '</figcaption></figure>'; }
+    if (b[0] === "link") { const m = /\/blog\/([^/]+)\/$/.exec(b[2]); if (m && !blogPosts(c, lang).some(p => p.slug === m[1])) return ''; /* link to an article that is not out yet: hidden until its date */ }
     if (b[0] === "link") return '<p class="bl-link"><a href="' + esc(b[2]) + '">' + esc(b[1]) + '</a></p>';
     if (b[0] === "cta") return '<p class="bl-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, B.cta) + '">' + ic("chat") + esc(b[1]) + '</a></p>';
     return '';
   }).join("");
-  const ld = { "@context": "https://schema.org", "@type": "Article", headline: t, description: ex, inLanguage: lang, datePublished: post.date, dateModified: post.date, image: base + post.cover, author: { "@type": "Person", name: "Ramadan Mamdouh Younis", alternateName: "Abu Khaled" }, publisher: { "@type": "Organization", name: set.brand_latin, url: base + "/" + lang + "/" }, mainEntityOfPage: base + "/" + lang + "/blog/" + post.slug + "/" };
-  const head = blogHead(lang, c, (post.seo_title && post.seo_title[lang] || t) + " | " + set.brand_latin, ex, "blog/" + post.slug + "/", '<meta property="og:type" content="article"><meta property="og:image" content="' + esc(base + post.cover) + '"><script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script>');
+  /* a table of contents when the article has 4 sections or more (jump links, no script) */
+  const hasFaq = body.some(b => b[0] === "faq");
+  const toc = h2s.length >= 4 ? '<nav class="bl-toc" aria-label="' + esc(U.toc) + '"><p class="bl-k">' + esc(U.toc) + '</p><ol>' + h2s.map((h, i) => '<li><a href="#s' + (i + 1) + '">' + esc(h[1]) + '</a></li>').join("") + (hasFaq ? '<li><a href="#s-faq">' + esc(U.faq) + '</a></li>' : '') + '</ol></nav>' : '';
+  const mins = Math.max(2, Math.round(postWords(body) / 220));
+  const sm = coverSm(post.cover);
+  const ld = { "@context": "https://schema.org", "@type": "Article", headline: t, description: ex, inLanguage: lang, datePublished: post.date, dateModified: post.updated || post.date, image: base + post.cover, author: { "@type": "Person", name: "Ramadan Mamdouh Younis", alternateName: "Abu Khaled" }, publisher: { "@type": "Organization", name: set.brand_latin, url: base + "/" + lang + "/" }, mainEntityOfPage: base + "/" + lang + "/blog/" + post.slug + "/" };
+  const ldTags = '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script>' + (faqLd ? '<script type="application/ld+json">' + JSON.stringify(faqLd).replace(/</g, "\\u003c") + '</script>' : '');
+  const wd = /^\/media\/blog\//.test(post.cover) ? [480, 720] : [360, 800]; /* blog covers are 3:2 crops made for the article (480 and 720 px wide) */
+  const srcset = sm ? esc(sm) + ' ' + wd[0] + 'w, ' + esc(post.cover) + ' ' + wd[1] + 'w' : '';
+  const preload = sm ? '<link rel="preload" as="image" href="' + esc(post.cover) + '" imagesrcset="' + srcset + '" imagesizes="(max-width: 600px) 100vw, 920px" fetchpriority="high">' : '';
+  const head = blogHead(lang, c, (post.seo_title && post.seo_title[lang] || t) + " | " + set.brand_latin, ex, "blog/" + post.slug + "/", '<meta property="og:type" content="article"><meta property="og:image" content="' + esc(base + post.cover) + '">' + preload + ldTags);
+  const img = '<img src="' + esc(post.cover) + '"' + (sm ? ' srcset="' + srcset + '" sizes="(max-width: 600px) 100vw, 920px"' : '') + ' alt="' + esc(post.cover_alt[lang]) + '" width="720" height="480" fetchpriority="high" decoding="async">';
   return head + '<div id="site" class="' + (lang === "ar" ? "ar" : "lt") + ' page-guide">' + blogHeader(lang, c)
-    + '<article class="bl-post"><header class="bl-top"><div class="wrap"><p class="bl-back"><a href="/' + lang + '/blog/">← ' + esc(B.back) + '</a></p><p class="eyebrow">' + esc(B.name) + ' · <time>' + esc(post.date) + '</time></p><h1>' + esc(t) + '</h1><p class="sub">' + esc(ex) + '</p></div></header>'
-    + '<figure class="bl-cover"><img src="' + esc(post.cover) + '" alt="' + esc(post.cover_alt[lang]) + '" width="720" height="480" fetchpriority="high"></figure>'
-    + '<div class="wrap bl-body">' + blocks + '</div>'
+    + '<article class="bl-post"><header class="bl-top"><div class="wrap"><p class="bl-back"><a href="/' + lang + '/blog/">← ' + esc(B.back) + '</a></p><p class="eyebrow">' + esc(B.name) + ' · <time datetime="' + esc(post.date) + '">' + esc(post.date) + '</time> · ' + mins + ' ' + esc(B.min) + '</p><h1>' + esc(t) + '</h1><p class="sub">' + esc(ex) + '</p></div></header>'
+    + '<figure class="bl-cover">' + img + '</figure>'
+    + '<div class="wrap bl-body">' + blocks.replace('<!--TOC-->', toc) + '</div>'
     + '<div class="wrap bl-related"><h2 class="svc-h">' + esc(RELATED_UI[lang].title) + '</h2><ul>' + RELATED_UI[lang].links.map(l => '<li><a href="/' + lang + '/' + l[0] + '">' + esc(l[1]) + '</a></li>').join("") + '</ul></div></article>'
     + blogFoot(lang, c) + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
