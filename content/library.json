@@ -2031,6 +2031,21 @@
       "strip": false
     },
     {
+      "slug": "place-cfc-waterfall-fountains",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/waterfall-fountains.webp",
+      "full": "/media/cairo-festival-city/waterfall-fountains-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · نافورات البحيرة والشلال جنب المطاعم، والمدرج ورا",
+        "en": "Cairo Festival City Mall · The lagoon fountains and the waterfall by the restaurants, with the amphitheatre behind",
+        "fr": "Cairo Festival City Mall · Les jets d'eau du bassin et la cascade près des restaurants, avec l'amphithéâtre derrière",
+        "de": "Cairo Festival City Mall · Die Wasserspiele im See und der Wasserfall bei den Restaurants, dahinter das Amphitheater",
+        "it": "Cairo Festival City Mall · I giochi d'acqua del laghetto e la cascata vicino ai ristoranti, con l'anfiteatro dietro"
+      },
+      "strip": false
+    },
+    {
       "slug": "place-cfc-amphitheatre",
       "category": "malls",
       "place": "cairo-festival-city",
