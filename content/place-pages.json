@@ -7567,7 +7567,7 @@
       "slug": "cairo-festival-city",
       "match": "Cairo Festival City",
       "type": "shopping",
-      "image": "/media/place-cairo-festival-city.webp",
+      "image": "/media/cairo-festival-city/main.webp",
       "official": "",
       "maps": "Cairo Festival City Mall",
       "near": [
@@ -7609,7 +7609,7 @@
             "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
-        "imageAlt": "رسم فني توضيحي لـكايرو فستيفال سيتي مول (صورة مؤقتة لحد ما نصوّره بنفسنا)"
+        "imageAlt": "نافورات البحيرة والشلال والمدرج في كايرو فستيفال سيتي مول"
       },
       "en": {
         "name": "Cairo Festival City Mall",
@@ -7645,7 +7645,7 @@
             "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
-        "imageAlt": "Artistic illustration of Cairo Festival City Mall (temporary, until we photograph it ourselves)"
+        "imageAlt": "Lagoon fountains, waterfall and amphitheatre at Cairo Festival City Mall"
       },
       "fr": {
         "name": "Cairo Festival City Mall",
@@ -7675,7 +7675,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Illustration artistique de « Cairo Festival City Mall » (image provisoire, en attendant de le photographier nous-mêmes)"
+        "imageAlt": "Jets d'eau, cascade et amphithéâtre à Cairo Festival City Mall"
       },
       "de": {
         "name": "Cairo Festival City Mall",
@@ -7705,7 +7705,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Künstlerische Illustration: Cairo Festival City Mall (vorläufiges Bild, bis wir es selbst fotografieren)"
+        "imageAlt": "Wasserspiele, Wasserfall und Amphitheater in der Cairo Festival City Mall"
       },
       "it": {
         "name": "Cairo Festival City Mall",
@@ -7735,16 +7735,113 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Illustrazione artistica di «Cairo Festival City Mall» (immagine provvisoria, finché non lo fotograferemo noi)"
+        "imageAlt": "Giochi d'acqua, cascata e anfiteatro al Cairo Festival City Mall"
       },
-      "imageTall": false,
-      "imageAi": true,
-      "card": "/media/place-cairo-festival-city-card.webp",
+      "imageTall": true,
+      "card": "/media/cairo-festival-city/card.webp",
       "geo": [
         30.0288,
         31.4077
       ],
-      "zone": "newcairo"
+      "zone": "newcairo",
+      "gallery": [
+        {
+          "src": "/media/cairo-festival-city/fountains-tree.webp",
+          "ar": "النافورة والمدرج المفتوح في كايرو فستيفال سيتي، وشجرة الكريسماس فوق",
+          "en": "The fountains and open-air amphitheatre at Cairo Festival City, with the Christmas tree at the top",
+          "fr": "Les fontaines et l'amphithéâtre en plein air de Cairo Festival City, avec le sapin de Noël en haut",
+          "de": "Die Springbrunnen und das Freilufttheater in Cairo Festival City, oben der Weihnachtsbaum",
+          "it": "Le fontane e l'anfiteatro all'aperto di Cairo Festival City, con l'albero di Natale in alto"
+        },
+        {
+          "src": "/media/cairo-festival-city/tree-golden.webp",
+          "ar": "شجرة الكريسماس والمدرج والنافورة في نور العصر",
+          "en": "The Christmas tree, amphitheatre and fountain in the late-afternoon light",
+          "fr": "Le sapin de Noël, l'amphithéâtre et la fontaine dans la lumière de fin d'après-midi",
+          "de": "Weihnachtsbaum, Amphitheater und Brunnen im Licht des späten Nachmittags",
+          "it": "L'albero di Natale, l'anfiteatro e la fontana nella luce del tardo pomeriggio"
+        },
+        {
+          "src": "/media/cairo-festival-city/amphitheatre.webp",
+          "ar": "المدرج الحجري حوالين البحيرة والنافورة",
+          "en": "The stone amphitheatre steps around the lake and fountain",
+          "fr": "Les gradins en pierre autour du bassin et de la fontaine",
+          "de": "Die steinernen Stufen des Amphitheaters rund um See und Brunnen",
+          "it": "Le gradinate in pietra intorno al laghetto e alla fontana"
+        },
+        {
+          "src": "/media/cairo-festival-city/lagoon.webp",
+          "ar": "البحيرة الكبيرة والنخل في الساحة المفتوحة",
+          "en": "The big lagoon and palm trees in the open-air plaza",
+          "fr": "Le grand bassin et les palmiers sur la place en plein air",
+          "de": "Der große See und die Palmen auf dem Platz unter freiem Himmel",
+          "it": "Il grande laghetto e le palme nella piazza all'aperto"
+        },
+        {
+          "src": "/media/cairo-festival-city/terraces.webp",
+          "ar": "مطاعم بتراسات مطلة على البحيرة",
+          "en": "Restaurants with terraces looking over the lagoon",
+          "fr": "Des restaurants avec terrasses donnant sur le bassin",
+          "de": "Restaurants mit Terrassen über dem See",
+          "it": "Ristoranti con terrazze affacciate sul laghetto"
+        },
+        {
+          "src": "/media/cairo-festival-city/plaza-palms.webp",
+          "ar": "الساحة والنخل والبحيرة من فوق",
+          "en": "The plaza, palms and lagoon seen from above",
+          "fr": "La place, les palmiers et le bassin vus d'en haut",
+          "de": "Platz, Palmen und See von oben",
+          "it": "La piazza, le palme e il laghetto visti dall'alto"
+        },
+        {
+          "src": "/media/cairo-festival-city/plaza-view.webp",
+          "ar": "منظر عام للساحة المفتوحة وقت العصر",
+          "en": "A wide view of the open-air plaza in the afternoon",
+          "fr": "Vue d'ensemble de la place en plein air l'après-midi",
+          "de": "Blick über den offenen Platz am Nachmittag",
+          "it": "Vista della piazza all'aperto nel pomeriggio"
+        },
+        {
+          "src": "/media/cairo-festival-city/costa-terrace.webp",
+          "ar": "كافيه بتراس تحت الشمسيات جنب البحيرة",
+          "en": "A café terrace under umbrellas next to the lagoon",
+          "fr": "Une terrasse de café sous les parasols près du bassin",
+          "de": "Eine Café-Terrasse unter Sonnenschirmen am See",
+          "it": "Una terrazza di caffè sotto gli ombrelloni accanto al laghetto"
+        },
+        {
+          "src": "/media/cairo-festival-city/starbucks-street.webp",
+          "ar": "شارع المحلات المفتوح وكافيهاته",
+          "en": "The open-air shopping street and its cafés",
+          "fr": "La rue commerçante en plein air et ses cafés",
+          "de": "Die offene Einkaufsstraße mit ihren Cafés",
+          "it": "La via dello shopping all'aperto e i suoi caffè"
+        },
+        {
+          "src": "/media/cairo-festival-city/kids-train.webp",
+          "ar": "قطر الأطفال اللي بيلف في ممرات المول",
+          "en": "The kids' train that rides around the mall walkways",
+          "fr": "Le petit train pour enfants qui circule dans les allées",
+          "de": "Die Kinderbahn, die durch die Wege der Mall fährt",
+          "it": "Il trenino per bambini che gira per i viali del centro"
+        },
+        {
+          "src": "/media/cairo-festival-city/train-walkway.webp",
+          "ar": "عربيات قطر الأطفال الملونة في الممشى",
+          "en": "The colourful carriages of the kids' train on the walkway",
+          "fr": "Les wagons colorés du petit train dans l'allée",
+          "de": "Die bunten Wagen der Kinderbahn auf dem Gehweg",
+          "it": "I vagoni colorati del trenino lungo il viale"
+        },
+        {
+          "src": "/media/cairo-festival-city/train-street.webp",
+          "ar": "قطر الأطفال في شارع المحلات المفتوح",
+          "en": "The kids' train on the open-air shopping street",
+          "fr": "Le petit train dans la rue commerçante en plein air",
+          "de": "Die Kinderbahn in der offenen Einkaufsstraße",
+          "it": "Il trenino nella via dello shopping all'aperto"
+        }
+      ]
     },
     {
       "slug": "city-stars",
