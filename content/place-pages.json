@@ -5444,7 +5444,7 @@
             "لأ. مطار سفنكس مطار تاني في غرب الجيزة، والمسافة بين المطارين حوالي 50 كم. بص على كود المطار في تذكرتك: CAI لمطار القاهرة وSPX لمطار سفنكس."
           ]
         ],
-        "imageAlt": "رسم توضيحي لمطار القاهرة الدولي (صورة مؤقتة لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـمطار القاهرة الدولي (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Cairo International Airport",
@@ -5479,7 +5479,7 @@
             "No. Sphinx Airport is a different airport in west Giza, about 50 km away. Check the airport code on your ticket: CAI for Cairo, SPX for Sphinx."
           ]
         ],
-        "imageAlt": "Illustration of Cairo International Airport (temporary, until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Cairo International Airport (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Aéroport international du Caire",
@@ -5514,7 +5514,7 @@
             "Non. L'aéroport Sphinx est un autre aéroport, à l'ouest de Gizeh, à environ 50 km. Regardez le code sur votre billet : CAI pour Le Caire, SPX pour Sphinx."
           ]
         ],
-        "imageAlt": "Illustration de l'aéroport international du Caire (provisoire, en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Aéroport international du Caire » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Internationaler Flughafen Kairo",
@@ -5549,7 +5549,7 @@
             "Nein. Der Sphinx-Flughafen ist ein anderer Flughafen im Westen von Gizeh, etwa 50 km entfernt. Achten Sie auf den Code auf Ihrem Ticket: CAI für Kairo, SPX für Sphinx."
           ]
         ],
-        "imageAlt": "Illustration des Internationalen Flughafens Kairo (vorläufig, bis wir eigene Fotos haben)"
+        "imageAlt": "Künstlerische Illustration: Internationaler Flughafen Kairo (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Aeroporto internazionale del Cairo",
@@ -5584,7 +5584,7 @@
             "No. L'aeroporto Sphinx è un altro aeroporto, a ovest di Giza, a circa 50 km. Controlla il codice sul biglietto: CAI per il Cairo, SPX per Sphinx."
           ]
         ],
-        "imageAlt": "Illustrazione dell'aeroporto internazionale del Cairo (provvisoria, finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Aeroporto internazionale del Cairo» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -5639,7 +5639,7 @@
             "لأ. مطار القاهرة في مصر الجديدة شرق المدينة، والمسافة بين المطارين حوالي 50 كم."
           ]
         ],
-        "imageAlt": "رسم توضيحي لمطار سفنكس الدولي (صورة مؤقتة لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـمطار سفنكس الدولي (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Sphinx International Airport",
@@ -5673,7 +5673,7 @@
             "No. Cairo Airport is in Heliopolis, east of the city, about 50 km away."
           ]
         ],
-        "imageAlt": "Illustration of Sphinx International Airport (temporary, until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Sphinx International Airport (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Aéroport international Sphinx",
@@ -5707,7 +5707,7 @@
             "Non. L'aéroport du Caire est à Héliopolis, à l'est de la ville, à environ 50 km."
           ]
         ],
-        "imageAlt": "Illustration de l'aéroport international Sphinx (provisoire, en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Aéroport international Sphinx » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Internationaler Flughafen Sphinx",
@@ -5741,7 +5741,7 @@
             "Nein. Der Flughafen Kairo liegt in Heliopolis im Osten der Stadt, etwa 50 km entfernt."
           ]
         ],
-        "imageAlt": "Illustration des Internationalen Flughafens Sphinx (vorläufig, bis wir eigene Fotos haben)"
+        "imageAlt": "Künstlerische Illustration: Internationaler Flughafen Sphinx (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Aeroporto internazionale Sphinx",
@@ -5775,7 +5775,7 @@
             "No. L'aeroporto del Cairo è a Heliopolis, a est della città, a circa 50 km."
           ]
         ],
-        "imageAlt": "Illustrazione dell'aeroporto internazionale Sphinx (provvisoria, finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Aeroporto internazionale Sphinx» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -5827,7 +5827,7 @@
             "لمنصة المشاهدة غالباً لأ. للمطعم اللي بيلف الأفضل تسأل قبلها."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لبرج القاهرة بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـبرج القاهرة (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Cairo Tower",
@@ -5858,7 +5858,7 @@
             "Usually not for the observation deck. For the revolving restaurant it is better to ask in advance."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Cairo Tower (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Cairo Tower (temporary, until we photograph it ourselves)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -5896,7 +5896,7 @@
             "En général non pour la plateforme. Pour le restaurant tournant, mieux vaut se renseigner à l'avance."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage de la tour du Caire (en attendant de la photographier nous-mêmes)"
+        "imageAlt": "Illustration artistique de « Tour du Caire » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Kairoer Fernsehturm (Cairo Tower)",
@@ -5927,7 +5927,7 @@
             "Für die Aussichtsplattform meist nicht. Für das Drehrestaurant fragen Sie besser vorher nach."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild vom Cairo Tower (bis wir ihn selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Kairoer Fernsehturm (Cairo Tower) (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Torre del Cairo",
@@ -5958,7 +5958,7 @@
             "Di solito no per la terrazza. Per il ristorante girevole meglio chiedere prima."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage della Torre del Cairo (finché non la fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Torre del Cairo» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "top": true,
       "zone": "downtown"
@@ -6004,7 +6004,7 @@
             "التصوير جوه الكنايس غالباً مسموح بس من غير إزعاج للصلاة. احترم أي لافتة بتقول غير كده."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لكنيسة القديس سمعان الخراز بشعار رحلة القاهرة (لحد ما نصوّرها بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـكنيسة القديس سمعان الخراز (كنيسة المغارة) (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Cave Church of Saint Simon the Tanner",
@@ -6035,7 +6035,7 @@
             "Photos inside the churches are usually fine as long as you do not disturb prayers. Respect any sign that says otherwise."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for the Cave Church of Saint Simon (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Cave Church of Saint Simon the Tanner (temporary, until we photograph it ourselves)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -6073,7 +6073,7 @@
             "En général oui dans les églises, sans déranger la prière. Respectez toute indication contraire."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage de l'église troglodyte Saint-Simon (en attendant de la photographier nous-mêmes)"
+        "imageAlt": "Illustration artistique de « Église troglodyte Saint-Simon-le-Tanneur » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Höhlenkirche des heiligen Simon des Gerbers",
@@ -6104,7 +6104,7 @@
             "In den Kirchen meist ja, solange Sie das Gebet nicht stören. Beachten Sie anderslautende Schilder."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild der Höhlenkirche des heiligen Simon (bis wir sie selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Höhlenkirche des heiligen Simon des Gerbers (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Chiesa rupestre di San Simone il Conciatore",
@@ -6135,7 +6135,7 @@
             "Di solito sì nelle chiese, senza disturbare la preghiera. Rispettate eventuali cartelli contrari."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage della chiesa rupestre di San Simone (finché non la fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Chiesa rupestre di San Simone il Conciatore» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "zone": "islamic"
     },
@@ -6180,7 +6180,7 @@
             "لازق في جامع ابن طولون، وقريب من مسجد السلطان حسن والقلعة."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لمتحف جاير أندرسون بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـمتحف جاير أندرسون (بيت الكريتلية) (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Gayer-Anderson Museum (Bayt al-Kritliyya)",
@@ -6211,7 +6211,7 @@
             "It adjoins Ibn Tulun Mosque and is close to Sultan Hassan Mosque and the Citadel."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for the Gayer-Anderson Museum (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Gayer-Anderson Museum (Bayt al-Kritliyya) (temporary, until we photograph it ourselves)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -6249,7 +6249,7 @@
             "Il touche la mosquée Ibn Touloun et se trouve près de la mosquée du sultan Hassan et de la Citadelle."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage du musée Gayer-Anderson (en attendant de le photographier nous-mêmes)"
+        "imageAlt": "Illustration artistique de « Musée Gayer-Anderson (Bayt al-Kritliyya) » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Gayer-Anderson-Museum (Bayt al-Kritliyya)",
@@ -6280,7 +6280,7 @@
             "Es grenzt an die Ibn-Tulun-Moschee, nahe Sultan-Hassan-Moschee und Zitadelle."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild des Gayer-Anderson-Museums (bis wir es selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Gayer-Anderson-Museum (Bayt al-Kritliyya) (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Museo Gayer-Anderson (Bayt al-Kritliyya)",
@@ -6311,7 +6311,7 @@
             "Confina con la moschea di Ibn Tulun ed è vicino alla moschea del sultano Hassan e alla Cittadella."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage del Museo Gayer-Anderson (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Museo Gayer-Anderson (Bayt al-Kritliyya)» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "zone": "islamic"
     },
@@ -6534,7 +6534,7 @@
             "لأ، خطوات في نفس المنطقة."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لكنيسة أبو سرجة بشعار رحلة القاهرة (لحد ما نصوّرها بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـكنيسة أبو سرجة (القديسين سرجيوس وواخس) (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Abu Serga Church (Saints Sergius and Bacchus)",
@@ -6565,7 +6565,7 @@
             "No, just a few minutes' walk in the same area."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Abu Serga Church (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Abu Serga Church (Saints Sergius and Bacchus) (temporary, until we photograph it ourselves)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -6603,7 +6603,7 @@
             "Non, à quelques minutes à pied dans le même quartier."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage de l'église Abu Serga (en attendant de la photographier nous-mêmes)"
+        "imageAlt": "Illustration artistique de « Église Abu Serga (Saints-Serge-et-Bacchus) » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Kirche Abu Serga (Sergius und Bacchus)",
@@ -6634,7 +6634,7 @@
             "Nein, nur wenige Gehminuten im selben Viertel."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild der Kirche Abu Serga (bis wir sie selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Kirche Abu Serga (Sergius und Bacchus) (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Chiesa di Abu Serga (Santi Sergio e Bacco)",
@@ -6665,7 +6665,7 @@
             "No, pochi minuti a piedi nella stessa zona."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage della chiesa di Abu Serga (finché non la fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Chiesa di Abu Serga (Santi Sergio e Bacco)» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "zone": "oldcairo"
     },
@@ -6683,6 +6683,8 @@
       ],
       "ar": {
         "name": "مقياس النيل بالروضة",
+        "seoTitle": "جزيرة الروضة: مقياس النيل وإيه اللي تشوفه هناك",
+        "seoDesc": "جزيرة الروضة في نص النيل بالقاهرة، وفي طرفها الجنوبي مقياس النيل اللي اتبنى سنة 861. إيه اللي تشوفه، مدة الزيارة، نصايح، وأماكن قريبة.",
         "area": "الطرف الجنوبي لجزيرة الروضة",
         "duration": "حوالي نص ساعة",
         "intro": [
@@ -6702,6 +6704,10 @@
         ],
         "faq": [
           [
+            "جزيرة الروضة فين؟",
+            "جزيرة في النيل في نص القاهرة، قصاد مصر القديمة. قصر المنيل في الجزء الشمالي منها، ومقياس النيل وقصر المانسترلي في طرفها الجنوبي."
+          ],
+          [
             "كانوا بيستخدموه في إيه؟",
             "لقياس ارتفاع فيضان النيل كل سنة، وعلى أساسه بيستعدوا للفيضان ويحددوا الضرايب على الأرض الزراعية."
           ],
@@ -6710,10 +6716,12 @@
             "في جزيرة الروضة، قريب من قصر المنيل ومن مصر القديمة على الضفة التانية."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لمقياس النيل بالروضة بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـمقياس النيل بالروضة (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Roda Island Nilometer",
+        "seoTitle": "Roda Island, Cairo: the Nilometer, what to see and tips",
+        "seoDesc": "Roda Island sits in the Nile in central Cairo. At its southern tip is the Nilometer, built in 861 AD. What to see, how long to stay, tips and what is nearby.",
         "area": "Southern tip of Roda Island",
         "duration": "About 30 minutes",
         "intro": [
@@ -6733,6 +6741,10 @@
         ],
         "faq": [
           [
+            "What is Roda Island?",
+            "An island in the Nile in central Cairo, across the river from Old Cairo. Manial Palace is in its northern part, and the Nilometer and the Manasterly Palace are at its southern tip."
+          ],
+          [
             "What was it used for?",
             "To measure the height of the Nile flood each year, so people could prepare for it and set taxes on farmland."
           ],
@@ -6741,7 +6753,7 @@
             "It is on Roda Island, near Manial Palace and across the river from Old Cairo."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for the Roda Island Nilometer (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Roda Island Nilometer (temporary, until we photograph it ourselves)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -6779,7 +6791,7 @@
             "Il est sur l'île de Roda, près du palais de Manial, en face du Vieux Caire."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage du nilomètre de Roda (en attendant de le photographier nous-mêmes)"
+        "imageAlt": "Illustration artistique de « Nilomètre de l'île de Roda » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Nilometer auf der Insel Roda",
@@ -6810,7 +6822,7 @@
             "Es liegt auf der Insel Roda, nahe dem Manial-Palast und gegenüber von Alt-Kairo."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild des Nilometers auf Roda (bis wir es selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Nilometer auf der Insel Roda (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Nilometro dell'isola di Roda",
@@ -6841,7 +6853,7 @@
             "Si trova sull'isola di Roda, vicino al Palazzo Manial e di fronte alla Cairo vecchia."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage del Nilometro di Roda (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Nilometro dell'isola di Roda» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "zone": "downtown"
     },
@@ -6886,7 +6898,7 @@
             "أيوه، الممشى سهل والأطفال بيحبوا الحفريات، بس الحر في الصيف شديد."
           ]
         ],
-        "imageAlt": "صورة مؤقتة للفيوم ووادي الحيتان بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـالفيوم ووادي الحيتان (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Fayoum & Wadi El Hitan (Whale Valley)",
@@ -6917,7 +6929,7 @@
             "Yes, the trail is easy and kids love the fossils, but summer heat is strong."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Fayoum and Wadi El Hitan (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Fayoum & Wadi El Hitan (Whale Valley) (temporary, until we photograph it ourselves)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -6955,7 +6967,7 @@
             "Oui, le sentier est facile et les enfants adorent les fossiles, mais la chaleur d'été est forte."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage du Fayoum et de Wadi El Hitan (en attendant de le photographier nous-mêmes)"
+        "imageAlt": "Illustration artistique de « Le Fayoum et Wadi El Hitan (vallée des Baleines) » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Fayum und Wadi al-Hitan (Tal der Wale)",
@@ -6986,7 +6998,7 @@
             "Ja, der Pfad ist leicht und Kinder lieben die Fossilien, aber im Sommer ist es sehr heiß."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild von Fayum und Wadi al-Hitan (bis wir es selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Fayum und Wadi al-Hitan (Tal der Wale) (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Fayyum e Wadi El Hitan (Valle delle Balene)",
@@ -7017,7 +7029,7 @@
             "Sì, il sentiero è facile e i bambini adorano i fossili, ma d'estate fa molto caldo."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage del Fayyum e di Wadi El Hitan (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Fayyum e Wadi El Hitan (Valle delle Balene)» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "zone": "outside"
     },
@@ -7062,7 +7074,7 @@
             "أيوه، الوادي على نفس الطريق، وممكن تقف في دير أو اتنين وتكمل."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لأديرة وادي النطرون بشعار رحلة القاهرة (لحد ما نصوّرها بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـأديرة وادي النطرون (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Wadi El Natrun Monasteries",
@@ -7093,7 +7105,7 @@
             "Yes, the valley is on the same road, so you can visit one or two monasteries and continue."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for the Wadi El Natrun monasteries (until we photograph them ourselves)"
+        "imageAlt": "Artistic illustration of Wadi El Natrun Monasteries (temporary, until we photograph it ourselves)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -7131,7 +7143,7 @@
             "Oui, la vallée est sur la même route : on peut visiter un ou deux monastères et continuer."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage des monastères du Wadi Natroun (en attendant de les photographier nous-mêmes)"
+        "imageAlt": "Illustration artistique de « Monastères du Wadi Natroun » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Klöster im Wadi Natrun",
@@ -7162,7 +7174,7 @@
             "Ja, das Tal liegt an derselben Straße; Sie können ein oder zwei Klöster besuchen und weiterfahren."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild der Klöster im Wadi Natrun (bis wir sie selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Klöster im Wadi Natrun (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Monasteri del Wadi Natrun",
@@ -7193,7 +7205,7 @@
             "Sì, la valle è sulla stessa strada: potete visitare uno o due monasteri e proseguire."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage dei monasteri del Wadi Natrun (finché non li fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Monasteri del Wadi Natrun» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "zone": "outside"
     },
@@ -7237,7 +7249,7 @@
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـمول مصر بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـمول مصر (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Mall of Egypt",
@@ -7267,7 +7279,7 @@
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Mall of Egypt (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Mall of Egypt (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Mall of Egypt",
@@ -7297,7 +7309,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Mall of Egypt (en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Mall of Egypt » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Mall of Egypt",
@@ -7327,7 +7339,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Mall of Egypt (bis wir selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Mall of Egypt (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Mall of Egypt",
@@ -7357,7 +7369,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Mall of Egypt (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Mall of Egypt» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -7382,6 +7394,8 @@
       ],
       "ar": {
         "name": "مول العرب",
+        "seoTitle": "مول العرب 6 أكتوبر: محلات وسينما ومطاعم",
+        "seoDesc": "مول العرب في مدينة 6 أكتوبر من أكبر مولات غرب القاهرة. فيه إيه، تقعد قد إيه، نصايح، ومولات قريبة منه.",
         "area": "6 أكتوبر",
         "duration": "من ساعتين لـ4 ساعات",
         "intro": [
@@ -7406,12 +7420,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـمول العرب بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـمول العرب (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Mall of Arabia",
+        "seoTitle": "Mall of Arabia, 6th of October: shops, cinema and restaurants",
+        "seoDesc": "Mall of Arabia in 6th of October City is one of the largest malls in west Cairo. What is inside, how long to stay, tips and malls nearby.",
         "area": "6th of October",
         "duration": "2 to 4 hours",
         "intro": [
@@ -7436,9 +7456,13 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Mall of Arabia (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Mall of Arabia (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Mall of Arabia",
@@ -7468,7 +7492,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Mall of Arabia (en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Mall of Arabia » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Mall of Arabia",
@@ -7498,7 +7522,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Mall of Arabia (bis wir selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Mall of Arabia (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Mall of Arabia",
@@ -7528,7 +7552,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Mall of Arabia (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Mall of Arabia» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -7543,7 +7567,7 @@
       "slug": "cairo-festival-city",
       "match": "Cairo Festival City",
       "type": "shopping",
-      "image": "/media/place-cairo-festival-city.webp",
+      "image": "/media/cairo-festival-city/main.webp",
       "official": "",
       "maps": "Cairo Festival City Mall",
       "near": [
@@ -7553,6 +7577,8 @@
       ],
       "ar": {
         "name": "كايرو فستيفال سيتي مول",
+        "seoTitle": "كايرو فستيفال سيتي مول التجمع: ايكيا وسينما ومطاعم",
+        "seoDesc": "كايرو فستيفال سيتي مول على الطريق الدائري في التجمع، فيه ماركات عالمية وايكيا وسينما ومطاعم في الهوا الطلق. تقعد قد إيه ونصايح.",
         "area": "الطريق الدائري، القاهرة الجديدة (التجمع)",
         "duration": "من ساعتين لـ4 ساعات",
         "intro": [
@@ -7577,12 +7603,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـكايرو فستيفال سيتي مول بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "نافورات البحيرة والشلال والمدرج في كايرو فستيفال سيتي مول"
       },
       "en": {
         "name": "Cairo Festival City Mall",
+        "seoTitle": "Cairo Festival City Mall, New Cairo: IKEA, cinema, restaurants",
+        "seoDesc": "Cairo Festival City Mall is on the Ring Road in New Cairo, with international brands, IKEA, a cinema and open-air restaurants. How long to stay and tips.",
         "area": "Ring Road, New Cairo",
         "duration": "2 to 4 hours",
         "intro": [
@@ -7607,9 +7639,13 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Cairo Festival City Mall (until we photograph it ourselves)"
+        "imageAlt": "Lagoon fountains, waterfall and amphitheatre at Cairo Festival City Mall"
       },
       "fr": {
         "name": "Cairo Festival City Mall",
@@ -7639,7 +7675,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Cairo Festival City Mall (en attendant nos propres photos)"
+        "imageAlt": "Jets d'eau, cascade et amphithéâtre à Cairo Festival City Mall"
       },
       "de": {
         "name": "Cairo Festival City Mall",
@@ -7669,7 +7705,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Cairo Festival City Mall (bis wir selbst fotografieren)"
+        "imageAlt": "Wasserspiele, Wasserfall und Amphitheater in der Cairo Festival City Mall"
       },
       "it": {
         "name": "Cairo Festival City Mall",
@@ -7699,16 +7735,113 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Cairo Festival City Mall (finché non lo fotografiamo noi)"
+        "imageAlt": "Giochi d'acqua, cascata e anfiteatro al Cairo Festival City Mall"
       },
-      "imageTall": false,
-      "imageAi": true,
-      "card": "/media/place-cairo-festival-city-card.webp",
+      "imageTall": true,
+      "card": "/media/cairo-festival-city/card.webp",
       "geo": [
         30.0288,
         31.4077
       ],
-      "zone": "newcairo"
+      "zone": "newcairo",
+      "gallery": [
+        {
+          "src": "/media/cairo-festival-city/fountains-tree.webp",
+          "ar": "النافورة والمدرج المفتوح في كايرو فستيفال سيتي، وشجرة الكريسماس فوق",
+          "en": "The fountains and open-air amphitheatre at Cairo Festival City, with the Christmas tree at the top",
+          "fr": "Les fontaines et l'amphithéâtre en plein air de Cairo Festival City, avec le sapin de Noël en haut",
+          "de": "Die Springbrunnen und das Freilufttheater in Cairo Festival City, oben der Weihnachtsbaum",
+          "it": "Le fontane e l'anfiteatro all'aperto di Cairo Festival City, con l'albero di Natale in alto"
+        },
+        {
+          "src": "/media/cairo-festival-city/tree-golden.webp",
+          "ar": "شجرة الكريسماس والمدرج والنافورة في نور العصر",
+          "en": "The Christmas tree, amphitheatre and fountain in the late-afternoon light",
+          "fr": "Le sapin de Noël, l'amphithéâtre et la fontaine dans la lumière de fin d'après-midi",
+          "de": "Weihnachtsbaum, Amphitheater und Brunnen im Licht des späten Nachmittags",
+          "it": "L'albero di Natale, l'anfiteatro e la fontana nella luce del tardo pomeriggio"
+        },
+        {
+          "src": "/media/cairo-festival-city/amphitheatre.webp",
+          "ar": "المدرج الحجري حوالين البحيرة والنافورة",
+          "en": "The stone amphitheatre steps around the lake and fountain",
+          "fr": "Les gradins en pierre autour du bassin et de la fontaine",
+          "de": "Die steinernen Stufen des Amphitheaters rund um See und Brunnen",
+          "it": "Le gradinate in pietra intorno al laghetto e alla fontana"
+        },
+        {
+          "src": "/media/cairo-festival-city/lagoon.webp",
+          "ar": "البحيرة الكبيرة والنخل في الساحة المفتوحة",
+          "en": "The big lagoon and palm trees in the open-air plaza",
+          "fr": "Le grand bassin et les palmiers sur la place en plein air",
+          "de": "Der große See und die Palmen auf dem Platz unter freiem Himmel",
+          "it": "Il grande laghetto e le palme nella piazza all'aperto"
+        },
+        {
+          "src": "/media/cairo-festival-city/terraces.webp",
+          "ar": "مطاعم بتراسات مطلة على البحيرة",
+          "en": "Restaurants with terraces looking over the lagoon",
+          "fr": "Des restaurants avec terrasses donnant sur le bassin",
+          "de": "Restaurants mit Terrassen über dem See",
+          "it": "Ristoranti con terrazze affacciate sul laghetto"
+        },
+        {
+          "src": "/media/cairo-festival-city/plaza-palms.webp",
+          "ar": "الساحة والنخل والبحيرة من فوق",
+          "en": "The plaza, palms and lagoon seen from above",
+          "fr": "La place, les palmiers et le bassin vus d'en haut",
+          "de": "Platz, Palmen und See von oben",
+          "it": "La piazza, le palme e il laghetto visti dall'alto"
+        },
+        {
+          "src": "/media/cairo-festival-city/plaza-view.webp",
+          "ar": "منظر عام للساحة المفتوحة وقت العصر",
+          "en": "A wide view of the open-air plaza in the afternoon",
+          "fr": "Vue d'ensemble de la place en plein air l'après-midi",
+          "de": "Blick über den offenen Platz am Nachmittag",
+          "it": "Vista della piazza all'aperto nel pomeriggio"
+        },
+        {
+          "src": "/media/cairo-festival-city/costa-terrace.webp",
+          "ar": "كافيه بتراس تحت الشمسيات جنب البحيرة",
+          "en": "A café terrace under umbrellas next to the lagoon",
+          "fr": "Une terrasse de café sous les parasols près du bassin",
+          "de": "Eine Café-Terrasse unter Sonnenschirmen am See",
+          "it": "Una terrazza di caffè sotto gli ombrelloni accanto al laghetto"
+        },
+        {
+          "src": "/media/cairo-festival-city/starbucks-street.webp",
+          "ar": "شارع المحلات المفتوح وكافيهاته",
+          "en": "The open-air shopping street and its cafés",
+          "fr": "La rue commerçante en plein air et ses cafés",
+          "de": "Die offene Einkaufsstraße mit ihren Cafés",
+          "it": "La via dello shopping all'aperto e i suoi caffè"
+        },
+        {
+          "src": "/media/cairo-festival-city/kids-train.webp",
+          "ar": "قطر الأطفال اللي بيلف في ممرات المول",
+          "en": "The kids' train that rides around the mall walkways",
+          "fr": "Le petit train pour enfants qui circule dans les allées",
+          "de": "Die Kinderbahn, die durch die Wege der Mall fährt",
+          "it": "Il trenino per bambini che gira per i viali del centro"
+        },
+        {
+          "src": "/media/cairo-festival-city/train-walkway.webp",
+          "ar": "عربيات قطر الأطفال الملونة في الممشى",
+          "en": "The colourful carriages of the kids' train on the walkway",
+          "fr": "Les wagons colorés du petit train dans l'allée",
+          "de": "Die bunten Wagen der Kinderbahn auf dem Gehweg",
+          "it": "I vagoni colorati del trenino lungo il viale"
+        },
+        {
+          "src": "/media/cairo-festival-city/train-street.webp",
+          "ar": "قطر الأطفال في شارع المحلات المفتوح",
+          "en": "The kids' train on the open-air shopping street",
+          "fr": "Le petit train dans la rue commerçante en plein air",
+          "de": "Die Kinderbahn in der offenen Einkaufsstraße",
+          "it": "Il trenino nella via dello shopping all'aperto"
+        }
+      ]
     },
     {
       "slug": "city-stars",
@@ -7724,6 +7857,8 @@
       ],
       "ar": {
         "name": "سيتي ستارز",
+        "seoTitle": "سيتي ستارز مدينة نصر: محلات وسينما ومطاعم",
+        "seoDesc": "سيتي ستارز من أكبر مولات القاهرة، في مدينة نصر جنب مصر الجديدة. فيه إيه، تقعد قد إيه، نصايح، وأماكن قريبة.",
         "area": "مدينة نصر، جنب مصر الجديدة",
         "duration": "من ساعتين لـ4 ساعات",
         "intro": [
@@ -7748,12 +7883,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
         "imageAlt": "مدخل ستارز سنتر في سيتي ستارز، مدينة نصر"
       },
       "en": {
         "name": "Citystars",
+        "seoTitle": "Citystars Mall, Nasr City: shops, cinema and restaurants",
+        "seoDesc": "Citystars is one of the biggest malls in Cairo, in Nasr City next to Heliopolis. What is inside, how long to stay, tips and places nearby.",
         "area": "Nasr City, next to Heliopolis",
         "duration": "2 to 4 hours",
         "intro": [
@@ -7778,6 +7919,10 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
         "imageAlt": "The Stars Centre entrance at Citystars, Nasr City"
@@ -7904,6 +8049,8 @@
       ],
       "ar": {
         "name": "داون تاون مول",
+        "seoTitle": "داون تاون مول التجمع: مطاعم وكافيهات ومحلات",
+        "seoDesc": "داون تاون مول مفتوح في شارع التسعين بالتجمع الخامس، ومعروف بالمطاعم والكافيهات. تقعد قد إيه، نصايح، ومولات قريبة.",
         "area": "شارع التسعين، التجمع الخامس",
         "duration": "من ساعة لـ3 ساعات",
         "intro": [
@@ -7928,12 +8075,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـداون تاون مول بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـداون تاون مول (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Downtown Katameya",
+        "seoTitle": "Downtown Katameya Mall, New Cairo: restaurants, cafés and shops",
+        "seoDesc": "Downtown Katameya is an open-air mall on 90th Street in the Fifth Settlement, known for its restaurants and cafés. How long to stay, tips and malls nearby.",
         "area": "90th Street, Fifth Settlement",
         "duration": "1 to 3 hours",
         "intro": [
@@ -7958,9 +8111,13 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Downtown Katameya (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Downtown Katameya (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Downtown Katameya",
@@ -7990,7 +8147,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Downtown Katameya (en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Downtown Katameya » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Downtown Katameya",
@@ -8020,7 +8177,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Downtown Katameya (bis wir selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Downtown Katameya (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Downtown Katameya",
@@ -8050,7 +8207,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Downtown Katameya (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Downtown Katameya» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -8075,6 +8232,8 @@
       ],
       "ar": {
         "name": "ديستريكت 5",
+        "seoTitle": "ديستريكت 5 التجمع: محلات ومطاعم وكافيهات",
+        "seoDesc": "ديستريكت 5 من ماركيز في القطامية الجديدة بالتجمع. فيه إيه، تقعد قد إيه، نصايح، ومولات قريبة منه.",
         "area": "القطامية الجديدة، التجمع",
         "duration": "من ساعة لـ3 ساعات",
         "intro": [
@@ -8099,12 +8258,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـديستريكت 5 بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـديستريكت 5 (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "District 5",
+        "seoTitle": "District 5, New Cairo: shops, restaurants and cafés",
+        "seoDesc": "District 5 by Marakez is in New Katameya, New Cairo. What is in its retail area, how long to stay, tips and malls nearby.",
         "area": "New Katameya, New Cairo",
         "duration": "1 to 3 hours",
         "intro": [
@@ -8129,9 +8294,13 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for District 5 (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of District 5 (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "District 5",
@@ -8161,7 +8330,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour District 5 (en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « District 5 » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "District 5",
@@ -8191,7 +8360,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für District 5 (bis wir selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: District 5 (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "District 5",
@@ -8221,7 +8390,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per District 5 (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «District 5» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -8246,6 +8415,8 @@
       ],
       "ar": {
         "name": "بوينت 90 مول",
+        "seoTitle": "بوينت 90 مول التجمع الخامس: محلات ومطاعم وكافيهات",
+        "seoDesc": "بوينت 90 مول في شارع التسعين الجنوبي بالتجمع الخامس، قريب من الجامعة الأمريكية. فيه إيه، تقعد قد إيه، ونصايح.",
         "area": "شارع التسعين الجنوبي، التجمع الخامس",
         "duration": "من ساعة لـ3 ساعات",
         "intro": [
@@ -8270,12 +8441,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـبوينت 90 مول بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـبوينت 90 مول (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Point 90 Mall",
+        "seoTitle": "Point 90 Mall, Fifth Settlement: shops, restaurants and cafés",
+        "seoDesc": "Point 90 Mall is on South 90th Street in the Fifth Settlement, near the American University in Cairo. What is inside, how long to stay and tips.",
         "area": "South 90th Street, Fifth Settlement",
         "duration": "1 to 3 hours",
         "intro": [
@@ -8300,9 +8477,13 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Point 90 Mall (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Point 90 Mall (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Point 90 Mall",
@@ -8332,7 +8513,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Point 90 Mall (en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Point 90 Mall » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Point 90 Mall",
@@ -8362,7 +8543,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Point 90 Mall (bis wir selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Point 90 Mall (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Point 90 Mall",
@@ -8392,7 +8573,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Point 90 Mall (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Point 90 Mall» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -8417,6 +8598,8 @@
       ],
       "ar": {
         "name": "أركان بلازا",
+        "seoTitle": "أركان بلازا الشيخ زايد: مول مفتوح فيه مطاعم ومحلات",
+        "seoDesc": "أركان بلازا مول مفتوح على محور 26 يوليو في الشيخ زايد. فيه إيه، تقعد قد إيه، نصايح، ومولات قريبة منه.",
         "area": "محور 26 يوليو، الشيخ زايد",
         "duration": "من ساعة لـ3 ساعات",
         "intro": [
@@ -8441,12 +8624,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـأركان بلازا بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـأركان بلازا (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Arkan Plaza",
+        "seoTitle": "Arkan Plaza, Sheikh Zayed: open-air mall, restaurants, shops",
+        "seoDesc": "Arkan Plaza is an open-air mall on the 26th of July Corridor in Sheikh Zayed. What you find there, how long to stay, tips and malls nearby.",
         "area": "26th of July Corridor, Sheikh Zayed",
         "duration": "1 to 3 hours",
         "intro": [
@@ -8471,9 +8660,13 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Arkan Plaza (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Arkan Plaza (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Arkan Plaza",
@@ -8503,7 +8696,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Arkan Plaza (en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Arkan Plaza » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Arkan Plaza",
@@ -8533,7 +8726,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Arkan Plaza (bis wir selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Arkan Plaza (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Arkan Plaza",
@@ -8563,7 +8756,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Arkan Plaza (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Arkan Plaza» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -8614,7 +8807,7 @@
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـأمريكانا بلازا بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـأمريكانا بلازا (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Americana Plaza",
@@ -8644,7 +8837,7 @@
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Americana Plaza (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Americana Plaza (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Americana Plaza",
@@ -8674,7 +8867,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Americana Plaza (en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Americana Plaza » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Americana Plaza",
@@ -8704,7 +8897,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Americana Plaza (bis wir selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Americana Plaza (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Americana Plaza",
@@ -8734,7 +8927,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Americana Plaza (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Americana Plaza» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -8759,6 +8952,8 @@
       ],
       "ar": {
         "name": "كابيتال بيزنس بارك",
+        "seoTitle": "كابيتال بيزنس بارك الشيخ زايد: مطاعم وكافيهات ومحلات",
+        "seoDesc": "كابيتال بيزنس بارك في أول الشيخ زايد على محور 26 يوليو. فيه إيه، تقعد قد إيه، نصايح، ومولات قريبة منه.",
         "area": "أول الشيخ زايد، محور 26 يوليو",
         "duration": "من ساعة لساعتين",
         "intro": [
@@ -8783,12 +8978,18 @@
           [
             "ينفع أجمع المول مع مزارات في نفس اليوم؟",
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
+          ],
+          [
+            "بيفتح ويقفل الساعة كام؟",
+            "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـكابيتال بيزنس بارك بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـكابيتال بيزنس بارك (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Capital Business Park",
+        "seoTitle": "Capital Business Park, Sheikh Zayed: restaurants, cafés and shops",
+        "seoDesc": "Capital Business Park is at the entrance of Sheikh Zayed on the 26th of July Corridor. What you find there, how long to stay, tips and malls nearby.",
         "area": "Entrance of Sheikh Zayed, 26th of July Corridor",
         "duration": "1 to 2 hours",
         "intro": [
@@ -8813,9 +9014,13 @@
           [
             "Can I combine the mall with sightseeing on the same day?",
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
+          ],
+          [
+            "What time does it open and close?",
+            "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Capital Business Park (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Capital Business Park (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Capital Business Park",
@@ -8845,7 +9050,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Capital Business Park (en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Capital Business Park » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Capital Business Park",
@@ -8875,7 +9080,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Capital Business Park (bis wir selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Capital Business Park (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Capital Business Park",
@@ -8905,7 +9110,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Capital Business Park (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Capital Business Park» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,
@@ -8956,7 +9161,7 @@
             "أيوه. اليوم الكامل 10 ساعات أو 120 كم بسعر ثابت متفق عليه من الأول، وتقدر تقسمه بين مزار أو اتنين والتسوق."
           ]
         ],
-        "imageAlt": "صورة مؤقتة لـجاليريا 40 بشعار رحلة القاهرة (لحد ما نصوّره بنفسنا)"
+        "imageAlt": "رسم فني توضيحي لـجاليريا 40 (صورة مؤقتة لحد ما نصوّره بنفسنا)"
       },
       "en": {
         "name": "Galleria40",
@@ -8986,7 +9191,7 @@
             "Yes. A full day is 10 hours or 120 km at a fixed price agreed in advance, and you can split it between a sight or two and shopping."
           ]
         ],
-        "imageAlt": "Temporary Cairo Voyage placeholder image for Galleria40 (until we photograph it ourselves)"
+        "imageAlt": "Artistic illustration of Galleria40 (temporary, until we photograph it ourselves)"
       },
       "fr": {
         "name": "Galleria40",
@@ -9016,7 +9221,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Image provisoire Cairo Voyage pour Galleria40 (en attendant nos propres photos)"
+        "imageAlt": "Illustration artistique de « Galleria40 » (image provisoire, en attendant de le photographier nous-mêmes)"
       },
       "de": {
         "name": "Galleria40",
@@ -9046,7 +9251,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Vorläufiges Cairo-Voyage-Bild für Galleria40 (bis wir selbst fotografieren)"
+        "imageAlt": "Künstlerische Illustration: Galleria40 (vorläufiges Bild, bis wir es selbst fotografieren)"
       },
       "it": {
         "name": "Galleria40",
@@ -9076,7 +9281,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Immagine provvisoria Cairo Voyage per Galleria40 (finché non lo fotografiamo noi)"
+        "imageAlt": "Illustrazione artistica di «Galleria40» (immagine provvisoria, finché non lo fotograferemo noi)"
       },
       "imageTall": false,
       "imageAi": true,

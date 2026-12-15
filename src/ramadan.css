@@ -14,7 +14,7 @@ h1,h2,h3{font-family:"Cormorant Garamond",Amiri,serif;font-weight:700;line-heigh
 .rm-brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;white-space:nowrap;min-width:0}
 .rm-logo{width:34px;height:34px;display:grid;place-items:center}.rm-logo svg{width:30px;height:30px}
 .rm-lang{display:flex;gap:2px;margin-inline-start:auto;flex-shrink:0}.rm-lang a{min-width:30px;min-height:32px;display:grid;place-items:center;border-radius:999px;text-decoration:none;font-size:.75rem;font-weight:800;color:var(--muted)}.rm-lang a[aria-current]{background:var(--gold);color:var(--n0)}
-.rm-wa{flex-shrink:0;padding:8px 14px;border-radius:999px;background:#25D366;color:#fff;font-weight:800;text-decoration:none;font-size:.84rem}
+.rm-wa{flex-shrink:0;padding:8px 14px;border-radius:999px;background:#15803D;color:#fff;font-weight:800;text-decoration:none;font-size:.84rem}
 /* hero */
 .rm-hero{position:relative;overflow:hidden;padding:130px 0 300px;background:radial-gradient(120% 70% at 50% 0%,#12424A 0%,#0A2A30 40%,var(--n0) 75%)}
 .rm-stars{position:absolute;inset:0}.rm-stars i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:#FFF3CF;box-shadow:0 0 6px #FFE7A3;animation:rmTw 3.2s ease-in-out infinite}

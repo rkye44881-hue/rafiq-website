@@ -1,8 +1,10 @@
-# Rebuilds the site on Cloudflare Pages once a day, so the "video of the week" (and dated offers)
-# change in the page HTML that Google reads, not only in visitors' browsers.
-# Setup (once): Cloudflare Pages > the project > Settings > Builds > Deploy hooks > add one,
-# then GitHub repo > Settings > Secrets and variables > Actions > New secret named CF_PAGES_DEPLOY_HOOK with that URL.
-# Without the secret this workflow does nothing.
+# Rebuilds the site on Cloudflare Pages once a day, so the "video of the week", dated offers
+# and scheduled blog articles (an article goes live on its "date" in content/blog.json) change in the HTML Google reads.
+# Two ways, the first one that is set up wins:
+# 1. Deploy hook (preferred): Cloudflare Pages > the project > Settings > Builds > Deploy hooks > add one,
+#    then GitHub repo > Settings > Secrets and variables > Actions > New secret named CF_PAGES_DEPLOY_HOOK with that URL.
+# 2. Without the hook: on a day when a blog article is dated today (Cairo time), this workflow commits a one-line
+#    stamp file (content/.publish-stamp) to main. Any push to main makes Cloudflare Pages build and publish the site.
 name: Daily rebuild
 
 on:
@@ -10,13 +12,36 @@ on:
     - cron: "7 22 * * *"   # 00:07 Cairo time (UTC+2)
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   rebuild:
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger Cloudflare Pages build
+      - name: Trigger Cloudflare Pages build (deploy hook)
+        id: hook
         env:
           HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
         run: |
-          if [ -z "$HOOK" ]; then echo "CF_PAGES_DEPLOY_HOOK not set, skipping"; exit 0; fi
-          curl -fsS -X POST "$HOOK" > /dev/null && echo "Rebuild requested"
+          if [ -z "$HOOK" ]; then echo "CF_PAGES_DEPLOY_HOOK not set"; echo "done=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          curl -fsS -X POST "$HOOK" > /dev/null && echo "Rebuild requested" && echo "done=yes" >> "$GITHUB_OUTPUT"
+
+      - name: Check out main
+        if: steps.hook.outputs.done != 'yes'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Publish today's scheduled article (no deploy hook)
+        if: steps.hook.outputs.done != 'yes'
+        run: |
+          TODAY=$(TZ=Africa/Cairo date +%F)
+          DUE=$(node -e 'const p=require("./content/blog.json").posts.filter(x=>!x.draft&&x.date===process.argv[1]).map(x=>x.slug);console.log(p.join(" "))' "$TODAY")
+          if [ -z "$DUE" ]; then echo "No article dated $TODAY"; exit 0; fi
+          echo "$TODAY $DUE" > content/.publish-stamp
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/.publish-stamp
+          git commit -m "Publish scheduled article: $DUE ($TODAY)"
+          git push origin HEAD:main

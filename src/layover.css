@@ -19,7 +19,7 @@ a{color:inherit}
 .lo-brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;white-space:nowrap}
 .lo-logo{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--amber),var(--amber2));color:var(--n0);font-size:.95rem}
 .lo-lang{display:flex;gap:2px;margin-inline-start:auto}.lo-lang a{min-width:34px;min-height:34px;display:grid;place-items:center;border-radius:999px;text-decoration:none;font-size:.78rem;font-weight:800;color:var(--muted)}.lo-lang a[aria-current]{background:var(--amber);color:var(--n0)}
-.lo-wa{padding:8px 16px;border-radius:999px;background:#25D366;color:#fff;font-weight:800;text-decoration:none;font-size:.88rem;box-shadow:0 8px 20px -10px #25D366}
+.lo-wa{padding:8px 16px;border-radius:999px;background:#15803D;color:#fff;font-weight:800;text-decoration:none;font-size:.88rem;box-shadow:0 8px 20px -10px #15803D}
 /* hero */
 .lo-hero{position:relative;overflow:hidden;padding:64px 0 calc(clamp(180px,21.7vw,312px) + 10px)}
 .lo-clouds i{position:absolute;height:60px;border-radius:999px;background:rgba(255,255,255,.07);filter:blur(14px);animation:loCloud linear infinite}

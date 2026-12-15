@@ -88,7 +88,8 @@ function sitePages() {
     ["/{lang}/hieroglyphs/", "Write your name in hieroglyphs (fun tool)"],
     ["/{lang}/review/", "Leave us a review after the trip"]
   ];
-  const posts = (blog.posts || []).filter(b => !b.draft).map(b => ["/{lang}/blog/" + b.slug + "/", "Article: " + clean(b.title && b.title.en ? b.title.en : b.title)]);
+  const today = new Date(Date.now() + 2 * 3600e3).toISOString().slice(0, 10); /* scheduled articles: only once their date has come (Cairo time) */
+  const posts = (blog.posts || []).filter(b => !b.draft && !(b.date > today)).map(b => ["/{lang}/blog/" + b.slug + "/", "Article: " + clean(b.title && b.title.en ? b.title.en : b.title)]);
   return pages.concat(posts).map(r => `  - ${r[0]} : ${r[1]}`).join("\n");
 }
 

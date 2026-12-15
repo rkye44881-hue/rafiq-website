@@ -36,7 +36,10 @@ const content = {
   blog: read("content/blog.json").posts,
   prices: read("content/prices.json"),
   terms: read("content/terms.json"),
-  previewDrafts: process.env.PREVIEW === "1",
+  /* drafts and articles scheduled for a later date show on preview branches only, never on main (the live site) */
+  previewDrafts: process.env.PREVIEW === "1" || !!(process.env.CF_PAGES_BRANCH && process.env.CF_PAGES_BRANCH !== "main"),
+  /* today's date in Cairo: an article goes live on the first build on or after its date (the daily rebuild workflow makes that build) */
+  today: process.env.SITE_DATE || new Date(Date.now() + 2 * 3600e3).toISOString().slice(0, 10),
   offers: fs.existsSync(path.join(ROOT, "content/offers.json")) ? read("content/offers.json").offers : [],
   weekly: fs.existsSync(path.join(ROOT, "content/weekly-video.json")) ? read("content/weekly-video.json") : { videos: [] },
   text: Object.fromEntries(LANGS.map(l => [l, read("content/text/" + l + ".json")])),
@@ -158,7 +161,7 @@ fs.writeFileSync(path.join(OUT, "sitemap.xml"),
 fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\nDisallow: /fleet/\nSitemap: " + base + "/sitemap.xml\n");
 
 // published articles go into the sitemap too (one entry per language that has the article)
-const postUrls = content.blog.filter(p => !p.draft).flatMap(p => LANGS.filter(l => p.body && p.body[l]).map(l => ({ l, slug: p.slug })));
+const postUrls = content.blog.filter(p => !p.draft && !(p.date > content.today)).flatMap(p => LANGS.filter(l => p.body && p.body[l]).map(l => ({ l, slug: p.slug })));
 const postLocs = postUrls.map(u => "  <url><loc>" + base + "/" + u.l + "/blog/" + u.slug + "/</loc><lastmod>" + TODAY + "</lastmod></url>").join("\n");
 if (postLocs) {
   const sm = fs.readFileSync(path.join(OUT, "sitemap.xml"), "utf8").replace("\n</urlset>", "\n" + postLocs + "\n</urlset>");
