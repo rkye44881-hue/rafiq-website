@@ -718,7 +718,7 @@ body.has-picks .fab{display:none}
 .bl-meta{padding:14px 20px 0;font-size:.82rem;color:var(--accent-strong);font-weight:700;letter-spacing:.04em}
 .bl-more{display:block;padding:14px 20px 20px;font-weight:700;color:var(--accent-strong)}
 .bl-top{background:var(--dark);color:var(--on-dark);padding:40px 0 34px}
-.bl-top .eyebrow{color:var(--accent)}
+.bl-top .eyebrow{color:var(--on-dark-muted)}
 .bl-top h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:8px 0 14px;color:var(--on-dark)}
 .bl-top .sub{color:var(--on-dark-muted);font-size:1.1rem;line-height:1.7;max-width:46rem}
 .bl-back{margin-bottom:18px}
@@ -730,7 +730,7 @@ body.has-picks .fab{display:none}
 .bl-body p{font-size:1.07rem;line-height:1.95;margin-bottom:14px;color:var(--ink)}
 .bl-cta{margin:30px 0 10px}
 .bl-top h1{color:var(--on-dark)}
-.bl-top .eyebrow{color:var(--accent)}
+.bl-top .eyebrow{color:var(--on-dark-muted)}
 .bl-top .sub{color:var(--on-dark-muted)}
 .bl-teaser .bl-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:22px}
 .bl-teaser h3{font-size:1.2rem;line-height:1.35;padding:0 20px;margin-top:10px}
@@ -779,6 +779,39 @@ body.has-picks .fab{display:none}
 .nc-promo .nc-tx p:not(.eyebrow){max-width:none;color:var(--on-dark);font-size:1rem;line-height:1.7;margin-bottom:6px}
 .nc-promo .nc-tx .btn{justify-self:stretch;text-align:center}
 @media (min-width:600px){.nc-promo .nc-card{grid-template-columns:200px minmax(0,1fr);align-items:center}.nc-promo .nc-pic{width:200px;height:200px}}
+/* article extras (blog): short answer, key facts, contents, table, tip, steps, FAQ. Plain CSS, no script */
+.bl-k{font-size:.78rem!important;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-strong)!important;margin:0 0 6px!important;line-height:1.4!important}
+.ar .bl-k{letter-spacing:0;font-size:.9rem!important}
+.bl-answer{background:var(--surface);border-inline-start:5px solid var(--accent-strong);border-radius:14px;padding:18px 20px;margin:0 0 22px;box-shadow:0 8px 20px rgba(16,63,73,.07)}
+.bl-answer p:last-child{margin:0;font-size:1.12rem;font-weight:600;color:var(--heading)}
+.bl-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 26px}
+.bl-facts div{background:var(--dark);color:var(--on-dark);border-radius:14px;padding:14px 16px}
+.bl-facts dt{font-size:.8rem;color:var(--on-dark-muted);margin-bottom:4px}
+.bl-facts dd{margin:0;font-size:1.15rem;font-weight:800;line-height:1.3}
+.bl-toc{border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 26px;background:rgba(255,255,255,.6)}
+.bl-toc ol{margin:0;padding-inline-start:20px;display:grid;gap:6px}
+.bl-toc a{color:var(--dark);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold)}
+.bl-body h2{scroll-margin-top:90px}
+.bl-tw{overflow-x:auto;margin:6px 0 22px;border-radius:14px;box-shadow:0 6px 16px rgba(16,63,73,.08);background:var(--surface)}
+.bl-table{width:100%;border-collapse:collapse;font-size:.97rem;min-width:520px}
+.bl-table th,.bl-table td{padding:12px 14px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.55}
+.bl-table thead th{background:var(--dark);color:var(--on-dark);font-weight:700;font-size:.88rem}
+.bl-table tbody th{color:var(--heading);font-weight:700}
+.bl-table tbody tr:last-child>*{border-bottom:0}
+@media (max-width:600px){.bl-tw{overflow:visible;box-shadow:none;background:none}.bl-table{min-width:0}.bl-table thead{display:none}.bl-table,.bl-table tbody,.bl-table tr,.bl-table th,.bl-table td{display:block;width:100%}.bl-table tr{background:var(--surface);border-radius:14px;box-shadow:0 6px 16px rgba(16,63,73,.08);margin-bottom:10px;overflow:hidden}.bl-table tbody th{background:var(--dark);color:var(--on-dark);padding:10px 14px}.bl-table td{display:flex;gap:12px;padding:9px 14px}.bl-table td::before{content:attr(data-l);font-weight:700;color:var(--muted);font-size:.85rem;flex:0 0 38%}.bl-table td[data-l=""]::before{display:none}.bl-table tbody tr:last-child>*{border-bottom:1px solid var(--line)}.bl-table tbody tr>*:last-child{border-bottom:0}}
+.bl-tip{background:#EFE7DA;border-radius:14px;padding:16px 20px;margin:8px 0 22px}
+.bl-tip p:last-child{margin:0}
+.bl-list,.bl-steps{margin:0 0 18px;padding-inline-start:22px;display:grid;gap:8px;font-size:1.05rem;line-height:1.8}
+.bl-steps{list-style:none;padding:0;counter-reset:st}
+.bl-steps li{counter-increment:st;position:relative;padding-inline-start:44px;min-height:32px}
+.bl-steps li::before{content:counter(st);position:absolute;inset-inline-start:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--accent-strong);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9rem}
+.bl-faq{display:grid;gap:10px;margin-bottom:20px}
+.bl-faq details{background:var(--surface);border-radius:14px;padding:14px 18px;box-shadow:0 4px 12px rgba(16,63,73,.06)}
+.bl-faq summary{cursor:pointer;font-weight:700;color:var(--heading);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.bl-faq summary::-webkit-details-marker{display:none}
+.bl-faq summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--accent-strong)}
+.bl-faq details[open] summary::after{content:"−"}
+.bl-faq details p{margin:10px 0 0!important}
 .bl-related{max-width:720px;padding:0 16px 40px}
 .bl-related ul{list-style:none;padding:0;display:grid;gap:10px;margin-top:10px}
 .bl-related a{display:block;padding:14px 18px;background:var(--surface);border-radius:14px;color:var(--dark);text-decoration:none;font-weight:700;box-shadow:0 6px 14px rgba(16,63,73,.08)}
@@ -2399,3 +2432,19 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .wac-ai .wac-f .wac-mic.on{background:#D93F3F;color:#fff;animation:wacMic 1.2s ease-in-out infinite}
 @keyframes wacMic{0%,100%{box-shadow:0 0 0 0 rgba(217,63,63,.45)}50%{box-shadow:0 0 0 8px rgba(217,63,63,0)}}
 @media (prefers-reduced-motion:reduce){.wac-ai .wac-f .wac-mic.on{animation:none}}
+/* desktop header must never push the language switch off screen: tighter links, and the two extra pages
+   (hieroglyphs, videos) leave the top bar on narrower desktops (they stay in the phone menu and on the pages). 2026-12-15 */
+@media (min-width:981px){.nav-list{gap:14px}.nav{font-size:.84rem}.nav-list a[href$="/hieroglyphs/"],.nav-list a[href$="/videos/"]{display:none}}
+@media (min-width:981px) and (max-width:1440px){.nav-list a[href$="#s-faq"],.nav-list a[href$="#s-contact"]{display:none}.hdr .wrap{gap:14px}}
+@media (min-width:981px) and (max-width:1120px){.nav-list a[href$="/about/"],.nav-list a[href$="#s-fleet"]{display:none}.nav-list{gap:11px}.nav{font-size:.8rem}.lt .logo .l1{font-size:.85rem;letter-spacing:.08em}}
+/* blog index (2026-12-15): dark header like the articles, newest article large, then 3 columns */
+.bl-ix{padding:44px 0 40px}
+.bl-ix+section.sec{padding-top:32px}
+.bl-card{display:flex;flex-direction:column}
+.bl-txt{display:flex;flex-direction:column;flex:1}
+.bl-txt .bl-more{margin-top:auto}
+.bl-card h2{font-size:1.18rem}
+.bl-card p{font-size:.95rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (min-width:640px){.bl-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.bl-grid{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:820px){.bl-feat{grid-column:1/-1;flex-direction:row;align-items:stretch}.bl-feat figure{flex:0 0 56%;aspect-ratio:auto;min-height:340px}.bl-feat .bl-txt{justify-content:center;padding:18px 14px}.bl-feat h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}.bl-feat p{-webkit-line-clamp:4;font-size:1.02rem}.bl-feat .bl-more{margin-top:6px}}

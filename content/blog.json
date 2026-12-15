@@ -1,6 +1,3491 @@
 {
   "posts": [
     {
+      "slug": "tipping-in-egypt",
+      "draft": false,
+      "date": "2026-12-28",
+      "cover": "/media/blog/tipping-in-egypt.webp",
+      "cover_alt": {
+        "ar": "مراكب فلوكة على النيل في القاهرة",
+        "en": "Feluccas on the Nile in Cairo",
+        "fr": "Des felouques sur le Nil au Caire",
+        "de": "Feluken auf dem Nil in Kairo",
+        "it": "Feluche sul Nilo al Cairo"
+      },
+      "keywords": [
+        "tipping in egypt",
+        "how much to tip in egypt",
+        "tipping in egypt what currency",
+        "البقشيش في مصر"
+      ],
+      "title": {
+        "ar": "البقشيش في مصر: قد إيه، وبأي عملة، ولمين",
+        "en": "Tipping in Egypt: how much, in which currency, and who to tip",
+        "fr": "Pourboires en Égypte : combien, dans quelle monnaie et à qui",
+        "de": "Trinkgeld in Ägypten: wie viel, in welcher Währung und für wen",
+        "it": "Mance in Egitto: quanto, in che valuta e a chi"
+      },
+      "excerpt": {
+        "ar": "البقشيش جزء من الحياة اليومية في مصر. هنا المبالغ المعتادة في المطاعم والفنادق وللمرشدين والسواقين، وليه الفكة بالجنيه المصري أحسن.",
+        "en": "Tipping, or baksheesh, is part of daily life in Egypt. Here are the usual amounts for restaurants, hotels, guides and drivers, and why small Egyptian pound notes are best.",
+        "fr": "Le pourboire, ou bakchich, fait partie de la vie quotidienne en Égypte. Les montants habituels au restaurant, à l'hôtel, pour les guides et les chauffeurs, et pourquoi les petits billets en livres sont les meilleurs.",
+        "de": "Trinkgeld, Bakschisch genannt, gehört in Ägypten zum Alltag. Die üblichen Beträge für Restaurants, Hotels, Reiseleiter und Fahrer, und warum kleine Pfund-Scheine am besten sind.",
+        "it": "La mancia, il bakshish, fa parte della vita quotidiana in Egitto. Gli importi abituali per ristoranti, hotel, guide e autisti, e perché le banconote piccole in sterline egiziane sono le migliori."
+      },
+      "seo_title": {
+        "ar": "البقشيش في مصر: قد إيه وبأي عملة",
+        "en": "Tipping in Egypt: How Much and in Which Currency",
+        "fr": "Pourboires en Égypte : combien et dans quelle monnaie",
+        "de": "Trinkgeld in Ägypten: wie viel und in welcher Währung",
+        "it": "Mance in Egitto: quanto e in che valuta"
+      },
+      "body": {
+        "ar": [
+          [
+            "answer",
+            "ادفع البقشيش بالجنيه المصري وخلي معاك فكة. في المطاعم سيب من 5 لـ 10% كاش حتى لو فيه خدمة على الفاتورة. شيال الفندق من 20 لـ 50 جنيه للشنطة. للمرشد الخاص من 10 لـ 20 دولار في اليوم معتاد، وللسواق من 5 لـ 10 دولار. وكل ده اختيارك."
+          ],
+          [
+            "h2",
+            "ليه البقشيش مهم في مصر"
+          ],
+          [
+            "p",
+            "المرتبات في السياحة قليلة، والبقشيش جزء حقيقي من دخل الناس. محدش مستني مبالغ كبيرة. بقشيش صغير على خدمة كويسة حاجة عادية ومقدّرة."
+          ],
+          [
+            "h2",
+            "تدفع بأي عملة"
+          ],
+          [
+            "p",
+            "البقشيش الصغير بالجنيه المصري. العملات المعدنية الأجنبية محدش يقدر يغيرها، والفكة الأجنبية صعب تتصرف. للبقشيش الأكبر، زي المرشد آخر اليوم، الدولار أو اليورو بورق نضيف ينفع برضه. خد من الفندق أو من ماكينة الصرف ورق 20 و50 و100 جنيه، لأن العاملين نادرًا ما يبقى معاهم باقي."
+          ],
+          [
+            "h2",
+            "المبالغ المعتادة"
+          ],
+          [
+            "table",
+            [
+              "لمين",
+              "البقشيش المعتاد"
+            ],
+            [
+              [
+                "جرسون المطعم",
+                "5 لـ 10% كاش، فوق أي خدمة على الفاتورة"
+              ],
+              [
+                "القهوة",
+                "قرّب الحساب، أو 10 لـ 20 جنيه"
+              ],
+              [
+                "شيال الفندق",
+                "20 لـ 50 جنيه للشنطة"
+              ],
+              [
+                "تنظيف الغرف",
+                "50 لـ 100 جنيه في الليلة"
+              ],
+              [
+                "عامل الحمام",
+                "5 لـ 10 جنيه"
+              ],
+              [
+                "مرشد خاص",
+                "10 لـ 20 دولار في اليوم لمجموعة صغيرة"
+              ],
+              [
+                "سواق باليوم",
+                "5 لـ 10 دولار في اليوم للمجموعة"
+              ],
+              [
+                "سواق توصيل المطار",
+                "50 لـ 100 جنيه"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "مطاعم كتير بتضيف 12% خدمة و14% ضريبة على الفاتورة. والخدمة مش دايمًا بتوصل للجرسون، عشان كده شوية كاش على الترابيزة لسه عادة."
+          ],
+          [
+            "h2",
+            "في الأماكن الأثرية"
+          ],
+          [
+            "p",
+            "عند الأهرامات وفي بعض المقابر، ممكن حارس يعرض يوريك ركن أو يصورك وبعدين يطلب بقشيش. تقدر تقول لأ شكرًا. ولو وافقت، من 20 لـ 50 جنيه كفاية. ولركوب الجمل أو الحصان، اتفق على السعر والوقت والطريق قبل ما تركب."
+          ],
+          [
+            "h2",
+            "البقشيش لسواقينا"
+          ],
+          [
+            "p",
+            "أسعارنا شاملة السواق والبنزين، وبتدفع المبلغ المتفق عليه آخر اليوم. البقشيش مش جزء من السعر، والسواقين عندنا عمرهم ما يطلبوه. لو اليوم عجبك وحابب تسيب حاجة، دايمًا متقدّرة."
+          ],
+          [
+            "tip",
+            "خلي الفكة في جيب لوحدها بعيد عن باقي الفلوس. البقشيش بيبقى أسرع، ومش هتطلّع محفظتك كلها قدام حد."
+          ],
+          [
+            "faq",
+            [
+              [
+                "أدفع البقشيش بالدولار ولا بالجنيه؟",
+                "بالجنيه المصري للبقشيش الصغير. الدولار أو اليورو بورق نضيف ينفع للبقشيش الأكبر زي المرشد آخر اليوم. وبلاش عملات معدنية أجنبية."
+              ],
+              [
+                "البقشيش إجباري في مصر؟",
+                "لأ. متوقع على الخدمة الكويسة، بس المبلغ يرجعلك."
+              ],
+              [
+                "أدي المرشد السياحي قد إيه؟",
+                "للمرشد الخاص، من 10 لـ 20 دولار في اليوم لاتنين أو عيلة صغيرة معتاد."
+              ],
+              [
+                "الخدمة في فاتورة المطعم تعتبر بقشيش؟",
+                "مش دايمًا. ناس كتير بتضيف من 5 لـ 10% كاش للجرسون."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "اسألنا أي حاجة عن رحلتك على واتساب"
+          ]
+        ],
+        "en": [
+          [
+            "answer",
+            "Tip in Egyptian pounds and carry small notes. In restaurants, leave 5 to 10% in cash even when a service charge is on the bill. Hotel porters get 20 to 50 pounds a bag. For a private guide, $10 to $20 a day is common, and for a driver, $5 to $10. All tips are your choice."
+          ],
+          [
+            "h2",
+            "Why tipping matters in Egypt"
+          ],
+          [
+            "p",
+            "In Egypt a tip is called baksheesh. Wages in tourism are low, and tips are a real part of people's income. Nobody expects big amounts. A small, regular tip for good service is normal and welcome."
+          ],
+          [
+            "h2",
+            "Which currency to use"
+          ],
+          [
+            "p",
+            "Use Egyptian pounds for small tips. People cannot change foreign coins, and small foreign notes are hard to use. For larger tips, such as a guide at the end of a day, clean US dollar or euro notes are also fine. Ask your hotel or an ATM for 20, 50 and 100 pound notes, because attendants rarely have change."
+          ],
+          [
+            "h2",
+            "Usual amounts"
+          ],
+          [
+            "table",
+            [
+              "Who",
+              "Usual tip"
+            ],
+            [
+              [
+                "Restaurant waiter",
+                "5 to 10% in cash, on top of any service charge"
+              ],
+              [
+                "Café",
+                "Round up, or 10 to 20 EGP"
+              ],
+              [
+                "Hotel porter",
+                "20 to 50 EGP per bag"
+              ],
+              [
+                "Housekeeping",
+                "50 to 100 EGP per night"
+              ],
+              [
+                "Toilet attendant",
+                "5 to 10 EGP"
+              ],
+              [
+                "Private guide",
+                "$10 to $20 per day for a small group"
+              ],
+              [
+                "Driver for the day",
+                "$5 to $10 per day for the group"
+              ],
+              [
+                "Airport transfer driver",
+                "50 to 100 EGP"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Many restaurants add a 12% service charge and 14% VAT to the bill. The service charge does not always reach the waiter, which is why a little cash on the table is still usual."
+          ],
+          [
+            "h2",
+            "At the sites"
+          ],
+          [
+            "p",
+            "At the Pyramids and in some tombs, guards may offer to show you a corner or take your photo, then ask for a tip. You can say no thank you. If you accept, 20 to 50 pounds is enough. For camel and horse rides, agree the price, the time and the route before you get on."
+          ],
+          [
+            "h2",
+            "Tipping our drivers"
+          ],
+          [
+            "p",
+            "Our prices include the driver and fuel, and you pay the agreed amount at the end of the day. A tip is not part of the price and our drivers never ask for one. If you were happy with the day and want to leave something, it is always appreciated."
+          ],
+          [
+            "tip",
+            "Keep your small notes in a separate pocket from your main money. It makes tipping quick, and you never show a full wallet."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Should I tip in US dollars or Egyptian pounds?",
+                "Egyptian pounds for small tips. Dollars or euros in clean notes are fine for larger tips, such as a guide at the end of the day. Never tip with foreign coins."
+              ],
+              [
+                "Is tipping mandatory in Egypt?",
+                "No. It is expected for good service, but the amount is up to you."
+              ],
+              [
+                "How much should I tip a tour guide in Egypt?",
+                "For a private guide, $10 to $20 per day for a couple or small family is common."
+              ],
+              [
+                "Is the service charge in Egyptian restaurants a tip?",
+                "Not always. Many people add 5 to 10% in cash for the waiter."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Ask us anything about your trip on WhatsApp"
+          ]
+        ],
+        "fr": [
+          [
+            "answer",
+            "Donnez les pourboires en livres égyptiennes et gardez des petits billets. Au restaurant, laissez 5 à 10 % en espèces, même si un service figure sur l'addition. Le bagagiste reçoit 20 à 50 livres par valise. Pour un guide privé, 10 à 20 $ par jour est courant ; pour un chauffeur, 5 à 10 $. Tout pourboire reste votre choix."
+          ],
+          [
+            "h2",
+            "Pourquoi le pourboire compte en Égypte"
+          ],
+          [
+            "p",
+            "En Égypte, le pourboire s'appelle le bakchich. Les salaires du tourisme sont bas et les pourboires sont une vraie part des revenus. Personne n'attend de grosses sommes. Un petit pourboire régulier pour un bon service est normal et apprécié."
+          ],
+          [
+            "h2",
+            "Quelle monnaie utiliser"
+          ],
+          [
+            "p",
+            "Les petits pourboires se donnent en livres égyptiennes. Les pièces étrangères ne peuvent pas être changées, et les petits billets étrangers sont difficiles à utiliser. Pour un pourboire plus important, comme un guide en fin de journée, des billets propres en dollars ou en euros conviennent aussi. Demandez à l'hôtel ou au distributeur des billets de 20, 50 et 100 livres : les employés ont rarement la monnaie."
+          ],
+          [
+            "h2",
+            "Montants habituels"
+          ],
+          [
+            "table",
+            [
+              "Pour qui",
+              "Pourboire habituel"
+            ],
+            [
+              [
+                "Serveur au restaurant",
+                "5 à 10 % en espèces, en plus du service"
+              ],
+              [
+                "Café",
+                "Arrondir, ou 10 à 20 EGP"
+              ],
+              [
+                "Bagagiste",
+                "20 à 50 EGP par valise"
+              ],
+              [
+                "Ménage",
+                "50 à 100 EGP par nuit"
+              ],
+              [
+                "Préposé aux toilettes",
+                "5 à 10 EGP"
+              ],
+              [
+                "Guide privé",
+                "10 à 20 $ par jour pour un petit groupe"
+              ],
+              [
+                "Chauffeur à la journée",
+                "5 à 10 $ par jour pour le groupe"
+              ],
+              [
+                "Chauffeur de transfert aéroport",
+                "50 à 100 EGP"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Beaucoup de restaurants ajoutent 12 % de service et 14 % de TVA. Le service n'arrive pas toujours au serveur : c'est pourquoi on laisse encore un peu d'espèces sur la table."
+          ],
+          [
+            "h2",
+            "Sur les sites"
+          ],
+          [
+            "p",
+            "Aux pyramides et dans certaines tombes, des gardiens proposent de vous montrer un coin ou de vous prendre en photo, puis demandent un pourboire. Vous pouvez refuser poliment. Si vous acceptez, 20 à 50 livres suffisent. Pour une balade à dos de chameau ou à cheval, fixez le prix, la durée et le parcours avant de monter."
+          ],
+          [
+            "h2",
+            "Le pourboire pour nos chauffeurs"
+          ],
+          [
+            "p",
+            "Nos prix comprennent le chauffeur et le carburant, et vous payez le montant convenu en fin de journée. Le pourboire ne fait pas partie du prix et nos chauffeurs ne le demandent jamais. Si la journée vous a plu et que vous souhaitez laisser quelque chose, c'est toujours apprécié."
+          ],
+          [
+            "tip",
+            "Rangez les petits billets dans une poche à part. Le pourboire est plus rapide et vous ne sortez jamais tout votre portefeuille."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Faut-il donner le pourboire en dollars ou en livres ?",
+                "En livres égyptiennes pour les petits montants. Des billets propres en dollars ou en euros conviennent pour un pourboire plus important, comme un guide. Jamais de pièces étrangères."
+              ],
+              [
+                "Le pourboire est-il obligatoire en Égypte ?",
+                "Non. Il est attendu pour un bon service, mais le montant vous appartient."
+              ],
+              [
+                "Combien donner à un guide en Égypte ?",
+                "Pour un guide privé, 10 à 20 $ par jour pour un couple ou une petite famille est courant."
+              ],
+              [
+                "Le service sur l'addition est-il un pourboire ?",
+                "Pas toujours. Beaucoup ajoutent 5 à 10 % en espèces pour le serveur."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Posez-nous vos questions sur WhatsApp"
+          ]
+        ],
+        "de": [
+          [
+            "answer",
+            "Geben Sie Trinkgeld in ägyptischen Pfund und halten Sie kleine Scheine bereit. Im Restaurant lassen Sie 5 bis 10 % bar da, auch wenn eine Servicegebühr auf der Rechnung steht. Gepäckträger bekommen 20 bis 50 Pfund pro Koffer. Für einen privaten Reiseleiter sind 10 bis 20 $ am Tag üblich, für einen Fahrer 5 bis 10 $. Jedes Trinkgeld ist freiwillig."
+          ],
+          [
+            "h2",
+            "Warum Trinkgeld in Ägypten wichtig ist"
+          ],
+          [
+            "p",
+            "In Ägypten heißt Trinkgeld Bakschisch. Die Löhne im Tourismus sind niedrig, und Trinkgeld ist ein echter Teil des Einkommens. Niemand erwartet große Beträge. Ein kleines, regelmäßiges Trinkgeld für guten Service ist normal und willkommen."
+          ],
+          [
+            "h2",
+            "Welche Währung?"
+          ],
+          [
+            "p",
+            "Kleine Trinkgelder in ägyptischen Pfund. Ausländische Münzen kann niemand tauschen, und kleine ausländische Scheine sind schwer loszuwerden. Für größere Trinkgelder, etwa für einen Reiseleiter am Ende des Tages, gehen auch saubere Dollar- oder Euroscheine. Lassen Sie sich im Hotel oder am Automaten 20-, 50- und 100-Pfund-Scheine geben, denn Wechselgeld fehlt oft."
+          ],
+          [
+            "h2",
+            "Übliche Beträge"
+          ],
+          [
+            "table",
+            [
+              "Für wen",
+              "Übliches Trinkgeld"
+            ],
+            [
+              [
+                "Kellner im Restaurant",
+                "5 bis 10 % bar, zusätzlich zur Servicegebühr"
+              ],
+              [
+                "Café",
+                "Aufrunden oder 10 bis 20 EGP"
+              ],
+              [
+                "Gepäckträger",
+                "20 bis 50 EGP pro Koffer"
+              ],
+              [
+                "Zimmerreinigung",
+                "50 bis 100 EGP pro Nacht"
+              ],
+              [
+                "Toilettenpersonal",
+                "5 bis 10 EGP"
+              ],
+              [
+                "Privater Reiseleiter",
+                "10 bis 20 $ pro Tag für eine kleine Gruppe"
+              ],
+              [
+                "Fahrer für den Tag",
+                "5 bis 10 $ pro Tag für die Gruppe"
+              ],
+              [
+                "Fahrer beim Flughafentransfer",
+                "50 bis 100 EGP"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Viele Restaurants schlagen 12 % Service und 14 % Mehrwertsteuer auf. Die Servicegebühr kommt nicht immer beim Kellner an, deshalb ist etwas Bargeld auf dem Tisch weiterhin üblich."
+          ],
+          [
+            "h2",
+            "An den Sehenswürdigkeiten"
+          ],
+          [
+            "p",
+            "An den Pyramiden und in manchen Gräbern bieten Wächter an, Ihnen eine Ecke zu zeigen oder ein Foto zu machen, und bitten dann um Trinkgeld. Sie können freundlich ablehnen. Wenn Sie annehmen, reichen 20 bis 50 Pfund. Bei Kamel- oder Pferderitten vereinbaren Sie Preis, Dauer und Strecke vor dem Aufsteigen."
+          ],
+          [
+            "h2",
+            "Trinkgeld für unsere Fahrer"
+          ],
+          [
+            "p",
+            "Unsere Preise enthalten Fahrer und Benzin, und Sie zahlen den vereinbarten Betrag am Ende des Tages. Trinkgeld ist nicht Teil des Preises, und unsere Fahrer fragen nie danach. Wenn Ihnen der Tag gefallen hat und Sie etwas geben möchten, freut es sie immer."
+          ],
+          [
+            "tip",
+            "Bewahren Sie kleine Scheine in einer eigenen Tasche auf. So geht das Trinkgeld schnell, und Sie zeigen nie Ihr ganzes Portemonnaie."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Trinkgeld in Dollar oder in ägyptischen Pfund?",
+                "Kleine Trinkgelder in Pfund. Saubere Dollar- oder Euroscheine sind für größere Trinkgelder in Ordnung, etwa für einen Reiseleiter. Nie ausländische Münzen."
+              ],
+              [
+                "Ist Trinkgeld in Ägypten Pflicht?",
+                "Nein. Für guten Service wird es erwartet, die Höhe bestimmen Sie."
+              ],
+              [
+                "Wie viel Trinkgeld für einen Reiseleiter in Ägypten?",
+                "Für einen privaten Reiseleiter sind 10 bis 20 $ pro Tag für ein Paar oder eine kleine Familie üblich."
+              ],
+              [
+                "Ist die Servicegebühr im Restaurant ein Trinkgeld?",
+                "Nicht immer. Viele geben dem Kellner zusätzlich 5 bis 10 % bar."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Fragen zu Ihrer Reise per WhatsApp stellen"
+          ]
+        ],
+        "it": [
+          [
+            "answer",
+            "Date la mancia in sterline egiziane e tenete banconote piccole. Al ristorante lasciate il 5-10% in contanti anche se in conto c'è il servizio. Al facchino 20-50 sterline a valigia. Per una guida privata sono comuni 10-20 $ al giorno, per un autista 5-10 $. Ogni mancia è una vostra scelta."
+          ],
+          [
+            "h2",
+            "Perché la mancia conta in Egitto"
+          ],
+          [
+            "p",
+            "In Egitto la mancia si chiama bakshish. Gli stipendi nel turismo sono bassi e le mance sono una parte vera del reddito. Nessuno si aspetta grandi cifre. Una mancia piccola e regolare per un buon servizio è normale e gradita."
+          ],
+          [
+            "h2",
+            "Quale valuta usare"
+          ],
+          [
+            "p",
+            "Le mance piccole in sterline egiziane. Le monete straniere non si possono cambiare, e le banconote straniere piccole sono difficili da usare. Per mance più grandi, come una guida a fine giornata, vanno bene anche banconote pulite in dollari o euro. Chiedete in hotel o al bancomat tagli da 20, 50 e 100 sterline, perché il personale raramente ha il resto."
+          ],
+          [
+            "h2",
+            "Importi abituali"
+          ],
+          [
+            "table",
+            [
+              "A chi",
+              "Mancia abituale"
+            ],
+            [
+              [
+                "Cameriere al ristorante",
+                "5-10% in contanti, oltre al servizio"
+              ],
+              [
+                "Caffè",
+                "Arrotondate, o 10-20 EGP"
+              ],
+              [
+                "Facchino d'albergo",
+                "20-50 EGP a valigia"
+              ],
+              [
+                "Pulizia camere",
+                "50-100 EGP a notte"
+              ],
+              [
+                "Addetto ai bagni",
+                "5-10 EGP"
+              ],
+              [
+                "Guida privata",
+                "10-20 $ al giorno per un piccolo gruppo"
+              ],
+              [
+                "Autista per la giornata",
+                "5-10 $ al giorno per il gruppo"
+              ],
+              [
+                "Autista del transfer aeroporto",
+                "50-100 EGP"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Molti ristoranti aggiungono il 12% di servizio e il 14% di IVA. Il servizio non sempre arriva al cameriere, per questo si lascia ancora qualche contante sul tavolo."
+          ],
+          [
+            "h2",
+            "Nei siti archeologici"
+          ],
+          [
+            "p",
+            "Alle piramidi e in alcune tombe, i custodi si offrono di mostrarvi un angolo o di farvi una foto, poi chiedono la mancia. Potete dire di no con gentilezza. Se accettate, bastano 20-50 sterline. Per i giri in cammello o a cavallo, concordate prezzo, durata e percorso prima di salire."
+          ],
+          [
+            "h2",
+            "La mancia ai nostri autisti"
+          ],
+          [
+            "p",
+            "I nostri prezzi includono autista e carburante, e pagate l'importo concordato a fine giornata. La mancia non fa parte del prezzo e i nostri autisti non la chiedono mai. Se la giornata vi è piaciuta e volete lasciare qualcosa, è sempre apprezzato."
+          ],
+          [
+            "tip",
+            "Tenete le banconote piccole in una tasca separata. La mancia è più veloce e non mostrate mai tutto il portafoglio."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Mancia in dollari o in sterline egiziane?",
+                "In sterline per le mance piccole. Banconote pulite in dollari o euro vanno bene per mance più grandi, come una guida. Mai monete straniere."
+              ],
+              [
+                "La mancia è obbligatoria in Egitto?",
+                "No. È attesa per un buon servizio, ma l'importo lo decidete voi."
+              ],
+              [
+                "Quanto lasciare a una guida in Egitto?",
+                "Per una guida privata sono comuni 10-20 $ al giorno per una coppia o una piccola famiglia."
+              ],
+              [
+                "Il servizio sul conto del ristorante è una mancia?",
+                "Non sempre. Molti aggiungono il 5-10% in contanti per il cameriere."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Chiedici qualsiasi cosa sul viaggio su WhatsApp"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "getting-around-cairo",
+      "draft": false,
+      "date": "2026-12-25",
+      "cover": "/media/blog/getting-around-cairo.webp",
+      "cover_alt": {
+        "ar": "النيل وأفق القاهرة",
+        "en": "The Nile and the Cairo skyline",
+        "fr": "Le Nil et les tours du Caire",
+        "de": "Der Nil und die Skyline von Kairo",
+        "it": "Il Nilo e lo skyline del Cairo"
+      },
+      "keywords": [
+        "how to get around cairo",
+        "getting around cairo as a tourist",
+        "cairo metro",
+        "التنقل في القاهرة"
+      ],
+      "title": {
+        "ar": "إزاي تتحرك في القاهرة كسائح: مترو ولا تاكسي ولا أوبر ولا سواق",
+        "en": "How to get around Cairo as a tourist: metro, taxi, Uber or a driver",
+        "fr": "Se déplacer au Caire : métro, taxi, Uber ou chauffeur",
+        "de": "Unterwegs in Kairo: Metro, Taxi, Uber oder Fahrer",
+        "it": "Come muoversi al Cairo: metro, taxi, Uber o autista"
+      },
+      "excerpt": {
+        "ar": "القاهرة كبيرة وزحمتها تقيلة. هنا كل وسيلة مناسبة لإيه: المترو والتاكسي وأوبر والسواق الخاص، بالأسعار وشوية نصايح من أهل البلد.",
+        "en": "Cairo is big and its traffic is heavy. Here is what the metro, taxis, Uber and a private driver are each good for, with prices and a few local tips.",
+        "fr": "Le Caire est immense et sa circulation dense. À quoi servent le métro, le taxi, Uber et le chauffeur privé, avec les prix et quelques conseils locaux.",
+        "de": "Kairo ist groß und der Verkehr dicht. Wofür Metro, Taxi, Uber und ein Privatfahrer jeweils gut sind, mit Preisen und ein paar Tipps von Einheimischen.",
+        "it": "Il Cairo è grande e il traffico è intenso. A cosa servono la metro, i taxi, Uber e un autista privato, con prezzi e qualche consiglio locale."
+      },
+      "seo_title": {
+        "ar": "التنقل في القاهرة: مترو وتاكسي وأوبر وسواق",
+        "en": "Getting Around Cairo: Metro, Taxi, Uber, Driver",
+        "fr": "Se déplacer au Caire : métro, taxi, Uber, chauffeur",
+        "de": "Unterwegs in Kairo: Metro, Taxi, Uber, Fahrer",
+        "it": "Muoversi al Cairo: metro, taxi, Uber, autista"
+      },
+      "body": {
+        "ar": [
+          [
+            "answer",
+            "للمشاوير القصيرة جوه المدينة، استخدم أوبر أو كريم. المترو رخيص وسريع لوسط البلد ومصر القديمة ومصر الجديدة، بس مش بيوصل الأهرامات ولا المطار. وليوم زيارات، العربية بسواق بتوفر أكتر وقت."
+          ],
+          [
+            "h2",
+            "مترو القاهرة"
+          ],
+          [
+            "p",
+            "في القاهرة 3 خطوط مترو، وهي أسرع طريقة تعدّي بيها وسط البلد وقت الزحمة. التذكرة من 10 لـ 20 جنيه حسب عدد المحطات. كل قطر فيه عربيات للسيدات بس، في النص. أهم المحطات للزوار: السادات للتحرير والمتحف المصري، ومار جرجس لمصر القديمة."
+          ],
+          [
+            "p",
+            "المترو مش بيروح الأهرامات ولا المتحف المصري الكبير ولا المطار. ووقت الذروة بيبقى زحمة جدًا، فخليك خفيف."
+          ],
+          [
+            "h2",
+            "التاكسي"
+          ],
+          [
+            "p",
+            "التاكسي الأبيض في كل حتة. كتير منهم فيه عداد، بس السواقين ساعات بيفضلوا يتفقوا على السعر. اتفق قبل ما تركب، وخلي معاك فكة."
+          ],
+          [
+            "h2",
+            "أوبر وكريم وباقي التطبيقات"
+          ],
+          [
+            "p",
+            "تطبيقات التوصيل أسهل اختيار لأغلب الزوار. السعر بيظهر قبل الرحلة والمشوار متتبع. شغالة كويس جوه المدينة، وبتبقى أصعب في الرجوع من أماكن بعيدة زي سقارة ودهشور."
+          ],
+          [
+            "link",
+            "أوبر في القاهرة: نصايح الأمان والمطار",
+            "/ar/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "المشي"
+          ],
+          [
+            "p",
+            "وسط البلد والزمالك ومصر القديمة وشارع المعز حلوين مشي. الصعب هو عبور الشوارع الكبيرة. اعبر مع الناس، بخطوة ثابتة، واستخدم كباري المشاة لو موجودة."
+          ],
+          [
+            "h2",
+            "عربية بسواق"
+          ],
+          [
+            "p",
+            "لو ناوي تزور 3 أو 4 أماكن في يوم، السواق باليوم أبسط من 5 مشاوير منفصلة. السواق بيستناك برا كل مكان، والشنط بتفضل في العربية، ومش محتاج تشرح عناوين. اليوم الكامل عندنا 10 ساعات أو 120 كم من فندقك، من 70 دولار للعربية."
+          ],
+          [
+            "table",
+            [
+              "",
+              "التكلفة",
+              "الأنسب لـ",
+              "مش مناسب لـ"
+            ],
+            [
+              [
+                "المترو",
+                "10 لـ 20 جنيه",
+                "وسط البلد ومصر القديمة ووقت الزحمة",
+                "الأهرامات والمطار والشنط"
+              ],
+              [
+                "التاكسي",
+                "باتفاق أو بالعداد",
+                "المشاوير القصيرة",
+                "المشاوير الطويلة من غير سعر متفق عليه"
+              ],
+              [
+                "أوبر أو كريم",
+                "بيظهر في التطبيق",
+                "أغلب المشاوير جوه المدينة",
+                "الرجوع من أماكن برا القاهرة"
+              ],
+              [
+                "سواق باليوم",
+                "من 70 دولار للعربية",
+                "أيام الزيارات الكاملة",
+                "مشوار واحد قصير"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "الزحمة: إمتى تتحرك وإمتى تستنى"
+          ],
+          [
+            "p",
+            "من الأحد للخميس، الطرق أبطأ من 7 لـ 10 الصبح ومن 3 لـ 8 بالليل. الجمعة الصبح أهدى وقت في الأسبوع. لو تقدر، خلي المشاوير الطويلة زي الجيزة لسقارة أو المطار برا الأوقات دي."
+          ],
+          [
+            "tip",
+            "نزّل خريطة أوفلاين، واحفظ اسم فندقك بالعربي. سواقين كتير بيقروا العربي أسهل من الإنجليزي."
+          ],
+          [
+            "faq",
+            [
+              [
+                "إيه أحسن طريقة للتنقل في القاهرة؟",
+                "أوبر أو كريم للمشاوير القصيرة، والمترو لوسط البلد وقت الزحمة، وعربية بسواق لأيام الزيارات."
+              ],
+              [
+                "المترو بيوصل الأهرامات؟",
+                "لأ. أقرب محطات بعيدة عن الأهرامات، فروح بالعربية."
+              ],
+              [
+                "تذكرة المترو في القاهرة بكام؟",
+                "من 10 لـ 20 جنيه حسب عدد المحطات."
+              ],
+              [
+                "المشي في القاهرة سهل؟",
+                "في مناطق أيوه، زي وسط البلد والزمالك والقاهرة الإسلامية. عبور الشوارع الكبيرة محتاج انتباه."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "احجز سواق لليوم على واتساب"
+          ]
+        ],
+        "en": [
+          [
+            "answer",
+            "For short trips in the city, use Uber or Careem. The metro is cheap and fast for downtown, Coptic Cairo and Heliopolis, but it does not reach the Pyramids or the airport. For a day of sightseeing, a car with a driver saves the most time."
+          ],
+          [
+            "h2",
+            "The Cairo metro"
+          ],
+          [
+            "p",
+            "Cairo has three metro lines, and they are the fastest way across the centre at rush hour. A ticket costs 10 to 20 Egyptian pounds depending on how many stations you ride, well under one dollar. Each train has carriages for women only, near the middle. Useful stops for visitors are Sadat for Tahrir Square and the Egyptian Museum, and Mar Girgis for Coptic Cairo."
+          ],
+          [
+            "p",
+            "The metro does not go to the Pyramids, the Grand Egyptian Museum or the airport. Trains are very crowded at rush hour, so travel light."
+          ],
+          [
+            "h2",
+            "Taxis"
+          ],
+          [
+            "p",
+            "The white taxis are everywhere. Many have meters, but drivers often prefer to agree a price. Agree it before you get in. Keep small notes, as change is often a problem."
+          ],
+          [
+            "h2",
+            "Uber, Careem and other apps"
+          ],
+          [
+            "p",
+            "Ride apps are the easiest choice for most visitors. The price is shown before you ride and the trip is tracked. They work well inside the city. They are harder to use for the way back from sites outside the centre, such as Saqqara or Dahshur."
+          ],
+          [
+            "link",
+            "Uber in Cairo: safety tips and the airport",
+            "/en/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "Walking"
+          ],
+          [
+            "p",
+            "Downtown, Zamalek, Coptic Cairo and Al-Muizz Street are good on foot. Crossing big roads is the hard part. Cross with local people, at a steady pace, and use the pedestrian bridges where there are any."
+          ],
+          [
+            "h2",
+            "A car with a driver"
+          ],
+          [
+            "p",
+            "If you plan to see three or four places in a day, a driver by the day is simpler than five separate rides. The driver waits outside each place, your bags stay in the car, and you do not have to explain addresses. Our full day is 10 hours or 120 km from your hotel, from $70 per car."
+          ],
+          [
+            "table",
+            [
+              "",
+              "Cost",
+              "Best for",
+              "Not good for"
+            ],
+            [
+              [
+                "Metro",
+                "10 to 20 EGP",
+                "Downtown, Coptic Cairo, rush hour",
+                "Pyramids, airport, luggage"
+              ],
+              [
+                "Taxi",
+                "Agreed or metered",
+                "Short rides",
+                "Long trips without a set price"
+              ],
+              [
+                "Uber or Careem",
+                "Shown in the app",
+                "Most rides in the city",
+                "Getting back from sites outside Cairo"
+              ],
+              [
+                "Driver by the day",
+                "From $70 per car",
+                "Full sightseeing days",
+                "One short ride"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Traffic: when to move and when to wait"
+          ],
+          [
+            "p",
+            "Sunday to Thursday, roads are slowest from about 7 to 10 in the morning and from 3 to 8 in the afternoon. Friday morning is the quietest time of the week. Plan the long drives, such as Giza to Saqqara or the airport, outside those hours when you can."
+          ],
+          [
+            "tip",
+            "Download an offline map and save your hotel's name in Arabic. Many drivers read Arabic more easily than English."
+          ],
+          [
+            "faq",
+            [
+              [
+                "What is the best way to get around Cairo?",
+                "Uber or Careem for short rides, the metro for downtown at rush hour, and a car with a driver for sightseeing days."
+              ],
+              [
+                "Does the Cairo metro go to the Pyramids?",
+                "No. The nearest metro stations are still far from the Pyramids. Go by car."
+              ],
+              [
+                "How much is a metro ticket in Cairo?",
+                "Between 10 and 20 Egyptian pounds, depending on the number of stations."
+              ],
+              [
+                "Is it easy to walk in Cairo?",
+                "In some areas, yes. Downtown, Zamalek and Islamic Cairo are fine on foot. Crossing large roads takes care."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Book a driver for the day on WhatsApp"
+          ]
+        ],
+        "fr": [
+          [
+            "answer",
+            "Pour les courts trajets en ville, prenez Uber ou Careem. Le métro est bon marché et rapide pour le centre, le Caire copte et Héliopolis, mais il ne va ni aux pyramides ni à l'aéroport. Pour une journée de visites, une voiture avec chauffeur fait gagner le plus de temps."
+          ],
+          [
+            "h2",
+            "Le métro du Caire"
+          ],
+          [
+            "p",
+            "Le Caire compte trois lignes de métro, le moyen le plus rapide de traverser le centre aux heures de pointe. Le ticket coûte de 10 à 20 livres égyptiennes selon le nombre de stations, bien moins d'un dollar. Chaque rame a des voitures réservées aux femmes, au milieu. Stations utiles : Sadate pour la place Tahrir et le Musée égyptien, Mar Girgis pour le Caire copte."
+          ],
+          [
+            "p",
+            "Le métro ne va ni aux pyramides, ni au Grand Musée égyptien, ni à l'aéroport. Aux heures de pointe, les rames sont bondées : voyagez léger."
+          ],
+          [
+            "h2",
+            "Les taxis"
+          ],
+          [
+            "p",
+            "Les taxis blancs sont partout. Beaucoup ont un compteur, mais les chauffeurs préfèrent souvent fixer un prix. Mettez-vous d'accord avant de monter et gardez des petits billets."
+          ],
+          [
+            "h2",
+            "Uber, Careem et les autres applis"
+          ],
+          [
+            "p",
+            "Les applis de VTC sont le choix le plus simple pour la plupart des visiteurs. Le prix s'affiche avant la course et le trajet est suivi. Elles marchent bien en ville, moins bien pour revenir de sites éloignés comme Saqqarah ou Dahchour."
+          ],
+          [
+            "link",
+            "Uber au Caire : conseils et aéroport",
+            "/fr/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "À pied"
+          ],
+          [
+            "p",
+            "Le centre-ville, Zamalek, le Caire copte et la rue Al-Muizz se visitent bien à pied. Le plus difficile, c'est de traverser les grandes avenues. Traversez avec les habitants, d'un pas régulier, et utilisez les passerelles quand il y en a."
+          ],
+          [
+            "h2",
+            "Une voiture avec chauffeur"
+          ],
+          [
+            "p",
+            "Si vous prévoyez trois ou quatre lieux dans la journée, un chauffeur à la journée est plus simple que cinq courses séparées. Il attend devant chaque site, vos sacs restent dans la voiture et vous n'avez pas d'adresse à expliquer. Notre journée complète, c'est 10 heures ou 120 km depuis votre hôtel, dès 70 $ par voiture."
+          ],
+          [
+            "table",
+            [
+              "",
+              "Coût",
+              "Idéal pour",
+              "Moins adapté pour"
+            ],
+            [
+              [
+                "Métro",
+                "10 à 20 EGP",
+                "Centre, Caire copte, heures de pointe",
+                "Pyramides, aéroport, bagages"
+              ],
+              [
+                "Taxi",
+                "Négocié ou au compteur",
+                "Courts trajets",
+                "Longs trajets sans prix fixé"
+              ],
+              [
+                "Uber ou Careem",
+                "Affiché dans l'appli",
+                "La plupart des trajets en ville",
+                "Revenir des sites hors du Caire"
+              ],
+              [
+                "Chauffeur à la journée",
+                "Dès 70 $ par voiture",
+                "Journées de visites",
+                "Un seul court trajet"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "La circulation : quand bouger, quand attendre"
+          ],
+          [
+            "p",
+            "Du dimanche au jeudi, les routes sont les plus lentes de 7 h à 10 h et de 15 h à 20 h. Le vendredi matin est le moment le plus calme de la semaine. Si possible, placez les longs trajets, comme Gizeh–Saqqarah ou l'aéroport, en dehors de ces heures."
+          ],
+          [
+            "tip",
+            "Téléchargez une carte hors ligne et enregistrez le nom de votre hôtel en arabe. Beaucoup de chauffeurs lisent l'arabe plus facilement que l'anglais."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Quel est le meilleur moyen de se déplacer au Caire ?",
+                "Uber ou Careem pour les courts trajets, le métro pour le centre aux heures de pointe, et une voiture avec chauffeur pour les journées de visites."
+              ],
+              [
+                "Le métro du Caire va-t-il aux pyramides ?",
+                "Non. Les stations les plus proches restent loin des pyramides. Allez-y en voiture."
+              ],
+              [
+                "Combien coûte un ticket de métro au Caire ?",
+                "Entre 10 et 20 livres égyptiennes, selon le nombre de stations."
+              ],
+              [
+                "Est-il facile de marcher au Caire ?",
+                "Dans certains quartiers, oui : le centre, Zamalek et le Caire islamique. Traverser les grandes avenues demande de l'attention."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Réservez un chauffeur pour la journée sur WhatsApp"
+          ]
+        ],
+        "de": [
+          [
+            "answer",
+            "Für kurze Fahrten in der Stadt nehmen Sie Uber oder Careem. Die Metro ist günstig und schnell für die Innenstadt, das koptische Kairo und Heliopolis, fährt aber weder zu den Pyramiden noch zum Flughafen. Für einen Besichtigungstag spart ein Auto mit Fahrer die meiste Zeit."
+          ],
+          [
+            "h2",
+            "Die Metro in Kairo"
+          ],
+          [
+            "p",
+            "Kairo hat drei Metrolinien, im Berufsverkehr der schnellste Weg durch die Innenstadt. Ein Ticket kostet 10 bis 20 ägyptische Pfund, je nach Anzahl der Stationen, also weit unter einem Dollar. Jeder Zug hat Wagen nur für Frauen, in der Mitte. Nützliche Stationen sind Sadat für den Tahrir-Platz und das Ägyptische Museum und Mar Girgis für das koptische Kairo."
+          ],
+          [
+            "p",
+            "Die Metro fährt nicht zu den Pyramiden, zum Grand Egyptian Museum oder zum Flughafen. Im Berufsverkehr sind die Züge sehr voll, reisen Sie mit leichtem Gepäck."
+          ],
+          [
+            "h2",
+            "Taxis"
+          ],
+          [
+            "p",
+            "Weiße Taxis gibt es überall. Viele haben ein Taxameter, die Fahrer vereinbaren aber oft lieber einen Preis. Einigen Sie sich vor dem Einsteigen und halten Sie kleine Scheine bereit."
+          ],
+          [
+            "h2",
+            "Uber, Careem und andere Apps"
+          ],
+          [
+            "p",
+            "Fahrdienst-Apps sind für die meisten Besucher die einfachste Wahl. Der Preis steht vor der Fahrt fest und die Fahrt wird aufgezeichnet. In der Stadt klappt das gut, für den Rückweg von Orten außerhalb wie Sakkara oder Dahschur weniger."
+          ],
+          [
+            "link",
+            "Uber in Kairo: Sicherheitstipps und Flughafen",
+            "/de/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "Zu Fuß"
+          ],
+          [
+            "p",
+            "Innenstadt, Zamalek, das koptische Kairo und die Al-Muizz-Straße lassen sich gut zu Fuß erkunden. Schwierig ist das Überqueren großer Straßen. Gehen Sie mit Einheimischen, in gleichmäßigem Tempo, und nutzen Sie Fußgängerbrücken, wo es welche gibt."
+          ],
+          [
+            "h2",
+            "Ein Auto mit Fahrer"
+          ],
+          [
+            "p",
+            "Wenn Sie an einem Tag drei oder vier Orte sehen wollen, ist ein Fahrer für den Tag einfacher als fünf einzelne Fahrten. Er wartet vor jedem Ort, Ihre Taschen bleiben im Auto, und Sie müssen keine Adressen erklären. Unser ganzer Tag umfasst 10 Stunden oder 120 km ab Ihrem Hotel, ab 70 $ pro Auto."
+          ],
+          [
+            "table",
+            [
+              "",
+              "Kosten",
+              "Gut für",
+              "Weniger gut für"
+            ],
+            [
+              [
+                "Metro",
+                "10 bis 20 EGP",
+                "Innenstadt, koptisches Kairo, Berufsverkehr",
+                "Pyramiden, Flughafen, Gepäck"
+              ],
+              [
+                "Taxi",
+                "Vereinbart oder Taxameter",
+                "Kurze Fahrten",
+                "Lange Fahrten ohne festen Preis"
+              ],
+              [
+                "Uber oder Careem",
+                "In der App angezeigt",
+                "Die meisten Fahrten in der Stadt",
+                "Rückweg von Orten außerhalb Kairos"
+              ],
+              [
+                "Fahrer für den Tag",
+                "Ab 70 $ pro Auto",
+                "Ganze Besichtigungstage",
+                "Eine kurze Fahrt"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Verkehr: wann fahren, wann warten"
+          ],
+          [
+            "p",
+            "Von Sonntag bis Donnerstag sind die Straßen von etwa 7 bis 10 Uhr und von 15 bis 20 Uhr am langsamsten. Freitagmorgen ist die ruhigste Zeit der Woche. Legen Sie lange Fahrten wie Gizeh nach Sakkara oder zum Flughafen nach Möglichkeit außerhalb dieser Zeiten."
+          ],
+          [
+            "tip",
+            "Laden Sie eine Offline-Karte herunter und speichern Sie den Namen Ihres Hotels auf Arabisch. Viele Fahrer lesen Arabisch leichter als Englisch."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Wie kommt man in Kairo am besten herum?",
+                "Uber oder Careem für kurze Fahrten, die Metro für die Innenstadt im Berufsverkehr und ein Auto mit Fahrer für Besichtigungstage."
+              ],
+              [
+                "Fährt die Metro in Kairo zu den Pyramiden?",
+                "Nein. Die nächsten Stationen sind weit von den Pyramiden entfernt. Fahren Sie mit dem Auto."
+              ],
+              [
+                "Was kostet ein Metroticket in Kairo?",
+                "Zwischen 10 und 20 ägyptischen Pfund, je nach Anzahl der Stationen."
+              ],
+              [
+                "Kann man in Kairo gut zu Fuß gehen?",
+                "In manchen Vierteln ja: Innenstadt, Zamalek und islamisches Kairo. Beim Überqueren großer Straßen ist Vorsicht nötig."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Fahrer für den Tag per WhatsApp buchen"
+          ]
+        ],
+        "it": [
+          [
+            "answer",
+            "Per i tragitti brevi in città usate Uber o Careem. La metro è economica e veloce per il centro, il Cairo copto ed Heliopolis, ma non arriva né alle piramidi né all'aeroporto. Per una giornata di visite, un'auto con autista fa risparmiare più tempo."
+          ],
+          [
+            "h2",
+            "La metro del Cairo"
+          ],
+          [
+            "p",
+            "Il Cairo ha tre linee di metro, il modo più rapido per attraversare il centro nelle ore di punta. Il biglietto costa da 10 a 20 sterline egiziane a seconda delle fermate, ben meno di un dollaro. Ogni treno ha vagoni riservati alle donne, al centro. Fermate utili: Sadat per piazza Tahrir e il Museo Egizio, Mar Girgis per il Cairo copto."
+          ],
+          [
+            "p",
+            "La metro non va alle piramidi, al Grand Egyptian Museum né all'aeroporto. Nelle ore di punta i treni sono pienissimi: viaggiate leggeri."
+          ],
+          [
+            "h2",
+            "I taxi"
+          ],
+          [
+            "p",
+            "I taxi bianchi sono ovunque. Molti hanno il tassametro, ma gli autisti spesso preferiscono concordare il prezzo. Accordatevi prima di salire e tenete banconote piccole."
+          ],
+          [
+            "h2",
+            "Uber, Careem e le altre app"
+          ],
+          [
+            "p",
+            "Le app di trasporto sono la scelta più semplice per la maggior parte dei visitatori. Il prezzo compare prima della corsa e il viaggio è tracciato. In città funzionano bene, meno per il ritorno da luoghi fuori dal centro come Saqqara o Dahshur."
+          ],
+          [
+            "link",
+            "Uber al Cairo: consigli e aeroporto",
+            "/it/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "A piedi"
+          ],
+          [
+            "p",
+            "Il centro, Zamalek, il Cairo copto e via Al-Muizz si girano bene a piedi. La parte difficile è attraversare le strade grandi. Attraversate insieme alla gente del posto, a passo regolare, e usate i ponti pedonali dove ci sono."
+          ],
+          [
+            "h2",
+            "Un'auto con autista"
+          ],
+          [
+            "p",
+            "Se in un giorno volete vedere tre o quattro luoghi, un autista per la giornata è più semplice di cinque corse separate. Aspetta fuori da ogni luogo, le borse restano in auto e non dovete spiegare indirizzi. La nostra giornata intera è di 10 ore o 120 km dal vostro hotel, da 70 $ ad auto."
+          ],
+          [
+            "table",
+            [
+              "",
+              "Costo",
+              "Ideale per",
+              "Meno adatto per"
+            ],
+            [
+              [
+                "Metro",
+                "10-20 EGP",
+                "Centro, Cairo copto, ore di punta",
+                "Piramidi, aeroporto, bagagli"
+              ],
+              [
+                "Taxi",
+                "Concordato o a tassametro",
+                "Tragitti brevi",
+                "Tragitti lunghi senza prezzo fissato"
+              ],
+              [
+                "Uber o Careem",
+                "Indicato nell'app",
+                "Quasi tutte le corse in città",
+                "Il ritorno da luoghi fuori dal Cairo"
+              ],
+              [
+                "Autista per la giornata",
+                "Da 70 $ ad auto",
+                "Giornate intere di visite",
+                "Una sola corsa breve"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Il traffico: quando muoversi e quando aspettare"
+          ],
+          [
+            "p",
+            "Da domenica a giovedì le strade sono più lente dalle 7 alle 10 del mattino e dalle 15 alle 20. Il venerdì mattina è il momento più tranquillo della settimana. Quando potete, fate i tragitti lunghi, come Giza-Saqqara o l'aeroporto, fuori da quegli orari."
+          ],
+          [
+            "tip",
+            "Scaricate una mappa offline e salvate il nome del vostro hotel in arabo. Molti autisti leggono l'arabo più facilmente dell'inglese."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Qual è il modo migliore per muoversi al Cairo?",
+                "Uber o Careem per i tragitti brevi, la metro per il centro nelle ore di punta, e un'auto con autista per le giornate di visite."
+              ],
+              [
+                "La metro del Cairo arriva alle piramidi?",
+                "No. Le stazioni più vicine sono lontane dalle piramidi. Andateci in auto."
+              ],
+              [
+                "Quanto costa un biglietto della metro al Cairo?",
+                "Tra 10 e 20 sterline egiziane, a seconda del numero di fermate."
+              ],
+              [
+                "È facile girare a piedi al Cairo?",
+                "In alcune zone sì: centro, Zamalek e Cairo islamico. Attraversare le strade grandi richiede attenzione."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Prenota un autista per la giornata su WhatsApp"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "how-many-days-in-cairo",
+      "draft": false,
+      "date": "2026-12-22",
+      "cover": "/media/blog/how-many-days-in-cairo.webp",
+      "cover_alt": {
+        "ar": "أهرامات الجيزة",
+        "en": "The Pyramids of Giza",
+        "fr": "Les pyramides de Gizeh",
+        "de": "Die Pyramiden von Gizeh",
+        "it": "Le piramidi di Giza"
+      },
+      "keywords": [
+        "how many days in cairo",
+        "cairo itinerary",
+        "3 days in cairo",
+        "القاهرة محتاجة كام يوم"
+      ],
+      "title": {
+        "ar": "القاهرة محتاجة كام يوم؟ خطط ليومين وتلاتة وأربعة",
+        "en": "How many days in Cairo is enough? Plans for 2, 3 and 4 days",
+        "fr": "Combien de jours au Caire ? Programmes pour 2, 3 et 4 jours",
+        "de": "Wie viele Tage in Kairo? Pläne für 2, 3 und 4 Tage",
+        "it": "Quanti giorni al Cairo? Itinerari per 2, 3 e 4 giorni"
+      },
+      "excerpt": {
+        "ar": "تلات أيام كاملين في القاهرة بيكفوا للأهرامات والمتحف المصري الكبير والقاهرة الإسلامية والقبطية وسقارة من غير جري. هنا خطط جاهزة ليومين وتلاتة وأربعة.",
+        "en": "Three full days in Cairo covers the Pyramids, the Grand Egyptian Museum, Islamic and Coptic Cairo and Saqqara without rushing. Here are ready plans for 2, 3 and 4 days.",
+        "fr": "Trois jours complets au Caire suffisent pour les pyramides, le Grand Musée égyptien, Le Caire islamique et copte et Saqqarah sans courir. Voici des programmes prêts pour 2, 3 et 4 jours.",
+        "de": "Drei volle Tage in Kairo reichen für die Pyramiden, das Grand Egyptian Museum, das islamische und koptische Kairo und Sakkara ohne Hetze. Hier sind fertige Pläne für 2, 3 und 4 Tage.",
+        "it": "Tre giorni pieni al Cairo bastano per le piramidi, il Grand Egyptian Museum, il Cairo islamico e copto e Saqqara senza correre. Ecco itinerari pronti per 2, 3 e 4 giorni."
+      },
+      "seo_title": {
+        "ar": "القاهرة محتاجة كام يوم؟ خطط جاهزة",
+        "en": "How Many Days in Cairo? 2, 3 and 4-Day Plans",
+        "fr": "Combien de jours au Caire ? Programmes 2, 3, 4 jours",
+        "de": "Wie viele Tage in Kairo? Pläne für 2 bis 4 Tage",
+        "it": "Quanti giorni al Cairo? Itinerari da 2 a 4 giorni"
+      },
+      "body": {
+        "ar": [
+          [
+            "answer",
+            "تلات أيام كاملين هو العدد المناسب لأول زيارة للقاهرة. يومين بيكفوا للأهرامات والمتحف المصري الكبير والقاهرة القديمة، بس هيبقوا مزحومين. اليوم الرابع بيخليك تضيف سقارة ودهشور، أو إسكندرية."
+          ],
+          [
+            "facts",
+            [
+              [
+                "أقل حاجة",
+                "يومين كاملين"
+              ],
+              [
+                "الأنسب لأول زيارة",
+                "3 أيام"
+              ],
+              [
+                "مع رحلات اليوم الواحد",
+                "4 لـ 5 أيام"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "ليه تلات أيام؟"
+          ],
+          [
+            "p",
+            "أهم أماكن القاهرة في تلات مناطق بعيدة عن بعض: الجيزة في الغرب، والقاهرة القديمة في النص، وسقارة ودهشور في الجنوب. والزحمة بينهم بتاخد وقت. منطقة واحدة في اليوم إيقاع مريح، ومش هتقضي نص اليوم في العربية."
+          ],
+          [
+            "h2",
+            "اليوم الأول: الأهرامات والمتحف المصري الكبير"
+          ],
+          [
+            "p",
+            "ابدأ بالأهرامات بدري، الجو أبرد والزحمة أقل. لف حوالين الهرم الأكبر، وبعدين بالعربية لنقطة البانوراما وأبو الهول. بعد الغدا، اقضي العصر في المتحف المصري الكبير، على بعد حوالي 2 كم. قاعات توت عنخ آمون لوحدها محتاجة ساعتين."
+          ],
+          [
+            "link",
+            "المتحف المصري الكبير: إزاي ترتب زيارتك",
+            "/ar/blog/grand-egyptian-museum-private-driver/"
+          ],
+          [
+            "h2",
+            "اليوم التاني: القاهرة الإسلامية والقبطية"
+          ],
+          [
+            "p",
+            "ابدأ بالقلعة وجامع محمد علي، ومنها منظر للمدينة كلها. بعدها جامع السلطان حسن وجامع الرفاعي اللي جنبه. بعد الضهر روح مصر القديمة: الكنيسة المعلقة ومعبد بن عزرا. وخلّص يومك ماشي في شارع المعز وخان الخليلي وقت ما الفوانيس تنور."
+          ],
+          [
+            "link",
+            "خان الخليلي في الدليل السياحي",
+            "/ar/guide/khan-el-khalili/"
+          ],
+          [
+            "h2",
+            "اليوم التالت: سقارة ومنف ودهشور"
+          ],
+          [
+            "p",
+            "ده الجانب الهادي من مصر القديمة. في سقارة هرم زوسر المدرج ومقابر تقدر تدخلها. في منف تمثال رمسيس التاني النايم. وفي دهشور الهرم المنحني والهرم الأحمر، والزوار قليلين جدًا. ده يوم كامل بالعربية، على بعد حوالي 30 كم جنوب الجيزة."
+          ],
+          [
+            "link",
+            "سقارة في الدليل السياحي",
+            "/ar/guide/saqqara/"
+          ],
+          [
+            "h2",
+            "لو معاك يومين بس"
+          ],
+          [
+            "p",
+            "سيب اليوم الأول زي ما هو. وفي اليوم التاني، القلعة ومصر القديمة الصبح، وخان الخليلي بالليل. وسقارة تستنى الزيارة الجاية."
+          ],
+          [
+            "h2",
+            "لو معاك أربع أو خمس أيام"
+          ],
+          [
+            "p",
+            "ضيف المتحف القومي للحضارة المصرية، وفيه المومياوات الملكية، وسهرة على النيل. أو رحلة يوم لإسكندرية، حوالي 220 كم من القاهرة، يعني حوالي 3 ساعات في كل اتجاه. والفيوم ووادي الحيتان يوم كامل تاني."
+          ],
+          [
+            "table",
+            [
+              "الأيام",
+              "هتشوف إيه"
+            ],
+            [
+              [
+                "2",
+                "الأهرامات، المتحف المصري الكبير، القلعة، مصر القديمة، خان الخليلي"
+              ],
+              [
+                "3",
+                "كل اللي فات، وسقارة ومنف ودهشور"
+              ],
+              [
+                "4",
+                "ضيف متحف الحضارة والنيل، أو إسكندرية"
+              ],
+              [
+                "5",
+                "ضيف الفيوم ووادي الحيتان"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "التنقل بين الأماكن"
+          ],
+          [
+            "p",
+            "كل يوم من دول أسهل بعربية واحدة طول اليوم. اليوم الكامل عندنا 10 ساعات أو 120 كم من فندقك، من 70 دولار للعربية، والسواق بيستناك برا كل مكان. وللقاهرة الإسلامية والقبطية بس، عندنا جولة أقصر من 4 لـ 5 ساعات بـ 60 دولار. إسكندرية أكتر من 120 كم، فسعرها بيتحدد لوحده."
+          ],
+          [
+            "faq",
+            [
+              [
+                "يومين في القاهرة كفاية؟",
+                "كفاية للأهرامات والمتحف المصري الكبير وأهم أماكن القاهرة القديمة، بس بسرعة. تلات أيام أريح."
+              ],
+              [
+                "الأهرامات محتاجة كام يوم؟",
+                "نص يوم للأهرامات وأبو الهول، وزود نص يوم للمتحف المصري الكبير اللي جنبها."
+              ],
+              [
+                "ينفع أزور سقارة ودهشور في يوم واحد؟",
+                "أيوه. بعربية وسواق، سقارة ومنف ودهشور بيدخلوا في يوم واحد."
+              ],
+              [
+                "إسكندرية تستاهل رحلة يوم من القاهرة؟",
+                "أيوه، لو معاك يوم رابع. المشوار حوالي 3 ساعات في كل اتجاه."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "رتب أيامك في القاهرة معانا على واتساب"
+          ]
+        ],
+        "en": [
+          [
+            "answer",
+            "Three full days is the right amount for a first visit to Cairo. Two days covers the Pyramids, the Grand Egyptian Museum and old Cairo, but it is tight. A fourth day lets you add Saqqara and Dahshur, or Alexandria."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Minimum",
+                "2 full days"
+              ],
+              [
+                "Best for a first visit",
+                "3 days"
+              ],
+              [
+                "With day trips",
+                "4 to 5 days"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Why three days works"
+          ],
+          [
+            "p",
+            "Cairo's main sights sit in three areas that are far apart: Giza in the west, old Cairo in the centre, and Saqqara and Dahshur to the south. Traffic between them takes time. One area per day is a comfortable pace, and you are not in the car half the day."
+          ],
+          [
+            "h2",
+            "Day 1: the Pyramids and the Grand Egyptian Museum"
+          ],
+          [
+            "p",
+            "Start at the Pyramids early, when it is cooler and quieter. Walk around the Great Pyramid, then drive to the panorama point and the Sphinx. After lunch, spend the afternoon at the Grand Egyptian Museum, about 2 km away. The Tutankhamun galleries alone need two hours."
+          ],
+          [
+            "link",
+            "The Grand Egyptian Museum: how to plan your visit",
+            "/en/blog/grand-egyptian-museum-private-driver/"
+          ],
+          [
+            "h2",
+            "Day 2: Islamic and Coptic Cairo"
+          ],
+          [
+            "p",
+            "Begin at the Citadel and the Muhammad Ali Mosque, with a view over the city. Then visit the Sultan Hassan and Al-Rifai mosques next door. In the afternoon, go to Coptic Cairo for the Hanging Church and Ben Ezra Synagogue. End the day walking Al-Muizz Street and Khan el-Khalili, when the lamps come on."
+          ],
+          [
+            "link",
+            "Khan el-Khalili in our guide",
+            "/en/guide/khan-el-khalili/"
+          ],
+          [
+            "h2",
+            "Day 3: Saqqara, Memphis and Dahshur"
+          ],
+          [
+            "p",
+            "This is the quieter side of ancient Egypt. Saqqara has the Step Pyramid of Djoser and tombs you can go inside. Memphis has the fallen statue of Ramses II. Dahshur has the Bent Pyramid and the Red Pyramid, and very few people. It is a full day by car, about 30 km south of Giza."
+          ],
+          [
+            "link",
+            "Saqqara in our guide",
+            "/en/guide/saqqara/"
+          ],
+          [
+            "h2",
+            "If you only have two days"
+          ],
+          [
+            "p",
+            "Keep day 1 as it is. On day 2, do the Citadel and Coptic Cairo in the morning and Khan el-Khalili in the evening. Saqqara will have to wait for your next trip."
+          ],
+          [
+            "h2",
+            "If you have four or five days"
+          ],
+          [
+            "p",
+            "Add the National Museum of Egyptian Civilization, where the royal mummies are, and an evening on the Nile. Or take a day trip to Alexandria, about 220 km from Cairo, around three hours each way. Fayoum and Wadi El Hitan, the valley of the whales, is another full day."
+          ],
+          [
+            "table",
+            [
+              "Days",
+              "What you see"
+            ],
+            [
+              [
+                "2",
+                "Pyramids, Grand Egyptian Museum, Citadel, Coptic Cairo, Khan el-Khalili"
+              ],
+              [
+                "3",
+                "All of the above, plus Saqqara, Memphis and Dahshur"
+              ],
+              [
+                "4",
+                "Add the mummies museum and the Nile, or Alexandria"
+              ],
+              [
+                "5",
+                "Add Fayoum and Wadi El Hitan"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Getting between the sights"
+          ],
+          [
+            "p",
+            "Each of these days works best with one car for the whole day. Our full day is 10 hours or 120 km from your hotel, from $70 per car, with the driver waiting outside each place. For Islamic and Coptic Cairo only, we also run a shorter 4 to 5 hour tour for $60. Alexandria is over 120 km, so we price it separately."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Is 2 days in Cairo enough?",
+                "It is enough for the Pyramids, the Grand Egyptian Museum and the main sights of old Cairo, at a fast pace. Three days is more comfortable."
+              ],
+              [
+                "How many days do I need for the Pyramids?",
+                "Half a day for the Pyramids and the Sphinx. Add half a day for the Grand Egyptian Museum next door."
+              ],
+              [
+                "Can I see Saqqara and Dahshur in one day?",
+                "Yes. With a car and driver, Saqqara, Memphis and Dahshur fit into one day."
+              ],
+              [
+                "Is Alexandria worth a day trip from Cairo?",
+                "Yes, if you have a fourth day. It is about three hours each way by road."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Plan your Cairo days with us on WhatsApp"
+          ]
+        ],
+        "fr": [
+          [
+            "answer",
+            "Trois jours complets, c'est la bonne durée pour une première visite du Caire. Deux jours suffisent pour les pyramides, le Grand Musée égyptien et le vieux Caire, mais c'est serré. Un quatrième jour permet d'ajouter Saqqarah et Dahchour, ou Alexandrie."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Minimum",
+                "2 jours complets"
+              ],
+              [
+                "Première visite",
+                "3 jours"
+              ],
+              [
+                "Avec excursions",
+                "4 à 5 jours"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Pourquoi trois jours"
+          ],
+          [
+            "p",
+            "Les grands sites du Caire sont dans trois zones éloignées : Gizeh à l'ouest, le vieux Caire au centre, Saqqarah et Dahchour au sud. Les trajets entre elles prennent du temps. Une zone par jour, c'est un rythme confortable, sans passer la moitié de la journée en voiture."
+          ],
+          [
+            "h2",
+            "Jour 1 : les pyramides et le Grand Musée égyptien"
+          ],
+          [
+            "p",
+            "Commencez tôt aux pyramides, quand il fait plus frais et qu'il y a moins de monde. Faites le tour de la grande pyramide, puis allez en voiture au point de vue panoramique et au Sphinx. Après le déjeuner, passez l'après-midi au Grand Musée égyptien, à 2 km environ. Les salles de Toutânkhamon demandent à elles seules deux heures."
+          ],
+          [
+            "link",
+            "Le Grand Musée égyptien : préparer votre visite",
+            "/fr/blog/grand-egyptian-museum-private-driver/"
+          ],
+          [
+            "h2",
+            "Jour 2 : Le Caire islamique et copte"
+          ],
+          [
+            "p",
+            "Commencez par la citadelle et la mosquée de Mohamed Ali, avec la vue sur la ville. Puis les mosquées du sultan Hassan et Al-Rifaï, juste à côté. L'après-midi, direction le Caire copte pour l'église suspendue et la synagogue Ben Ezra. Finissez la journée à pied dans la rue Al-Muizz et au Khan el-Khalili, quand les lanternes s'allument."
+          ],
+          [
+            "link",
+            "Le Khan el-Khalili dans notre guide",
+            "/fr/guide/khan-el-khalili/"
+          ],
+          [
+            "h2",
+            "Jour 3 : Saqqarah, Memphis et Dahchour"
+          ],
+          [
+            "p",
+            "C'est le côté plus calme de l'Égypte ancienne. Saqqarah a la pyramide à degrés de Djéser et des tombes où l'on peut entrer. Memphis a la statue couchée de Ramsès II. Dahchour a la pyramide rhomboïdale et la pyramide rouge, avec très peu de visiteurs. Comptez une journée en voiture, à environ 30 km au sud de Gizeh."
+          ],
+          [
+            "link",
+            "Saqqarah dans notre guide",
+            "/fr/guide/saqqara/"
+          ],
+          [
+            "h2",
+            "Si vous n'avez que deux jours"
+          ],
+          [
+            "p",
+            "Gardez le jour 1 tel quel. Le jour 2, faites la citadelle et le Caire copte le matin, et le Khan el-Khalili le soir. Saqqarah attendra le prochain voyage."
+          ],
+          [
+            "h2",
+            "Si vous avez quatre ou cinq jours"
+          ],
+          [
+            "p",
+            "Ajoutez le Musée national de la civilisation égyptienne, où sont les momies royales, et une soirée sur le Nil. Ou une excursion à Alexandrie, à environ 220 km, soit trois heures de route dans chaque sens. Le Fayoum et le Wadi El Hitan, la vallée des baleines, font une autre journée complète."
+          ],
+          [
+            "table",
+            [
+              "Jours",
+              "Ce que vous voyez"
+            ],
+            [
+              [
+                "2",
+                "Pyramides, Grand Musée égyptien, citadelle, Caire copte, Khan el-Khalili"
+              ],
+              [
+                "3",
+                "Tout cela, plus Saqqarah, Memphis et Dahchour"
+              ],
+              [
+                "4",
+                "Ajoutez le musée des momies et le Nil, ou Alexandrie"
+              ],
+              [
+                "5",
+                "Ajoutez le Fayoum et le Wadi El Hitan"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Se déplacer entre les sites"
+          ],
+          [
+            "p",
+            "Chacune de ces journées se fait mieux avec une seule voiture du matin au soir. Notre journée complète, c'est 10 heures ou 120 km depuis votre hôtel, dès 70 $ par voiture, le chauffeur attendant devant chaque site. Pour le Caire islamique et copte seul, nous proposons aussi un circuit plus court de 4 à 5 heures à 60 $. Alexandrie dépasse 120 km : son prix est fixé à part."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Deux jours au Caire, est-ce suffisant ?",
+                "Oui pour les pyramides, le Grand Musée égyptien et l'essentiel du vieux Caire, à un rythme soutenu. Trois jours sont plus confortables."
+              ],
+              [
+                "Combien de temps pour les pyramides ?",
+                "Une demi-journée pour les pyramides et le Sphinx, plus une demi-journée pour le Grand Musée égyptien voisin."
+              ],
+              [
+                "Peut-on voir Saqqarah et Dahchour dans la même journée ?",
+                "Oui. Avec une voiture et un chauffeur, Saqqarah, Memphis et Dahchour tiennent en une journée."
+              ],
+              [
+                "Alexandrie vaut-elle une excursion depuis Le Caire ?",
+                "Oui, si vous avez un quatrième jour. Comptez environ trois heures de route dans chaque sens."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Préparez vos journées au Caire avec nous sur WhatsApp"
+          ]
+        ],
+        "de": [
+          [
+            "answer",
+            "Drei volle Tage sind für einen ersten Besuch in Kairo genau richtig. Zwei Tage reichen für die Pyramiden, das Grand Egyptian Museum und das alte Kairo, sind aber knapp. Mit einem vierten Tag kommen Sakkara und Dahschur oder Alexandria dazu."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Minimum",
+                "2 volle Tage"
+              ],
+              [
+                "Erster Besuch",
+                "3 Tage"
+              ],
+              [
+                "Mit Ausflügen",
+                "4 bis 5 Tage"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Warum drei Tage passen"
+          ],
+          [
+            "p",
+            "Kairos wichtigste Sehenswürdigkeiten liegen in drei weit entfernten Gegenden: Gizeh im Westen, das alte Kairo in der Mitte, Sakkara und Dahschur im Süden. Dazwischen kostet der Verkehr Zeit. Eine Gegend pro Tag ist ein angenehmes Tempo, und Sie sitzen nicht den halben Tag im Auto."
+          ],
+          [
+            "h2",
+            "Tag 1: die Pyramiden und das Grand Egyptian Museum"
+          ],
+          [
+            "p",
+            "Beginnen Sie früh an den Pyramiden, wenn es kühler und ruhiger ist. Gehen Sie um die Cheops-Pyramide, dann mit dem Auto zum Panoramapunkt und zur Sphinx. Nach dem Mittagessen verbringen Sie den Nachmittag im Grand Egyptian Museum, etwa 2 km entfernt. Allein die Tutanchamun-Säle brauchen zwei Stunden."
+          ],
+          [
+            "link",
+            "Das Grand Egyptian Museum: so planen Sie den Besuch",
+            "/de/blog/grand-egyptian-museum-private-driver/"
+          ],
+          [
+            "h2",
+            "Tag 2: islamisches und koptisches Kairo"
+          ],
+          [
+            "p",
+            "Starten Sie an der Zitadelle und der Muhammad-Ali-Moschee mit Blick über die Stadt. Danach die Moscheen Sultan Hassan und Al-Rifai gleich nebenan. Am Nachmittag ins koptische Kairo zur Hängenden Kirche und zur Ben-Esra-Synagoge. Zum Abschluss zu Fuß durch die Al-Muizz-Straße und den Khan el-Khalili, wenn die Laternen angehen."
+          ],
+          [
+            "link",
+            "Khan el-Khalili in unserem Reiseführer",
+            "/de/guide/khan-el-khalili/"
+          ],
+          [
+            "h2",
+            "Tag 3: Sakkara, Memphis und Dahschur"
+          ],
+          [
+            "p",
+            "Das ist die ruhigere Seite des alten Ägypten. In Sakkara stehen die Stufenpyramide des Djoser und Gräber, die man betreten kann. In Memphis liegt die Statue von Ramses II. In Dahschur sind die Knickpyramide und die Rote Pyramide, mit sehr wenigen Besuchern. Mit dem Auto ein ganzer Tag, etwa 30 km südlich von Gizeh."
+          ],
+          [
+            "link",
+            "Sakkara in unserem Reiseführer",
+            "/de/guide/saqqara/"
+          ],
+          [
+            "h2",
+            "Wenn Sie nur zwei Tage haben"
+          ],
+          [
+            "p",
+            "Behalten Sie Tag 1 wie oben. An Tag 2 vormittags Zitadelle und koptisches Kairo, abends Khan el-Khalili. Sakkara wartet auf die nächste Reise."
+          ],
+          [
+            "h2",
+            "Wenn Sie vier oder fünf Tage haben"
+          ],
+          [
+            "p",
+            "Ergänzen Sie das Nationalmuseum der ägyptischen Zivilisation mit den Königsmumien und einen Abend am Nil. Oder machen Sie einen Tagesausflug nach Alexandria, etwa 220 km von Kairo, rund drei Stunden pro Richtung. Fayum und Wadi El Hitan, das Tal der Wale, füllen einen weiteren Tag."
+          ],
+          [
+            "table",
+            [
+              "Tage",
+              "Was Sie sehen"
+            ],
+            [
+              [
+                "2",
+                "Pyramiden, Grand Egyptian Museum, Zitadelle, koptisches Kairo, Khan el-Khalili"
+              ],
+              [
+                "3",
+                "Alles davon, plus Sakkara, Memphis und Dahschur"
+              ],
+              [
+                "4",
+                "Dazu das Mumienmuseum und der Nil, oder Alexandria"
+              ],
+              [
+                "5",
+                "Dazu Fayum und Wadi El Hitan"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Unterwegs zwischen den Orten"
+          ],
+          [
+            "p",
+            "Jeder dieser Tage klappt am besten mit einem Auto für den ganzen Tag. Unser ganzer Tag umfasst 10 Stunden oder 120 km ab Ihrem Hotel, ab 70 $ pro Auto, und der Fahrer wartet vor jedem Ort. Nur für das islamische und koptische Kairo gibt es auch eine kürzere Tour von 4 bis 5 Stunden für 60 $. Alexandria liegt über 120 km entfernt und wird gesondert berechnet."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Reichen 2 Tage in Kairo?",
+                "Für die Pyramiden, das Grand Egyptian Museum und das Wichtigste im alten Kairo ja, in schnellem Tempo. Drei Tage sind entspannter."
+              ],
+              [
+                "Wie viel Zeit brauche ich für die Pyramiden?",
+                "Einen halben Tag für Pyramiden und Sphinx, dazu einen halben Tag für das Grand Egyptian Museum nebenan."
+              ],
+              [
+                "Kann ich Sakkara und Dahschur an einem Tag sehen?",
+                "Ja. Mit Auto und Fahrer passen Sakkara, Memphis und Dahschur in einen Tag."
+              ],
+              [
+                "Lohnt sich ein Tagesausflug nach Alexandria?",
+                "Ja, wenn Sie einen vierten Tag haben. Die Fahrt dauert etwa drei Stunden pro Richtung."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Ihre Tage in Kairo per WhatsApp mit uns planen"
+          ]
+        ],
+        "it": [
+          [
+            "answer",
+            "Tre giorni pieni sono la durata giusta per una prima visita al Cairo. Due giorni bastano per piramidi, Grand Egyptian Museum e Cairo storico, ma sono stretti. Un quarto giorno vi permette di aggiungere Saqqara e Dahshur, oppure Alessandria."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Minimo",
+                "2 giorni pieni"
+              ],
+              [
+                "Prima visita",
+                "3 giorni"
+              ],
+              [
+                "Con gite",
+                "4-5 giorni"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Perché tre giorni"
+          ],
+          [
+            "p",
+            "I luoghi principali del Cairo sono in tre zone lontane tra loro: Giza a ovest, il Cairo storico al centro, Saqqara e Dahshur a sud. Il traffico tra una e l'altra richiede tempo. Una zona al giorno è un ritmo comodo, e non passate mezza giornata in auto."
+          ],
+          [
+            "h2",
+            "Giorno 1: le piramidi e il Grand Egyptian Museum"
+          ],
+          [
+            "p",
+            "Iniziate presto alle piramidi, quando fa più fresco e c'è meno gente. Fate il giro della Grande Piramide, poi in auto al punto panoramico e alla Sfinge. Dopo pranzo, passate il pomeriggio al Grand Egyptian Museum, a circa 2 km. Le sale di Tutankhamon da sole richiedono due ore."
+          ],
+          [
+            "link",
+            "Il Grand Egyptian Museum: come organizzare la visita",
+            "/it/blog/grand-egyptian-museum-private-driver/"
+          ],
+          [
+            "h2",
+            "Giorno 2: Cairo islamico e copto"
+          ],
+          [
+            "p",
+            "Cominciate dalla Cittadella e dalla moschea di Muhammad Ali, con la vista sulla città. Poi le moschee del Sultano Hassan e di Al-Rifai, lì accanto. Nel pomeriggio, il Cairo copto con la Chiesa Sospesa e la sinagoga di Ben Ezra. Chiudete la giornata a piedi in via Al-Muizz e al Khan el-Khalili, quando si accendono le lanterne."
+          ],
+          [
+            "link",
+            "Il Khan el-Khalili nella nostra guida",
+            "/it/guide/khan-el-khalili/"
+          ],
+          [
+            "h2",
+            "Giorno 3: Saqqara, Menfi e Dahshur"
+          ],
+          [
+            "p",
+            "È il lato più tranquillo dell'antico Egitto. A Saqqara ci sono la piramide a gradoni di Djoser e tombe in cui si può entrare. A Menfi c'è la statua distesa di Ramses II. A Dahshur la piramide romboidale e la piramide rossa, con pochissimi visitatori. È una giornata intera in auto, circa 30 km a sud di Giza."
+          ],
+          [
+            "link",
+            "Saqqara nella nostra guida",
+            "/it/guide/saqqara/"
+          ],
+          [
+            "h2",
+            "Se avete solo due giorni"
+          ],
+          [
+            "p",
+            "Tenete il giorno 1 com'è. Il giorno 2, Cittadella e Cairo copto la mattina, Khan el-Khalili la sera. Saqqara aspetterà il prossimo viaggio."
+          ],
+          [
+            "h2",
+            "Se avete quattro o cinque giorni"
+          ],
+          [
+            "p",
+            "Aggiungete il Museo nazionale della civiltà egizia, dove si trovano le mummie reali, e una serata sul Nilo. Oppure una gita ad Alessandria, a circa 220 km dal Cairo, circa tre ore per tratta. Il Fayoum e Wadi El Hitan, la valle delle balene, sono un'altra giornata intera."
+          ],
+          [
+            "table",
+            [
+              "Giorni",
+              "Cosa vedete"
+            ],
+            [
+              [
+                "2",
+                "Piramidi, Grand Egyptian Museum, Cittadella, Cairo copto, Khan el-Khalili"
+              ],
+              [
+                "3",
+                "Tutto questo, più Saqqara, Menfi e Dahshur"
+              ],
+              [
+                "4",
+                "Aggiungete il museo delle mummie e il Nilo, oppure Alessandria"
+              ],
+              [
+                "5",
+                "Aggiungete il Fayoum e Wadi El Hitan"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Spostarsi tra i luoghi"
+          ],
+          [
+            "p",
+            "Ognuna di queste giornate funziona meglio con un'auto sola per tutto il giorno. La nostra giornata intera è di 10 ore o 120 km dal vostro hotel, da 70 $ ad auto, con l'autista che aspetta fuori da ogni luogo. Solo per il Cairo islamico e copto abbiamo anche un giro più breve di 4-5 ore a 60 $. Alessandria supera i 120 km, quindi ha un prezzo a parte."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Due giorni al Cairo bastano?",
+                "Bastano per piramidi, Grand Egyptian Museum e i luoghi principali del Cairo storico, a ritmo sostenuto. Tre giorni sono più comodi."
+              ],
+              [
+                "Quanto tempo serve per le piramidi?",
+                "Mezza giornata per piramidi e Sfinge, più mezza giornata per il vicino Grand Egyptian Museum."
+              ],
+              [
+                "Si possono vedere Saqqara e Dahshur in un giorno?",
+                "Sì. Con auto e autista, Saqqara, Menfi e Dahshur stanno in una giornata."
+              ],
+              [
+                "Vale la pena una gita ad Alessandria dal Cairo?",
+                "Sì, se avete un quarto giorno. Sono circa tre ore di strada per tratta."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Organizza i tuoi giorni al Cairo con noi su WhatsApp"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "uber-in-cairo",
+      "draft": false,
+      "date": "2026-12-19",
+      "cover": "/media/blog/uber-in-cairo.webp",
+      "cover_alt": {
+        "ar": "عربية جيتور في شارع فيه شجر في القاهرة",
+        "en": "A Jetour car on a tree-lined street in Cairo",
+        "fr": "Une voiture Jetour dans une rue arborée du Caire",
+        "de": "Ein Jetour in einer baumbestandenen Straße in Kairo",
+        "it": "Un'auto Jetour in una strada alberata del Cairo"
+      },
+      "keywords": [
+        "uber in cairo",
+        "is uber safe in cairo",
+        "uber cairo airport",
+        "أوبر في القاهرة"
+      ],
+      "title": {
+        "ar": "أوبر في القاهرة: آمن؟ ينفع من المطار؟ وإمتى تحجز سواق بدله",
+        "en": "Uber in Cairo: is it safe, does it work at the airport, and when to book a driver instead",
+        "fr": "Uber au Caire : est-ce sûr, ça marche à l'aéroport, et quand prendre plutôt un chauffeur",
+        "de": "Uber in Kairo: sicher, am Flughafen möglich, und wann ein Fahrer besser ist",
+        "it": "Uber al Cairo: è sicuro, funziona in aeroporto, e quando prenotare un autista"
+      },
+      "excerpt": {
+        "ar": "أوبر وكريم شغالين كويس في القاهرة ورخاص في المشاوير القصيرة. إزاي تستخدمهم بأمان، وإيه اللي تتوقعه في المطار، وإمتى السواق الخاص يبقى أحسن.",
+        "en": "Uber and Careem work well in Cairo and are cheap for short rides. Here is how to use them safely, what to expect at the airport, and when a private driver makes more sense.",
+        "fr": "Uber et Careem fonctionnent bien au Caire et coûtent peu pour les courts trajets. Comment les utiliser en sécurité, ce qui vous attend à l'aéroport, et quand un chauffeur privé est plus simple.",
+        "de": "Uber und Careem funktionieren in Kairo gut und sind für kurze Strecken günstig. So nutzen Sie sie sicher, das erwartet Sie am Flughafen, und dann ist ein Privatfahrer die bessere Wahl.",
+        "it": "Uber e Careem funzionano bene al Cairo e costano poco per i tragitti brevi. Come usarli in sicurezza, cosa aspettarsi in aeroporto e quando conviene un autista privato."
+      },
+      "seo_title": {
+        "ar": "أوبر في القاهرة: الأمان والمطار والأسعار",
+        "en": "Uber in Cairo: Safety, Airport, Prices",
+        "fr": "Uber au Caire : sécurité, aéroport, prix",
+        "de": "Uber in Kairo: Sicherheit, Flughafen, Preise",
+        "it": "Uber al Cairo: sicurezza, aeroporto, prezzi"
+      },
+      "body": {
+        "ar": [
+          [
+            "answer",
+            "أيوه، أوبر شغال في كل القاهرة وفي مطار القاهرة، وفي المشاوير القصيرة جوه المدينة رخيص وآمن في العموم. اتأكد من رقم العربية واسم السواق، وخلي الرحلة جوه التطبيق، وابعت رحلتك لحد. لكن ليوم زيارات كامل أو مشوار برا القاهرة، السواق باليوم أسهل."
+          ],
+          [
+            "h2",
+            "التطبيقات اللي شغالة في القاهرة"
+          ],
+          [
+            "p",
+            "أوبر وكريم الأكتر استخدامًا، وكمان inDrive وDiDi شغالين. أغلب الزوار بيستخدموا أوبر لأنه موجود على موبايلهم والسعر بيظهر قبل الرحلة. والدفع بالكارت أو كاش بالجنيه."
+          ],
+          [
+            "h2",
+            "أوبر في القاهرة آمن؟"
+          ],
+          [
+            "p",
+            "في أغلب المشاوير، أيوه. الرحلة متتبعة والسواق عليه تقييم. وشوية عادات بتفرق:"
+          ],
+          [
+            "list",
+            [
+              "طابق رقم العربية وصورة السواق قبل ما تركب.",
+              "اقعد ورا، وابعت رحلتك لحد من أهلك.",
+              "لو السواق طلب تلغي الرحلة وتدفعله برا التطبيق، ارفض واطلب عربية تانية.",
+              "خلي معاك فكة لو هتدفع كاش، السواقين كتير مش بيبقى معاهم باقي.",
+              "أغلب السواقين إنجليزيتهم قليلة، فاكتب العنوان بالظبط في التطبيق."
+            ]
+          ],
+          [
+            "h2",
+            "أوبر في مطار القاهرة"
+          ],
+          [
+            "p",
+            "تقدر تطلب أوبر من كل المباني، والتطبيق بيقولك تستنى فين. في مبنى 2 المكان برا بوابة 7. فيه ناس جوه الصالة بتعرض أوبر من برا التطبيق، متردش عليهم واركب بس العربية اللي التطبيق بيحددها. لو رحلات كتير نازلة مع بعض، السعر ممكن يعلى وممكن تستنى شوية."
+          ],
+          [
+            "link",
+            "دليلنا من مطار القاهرة للأهرامات",
+            "/ar/blog/cairo-airport-to-pyramids/"
+          ],
+          [
+            "h2",
+            "إمتى أوبر يبقى صعب"
+          ],
+          [
+            "p",
+            "أوبر معمول لمشوار واحد من مكان لمكان. يوم زيارات في القاهرة عبارة عن 5 أو 6 مشاوير، وأصعبهم الرجوع. عند الأهرامات وسقارة ودهشور العربيات اللي مستنية قليلة، والشبكة ساعات ضعيفة. فممكن تستنى كتير، أو تدفع أكتر لسواق عارف إن مالكش اختيار."
+          ],
+          [
+            "table",
+            [
+              "",
+              "أوبر",
+              "سواق باليوم"
+            ],
+            [
+              [
+                "السعر",
+                "لكل مشوار، وبيتغير مع الطلب",
+                "ثابت للعربية طول اليوم"
+              ],
+              [
+                "الانتظار عند كل مكان",
+                "مفيش، بتطلب من تاني",
+                "السواق بيستناك برا"
+              ],
+              [
+                "الشنط والمشتريات",
+                "بتشيلها معاك",
+                "بتفضل في العربية"
+              ],
+              [
+                "سقارة ودهشور والفيوم",
+                "صعب تلاقي عربية ترجعك",
+                "جزء من اليوم"
+              ],
+              [
+                "الأنسب لـ",
+                "مشاوير قصيرة في المدينة",
+                "أيام كاملة ورحلات اليوم الواحد"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "إمتى السواق الخاص يبقى الاختيار الأحسن"
+          ],
+          [
+            "p",
+            "احجز سواق لو هتزور كذا مكان في يوم واحد، أو معاك أطفال أو كبار سن، أو وصولك بالليل، أو رايح برا القاهرة. اليوم الكامل عندنا 10 ساعات أو 120 كم من فندقك، من 70 دولار للعربية، شامل البنزين ومية الشرب. السواق بيستناك برا كل مكان، وبتدفع آخر اليوم."
+          ],
+          [
+            "tip",
+            "السواقين عندنا بيسوقوا بس، ومش بيشرحوا جوه الأماكن الأثرية، ده شغل المرشد السياحي المرخّص. ولو عاوز مرشد بيتكلم إنجليزي نرتبهولك بـ 50 دولار."
+          ],
+          [
+            "faq",
+            [
+              [
+                "أوبر شغال في القاهرة؟",
+                "أيوه. أوبر وكريم وinDrive وDiDi كلهم شغالين، وأوبر الأكتر استخدامًا عند الزوار."
+              ],
+              [
+                "ينفع أدفع أوبر كاش في مصر؟",
+                "أيوه، بالكارت أو كاش بالجنيه. خلي معاك فكة."
+              ],
+              [
+                "أوبر موجود في مطار القاهرة؟",
+                "أيوه، في كل المباني. امشي على تعليمات مكان الركوب في التطبيق."
+              ],
+              [
+                "أوبر كويس لزيارة الأهرامات؟",
+                "الروحة سهلة، لكن الرجوع ممكن يبقى أصعب لأن العربيات اللي مستنية قليلة. زوار كتير بيحجزوا سواق لليوم ده."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "اطلب سواق لليوم على واتساب"
+          ]
+        ],
+        "en": [
+          [
+            "answer",
+            "Yes, Uber works across Cairo and at Cairo Airport, and for short rides in the city it is cheap and generally safe. Check the plate and the driver's name, keep the trip in the app, and share your ride. For a full day of sightseeing, or trips outside the city, a driver by the day is easier."
+          ],
+          [
+            "h2",
+            "Which apps work in Cairo"
+          ],
+          [
+            "p",
+            "Uber and Careem are the two most used. inDrive and DiDi also work. Most visitors stick to Uber because they already have it on their phone and the price is shown before the ride. You can pay by card or in cash, in Egyptian pounds."
+          ],
+          [
+            "h2",
+            "Is Uber safe in Cairo?"
+          ],
+          [
+            "p",
+            "For most rides, yes. The trip is tracked and the driver is rated. A few habits help:"
+          ],
+          [
+            "list",
+            [
+              "Match the plate number and the driver's photo before you get in.",
+              "Sit in the back and share your trip with someone.",
+              "If the driver asks you to cancel and pay him directly, say no and book another car.",
+              "Keep small notes if you pay in cash. Drivers often have no change.",
+              "Most drivers speak little English, so put the exact destination in the app."
+            ]
+          ],
+          [
+            "h2",
+            "Uber at Cairo Airport"
+          ],
+          [
+            "p",
+            "You can book an Uber at all terminals. The app tells you where to wait. At Terminal 2 it is outside Gate 7. People inside the hall may offer you an Uber outside the app. Ignore them and use only the car the app assigns. If many flights land at once, the price can go up and you may wait a while."
+          ],
+          [
+            "link",
+            "Our Cairo Airport to Pyramids guide",
+            "/en/blog/cairo-airport-to-pyramids/"
+          ],
+          [
+            "h2",
+            "Where Uber gets harder"
+          ],
+          [
+            "p",
+            "Uber is built for one ride from A to B. A sightseeing day in Cairo is five or six rides, and the hard ones are the way back. At the Pyramids, Saqqara or Dahshur, there are few cars waiting, and the signal can be weak. You can end up waiting, or paying more to a driver who knows you have no choice."
+          ],
+          [
+            "table",
+            [
+              "",
+              "Uber",
+              "Driver by the day"
+            ],
+            [
+              [
+                "Price",
+                "Per ride, changes with demand",
+                "Fixed per car for the day"
+              ],
+              [
+                "Waiting at each site",
+                "None, you book again",
+                "The driver waits outside"
+              ],
+              [
+                "Bags and shopping",
+                "You carry them",
+                "They stay in the car"
+              ],
+              [
+                "Saqqara, Dahshur, Fayoum",
+                "Hard to find a car back",
+                "Part of the day"
+              ],
+              [
+                "Best for",
+                "Short rides in the city",
+                "Full days and day trips"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "When a private driver is the better choice"
+          ],
+          [
+            "p",
+            "Book a driver when you are visiting several places in one day, travelling with children or older parents, landing at night, or going outside Cairo. Our full day is 10 hours or 120 km from your hotel, from $70 per car with fuel and bottled water included. The driver waits outside each place, and you pay at the end of the day."
+          ],
+          [
+            "tip",
+            "Our drivers drive and do not guide inside the sites. That is the job of a licensed guide. If you want one, we can arrange an English-speaking guide for $50."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Does Uber work in Cairo?",
+                "Yes. Uber, Careem, inDrive and DiDi all work in Cairo. Uber is the most used by visitors."
+              ],
+              [
+                "Can I pay Uber in cash in Egypt?",
+                "Yes. You can pay by card or in cash in Egyptian pounds. Keep small notes."
+              ],
+              [
+                "Is Uber available at Cairo Airport?",
+                "Yes, at all terminals. Follow the pickup instructions in the app."
+              ],
+              [
+                "Is Uber good for visiting the Pyramids?",
+                "Getting there is easy. Getting back can be harder, as few cars wait nearby. Many visitors book a driver for that day instead."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Ask for a driver for the day on WhatsApp"
+          ]
+        ],
+        "fr": [
+          [
+            "answer",
+            "Oui, Uber fonctionne partout au Caire et à l'aéroport. Pour les courts trajets en ville, c'est bon marché et en général sûr. Vérifiez la plaque et le nom du chauffeur, restez dans l'appli et partagez votre trajet. Pour une journée de visites ou une sortie hors de la ville, un chauffeur à la journée est plus simple."
+          ],
+          [
+            "h2",
+            "Les applis qui marchent au Caire"
+          ],
+          [
+            "p",
+            "Uber et Careem sont les plus utilisées. inDrive et DiDi fonctionnent aussi. La plupart des visiteurs restent sur Uber : l'appli est déjà sur leur téléphone et le prix s'affiche avant la course. On paie par carte ou en espèces, en livres égyptiennes."
+          ],
+          [
+            "h2",
+            "Uber est-il sûr au Caire ?"
+          ],
+          [
+            "p",
+            "Pour la plupart des courses, oui. Le trajet est suivi et le chauffeur est noté. Quelques réflexes aident :"
+          ],
+          [
+            "list",
+            [
+              "Vérifiez la plaque et la photo du chauffeur avant de monter.",
+              "Asseyez-vous à l'arrière et partagez votre trajet.",
+              "Si le chauffeur vous demande d'annuler et de le payer directement, refusez et commandez une autre voiture.",
+              "Gardez des petits billets si vous payez en espèces : les chauffeurs ont rarement la monnaie.",
+              "Peu de chauffeurs parlent anglais ou français : entrez l'adresse exacte dans l'appli."
+            ]
+          ],
+          [
+            "h2",
+            "Uber à l'aéroport du Caire"
+          ],
+          [
+            "p",
+            "On peut commander un Uber depuis tous les terminaux. L'appli indique où attendre ; au terminal 2, c'est devant la porte 7. Dans le hall, on vous proposera un « Uber » hors appli : ignorez et prenez seulement la voiture attribuée. Quand beaucoup de vols arrivent ensemble, le prix monte et l'attente peut être longue."
+          ],
+          [
+            "link",
+            "Notre guide aéroport du Caire – pyramides",
+            "/fr/blog/cairo-airport-to-pyramids/"
+          ],
+          [
+            "h2",
+            "Là où Uber se complique"
+          ],
+          [
+            "p",
+            "Uber est fait pour un trajet d'un point A à un point B. Une journée de visites au Caire, c'est cinq ou six trajets, et le plus dur, c'est le retour. Aux pyramides, à Saqqarah ou à Dahchour, peu de voitures attendent et le réseau est parfois faible. On peut attendre longtemps, ou payer plus cher un chauffeur qui sait que vous n'avez pas le choix."
+          ],
+          [
+            "table",
+            [
+              "",
+              "Uber",
+              "Chauffeur à la journée"
+            ],
+            [
+              [
+                "Prix",
+                "Par course, varie selon la demande",
+                "Fixe par voiture pour la journée"
+              ],
+              [
+                "Attente sur chaque site",
+                "Aucune, il faut recommander",
+                "Le chauffeur attend dehors"
+              ],
+              [
+                "Sacs et achats",
+                "Vous les portez",
+                "Ils restent dans la voiture"
+              ],
+              [
+                "Saqqarah, Dahchour, Fayoum",
+                "Difficile de trouver un retour",
+                "Inclus dans la journée"
+              ],
+              [
+                "Idéal pour",
+                "Courts trajets en ville",
+                "Journées complètes et excursions"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Quand un chauffeur privé est le meilleur choix"
+          ],
+          [
+            "p",
+            "Réservez un chauffeur si vous visitez plusieurs lieux dans la journée, voyagez avec des enfants ou des parents âgés, arrivez de nuit ou sortez du Caire. Notre journée complète, c'est 10 heures ou 120 km depuis votre hôtel, dès 70 $ par voiture, carburant et eau en bouteille compris. Le chauffeur attend devant chaque site et vous payez en fin de journée."
+          ],
+          [
+            "tip",
+            "Nos chauffeurs conduisent, ils ne font pas la visite guidée sur les sites : c'est le métier d'un guide agréé. Pour un guide anglophone, comptez 50 $ ; pour une autre langue, demandez-nous."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Uber fonctionne-t-il au Caire ?",
+                "Oui. Uber, Careem, inDrive et DiDi fonctionnent au Caire. Uber est le plus utilisé par les visiteurs."
+              ],
+              [
+                "Peut-on payer Uber en espèces en Égypte ?",
+                "Oui, par carte ou en espèces en livres égyptiennes. Prévoyez des petits billets."
+              ],
+              [
+                "Uber est-il disponible à l'aéroport du Caire ?",
+                "Oui, dans tous les terminaux. Suivez les indications de l'appli."
+              ],
+              [
+                "Uber est-il pratique pour visiter les pyramides ?",
+                "L'aller est facile. Le retour peut l'être moins, car peu de voitures attendent à proximité. Beaucoup de visiteurs prennent un chauffeur pour cette journée."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Demandez un chauffeur pour la journée sur WhatsApp"
+          ]
+        ],
+        "de": [
+          [
+            "answer",
+            "Ja, Uber funktioniert in ganz Kairo und am Flughafen, und für kurze Fahrten in der Stadt ist es günstig und im Allgemeinen sicher. Prüfen Sie Kennzeichen und Namen des Fahrers, bleiben Sie in der App und teilen Sie Ihre Fahrt. Für einen ganzen Besichtigungstag oder Ausflüge aus der Stadt ist ein Fahrer für den Tag einfacher."
+          ],
+          [
+            "h2",
+            "Welche Apps in Kairo funktionieren"
+          ],
+          [
+            "p",
+            "Uber und Careem werden am meisten genutzt, inDrive und DiDi funktionieren ebenfalls. Die meisten Besucher bleiben bei Uber, weil die App schon auf dem Handy ist und der Preis vor der Fahrt angezeigt wird. Bezahlt wird mit Karte oder bar in ägyptischen Pfund."
+          ],
+          [
+            "h2",
+            "Ist Uber in Kairo sicher?"
+          ],
+          [
+            "p",
+            "Für die meisten Fahrten ja. Die Fahrt wird aufgezeichnet und der Fahrer bewertet. Ein paar Gewohnheiten helfen:"
+          ],
+          [
+            "list",
+            [
+              "Vergleichen Sie Kennzeichen und Foto des Fahrers, bevor Sie einsteigen.",
+              "Setzen Sie sich nach hinten und teilen Sie Ihre Fahrt.",
+              "Wenn der Fahrer Sie bittet zu stornieren und ihn direkt zu bezahlen, lehnen Sie ab und buchen ein anderes Auto.",
+              "Halten Sie kleine Scheine bereit, wenn Sie bar zahlen. Fahrer haben oft kein Wechselgeld.",
+              "Viele Fahrer sprechen wenig Englisch, geben Sie das genaue Ziel in der App ein."
+            ]
+          ],
+          [
+            "h2",
+            "Uber am Flughafen Kairo"
+          ],
+          [
+            "p",
+            "An allen Terminals können Sie ein Uber bestellen. Die App zeigt, wo Sie warten. Am Terminal 2 ist das vor Tor 7. In der Halle werden Ihnen „Uber“-Fahrten außerhalb der App angeboten. Ignorieren Sie das und nehmen Sie nur das zugewiesene Auto. Landen viele Flüge zugleich, steigt der Preis und Sie warten länger."
+          ],
+          [
+            "link",
+            "Unser Ratgeber: Flughafen Kairo zu den Pyramiden",
+            "/de/blog/cairo-airport-to-pyramids/"
+          ],
+          [
+            "h2",
+            "Wo Uber schwierig wird"
+          ],
+          [
+            "p",
+            "Uber ist für eine Fahrt von A nach B gemacht. Ein Besichtigungstag in Kairo sind fünf oder sechs Fahrten, und schwierig ist der Rückweg. An den Pyramiden, in Sakkara oder Dahschur warten wenige Autos, und das Netz ist manchmal schwach. Dann warten Sie lange oder zahlen mehr an einen Fahrer, der weiß, dass Sie keine Wahl haben."
+          ],
+          [
+            "table",
+            [
+              "",
+              "Uber",
+              "Fahrer für den Tag"
+            ],
+            [
+              [
+                "Preis",
+                "Pro Fahrt, je nach Nachfrage",
+                "Festpreis pro Auto für den Tag"
+              ],
+              [
+                "Warten an jedem Ort",
+                "Nein, Sie buchen neu",
+                "Der Fahrer wartet draußen"
+              ],
+              [
+                "Taschen und Einkäufe",
+                "Tragen Sie selbst",
+                "Bleiben im Auto"
+              ],
+              [
+                "Sakkara, Dahschur, Fayum",
+                "Rückfahrt schwer zu finden",
+                "Teil des Tages"
+              ],
+              [
+                "Am besten für",
+                "Kurze Fahrten in der Stadt",
+                "Ganze Tage und Ausflüge"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Wann ein Privatfahrer die bessere Wahl ist"
+          ],
+          [
+            "p",
+            "Buchen Sie einen Fahrer, wenn Sie an einem Tag mehrere Orte besuchen, mit Kindern oder älteren Eltern reisen, nachts landen oder aus Kairo hinausfahren. Unser ganzer Tag umfasst 10 Stunden oder 120 km ab Ihrem Hotel, ab 70 $ pro Auto, Benzin und Wasser in Flaschen inklusive. Der Fahrer wartet vor jedem Ort, bezahlt wird am Ende des Tages."
+          ],
+          [
+            "tip",
+            "Unsere Fahrer fahren, sie führen nicht durch die Stätten. Das ist die Aufgabe eines lizenzierten Reiseleiters. Einen englischsprachigen Reiseleiter vermitteln wir für 50 $, für andere Sprachen fragen Sie uns."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Funktioniert Uber in Kairo?",
+                "Ja. Uber, Careem, inDrive und DiDi funktionieren in Kairo. Uber wird von Besuchern am meisten genutzt."
+              ],
+              [
+                "Kann ich Uber in Ägypten bar bezahlen?",
+                "Ja, mit Karte oder bar in ägyptischen Pfund. Halten Sie kleine Scheine bereit."
+              ],
+              [
+                "Gibt es Uber am Flughafen Kairo?",
+                "Ja, an allen Terminals. Folgen Sie den Hinweisen der App."
+              ],
+              [
+                "Ist Uber gut für einen Besuch der Pyramiden?",
+                "Die Hinfahrt ist einfach, die Rückfahrt oft schwieriger, weil wenige Autos warten. Viele Besucher buchen für diesen Tag einen Fahrer."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Fahrer für den Tag per WhatsApp anfragen"
+          ]
+        ],
+        "it": [
+          [
+            "answer",
+            "Sì, Uber funziona in tutto il Cairo e in aeroporto, e per i tragitti brevi in città è economico e in genere sicuro. Controllate targa e nome dell'autista, restate nell'app e condividete il viaggio. Per una giornata intera di visite o una gita fuori città, un autista per la giornata è più semplice."
+          ],
+          [
+            "h2",
+            "Le app che funzionano al Cairo"
+          ],
+          [
+            "p",
+            "Uber e Careem sono le più usate, ma funzionano anche inDrive e DiDi. La maggior parte dei visitatori usa Uber perché ce l'ha già sul telefono e il prezzo compare prima della corsa. Si paga con carta o in contanti, in sterline egiziane."
+          ],
+          [
+            "h2",
+            "Uber è sicuro al Cairo?"
+          ],
+          [
+            "p",
+            "Per la maggior parte delle corse, sì. Il viaggio è tracciato e l'autista ha una valutazione. Qualche abitudine aiuta:"
+          ],
+          [
+            "list",
+            [
+              "Controllate targa e foto dell'autista prima di salire.",
+              "Sedetevi dietro e condividete il viaggio con qualcuno.",
+              "Se l'autista vi chiede di annullare e pagarlo direttamente, rifiutate e prenotate un'altra auto.",
+              "Tenete banconote piccole se pagate in contanti: spesso gli autisti non hanno il resto.",
+              "Molti autisti parlano poco inglese, inserite l'indirizzo esatto nell'app."
+            ]
+          ],
+          [
+            "h2",
+            "Uber all'aeroporto del Cairo"
+          ],
+          [
+            "p",
+            "Potete prenotare Uber da tutti i terminal. L'app vi dice dove aspettare: al terminal 2 è fuori dal Gate 7. Nella sala qualcuno vi offrirà un \"Uber\" fuori dall'app: ignoratelo e salite solo sull'auto assegnata. Se atterrano molti voli insieme, il prezzo sale e l'attesa si allunga."
+          ],
+          [
+            "link",
+            "La nostra guida dall'aeroporto del Cairo alle piramidi",
+            "/it/blog/cairo-airport-to-pyramids/"
+          ],
+          [
+            "h2",
+            "Dove Uber diventa difficile"
+          ],
+          [
+            "p",
+            "Uber è pensato per una corsa da A a B. Una giornata di visite al Cairo sono cinque o sei corse, e la parte difficile è il ritorno. Alle piramidi, a Saqqara o a Dahshur ci sono poche auto in attesa e il segnale a volte è debole. Si finisce per aspettare a lungo, o per pagare di più un autista che sa che non avete alternative."
+          ],
+          [
+            "table",
+            [
+              "",
+              "Uber",
+              "Autista per la giornata"
+            ],
+            [
+              [
+                "Prezzo",
+                "A corsa, cambia con la domanda",
+                "Fisso ad auto per la giornata"
+              ],
+              [
+                "Attesa a ogni tappa",
+                "Nessuna, si prenota di nuovo",
+                "L'autista aspetta fuori"
+              ],
+              [
+                "Borse e acquisti",
+                "Li portate voi",
+                "Restano in auto"
+              ],
+              [
+                "Saqqara, Dahshur, Fayoum",
+                "Difficile trovare il ritorno",
+                "Parte della giornata"
+              ],
+              [
+                "Ideale per",
+                "Tragitti brevi in città",
+                "Giornate intere e gite"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Quando un autista privato è la scelta migliore"
+          ],
+          [
+            "p",
+            "Prenotate un autista se visitate più luoghi in un giorno, viaggiate con bambini o genitori anziani, atterrate di notte o uscite dal Cairo. La nostra giornata intera è di 10 ore o 120 km dal vostro hotel, da 70 $ ad auto, con carburante e acqua in bottiglia inclusi. L'autista aspetta fuori da ogni luogo e si paga a fine giornata."
+          ],
+          [
+            "tip",
+            "I nostri autisti guidano e non fanno da guida nei siti: è il lavoro di una guida autorizzata. Una guida che parla inglese costa 50 $; per altre lingue chiedeteci."
+          ],
+          [
+            "faq",
+            [
+              [
+                "Uber funziona al Cairo?",
+                "Sì. Uber, Careem, inDrive e DiDi funzionano al Cairo. Uber è il più usato dai visitatori."
+              ],
+              [
+                "Si può pagare Uber in contanti in Egitto?",
+                "Sì, con carta o in contanti in sterline egiziane. Tenete banconote piccole."
+              ],
+              [
+                "Uber è disponibile all'aeroporto del Cairo?",
+                "Sì, in tutti i terminal. Seguite le indicazioni dell'app."
+              ],
+              [
+                "Uber va bene per visitare le piramidi?",
+                "L'andata è facile. Il ritorno può esserlo meno, perché poche auto aspettano lì vicino. Molti visitatori prenotano un autista per quel giorno."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Chiedi un autista per la giornata su WhatsApp"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "cairo-airport-to-pyramids",
+      "draft": false,
+      "date": "2026-12-16",
+      "cover": "/media/blog/cairo-airport-to-pyramids.webp",
+      "cover_alt": {
+        "ar": "عربيات جيتور وسواق مستني في مطار القاهرة",
+        "en": "Jetour cars and a driver waiting at Cairo Airport",
+        "fr": "Des voitures Jetour et un chauffeur à l'aéroport du Caire",
+        "de": "Jetour-Autos und ein Fahrer am Flughafen Kairo",
+        "it": "Auto Jetour e un autista all'aeroporto del Cairo"
+      },
+      "keywords": [
+        "cairo airport to pyramids",
+        "cairo airport to giza",
+        "cairo airport to pyramids taxi cost",
+        "من مطار القاهرة للأهرامات"
+      ],
+      "title": {
+        "ar": "من مطار القاهرة للأهرامات: المسافة والوقت وإزاي تروح",
+        "en": "Cairo Airport to the Pyramids: distance, travel time and your options",
+        "fr": "De l'aéroport du Caire aux pyramides : distance, durée et options",
+        "de": "Vom Flughafen Kairo zu den Pyramiden: Entfernung, Fahrzeit und Optionen",
+        "it": "Dall'aeroporto del Cairo alle piramidi: distanza, tempi e opzioni"
+      },
+      "excerpt": {
+        "ar": "الأهرامات على بعد حوالي 45 كم من مطار القاهرة، يعني من ساعة لساعة ونص بالعربية. هنا مقارنة بين التاكسي وأوبر والتوصيل الخاص وتكلفة كل واحد.",
+        "en": "The Giza Pyramids are about 45 km from Cairo Airport, usually 60 to 90 minutes by car. Here is how taxi, Uber and a private transfer compare, and what each costs.",
+        "fr": "Les pyramides de Gizeh sont à environ 45 km de l'aéroport du Caire, soit 60 à 90 minutes en voiture. Taxi, Uber ou transfert privé : ce que chacun coûte.",
+        "de": "Die Pyramiden von Gizeh liegen etwa 45 km vom Flughafen Kairo entfernt, mit dem Auto meist 60 bis 90 Minuten. So schneiden Taxi, Uber und ein privater Transfer im Vergleich ab.",
+        "it": "Le piramidi di Giza sono a circa 45 km dall'aeroporto del Cairo, di solito da 60 a 90 minuti in auto. Ecco come si confrontano taxi, Uber e transfer privato, e quanto costano."
+      },
+      "seo_title": {
+        "ar": "من مطار القاهرة للأهرامات: الوقت والتكلفة",
+        "en": "Cairo Airport to the Pyramids: Time, Cost, Options",
+        "fr": "Aéroport du Caire aux pyramides : durée et prix",
+        "de": "Flughafen Kairo zu den Pyramiden: Zeit und Kosten",
+        "it": "Aeroporto del Cairo alle piramidi: tempi e costi"
+      },
+      "body": {
+        "ar": [
+          [
+            "answer",
+            "الأهرامات على بعد حوالي 45 كم من مطار القاهرة الدولي. المشوار بالعربية من ساعة لساعة ونص، وممكن يوصل ساعتين وقت الزحمة. مفيش قطر ولا مترو بين المطار والأهرامات، فالطريق بالعربية: تاكسي أو أوبر أو توصيل خاص محجوز."
+          ],
+          [
+            "facts",
+            [
+              [
+                "المسافة",
+                "حوالي 45 كم"
+              ],
+              [
+                "وقت المشوار",
+                "60 لـ 90 دقيقة"
+              ],
+              [
+                "وقت الزحمة",
+                "لحد ساعتين"
+              ],
+              [
+                "التوصيل الخاص",
+                "من 40 دولار للعربية"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "المسافة فعلًا قد إيه؟"
+          ],
+          [
+            "p",
+            "مطار القاهرة في مصر الجديدة، شمال شرق المدينة. والأهرامات في الجيزة، غرب النيل. يعني المشوار بيعدّي القاهرة كلها، وأغلبه على الطريق الدائري. المسافة على الخريطة قصيرة، لكن الزحمة هي اللي بتحدد الوقت."
+          ],
+          [
+            "p",
+            "أبطأ أوقات من الأحد للخميس: الصبح من 7 لـ 10، وبعد الضهر من 3 لـ 8. الجمعة الصبح أهدى وقت في الأسبوع. ولو وصولك بالليل متأخر، غالبًا المشوار أقل من ساعة."
+          ],
+          [
+            "h2",
+            "الاختيارات جنب بعض"
+          ],
+          [
+            "table",
+            [
+              "الاختيار",
+              "السعر",
+              "مناسب لـ",
+              "خد بالك من"
+            ],
+            [
+              [
+                "تاكسي من صالة الوصول",
+                "بتتفق عليه قبل ما تتحرك",
+                "اللي متعود على الفصال",
+                "العروض جوه الصالة، واتفق على السعر الأول"
+              ],
+              [
+                "أوبر أو كريم",
+                "بيظهر في التطبيق",
+                "شنط قليلة ووصول بالنهار",
+                "الأسعار بتعلى وقت الضغط، ومكان الركوب"
+              ],
+              [
+                "توصيل خاص",
+                "من 40 دولار للعربية، ثابت",
+                "العائلات ورحلات الليل والشنط الكتير",
+                "احجز قبلها بيوم أو أكتر"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "التاكسي من مطار القاهرة"
+          ],
+          [
+            "p",
+            "أول ما تخرج من الجمارك هتلاقي ناس بتعرض عليك توصيلة. فيهم الكويس، وفيهم اللي بيقول سعر سياح. لو هتركب، اتفق على السعر والمكان قبل ما تحط الشنط في العربية، وخلي معاك فكة بالجنيه."
+          ],
+          [
+            "h2",
+            "أوبر وكريم من المطار"
+          ],
+          [
+            "p",
+            "التطبيقين شغالين في مطار القاهرة، والتطبيق بيقولك مكان الركوب لكل مبنى. في مبنى 2 مثلًا، عربيات أوبر بتقف برا بوابة 7. اركب بس العربية اللي التطبيق بيبعتها. فيه ناس جوه الصالة بتعرض أوبر من برا التطبيق، ودي مش نفس الحاجة. السعر غالبًا معقول، بس ممكن يعلى لما رحلات كتير تنزل مع بعض."
+          ],
+          [
+            "link",
+            "أوبر في القاهرة: إمتى ينفع وإمتى لأ",
+            "/ar/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "توصيل خاص لحد الفندق"
+          ],
+          [
+            "p",
+            "في التوصيل المحجوز، السواق بيتابع رحلتك وبيستناك بعد الجوازات والشنط، حتى لو الطيارة اتأخرت. السعر للعربية مش للفرد، وشامل السواق والبنزين. التوصيل من مطار القاهرة للجيزة يبدأ من 40 دولار. مفيش مقدم، والدفع كاش للسواق، والإلغاء مجاني لحد 24 ساعة قبل الميعاد."
+          ],
+          [
+            "tip",
+            "بص على كود المطار في التذكرة. لو مكتوب SPX يبقى نازل في مطار سفنكس، وده على بعد حوالي 12 كم بس من الأهرامات. وسعر التوصيل واحد في المطارين."
+          ],
+          [
+            "h2",
+            "رايح المتحف المصري الكبير كمان؟"
+          ],
+          [
+            "p",
+            "المتحف المصري الكبير على بعد حوالي 2 كم من الأهرامات، فأغلب الفنادق اللي جنب الأهرامات قريبة من الاتنين. لو طيارتك بتوصل بدري وعاوز تبدأ الزيارات في نفس اليوم، قولنا وإنت بتحجز ونرتبلك اليوم على ميعاد وصولك."
+          ],
+          [
+            "link",
+            "الأهرامات في الدليل السياحي",
+            "/ar/guide/giza-pyramids/"
+          ],
+          [
+            "faq",
+            [
+              [
+                "المشوار من مطار القاهرة للأهرامات بياخد قد إيه؟",
+                "غالبًا من ساعة لساعة ونص بالعربية. وقت زحمة أيام الشغل ممكن ساعتين، وبالليل متأخر غالبًا أقل من ساعة."
+              ],
+              [
+                "فيه قطر أو مترو من المطار للأهرامات؟",
+                "لأ. المترو مش بيوصل المطار ولا الأهرامات، فالمشوار بالعربية."
+              ],
+              [
+                "ينفع أركب أوبر من مطار القاهرة؟",
+                "أيوه. أوبر وكريم بيوصلوا مطار القاهرة. امشي على تعليمات مكان الركوب في التطبيق، واركب بس العربية اللي التطبيق بيحددها."
+              ],
+              [
+                "التوصيل الخاص من مطار القاهرة للجيزة بكام؟",
+                "معانا يبدأ من 40 دولار للعربية في الاتجاه الواحد، شامل السواق والبنزين، ومن غير مقدم."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "احجز توصيل المطار على واتساب"
+          ]
+        ],
+        "en": [
+          [
+            "answer",
+            "The Pyramids of Giza are about 45 km from Cairo International Airport. By car it takes 60 to 90 minutes, and up to two hours at rush hour. There is no train or metro line between the two, so you go by road: taxi, Uber or a booked private transfer."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Distance",
+                "About 45 km"
+              ],
+              [
+                "Drive time",
+                "60 to 90 min"
+              ],
+              [
+                "Rush hour",
+                "Up to 2 hours"
+              ],
+              [
+                "Private transfer",
+                "From $40 per car"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "How far is it, really?"
+          ],
+          [
+            "p",
+            "Cairo Airport is in Heliopolis, on the northeast edge of the city. The Pyramids are in Giza, on the west side of the Nile. The drive crosses the whole city, mostly on the Ring Road. The distance is short on a map. Traffic decides the time."
+          ],
+          [
+            "p",
+            "Weekday mornings from about 7 to 10 and afternoons from 3 to 8 are the slowest. Friday morning is the quietest time of the week, because Friday is the weekend in Egypt. A late-night arrival often takes under an hour."
+          ],
+          [
+            "h2",
+            "Your options, side by side"
+          ],
+          [
+            "table",
+            [
+              "Option",
+              "Price",
+              "Good for",
+              "Watch out for"
+            ],
+            [
+              [
+                "Taxi from the arrivals hall",
+                "Agreed before you go",
+                "Travellers who are used to haggling",
+                "Offers inside the terminal; agree the price first"
+              ],
+              [
+                "Uber or Careem",
+                "Shown in the app",
+                "Light luggage, daytime arrivals",
+                "Surge prices; finding the pickup gate"
+              ],
+              [
+                "Private transfer",
+                "From $40 per car, fixed",
+                "Families, night flights, lots of bags",
+                "Book a day or more ahead"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Taxi from Cairo Airport"
+          ],
+          [
+            "p",
+            "Drivers will offer you a ride as soon as you leave customs. Some are fine, some quote a tourist price. If you take one, settle the price and the destination before you put your bags in the car, and keep small Egyptian pound notes ready."
+          ],
+          [
+            "h2",
+            "Uber and Careem from the airport"
+          ],
+          [
+            "p",
+            "Both apps work at Cairo Airport. The app shows the pickup point for your terminal. At Terminal 2, for example, Uber cars wait outside Gate 7. Only take the car the app gives you. People in the hall may offer you an Uber outside the app, and that is not the same thing. The price is fair most of the time, but it can jump when many flights land together."
+          ],
+          [
+            "link",
+            "How Uber works in Cairo, and when it doesn't",
+            "/en/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "A private transfer straight to your hotel"
+          ],
+          [
+            "p",
+            "With a booked transfer, the driver tracks your flight and waits for you after passport control and baggage, even if you land late. The price is per car, not per person, and it includes the driver and fuel. A one-way transfer from Cairo Airport to Giza starts at $40. There is no deposit, you pay the driver in cash, and you can cancel for free up to 24 hours before."
+          ],
+          [
+            "tip",
+            "Check the code on your ticket. If it says SPX, you land at Sphinx Airport, which is only about 12 km from the Pyramids. The transfer price is the same for both airports."
+          ],
+          [
+            "h2",
+            "Going to the Grand Egyptian Museum too?"
+          ],
+          [
+            "p",
+            "The Grand Egyptian Museum is about 2 km from the Pyramids, so most hotels near the Pyramids are close to both. If your flight lands early and you want to start sightseeing the same day, tell us when you book and we will plan the day around your arrival."
+          ],
+          [
+            "link",
+            "Plan a day at the Pyramids and the museum",
+            "/en/guide/giza-pyramids/"
+          ],
+          [
+            "faq",
+            [
+              [
+                "How long does it take from Cairo Airport to the Pyramids?",
+                "Usually 60 to 90 minutes by car. At weekday rush hour it can take two hours. Late at night it is often under an hour."
+              ],
+              [
+                "Is there a train or metro from Cairo Airport to the Pyramids?",
+                "No. The metro does not reach the airport or the Pyramids, so the trip is by road."
+              ],
+              [
+                "Can I take Uber from Cairo Airport?",
+                "Yes. Uber and Careem both pick up at Cairo Airport. Follow the pickup instructions in the app for your terminal and only take the car the app assigns."
+              ],
+              [
+                "How much is a private transfer from Cairo Airport to Giza?",
+                "With us it starts at $40 per car, one way, with the driver and fuel included and no deposit."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Book your airport transfer on WhatsApp"
+          ]
+        ],
+        "fr": [
+          [
+            "answer",
+            "Les pyramides de Gizeh sont à environ 45 km de l'aéroport international du Caire. Comptez 60 à 90 minutes en voiture, jusqu'à deux heures aux heures de pointe. Aucun train ni métro ne relie les deux : on y va par la route, en taxi, en Uber ou avec un transfert privé réservé."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Distance",
+                "Environ 45 km"
+              ],
+              [
+                "Trajet",
+                "60 à 90 min"
+              ],
+              [
+                "Heures de pointe",
+                "Jusqu'à 2 h"
+              ],
+              [
+                "Transfert privé",
+                "Dès 40 $ par voiture"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Quelle distance, vraiment ?"
+          ],
+          [
+            "p",
+            "L'aéroport est à Héliopolis, au nord-est de la ville. Les pyramides sont à Gizeh, sur la rive ouest du Nil. Le trajet traverse tout Le Caire, surtout par le périphérique. Sur la carte, c'est court. C'est la circulation qui fixe la durée."
+          ],
+          [
+            "p",
+            "Du dimanche au jeudi, les pires moments sont le matin de 7 h à 10 h et l'après-midi de 15 h à 20 h. Le vendredi matin est le moment le plus calme de la semaine, car le vendredi est le week-end en Égypte. Tard le soir, il faut souvent moins d'une heure."
+          ],
+          [
+            "h2",
+            "Les options côte à côte"
+          ],
+          [
+            "table",
+            [
+              "Option",
+              "Prix",
+              "Idéal pour",
+              "Attention à"
+            ],
+            [
+              [
+                "Taxi dans le hall d'arrivée",
+                "Négocié avant de partir",
+                "Voyageurs habitués à marchander",
+                "Les offres dans le terminal ; fixez le prix d'abord"
+              ],
+              [
+                "Uber ou Careem",
+                "Affiché dans l'appli",
+                "Peu de bagages, arrivée de jour",
+                "Hausse des prix ; trouver la bonne porte"
+              ],
+              [
+                "Transfert privé",
+                "Dès 40 $ par voiture, fixe",
+                "Familles, vols de nuit, beaucoup de bagages",
+                "Réservez la veille ou avant"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Le taxi depuis l'aéroport"
+          ],
+          [
+            "p",
+            "Dès la sortie de la douane, on vous proposera une course. Certains chauffeurs sont corrects, d'autres annoncent un prix pour touristes. Si vous en prenez un, fixez le prix et la destination avant de charger les bagages, et gardez des petits billets en livres égyptiennes."
+          ],
+          [
+            "h2",
+            "Uber et Careem à l'aéroport"
+          ],
+          [
+            "p",
+            "Les deux applis fonctionnent à l'aéroport du Caire et indiquent le point de prise en charge de chaque terminal. Au terminal 2, par exemple, les voitures Uber attendent devant la porte 7. Ne montez que dans la voiture attribuée par l'appli. Dans le hall, certains proposent un « Uber » hors application : ce n'est pas la même chose. Le prix est correct la plupart du temps, mais il grimpe quand beaucoup de vols arrivent en même temps."
+          ],
+          [
+            "link",
+            "Uber au Caire : quand ça marche, et quand non",
+            "/fr/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "Un transfert privé jusqu'à votre hôtel"
+          ],
+          [
+            "p",
+            "Avec un transfert réservé, le chauffeur suit votre vol et vous attend après les passeports et les bagages, même en cas de retard. Le prix est par voiture, pas par personne, chauffeur et carburant compris. Un aller simple de l'aéroport du Caire à Gizeh commence à 40 $. Pas d'acompte, paiement en espèces au chauffeur, annulation gratuite jusqu'à 24 heures avant."
+          ],
+          [
+            "tip",
+            "Regardez le code sur votre billet. S'il indique SPX, vous arrivez à l'aéroport Sphinx, à seulement 12 km environ des pyramides. Le prix du transfert est le même pour les deux aéroports."
+          ],
+          [
+            "h2",
+            "Vous allez aussi au Grand Musée égyptien ?"
+          ],
+          [
+            "p",
+            "Le Grand Musée égyptien est à environ 2 km des pyramides : la plupart des hôtels proches des pyramides sont près des deux. Si votre vol arrive tôt et que vous voulez commencer les visites le jour même, dites-le-nous à la réservation et nous organiserons la journée selon votre arrivée."
+          ],
+          [
+            "link",
+            "Les pyramides dans notre guide",
+            "/fr/guide/giza-pyramids/"
+          ],
+          [
+            "faq",
+            [
+              [
+                "Combien de temps de l'aéroport du Caire aux pyramides ?",
+                "En général 60 à 90 minutes en voiture. Aux heures de pointe en semaine, jusqu'à deux heures. Tard le soir, souvent moins d'une heure."
+              ],
+              [
+                "Y a-t-il un train ou un métro de l'aéroport aux pyramides ?",
+                "Non. Le métro ne dessert ni l'aéroport ni les pyramides, le trajet se fait par la route."
+              ],
+              [
+                "Peut-on prendre Uber à l'aéroport du Caire ?",
+                "Oui. Uber et Careem prennent en charge à l'aéroport. Suivez les indications de l'appli pour votre terminal et ne montez que dans la voiture attribuée."
+              ],
+              [
+                "Combien coûte un transfert privé de l'aéroport à Gizeh ?",
+                "Avec nous, à partir de 40 $ par voiture l'aller simple, chauffeur et carburant compris, sans acompte."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Réservez votre transfert sur WhatsApp"
+          ]
+        ],
+        "de": [
+          [
+            "answer",
+            "Die Pyramiden von Gizeh liegen etwa 45 km vom internationalen Flughafen Kairo entfernt. Mit dem Auto dauert es 60 bis 90 Minuten, im Berufsverkehr bis zu zwei Stunden. Zug oder Metro gibt es auf dieser Strecke nicht, Sie fahren also auf der Straße: Taxi, Uber oder ein gebuchter Privattransfer."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Entfernung",
+                "Etwa 45 km"
+              ],
+              [
+                "Fahrzeit",
+                "60 bis 90 Min."
+              ],
+              [
+                "Berufsverkehr",
+                "Bis zu 2 Std."
+              ],
+              [
+                "Privattransfer",
+                "Ab 40 $ pro Auto"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Wie weit ist es wirklich?"
+          ],
+          [
+            "p",
+            "Der Flughafen liegt in Heliopolis im Nordosten der Stadt, die Pyramiden in Gizeh westlich des Nils. Die Fahrt führt quer durch Kairo, meist über die Ringstraße. Auf der Karte ist es nicht weit. Die Dauer bestimmt der Verkehr."
+          ],
+          [
+            "p",
+            "Von Sonntag bis Donnerstag sind morgens 7 bis 10 Uhr und nachmittags 15 bis 20 Uhr am langsamsten. Freitagmorgen ist die ruhigste Zeit der Woche, denn der Freitag ist in Ägypten Wochenende. Spät abends dauert die Fahrt oft weniger als eine Stunde."
+          ],
+          [
+            "h2",
+            "Die Optionen im Vergleich"
+          ],
+          [
+            "table",
+            [
+              "Option",
+              "Preis",
+              "Gut für",
+              "Achten Sie auf"
+            ],
+            [
+              [
+                "Taxi aus der Ankunftshalle",
+                "Vorher vereinbart",
+                "Reisende, die gern verhandeln",
+                "Angebote im Terminal; Preis zuerst festlegen"
+              ],
+              [
+                "Uber oder Careem",
+                "In der App angezeigt",
+                "Wenig Gepäck, Ankunft am Tag",
+                "Preisaufschläge; den Abholpunkt finden"
+              ],
+              [
+                "Privattransfer",
+                "Ab 40 $ pro Auto, Festpreis",
+                "Familien, Nachtflüge, viel Gepäck",
+                "Einen Tag vorher oder früher buchen"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Taxi ab Flughafen Kairo"
+          ],
+          [
+            "p",
+            "Gleich hinter dem Zoll werden Ihnen Fahrten angeboten. Manche Fahrer sind fair, andere nennen einen Touristenpreis. Wenn Sie einsteigen, klären Sie Preis und Ziel, bevor das Gepäck im Auto ist, und halten Sie kleine Scheine in ägyptischen Pfund bereit."
+          ],
+          [
+            "h2",
+            "Uber und Careem am Flughafen"
+          ],
+          [
+            "p",
+            "Beide Apps funktionieren am Flughafen Kairo und zeigen den Abholpunkt für Ihr Terminal. Am Terminal 2 zum Beispiel warten Uber-Autos vor Tor 7. Steigen Sie nur in das Auto, das die App zuweist. In der Halle bieten manche ein „Uber“ außerhalb der App an, das ist nicht dasselbe. Der Preis ist meist fair, kann aber steigen, wenn viele Flüge gleichzeitig landen."
+          ],
+          [
+            "link",
+            "Uber in Kairo: wann es passt und wann nicht",
+            "/de/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "Privattransfer bis zum Hotel"
+          ],
+          [
+            "p",
+            "Bei einem gebuchten Transfer verfolgt der Fahrer Ihren Flug und wartet nach Passkontrolle und Gepäckband auf Sie, auch bei Verspätung. Der Preis gilt pro Auto, nicht pro Person, Fahrer und Benzin inklusive. Eine Fahrt vom Flughafen Kairo nach Gizeh kostet ab 40 $. Keine Anzahlung, Barzahlung beim Fahrer, kostenlose Stornierung bis 24 Stunden vorher."
+          ],
+          [
+            "tip",
+            "Prüfen Sie den Code auf Ihrem Ticket. Steht dort SPX, landen Sie am Flughafen Sphinx, nur etwa 12 km von den Pyramiden. Der Transferpreis ist an beiden Flughäfen gleich."
+          ],
+          [
+            "h2",
+            "Auch ins Grand Egyptian Museum?"
+          ],
+          [
+            "p",
+            "Das Grand Egyptian Museum liegt etwa 2 km von den Pyramiden entfernt, die meisten Hotels dort sind also nah an beidem. Wenn Ihr Flug früh landet und Sie am selben Tag mit den Besichtigungen beginnen möchten, sagen Sie es uns bei der Buchung. Wir planen den Tag nach Ihrer Ankunft."
+          ],
+          [
+            "link",
+            "Die Pyramiden in unserem Reiseführer",
+            "/de/guide/giza-pyramids/"
+          ],
+          [
+            "faq",
+            [
+              [
+                "Wie lange dauert die Fahrt vom Flughafen Kairo zu den Pyramiden?",
+                "Meist 60 bis 90 Minuten mit dem Auto. Im Berufsverkehr bis zu zwei Stunden, spät abends oft unter einer Stunde."
+              ],
+              [
+                "Gibt es Zug oder Metro vom Flughafen zu den Pyramiden?",
+                "Nein. Die Metro fährt weder zum Flughafen noch zu den Pyramiden, die Fahrt geht über die Straße."
+              ],
+              [
+                "Kann ich am Flughafen Kairo Uber nehmen?",
+                "Ja. Uber und Careem holen am Flughafen ab. Folgen Sie den Hinweisen der App für Ihr Terminal und nehmen Sie nur das zugewiesene Auto."
+              ],
+              [
+                "Was kostet ein Privattransfer vom Flughafen nach Gizeh?",
+                "Bei uns ab 40 $ pro Auto und Strecke, Fahrer und Benzin inklusive, ohne Anzahlung."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Flughafentransfer per WhatsApp buchen"
+          ]
+        ],
+        "it": [
+          [
+            "answer",
+            "Le piramidi di Giza sono a circa 45 km dall'aeroporto internazionale del Cairo. In auto ci vogliono da 60 a 90 minuti, fino a due ore nelle ore di punta. Non ci sono treni né metro tra i due: si va su strada, in taxi, con Uber o con un transfer privato prenotato."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Distanza",
+                "Circa 45 km"
+              ],
+              [
+                "In auto",
+                "60-90 min"
+              ],
+              [
+                "Ore di punta",
+                "Fino a 2 ore"
+              ],
+              [
+                "Transfer privato",
+                "Da 40 $ ad auto"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Quanto è lontano, davvero?"
+          ],
+          [
+            "p",
+            "L'aeroporto è a Heliopolis, a nord-est della città. Le piramidi sono a Giza, sulla riva ovest del Nilo. Il tragitto attraversa tutto il Cairo, soprattutto sulla tangenziale. Sulla mappa la distanza è breve. I tempi li decide il traffico."
+          ],
+          [
+            "p",
+            "Da domenica a giovedì i momenti peggiori sono la mattina dalle 7 alle 10 e il pomeriggio dalle 15 alle 20. Il venerdì mattina è il momento più tranquillo della settimana, perché in Egitto il venerdì è fine settimana. A tarda sera spesso basta meno di un'ora."
+          ],
+          [
+            "h2",
+            "Le opzioni a confronto"
+          ],
+          [
+            "table",
+            [
+              "Opzione",
+              "Prezzo",
+              "Adatta a",
+              "Attenzione a"
+            ],
+            [
+              [
+                "Taxi dalla sala arrivi",
+                "Concordato prima di partire",
+                "Chi è abituato a contrattare",
+                "Le offerte nel terminal; fissate prima il prezzo"
+              ],
+              [
+                "Uber o Careem",
+                "Indicato nell'app",
+                "Pochi bagagli, arrivo di giorno",
+                "Aumenti di prezzo; trovare il punto di ritiro"
+              ],
+              [
+                "Transfer privato",
+                "Da 40 $ ad auto, fisso",
+                "Famiglie, voli notturni, molti bagagli",
+                "Prenotate il giorno prima o in anticipo"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Il taxi dall'aeroporto del Cairo"
+          ],
+          [
+            "p",
+            "Appena usciti dalla dogana vi offriranno un passaggio. Alcuni autisti sono corretti, altri chiedono un prezzo da turisti. Se ne prendete uno, concordate prezzo e destinazione prima di caricare i bagagli, e tenete pronte banconote piccole in sterline egiziane."
+          ],
+          [
+            "h2",
+            "Uber e Careem in aeroporto"
+          ],
+          [
+            "p",
+            "Entrambe le app funzionano all'aeroporto del Cairo e indicano il punto di ritiro per ogni terminal. Al terminal 2, per esempio, le auto Uber aspettano fuori dal Gate 7. Salite solo sull'auto assegnata dall'app. Nella sala qualcuno vi offrirà un \"Uber\" fuori dall'app, ed è un'altra cosa. Il prezzo di solito è giusto, ma sale quando atterrano molti voli insieme."
+          ],
+          [
+            "link",
+            "Uber al Cairo: quando funziona e quando no",
+            "/it/blog/uber-in-cairo/"
+          ],
+          [
+            "h2",
+            "Un transfer privato fino all'hotel"
+          ],
+          [
+            "p",
+            "Con un transfer prenotato, l'autista segue il vostro volo e vi aspetta dopo passaporti e bagagli, anche in caso di ritardo. Il prezzo è ad auto, non a persona, con autista e carburante inclusi. Un transfer di sola andata dall'aeroporto del Cairo a Giza parte da 40 $. Nessun anticipo, pagamento in contanti all'autista, cancellazione gratuita fino a 24 ore prima."
+          ],
+          [
+            "tip",
+            "Controllate il codice sul biglietto. Se c'è scritto SPX, atterrate all'aeroporto Sphinx, a soli 12 km circa dalle piramidi. Il prezzo del transfer è lo stesso per i due aeroporti."
+          ],
+          [
+            "h2",
+            "Andate anche al Grand Egyptian Museum?"
+          ],
+          [
+            "p",
+            "Il Grand Egyptian Museum è a circa 2 km dalle piramidi, quindi la maggior parte degli hotel vicini alle piramidi è vicina a entrambi. Se il volo arriva presto e volete iniziare le visite lo stesso giorno, ditecelo quando prenotate e organizziamo la giornata sul vostro arrivo."
+          ],
+          [
+            "link",
+            "Le piramidi nella nostra guida",
+            "/it/guide/giza-pyramids/"
+          ],
+          [
+            "faq",
+            [
+              [
+                "Quanto ci vuole dall'aeroporto del Cairo alle piramidi?",
+                "Di solito da 60 a 90 minuti in auto. Nelle ore di punta dei giorni feriali fino a due ore, a tarda sera spesso meno di un'ora."
+              ],
+              [
+                "C'è un treno o una metro dall'aeroporto alle piramidi?",
+                "No. La metro non arriva né all'aeroporto né alle piramidi, quindi si va su strada."
+              ],
+              [
+                "Si può prendere Uber all'aeroporto del Cairo?",
+                "Sì. Uber e Careem fanno ritiri in aeroporto. Seguite le indicazioni dell'app per il vostro terminal e salite solo sull'auto assegnata."
+              ],
+              [
+                "Quanto costa un transfer privato dall'aeroporto a Giza?",
+                "Con noi da 40 $ ad auto, sola andata, autista e carburante inclusi, senza anticipo."
+              ]
+            ]
+          ],
+          [
+            "cta",
+            "Prenota il transfer su WhatsApp"
+          ]
+        ]
+      }
+    },
+    {
       "slug": "cairo-layover-guide",
       "draft": false,
       "date": "2026-12-11",
