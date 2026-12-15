@@ -7609,7 +7609,7 @@
             "المواعيد بتتغير في المواسم والأعياد، فبص على المول في خرايط جوجل قبل ما تروح. ولو حاجز سواق، قولنا خطتك ونظبط اليوم عليها."
           ]
         ],
-        "imageAlt": "النافورة والمدرج وشجرة الكريسماس في كايرو فستيفال سيتي مول"
+        "imageAlt": "نافورات البحيرة والشلال والمدرج في كايرو فستيفال سيتي مول"
       },
       "en": {
         "name": "Cairo Festival City Mall",
@@ -7645,7 +7645,7 @@
             "Times change in seasons and holidays, so check the mall on Google Maps before you go. If you book a driver, tell us your plan and we time the day around it."
           ]
         ],
-        "imageAlt": "Fountains, amphitheatre and the Christmas tree at Cairo Festival City Mall"
+        "imageAlt": "Lagoon fountains, waterfall and amphitheatre at Cairo Festival City Mall"
       },
       "fr": {
         "name": "Cairo Festival City Mall",
@@ -7675,7 +7675,7 @@
             "Oui. Une journée complète, c'est 10 heures ou 120 km à un prix fixe convenu à l'avance, à partager entre une ou deux visites et le shopping."
           ]
         ],
-        "imageAlt": "Fontaines, amphithéâtre et sapin de Noël à Cairo Festival City Mall"
+        "imageAlt": "Jets d'eau, cascade et amphithéâtre à Cairo Festival City Mall"
       },
       "de": {
         "name": "Cairo Festival City Mall",
@@ -7705,7 +7705,7 @@
             "Ja. Ein ganzer Tag sind 10 Stunden oder 120 km zum vorab vereinbarten Festpreis, aufgeteilt auf ein oder zwei Sehenswürdigkeiten und Shopping."
           ]
         ],
-        "imageAlt": "Springbrunnen, Amphitheater und Weihnachtsbaum in der Cairo Festival City Mall"
+        "imageAlt": "Wasserspiele, Wasserfall und Amphitheater in der Cairo Festival City Mall"
       },
       "it": {
         "name": "Cairo Festival City Mall",
@@ -7735,7 +7735,7 @@
             "Sì. Una giornata intera è di 10 ore o 120 km a un prezzo fisso concordato in anticipo, da dividere tra una o due visite e lo shopping."
           ]
         ],
-        "imageAlt": "Fontane, anfiteatro e albero di Natale al Cairo Festival City Mall"
+        "imageAlt": "Giochi d'acqua, cascata e anfiteatro al Cairo Festival City Mall"
       },
       "imageTall": true,
       "card": "/media/cairo-festival-city/card.webp",
@@ -7754,12 +7754,12 @@
           "it": "Le fontane e l'anfiteatro all'aperto di Cairo Festival City, con l'albero di Natale in alto"
         },
         {
-          "src": "/media/cairo-festival-city/waterfall-fountains.webp",
-          "ar": "نافورات البحيرة والشلال جنب المطاعم، والمدرج ورا",
-          "en": "The lagoon fountains and the waterfall by the restaurants, with the amphitheatre behind",
-          "fr": "Les jets d'eau du bassin et la cascade près des restaurants, avec l'amphithéâtre derrière",
-          "de": "Die Wasserspiele im See und der Wasserfall bei den Restaurants, dahinter das Amphitheater",
-          "it": "I giochi d'acqua del laghetto e la cascata vicino ai ristoranti, con l'anfiteatro dietro"
+          "src": "/media/cairo-festival-city/tree-golden.webp",
+          "ar": "شجرة الكريسماس والمدرج والنافورة في نور العصر",
+          "en": "The Christmas tree, amphitheatre and fountain in the late-afternoon light",
+          "fr": "Le sapin de Noël, l'amphithéâtre et la fontaine dans la lumière de fin d'après-midi",
+          "de": "Weihnachtsbaum, Amphitheater und Brunnen im Licht des späten Nachmittags",
+          "it": "L'albero di Natale, l'anfiteatro e la fontana nella luce del tardo pomeriggio"
         },
         {
           "src": "/media/cairo-festival-city/amphitheatre.webp",

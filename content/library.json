@@ -2046,6 +2046,21 @@
       "strip": false
     },
     {
+      "slug": "place-cfc-tree-golden",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/tree-golden.webp",
+      "full": "/media/cairo-festival-city/tree-golden-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · شجرة الكريسماس والمدرج والنافورة في نور العصر",
+        "en": "Cairo Festival City Mall · The Christmas tree, amphitheatre and fountain in the late-afternoon light",
+        "fr": "Cairo Festival City Mall · Le sapin de Noël, l'amphithéâtre et la fontaine dans la lumière de fin d'après-midi",
+        "de": "Cairo Festival City Mall · Weihnachtsbaum, Amphitheater und Brunnen im Licht des späten Nachmittags",
+        "it": "Cairo Festival City Mall · L'albero di Natale, l'anfiteatro e la fontana nella luce del tardo pomeriggio"
+      },
+      "strip": false
+    },
+    {
       "slug": "place-cfc-amphitheatre",
       "category": "malls",
       "place": "cairo-festival-city",
