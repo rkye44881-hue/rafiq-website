@@ -2014,6 +2014,171 @@
         "de": "Ein kurzer Clip bemalter Holzstatuen von Frauen in weißen Kleidern, die Opfergaben auf dem Kopf tragen, im Nationalmuseum der Ägyptischen Zivilisation in Fustat. Besuchen Sie das Museum mit einem Privatfahrer von Cairo Voyage.",
         "it": "Una breve clip di statue in legno dipinto di donne in abito bianco che portano offerte sul capo, al Museo Nazionale della Civiltà Egizia a Fustat. Visita il museo con un autista privato di Cairo Voyage."
       }
+    },
+    {
+      "slug": "place-cfc-fountains-tree",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/fountains-tree.webp",
+      "full": "/media/cairo-festival-city/fountains-tree-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · النافورة والمدرج المفتوح، وشجرة الكريسماس فوق",
+        "en": "Cairo Festival City Mall · The fountains and open-air amphitheatre, with the Christmas tree at the top",
+        "fr": "Cairo Festival City Mall · Les fontaines et l'amphithéâtre en plein air, avec le sapin de Noël en haut",
+        "de": "Cairo Festival City Mall · Springbrunnen und Freilufttheater, oben der Weihnachtsbaum",
+        "it": "Cairo Festival City Mall · Le fontane e l'anfiteatro all'aperto, con l'albero di Natale in alto"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-amphitheatre",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/amphitheatre.webp",
+      "full": "/media/cairo-festival-city/amphitheatre-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · المدرج الحجري حوالين البحيرة والنافورة",
+        "en": "Cairo Festival City Mall · The stone amphitheatre steps around the lake and fountain",
+        "fr": "Cairo Festival City Mall · Les gradins en pierre autour du bassin et de la fontaine",
+        "de": "Cairo Festival City Mall · Die steinernen Stufen des Amphitheaters rund um See und Brunnen",
+        "it": "Cairo Festival City Mall · Le gradinate in pietra intorno al laghetto e alla fontana"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-lagoon",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/lagoon.webp",
+      "full": "/media/cairo-festival-city/lagoon-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · البحيرة الكبيرة والنخل في الساحة المفتوحة",
+        "en": "Cairo Festival City Mall · The big lagoon and palm trees in the open-air plaza",
+        "fr": "Cairo Festival City Mall · Le grand bassin et les palmiers sur la place en plein air",
+        "de": "Cairo Festival City Mall · Der große See und die Palmen auf dem Platz unter freiem Himmel",
+        "it": "Cairo Festival City Mall · Il grande laghetto e le palme nella piazza all'aperto"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-terraces",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/terraces.webp",
+      "full": "/media/cairo-festival-city/terraces-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · مطاعم بتراسات مطلة على البحيرة",
+        "en": "Cairo Festival City Mall · Restaurants with terraces looking over the lagoon",
+        "fr": "Cairo Festival City Mall · Des restaurants avec terrasses donnant sur le bassin",
+        "de": "Cairo Festival City Mall · Restaurants mit Terrassen über dem See",
+        "it": "Cairo Festival City Mall · Ristoranti con terrazze affacciate sul laghetto"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-plaza-palms",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/plaza-palms.webp",
+      "full": "/media/cairo-festival-city/plaza-palms-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · الساحة والنخل والبحيرة من فوق",
+        "en": "Cairo Festival City Mall · The plaza, palms and lagoon seen from above",
+        "fr": "Cairo Festival City Mall · La place, les palmiers et le bassin vus d'en haut",
+        "de": "Cairo Festival City Mall · Platz, Palmen und See von oben",
+        "it": "Cairo Festival City Mall · La piazza, le palme e il laghetto visti dall'alto"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-plaza-view",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/plaza-view.webp",
+      "full": "/media/cairo-festival-city/plaza-view-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · منظر عام للساحة المفتوحة وقت العصر",
+        "en": "Cairo Festival City Mall · A wide view of the open-air plaza in the afternoon",
+        "fr": "Cairo Festival City Mall · Vue d'ensemble de la place en plein air l'après-midi",
+        "de": "Cairo Festival City Mall · Blick über den offenen Platz am Nachmittag",
+        "it": "Cairo Festival City Mall · Vista della piazza all'aperto nel pomeriggio"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-costa-terrace",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/costa-terrace.webp",
+      "full": "/media/cairo-festival-city/costa-terrace-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · كافيه بتراس تحت الشمسيات جنب البحيرة",
+        "en": "Cairo Festival City Mall · A café terrace under umbrellas next to the lagoon",
+        "fr": "Cairo Festival City Mall · Une terrasse de café sous les parasols près du bassin",
+        "de": "Cairo Festival City Mall · Eine Café-Terrasse unter Sonnenschirmen am See",
+        "it": "Cairo Festival City Mall · Una terrazza di caffè sotto gli ombrelloni accanto al laghetto"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-starbucks-street",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/starbucks-street.webp",
+      "full": "/media/cairo-festival-city/starbucks-street-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · شارع المحلات المفتوح وكافيهاته",
+        "en": "Cairo Festival City Mall · The open-air shopping street and its cafés",
+        "fr": "Cairo Festival City Mall · La rue commerçante en plein air et ses cafés",
+        "de": "Cairo Festival City Mall · Die offene Einkaufsstraße mit ihren Cafés",
+        "it": "Cairo Festival City Mall · La via dello shopping all'aperto e i suoi caffè"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-kids-train",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/kids-train.webp",
+      "full": "/media/cairo-festival-city/kids-train-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · قطر الأطفال اللي بيلف في ممرات المول",
+        "en": "Cairo Festival City Mall · The kids' train that rides around the mall walkways",
+        "fr": "Cairo Festival City Mall · Le petit train pour enfants qui circule dans les allées",
+        "de": "Cairo Festival City Mall · Die Kinderbahn, die durch die Wege der Mall fährt",
+        "it": "Cairo Festival City Mall · Il trenino per bambini che gira per i viali del centro"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-train-walkway",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/train-walkway.webp",
+      "full": "/media/cairo-festival-city/train-walkway-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · عربيات قطر الأطفال الملونة في الممشى",
+        "en": "Cairo Festival City Mall · The colourful carriages of the kids' train on the walkway",
+        "fr": "Cairo Festival City Mall · Les wagons colorés du petit train dans l'allée",
+        "de": "Cairo Festival City Mall · Die bunten Wagen der Kinderbahn auf dem Gehweg",
+        "it": "Cairo Festival City Mall · I vagoni colorati del trenino lungo il viale"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-cfc-train-street",
+      "category": "malls",
+      "place": "cairo-festival-city",
+      "src": "/media/cairo-festival-city/train-street.webp",
+      "full": "/media/cairo-festival-city/train-street-lg.webp",
+      "caption": {
+        "ar": "كايرو فستيفال سيتي مول · قطر الأطفال في شارع المحلات المفتوح",
+        "en": "Cairo Festival City Mall · The kids' train on the open-air shopping street",
+        "fr": "Cairo Festival City Mall · Le petit train dans la rue commerçante en plein air",
+        "de": "Cairo Festival City Mall · Die Kinderbahn in der offenen Einkaufsstraße",
+        "it": "Cairo Festival City Mall · Il trenino nella via dello shopping all'aperto"
+      },
+      "strip": false
     }
   ]
 }
