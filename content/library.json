@@ -608,6 +608,64 @@
       "strip": false
     },
     {
+      "slug": "grand-mosque-drive-video",
+      "category": "new-capital",
+      "type": "video",
+      "place": "egypt-grand-mosque",
+      "date": "2026-12-16",
+      "seconds": 3,
+      "caption": {
+        "ar": "فيديو: الطريق لمسجد مصر الكبير",
+        "en": "Video: the road to Egypt's Grand Mosque",
+        "fr": "Vidéo : la route vers la Grande Mosquée d'Égypte",
+        "de": "Video: die Straße zur Großen Moschee Ägyptens",
+        "it": "Video: la strada verso la Grande Moschea d'Egitto"
+      },
+      "title": {
+        "ar": "الطريق لمسجد مصر الكبير في العاصمة الإدارية",
+        "en": "The road to Egypt's Grand Mosque in the New Capital",
+        "fr": "La route vers la Grande Mosquée d'Égypte, Nouvelle Capitale",
+        "de": "Die Straße zur Großen Moschee Ägyptens in der Neuen Hauptstadt",
+        "it": "La strada verso la Grande Moschea d'Egitto, Nuova Capitale"
+      },
+      "desc": {
+        "ar": "لقطة من العربية واحنا داخلين على مسجد مصر الكبير، والمئذنتين قدامنا آخر الطريق. زوره مع سواق خاص من رحلة القاهرة.",
+        "en": "A clip from the car as we drive up to Egypt's Grand Mosque, with the two minarets at the end of the road. Visit it with a private driver from Cairo Voyage.",
+        "fr": "Un extrait filmé depuis la voiture en arrivant à la Grande Mosquée d'Égypte, avec les deux minarets au bout de la route. Visitez-la avec un chauffeur privé de Cairo Voyage.",
+        "de": "Ein Clip aus dem Auto auf dem Weg zur Großen Moschee Ägyptens, die beiden Minarette am Ende der Straße. Besuchen Sie sie mit einem Privatfahrer von Cairo Voyage.",
+        "it": "Una clip dall'auto mentre arriviamo alla Grande Moschea d'Egitto, con i due minareti in fondo alla strada. Visitala con un autista privato di Cairo Voyage."
+      }
+    },
+    {
+      "slug": "grand-mosque-chandelier-video",
+      "category": "new-capital",
+      "type": "video",
+      "place": "egypt-grand-mosque",
+      "date": "2026-12-16",
+      "seconds": 4,
+      "caption": {
+        "ar": "فيديو: الثريا جوه مسجد مصر الكبير",
+        "en": "Video: the chandelier inside Egypt's Grand Mosque",
+        "fr": "Vidéo : le lustre dans la Grande Mosquée d'Égypte",
+        "de": "Video: der Kronleuchter in der Großen Moschee Ägyptens",
+        "it": "Video: il lampadario nella Grande Moschea d'Egitto"
+      },
+      "title": {
+        "ar": "الثريا والأعمدة المنقوشة جوه مسجد مصر الكبير",
+        "en": "The chandelier and carved columns inside Egypt's Grand Mosque",
+        "fr": "Le lustre et les colonnes sculptées de la Grande Mosquée d'Égypte",
+        "de": "Kronleuchter und geschnitzte Säulen in der Großen Moschee Ägyptens",
+        "it": "Il lampadario e le colonne scolpite della Grande Moschea d'Egitto"
+      },
+      "desc": {
+        "ar": "لقطة قصيرة جوه قاعة الصلاة: الثريا الكبيرة تحت القبة، وبعدها الأعمدة والأقواس المنقوشة. زوره مع سواق خاص من رحلة القاهرة.",
+        "en": "A short clip inside the prayer hall: the great chandelier under the dome, then the carved columns and arches. Visit it with a private driver from Cairo Voyage.",
+        "fr": "Un court extrait dans la salle de prière : le grand lustre sous la coupole, puis les colonnes et arcs sculptés. Visitez-la avec un chauffeur privé de Cairo Voyage.",
+        "de": "Ein kurzer Clip im Gebetssaal: der große Kronleuchter unter der Kuppel, dann die geschnitzten Säulen und Bögen. Besuchen Sie sie mit einem Privatfahrer von Cairo Voyage.",
+        "it": "Una breve clip nella sala di preghiera: il grande lampadario sotto la cupola, poi le colonne e gli archi scolpiti. Visitala con un autista privato di Cairo Voyage."
+      }
+    },
+    {
       "slug": "place-nativity-cathedral",
       "category": "new-capital",
       "place": "nativity-cathedral",
