@@ -4977,9 +4977,57 @@
       "slug": "egypt-grand-mosque",
       "match": "Egypt's Grand Mosque",
       "type": "islamic",
-      "image": "/media/place-grand-mosque.webp",
+      "image": "/media/grand-mosque/main.webp",
       "imageTall": true,
       "gallery": [
+        {
+          "src": "/media/grand-mosque/minarets-clouds.webp",
+          "ar": "المئذنتين والقبة تحت سما مليانة سحاب",
+          "en": "The two minarets and the dome under a cloudy sky",
+          "fr": "Les deux minarets et la coupole sous un ciel nuageux",
+          "de": "Die beiden Minarette und die Kuppel unter Wolkenhimmel",
+          "it": "I due minareti e la cupola sotto un cielo nuvoloso"
+        },
+        {
+          "src": "/media/grand-mosque/prayer-hall-chandelier.webp",
+          "ar": "الثريا الكبيرة فوق قاعة الصلاة",
+          "en": "The great chandelier above the prayer hall",
+          "fr": "Le grand lustre au-dessus de la salle de prière",
+          "de": "Der große Kronleuchter über dem Gebetssaal",
+          "it": "Il grande lampadario sopra la sala di preghiera"
+        },
+        {
+          "src": "/media/grand-mosque/dome-chandelier.webp",
+          "ar": "الثريا والقبة من تحت",
+          "en": "The chandelier and the dome seen from below",
+          "fr": "Le lustre et la coupole vus d'en bas",
+          "de": "Kronleuchter und Kuppel von unten",
+          "it": "Il lampadario e la cupola visti dal basso"
+        },
+        {
+          "src": "/media/grand-mosque/garden-entrance.webp",
+          "ar": "الجنينة والطريق عند مدخل المسجد",
+          "en": "The gardens and the drive at the mosque entrance",
+          "fr": "Les jardins et l'allée à l'entrée de la mosquée",
+          "de": "Gärten und Zufahrt am Eingang der Moschee",
+          "it": "I giardini e il viale all'ingresso della moschea"
+        },
+        {
+          "src": "/media/grand-mosque/carved-arches.webp",
+          "ar": "أعمدة وأقواس منقوشة جوه المسجد",
+          "en": "Carved columns and arches inside the mosque",
+          "fr": "Colonnes et arcs sculptés à l'intérieur de la mosquée",
+          "de": "Geschnitzte Säulen und Bögen im Inneren der Moschee",
+          "it": "Colonne e archi scolpiti all'interno della moschea"
+        },
+        {
+          "src": "/media/grand-mosque/with-our-guests.webp",
+          "ar": "مع ضيوفنا في ساحة المسجد",
+          "en": "With our guests on the mosque plaza",
+          "fr": "Avec nos hôtes sur l'esplanade de la mosquée",
+          "de": "Mit unseren Gästen auf dem Vorplatz der Moschee",
+          "it": "Con i nostri ospiti sulla piazza della moschea"
+        },
         {
           "src": "/media/grand-mosque/minarets-plaza.webp",
           "ar": "المئذنتين والقبة الرئيسية من الساحة",
@@ -5032,7 +5080,7 @@
         "name": "مسجد مصر الكبير",
         "area": "مركز مصر الثقافي الإسلامي، العاصمة الإدارية",
         "duration": "حوالي ساعة",
-        "imageAlt": "مئذنتين مسجد مصر الكبير والقبة الرئيسية من الساحة",
+        "imageAlt": "مئذنتين مسجد مصر الكبير والقبة تحت سما مليانة سحاب",
         "intro": [
           "مسجد مصر الكبير هو قلب مركز مصر الثقافي الإسلامي في العاصمة الإدارية الجديدة. افتتح رسمياً في مارس 2023، وبيعتبر من أكبر مساجد العالم.",
           "أول حاجة بتلفت نظرك المئذنتين العملاقتين قدام الواجهة، وجوه المسجد ثريا ضخمة على شكل نجمة بتتوصف إنها الأكبر في العالم، والمحراب والحيطان مليانة نقوش وخط عربي."
@@ -5063,7 +5111,7 @@
         "name": "Egypt's Grand Mosque",
         "area": "Egypt's Islamic Cultural Center, New Administrative Capital",
         "duration": "About 1 hour",
-        "imageAlt": "The two minarets and main dome of Egypt's Grand Mosque from the plaza",
+        "imageAlt": "The two minarets and dome of Egypt's Grand Mosque under a cloudy sky",
         "intro": [
           "Egypt's Grand Mosque is the heart of Egypt's Islamic Cultural Center in the New Administrative Capital. It was officially opened in March 2023 and ranks among the largest mosques in the world.",
           "Its two giant minarets frame the façade, and inside hangs a huge star-shaped chandelier described as the largest in the world, while the mihrab and walls are covered in carving and Arabic calligraphy."
@@ -5090,7 +5138,7 @@
           ]
         ]
       },
-      "card": "/media/place-grand-mosque-card.webp",
+      "card": "/media/grand-mosque/card.webp",
       "geo": [
         30.0017,
         31.7547
@@ -5124,7 +5172,7 @@
             "Oui, la Nouvelle Capitale se trouve à l'est du Caire ; il faut environ une heure de route selon la circulation."
           ]
         ],
-        "imageAlt": "Les deux minarets et la coupole principale de la Grande Mosquée d'Égypte vus depuis l'esplanade"
+        "imageAlt": "Les deux minarets et la coupole de la Grande Mosquée d'Égypte sous un ciel nuageux"
       },
       "de": {
         "name": "Die Große Moschee Ägyptens",
@@ -5155,7 +5203,7 @@
             "Ja, die Neue Hauptstadt liegt östlich von Kairo; je nach Verkehr fährt man etwa eine Stunde."
           ]
         ],
-        "imageAlt": "Die beiden Minarette und die Hauptkuppel der Großen Moschee Ägyptens vom Vorplatz aus"
+        "imageAlt": "Die beiden Minarette und die Kuppel der Großen Moschee Ägyptens unter Wolkenhimmel"
       },
       "it": {
         "name": "La Grande Moschea d'Egitto",
@@ -5186,7 +5234,7 @@
             "Sì, la Nuova Capitale si trova a est del Cairo; il viaggio dura circa un'ora a seconda del traffico."
           ]
         ],
-        "imageAlt": "I due minareti e la cupola principale della Grande Moschea d'Egitto visti dalla piazza"
+        "imageAlt": "I due minareti e la cupola della Grande Moschea d'Egitto sotto un cielo nuvoloso"
       },
       "zone": "capital"
     },

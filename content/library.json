@@ -447,14 +447,14 @@
       "slug": "place-egypt-grand-mosque",
       "category": "new-capital",
       "place": "egypt-grand-mosque",
-      "src": "/media/place-grand-mosque.webp",
-      "full": "/media/place-grand-mosque.webp",
+      "src": "/media/grand-mosque/main.webp",
+      "full": "/media/grand-mosque/minarets-clouds-lg.webp",
       "caption": {
-        "ar": "مئذنتين مسجد مصر الكبير والقبة الرئيسية من الساحة",
-        "en": "The two minarets and main dome of Egypt's Grand Mosque from the plaza",
-        "fr": "Grande Mosquée d'Égypte · Les deux minarets et la grande coupole depuis l'esplanade",
-        "de": "Große Moschee Ägyptens · Die zwei Minarette und die Hauptkuppel vom Vorplatz",
-        "it": "Grande Moschea d'Egitto · I due minareti e la cupola principale dalla piazza"
+        "ar": "مئذنتين مسجد مصر الكبير والقبة تحت سما مليانة سحاب",
+        "en": "The two minarets and dome of Egypt's Grand Mosque under a cloudy sky",
+        "fr": "Grande Mosquée d'Égypte · Les deux minarets et la coupole sous un ciel nuageux",
+        "de": "Große Moschee Ägyptens · Die zwei Minarette und die Kuppel unter Wolkenhimmel",
+        "it": "Grande Moschea d'Egitto · I due minareti e la cupola sotto un cielo nuvoloso"
       }
     },
     {
@@ -529,6 +529,81 @@
         "fr": "Grande Mosquée d'Égypte · La mosquée vue de la route",
         "de": "Große Moschee Ägyptens · Die Moschee von der Straße aus",
         "it": "Grande Moschea d'Egitto · La moschea vista dalla strada"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque-prayer-hall-chandelier",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/prayer-hall-chandelier.webp",
+      "full": "/media/grand-mosque/prayer-hall-chandelier-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · الثريا الكبيرة فوق قاعة الصلاة",
+        "en": "Egypt's Grand Mosque · The great chandelier above the prayer hall",
+        "fr": "Grande Mosquée d'Égypte · Le grand lustre au-dessus de la salle de prière",
+        "de": "Große Moschee Ägyptens · Der große Kronleuchter über dem Gebetssaal",
+        "it": "Grande Moschea d'Egitto · Il grande lampadario sopra la sala di preghiera"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque-dome-chandelier",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/dome-chandelier.webp",
+      "full": "/media/grand-mosque/dome-chandelier-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · الثريا والقبة من تحت",
+        "en": "Egypt's Grand Mosque · The chandelier and the dome seen from below",
+        "fr": "Grande Mosquée d'Égypte · Le lustre et la coupole vus d'en bas",
+        "de": "Große Moschee Ägyptens · Kronleuchter und Kuppel von unten",
+        "it": "Grande Moschea d'Egitto · Il lampadario e la cupola visti dal basso"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque-garden-entrance",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/garden-entrance.webp",
+      "full": "/media/grand-mosque/garden-entrance-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · الجنينة والطريق عند مدخل المسجد",
+        "en": "Egypt's Grand Mosque · The gardens and the drive at the mosque entrance",
+        "fr": "Grande Mosquée d'Égypte · Les jardins et l'allée à l'entrée de la mosquée",
+        "de": "Große Moschee Ägyptens · Gärten und Zufahrt am Eingang der Moschee",
+        "it": "Grande Moschea d'Egitto · I giardini e il viale all'ingresso della moschea"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque-carved-arches",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/carved-arches.webp",
+      "full": "/media/grand-mosque/carved-arches-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · أعمدة وأقواس منقوشة جوه المسجد",
+        "en": "Egypt's Grand Mosque · Carved columns and arches inside the mosque",
+        "fr": "Grande Mosquée d'Égypte · Colonnes et arcs sculptés à l'intérieur de la mosquée",
+        "de": "Große Moschee Ägyptens · Geschnitzte Säulen und Bögen im Inneren der Moschee",
+        "it": "Grande Moschea d'Egitto · Colonne e archi scolpiti all'interno della moschea"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-egypt-grand-mosque-with-our-guests",
+      "category": "new-capital",
+      "place": "egypt-grand-mosque",
+      "src": "/media/grand-mosque/with-our-guests.webp",
+      "full": "/media/grand-mosque/with-our-guests-lg.webp",
+      "caption": {
+        "ar": "مسجد مصر الكبير · مع ضيوفنا في ساحة المسجد",
+        "en": "Egypt's Grand Mosque · With our guests on the mosque plaza",
+        "fr": "Grande Mosquée d'Égypte · Avec nos hôtes sur l'esplanade de la mosquée",
+        "de": "Große Moschee Ägyptens · Mit unseren Gästen auf dem Vorplatz der Moschee",
+        "it": "Grande Moschea d'Egitto · Con i nostri ospiti sulla piazza della moschea"
       },
       "strip": false
     },
