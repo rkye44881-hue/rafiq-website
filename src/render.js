@@ -580,7 +580,7 @@ const HERO_PRICE = { ar: "من 70$ · 10 ساعات أو 120 كم · السعر 
       + '<button type="button" class="pl-reset">' + esc(P.reset) + '</button><p class="pl-note">' + esc(P.note) + '</p></div></div></div></section>';
   };
   const hieroSec = () => { const H = HIERO_UI[lang]; if (!H) return "";
-    return '<section class="sec hg-sec" id="s-hiero"><div class="wrap">' + secHead({ eyebrow: H.eyebrow, title: H.title, intro: H.intro })
+    return '<section class="sec hg-sec" id="s-hiero"><div class="wrap">' + secHead({ eyebrow: H.eyebrow, title: H.title, intro: H.intro }).replace("<h2>", "<h1>").replace("</h2>", "</h1>")   /* this tool is the page's main heading on /<lang>/hieroglyphs/ */
       + '<div class="hg-box"><label class="hg-in"><span class="sr-only">' + esc(H.ph) + '</span><input type="text" maxlength="18" autocomplete="off" spellcheck="false" placeholder="' + esc(H.ph) + '" value="' + esc(H.def) + '"></label>'
       + '<div class="hg-cart" aria-live="polite"><div class="hg-glyphs" lang="egy"></div><p class="hg-name"></p></div>'
       + '<button type="button" class="hg-save">' + esc(H.save) + '</button><p class="hg-note">' + esc(H.note) + '</p></div></div></section>'; };

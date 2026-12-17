@@ -189,6 +189,28 @@ if (content.settings.tidio_script && content.settings.tidio_enabled !== false) {
     fs.writeFileSync(f, h.replace("</body>", '<script src="' + content.settings.tidio_script + '" async></script></body>'));
   }
 }
+// SEO: Google cuts titles after ~60 characters and descriptions after ~160. When a title is too long, drop the
+// trailing brand name (Google shows the site name anyway); when a description is too long, end it at the last
+// full sentence (or word) that fits. Only the <title> / meta description tags change, never the page text.
+{
+  const unesc = t => t.replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  const reesc = t => t.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/'/g, "&#39;");
+  const BRAND = /\s*[|–-]\s*(Cairo Voyage|رحلة القاهرة)\s*$/;
+  const fitDesc = d => {
+    if (d.length <= 160) return d;
+    const cut = d.slice(0, 160);
+    const end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("، "), cut.lastIndexOf("! "), cut.lastIndexOf("؟ "));
+    if (end >= 90) return cut.slice(0, end + 1).trim();
+    const sp = cut.lastIndexOf(" ");
+    return cut.slice(0, sp).replace(/[,،:;–-]+$/, "").trim() + "…";
+  };
+  for (const f of walkHtml(OUT)) {
+    let h = fs.readFileSync(f, "utf8"), o = h;
+    h = h.replace(/<title>([^<]*)<\/title>/, (m, t) => { const u = unesc(t); return u.length > 65 && BRAND.test(u) ? "<title>" + reesc(u.replace(BRAND, "")) + "</title>" : m; });
+    h = h.replace(/(<meta (?:name="description"|property="og:description") content=")([^"]*)(")/g, (m, a, d, b) => { const u = unesc(d); return u.length > 160 ? a + reesc(fitDesc(u)) + b : m; });
+    if (h !== o) fs.writeFileSync(f, h);
+  }
+}
 console.log("Built " + LANGS.length + " pages into dist/");
 /* the website assistant reads the guide from functions/_lib/guide-data.js; rebuild it from the same content */
 require("./functions/_lib/make-guide.js").make().then(n => console.log("Assistant guide index: " + n + " items"));
