@@ -1,0 +1,3 @@
+# The home page lives at /ar/ (its canonical URL). The bare domain used to serve the same page, so Google
+# kept "/" and dropped "/ar/" as a duplicate. A permanent redirect makes /ar/ the one Arabic home page.
+/  /ar/  301
