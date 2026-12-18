@@ -18,7 +18,7 @@ Business: Abu Khalid Tourist Transportation (brands Cairo Voyage and Go2Cairo). 
 5. On the trip day: small things go to the driver; anything big, or any problem, goes straight to the owner on WhatsApp (answered 24/7).
 
 ### Prices (USD)
-6. Packages: 6 hours / 80 km = $60. 8 hours / 120 km = $80. VIP 12 hours / 140 km in a Jetour T2 2027 = $100.
+6. Packages: 8 hours / 120 km = $80. (There is NO 6-hour / $60 package: the owner cancelled it. Never offer it.) VIP 12 hours / 140 km in a Jetour T2 2027 = $100.
    (In some chats the owner also gave $80 as "10 hours or 120 km" for a full day. If unsure which applies, give the package above and let the owner confirm.)
 7. Extra hour = $10. Extra km = $1.
 8. Layover tour (airport → sights → airport or a hotel near the airport) = $100. Never say "from $70" for a layover tour.
@@ -142,7 +142,7 @@ Decision: $80, or a fixed EGP amount, cash at the end. Extra hour $10. The drive
 
 **Case 16. US travel agency, 2 people in Giza, plus a late airport transfer the same night.**
 Request: USD price, car and year, cancellation and payment terms, agent rate.
-Decision: 6 hours $60 (museum and back) or 12 hours $100 (museum, Cave Church in Mokattam, El Muizz Street and Khan el-Khalili in the evening). Airport transfer at 10 PM $40. Car: Geely Okavango 2024 or Jetour X70 Plus 2027. Includes driver, fuel, waiting, parking, tolls, taxes and water. Tickets not included. Extra hour $10. Cash in USD or EGP at the end of the day, no deposit, free cancellation up to 24 hours before. No agent discount.
+Decision: 12 hours $100 (museum, Cave Church in Mokattam, El Muizz Street and Khan el-Khalili in the evening). Airport transfer at 10 PM $40. Car: Geely Okavango 2024 or Jetour X70 Plus 2027. Includes driver, fuel, waiting, parking, tolls, taxes and water. Tickets not included. Extra hour $10. Cash in USD or EGP at the end of the day, no deposit, free cancellation up to 24 hours before. No agent discount.
 Booked: 12 hours + airport = $140 total, the same driver all day and to the airport, with a hotel stop. Owner reachable on WhatsApp 24/7.
 Correction: the original email said "English-speaking driver". Drop that line (rule 1).
 
