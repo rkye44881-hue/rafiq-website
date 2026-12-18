@@ -11,13 +11,17 @@
 //   WA_SKIP_PREFIXES   optional, default "20" (no replies to Egyptian numbers; owner's rule)
 //   WA_PAUSE_HOURS     optional, default 12: Omar stays quiet in a chat this long after the owner writes in it
 //   WA_MODEL           optional, default CLAUDE_MODEL, then claude-opus-5-5
+//   WA_OWNER           optional, the owner's OTHER WhatsApp number (digits, e.g. 2010...). He gets an alert
+//                      for every booking request, and a report when he writes «تقرير» to the business number
+//   WA_OWNER_TEMPLATE  optional, name of an approved utility template (Arabic, one body variable {{1}}),
+//                      used for alerts when the owner has not written to the business number in the last 24 h
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
 import Anthropic from "@anthropic-ai/sdk";
 import { systemPrompt } from "../_lib/knowledge.js";
 import { guideExcerpts } from "../_lib/guide-search.js";
 import { cairoNow, asksWeather, cairoWeather } from "../_lib/live.js";
-import { parseWebhook, isSilent, isResume, splitBooking, toMessages, WHATSAPP_NOTE, sleep } from "../_lib/wa.js";
+import { parseWebhook, isSilent, isResume, splitBooking, toMessages, WHATSAPP_NOTE, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
 const DAY = 86400;
@@ -47,6 +51,10 @@ export async function onRequestGet({ request, env }) {
   }), { headers: head });
   if (!env.WA_KV || !env.WA_WEBHOOK_SECRET || request.headers.get("x-omar-secret") !== env.WA_WEBHOOK_SECRET) {
     return new Response("forbidden", { status: 403 });
+  }
+  if (what === "report") {   // for a daily timer: sends the last 24 h report to the owner
+    const sent = await notifyOwner(env, await buildReport(env.WA_KV));
+    return new Response(JSON.stringify({ sent }), { headers: head });
   }
   const prefix = what === "leads" ? "lead:" : "hist:";
   const out = [];
@@ -92,9 +100,14 @@ async function handle(body, env) {
 
   // 3) text from a guest
   const latest = {};
+  const owner = digits(env.WA_OWNER || "");
   for (const m of incoming) {
     if (await kv.get("seen:" + m.id)) continue;            // WhatsApp can deliver the same event twice
     await kv.put("seen:" + m.id, "1", { expirationTtl: 3 * DAY });
+    if (owner && m.from === owner) {                        // the owner asks for his report
+      if (/تقرير|report/i.test(m.text) && env.D360_API_KEY) await send(env, owner, await buildReport(kv));
+      continue;
+    }
     await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name });
     latest[m.from] = m;
   }
@@ -159,7 +172,53 @@ async function maybeReply(m, env) {
     // hand over: Omar steps back in this chat and the request is kept for the owner
     await kv.put("pause:" + m.from, "handover", { expirationTtl: DAY });
     await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking }), { expirationTtl: 60 * DAY });
+    await notifyOwner(env, "🔔 طلب حجز جديد من عمر\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from);
   }
+}
+
+// Alert / report to the owner's other WhatsApp number. Plain text works only if he wrote to the
+// business number in the last 24 h (WhatsApp rule); otherwise an approved template is needed.
+async function notifyOwner(env, text) {
+  const owner = digits(env.WA_OWNER || "");
+  if (!owner || !env.D360_API_KEY) return false;
+  if (await send(env, owner, text)) return true;
+  if (!env.WA_OWNER_TEMPLATE) return false;
+  const param = text.replace(/\s*\n+\s*/g, " | ").slice(0, 1000);
+  const r = await fetch(SEND_URL, {
+    method: "POST",
+    headers: { "D360-API-KEY": env.D360_API_KEY, "content-type": "application/json" },
+    body: JSON.stringify({ messaging_product: "whatsapp", to: owner, type: "template", template: {
+      name: env.WA_OWNER_TEMPLATE, language: { code: "ar" },
+      components: [{ type: "body", parameters: [{ type: "text", text: param }] }] } })
+  });
+  if (!r.ok) console.log("wa template error", r.status, (await r.text()).slice(0, 300));
+  return r.ok;
+}
+
+// Last 24 h: how many guests wrote, and every booking request with name and number.
+async function buildReport(kv) {
+  const since = Date.now() - DAY * 1000;
+  const leads = [];
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: "lead:", cursor });
+    for (const k of page.keys) {
+      if (Number(k.name.split(":")[1]) < since) continue;
+      try { leads.push(JSON.parse(await kv.get(k.name))); } catch {}
+    }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  let guests = 0;
+  cursor = undefined;
+  do {
+    const page = await kv.list({ prefix: "last:", cursor });
+    guests += page.keys.length;
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  const lines = ["📋 تقرير عمر (آخر 24 ساعة)", "زباين كلموا: " + guests, "طلبات حجز جاهزة: " + leads.length];
+  leads.forEach((l, i) => lines.push("", (i + 1) + ") " + (l.name || "-") + " +" + l.from, l.request));
+  if (!leads.length) lines.push("", "مفيش طلبات حجز جديدة.");
+  return lines.join("\n");
 }
 
 async function send(env, to, text) {
