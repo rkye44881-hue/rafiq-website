@@ -37,15 +37,44 @@ export async function onRequestPost({ request, env, waitUntil }) {
   return ok();
 }
 
-// Health check without secrets: shows whether the pieces are in place.
-export const onRequestGet = ({ env }) => new Response(JSON.stringify({
-  enabled: env.WA_ENABLED === "1", kv: !!env.WA_KV, key360: !!env.D360_API_KEY, claude: !!env.ANTHROPIC_API_KEY
-}), { headers: { "content-type": "application/json", "cache-control": "no-store" } });
+// GET: health check without secrets. With the X-Omar-Secret header and ?export=history|leads,
+// returns the stored old chats or handed-over booking requests (for training Omar; names stay out).
+export async function onRequestGet({ request, env }) {
+  const head = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
+  const what = new URL(request.url).searchParams.get("export");
+  if (!what) return new Response(JSON.stringify({
+    enabled: env.WA_ENABLED === "1", kv: !!env.WA_KV, key360: !!env.D360_API_KEY, claude: !!env.ANTHROPIC_API_KEY
+  }), { headers: head });
+  if (!env.WA_KV || !env.WA_WEBHOOK_SECRET || request.headers.get("x-omar-secret") !== env.WA_WEBHOOK_SECRET) {
+    return new Response("forbidden", { status: 403 });
+  }
+  const prefix = what === "leads" ? "lead:" : "hist:";
+  const out = [];
+  let cursor;
+  do {
+    const page = await env.WA_KV.list({ prefix, cursor });
+    for (const k of page.keys) out.push({ key: k.name, data: JSON.parse((await env.WA_KV.get(k.name)) || "null") });
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor && out.length < 2000);
+  return new Response(JSON.stringify(out), { headers: head });
+}
 
 async function handle(body, env) {
   const kv = env.WA_KV;
   if (!kv) return;
-  const { incoming, other, echoes } = parseWebhook(body);
+  const { incoming, other, echoes, history } = parseWebhook(body);
+
+  // 0) old chats from the onboarding history sync: kept for training Omar and as context
+  const byGuest = {};
+  for (const h of history) (byGuest[h.guest] = byGuest[h.guest] || []).push(h);
+  for (const [guest, items] of Object.entries(byGuest)) {
+    let old = [];
+    try { old = JSON.parse((await kv.get("hist:" + guest)) || "[]"); } catch {}
+    const ids = new Set(old.map(x => x.id));
+    for (const h of items) if (!ids.has(h.id)) old.push({ id: h.id, role: h.role, text: h.text.slice(0, 2000), ts: h.ts });
+    old.sort((a, b) => a.ts - b.ts);
+    await kv.put("hist:" + guest, JSON.stringify(old.slice(-400)), { expirationTtl: 180 * DAY });
+  }
 
   // 1) the owner wrote from his phone: remember it and keep Omar quiet in that chat
   for (const e of echoes) {

@@ -18,13 +18,29 @@ export const digits = s => String(s == null ? "" : s).replace(/\D/g, "");
 // incoming: customer text messages; other: customer messages we don't answer (voice, photos...);
 // echoes: messages the owner sent himself from the WhatsApp Business app.
 export function parseWebhook(body) {
-  const out = { incoming: [], other: [], echoes: [] };
+  const out = { incoming: [], other: [], echoes: [], history: [] };
   for (const entry of (body && body.entry) || []) {
     for (const change of entry.changes || []) {
       const v = change.value || {};
       if (change.field === "smb_message_echoes") {
         for (const m of v.message_echoes || []) {
           out.echoes.push({ id: m.id, to: digits(m.to), type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0 });
+        }
+        continue;
+      }
+      if (change.field === "history") {
+        // up to 6 months of old chats, sent once after onboarding (coexistence)
+        const business = digits(v.metadata && v.metadata.display_phone_number);
+        for (const chunk of v.history || []) {
+          for (const t of chunk.threads || []) {
+            const guest = digits(t.id);
+            for (const m of t.messages || []) {
+              const text = textOf(m);
+              if (!guest || !text) continue;
+              const fromGuest = digits(m.from) === guest || (business && digits(m.from) !== business);
+              out.history.push({ guest, id: m.id, role: fromGuest ? "user" : "owner", text, ts: Number(m.timestamp) || 0 });
+            }
+          }
         }
         continue;
       }
