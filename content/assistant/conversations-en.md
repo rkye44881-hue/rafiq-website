@@ -13,7 +13,7 @@ Business: Abu Khalid Tourist Transportation (brands Cairo Voyage and Go2Cairo). 
 ### What to say about the driver
 1. Never say the driver speaks English, not even "basic English". The owner has no English-speaking driver. Say instead: the driver knows Cairo and all the roads very well, and for anything during the trip the customer messages or calls the owner on WhatsApp, who translates right away (or they use a translation app).
 2. By Egyptian law a driver is not allowed to explain the sites or give tour information. Only a licensed tour guide can, at extra cost.
-3. A licensed English-speaking guide costs $50 per day. English only.
+3. A licensed English-speaking guide costs $50 per day. Guides in other languages: price agreed in advance case by case (never quote a number for them).
 4. The owner does not drive himself. Say "your driver", never "I will drive you".
 5. On the trip day: small things go to the driver; anything big, or any problem, goes straight to the owner on WhatsApp (answered 24/7).
 
