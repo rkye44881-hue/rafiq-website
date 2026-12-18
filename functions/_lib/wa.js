@@ -1,0 +1,93 @@
+// Helpers for Omar on WhatsApp (functions/api/whatsapp.js).
+// Kept apart from the request handler so they can be tested with plain Node.
+
+// Who Omar must never answer: Egyptian numbers (+20, the owner answers friends, family and
+// local contacts himself) and any number in the WA_SILENT setting (comma or space separated).
+export function isSilent(number, env) {
+  const n = digits(number);
+  if (!n) return true;
+  const prefixes = String(env.WA_SKIP_PREFIXES ?? "20").split(/[\s,]+/).map(digits).filter(Boolean);
+  if (prefixes.some(p => n.startsWith(p))) return true;
+  const list = String(env.WA_SILENT || "").split(/[\s,]+/).map(digits).filter(Boolean);
+  return list.includes(n);
+}
+
+export const digits = s => String(s == null ? "" : s).replace(/\D/g, "");
+
+// Pull what we need out of a WhatsApp Cloud API webhook (360dialog forwards Meta's format).
+// incoming: customer text messages; other: customer messages we don't answer (voice, photos...);
+// echoes: messages the owner sent himself from the WhatsApp Business app.
+export function parseWebhook(body) {
+  const out = { incoming: [], other: [], echoes: [] };
+  for (const entry of (body && body.entry) || []) {
+    for (const change of entry.changes || []) {
+      const v = change.value || {};
+      if (change.field === "smb_message_echoes") {
+        for (const m of v.message_echoes || []) {
+          out.echoes.push({ id: m.id, to: digits(m.to), type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0 });
+        }
+        continue;
+      }
+      if (change.field && change.field !== "messages") continue;
+      const names = {};
+      for (const c of v.contacts || []) names[digits(c.wa_id)] = c.profile && c.profile.name;
+      for (const m of v.messages || []) {
+        const from = digits(m.from);
+        const item = { id: m.id, from, name: names[from] || "", type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0 };
+        if (item.text) out.incoming.push(item); else out.other.push(item);
+      }
+    }
+  }
+  return out;
+}
+
+function textOf(m) {
+  if (!m) return "";
+  if (m.type === "text" && m.text) return String(m.text.body || "").trim();
+  if (m.type === "button" && m.button) return String(m.button.text || "").trim();
+  if (m.type === "interactive" && m.interactive) {
+    const r = m.interactive.button_reply || m.interactive.list_reply;
+    return r ? String(r.title || "").trim() : "";
+  }
+  return "";
+}
+
+// Owner's words that switch Omar back on for one chat after the owner replied himself.
+export const isResume = text => /^\s*(#?omar|#?عمر|عمر كمل|كمل يا عمر)\s*$/i.test(String(text || ""));
+
+// The [[BOOK: ...]] line is a website button; on WhatsApp it is removed and means "hand over".
+export function splitBooking(reply) {
+  const m = String(reply || "").match(/\[\[BOOK:\s*([\s\S]*?)\]\]/);
+  const text = String(reply || "").replace(/\[\[BOOK:[\s\S]*?\]\]/g, "").replace(/\n{3,}/g, "\n\n").trim();
+  return { text, booking: m ? m[1].trim() : "" };
+}
+
+// Build Claude's message list from the stored chat (oldest first). The owner's own replies
+// count as ours (assistant side), so Omar knows what was already said.
+export function toMessages(history, maxTurns = 16, maxChars = 6000) {
+  const out = [];
+  for (const h of history.slice(-maxTurns)) {
+    const role = h.role === "user" ? "user" : "assistant";
+    const text = String(h.text || "").trim().slice(0, role === "user" ? 1000 : 2000);
+    if (!text) continue;
+    if (out.length && out[out.length - 1].role === role) out[out.length - 1].content += "\n" + text;
+    else out.push({ role, content: text });
+  }
+  while (out.length && out[0].role !== "user") out.shift();
+  let total = out.reduce((n, m) => n + m.content.length, 0);
+  while (total > maxChars && out.length > 1) total -= out.shift().content.length;
+  while (out.length && out[0].role !== "user") out.shift();
+  return out;
+}
+
+// Extra instructions for the WhatsApp channel, added after the website prompt.
+export const WHATSAPP_NOTE = `# This chat is on WhatsApp (not the website)
+You are now answering on Cairo Voyage's WhatsApp Business number, inside the guest's own WhatsApp. Everything above still applies, with these changes:
+- Do not mention the website chat, a "Send on WhatsApp" button or our WhatsApp number: the guest is already on WhatsApp with us.
+- Keep replies even shorter than on the website: 1 or 2 short sentences, plain text, no markdown, no links unless they really help.
+- Abu Khaled (the owner) and the team read this same chat and may step in at any time. Messages on the assistant side that you did not write were written by them: never contradict them, and do not repeat what they said.
+- If the guest asks for a person, the owner, a call, a discount, anything about an existing booking, a complaint, or anything you are not sure of, say briefly that Abu Khaled will answer them here shortly, and end with the [[BOOK: ...]] line describing what they need.
+- When you have the date and the basic plan for a booking, say the team will confirm here shortly, and end with the [[BOOK: ...]] line. Never confirm a booking yourself.
+- The guest may send voice notes or photos you cannot see; you only get text. If a message seems to refer to something you did not receive, say a team member will look at it.`;
+
+export const sleep = ms => new Promise(r => setTimeout(r, ms));
