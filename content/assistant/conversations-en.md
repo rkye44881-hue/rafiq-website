@@ -18,7 +18,7 @@ Business: Abu Khalid Tourist Transportation (brands Cairo Voyage and Go2Cairo). 
 5. On the trip day: small things go to the driver; anything big, or any problem, goes straight to the owner on WhatsApp (answered 24/7).
 
 ### Prices (USD)
-6. Packages: 8 hours / 120 km = $80. (There is NO 6-hour / $60 package: the owner cancelled it. Never offer it.) VIP 12 hours / 140 km in a Jetour T2 2027 = $100.
+6. Packages: full day $80 to $100 depending on the car; every car has the same limit: 10 hours / 120 km for foreign guests, 12 hours / 120 km for Arabic-speaking guests; extra km $0.5. (There is NO 6-hour / $60 package: the owner cancelled it. Never offer it.) Jetour T2 2027 day = $100.
    (In some chats the owner also gave $80 as "10 hours or 120 km" for a full day. If unsure which applies, give the package above and let the owner confirm.)
 7. Extra hour = $10. Extra km = $1.
 8. Layover tour (airport → sights → airport or a hotel near the airport) = $100. Never say "from $70" for a layover tour.
@@ -98,7 +98,7 @@ Outcome: the airline changed her flight, the connection became too short to leav
 
 **Case 5. Agency booking for one passenger, airport pickup 12:30 PM to a drop in Nasr City 10:30 PM.**
 Request: a Jetour T2 specifically, guaranteed, no extra airport fee.
-Decision: $100 final, T2 guaranteed, includes driver, fuel and tax, no extra fee for the airport pickup, covers up to 12 hours or 140 km. Driver waits in arrivals with a name sign; the flight is tracked.
+Decision: $100 final, T2 guaranteed, includes driver, fuel and tax, no extra fee for the airport pickup, covers up to 12 hours or 120 km (owner 19 Dec: same limit for all cars). Driver waits in arrivals with a name sign; the flight is tracked.
 
 **Case 6. UK family (2 adults + 2 children aged 11 and 10), domestic arrival late morning, evening flight out.**
 Request: same driver all day; Giza Plateau and Sphinx (outside only, no camels), Grand Egyptian Museum for Tutankhamun if time allows, Khan el-Khalili; back at the airport by 8 PM. Total for all four incl. both transfers, waiting, parking, tolls? What if the flight is delayed or they can't travel?
