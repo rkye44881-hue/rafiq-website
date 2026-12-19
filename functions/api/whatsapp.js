@@ -18,11 +18,8 @@
 //                      used for alerts when the owner has not written to the business number in the last 24 h
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
-import Anthropic from "@anthropic-ai/sdk";
-import { systemPrompt } from "../_lib/knowledge.js";
-import { guideExcerpts } from "../_lib/guide-search.js";
-import { cairoNow, asksWeather, cairoWeather } from "../_lib/live.js";
-import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages, WHATSAPP_NOTE, sleep, digits } from "../_lib/wa.js";
+import { askOmar } from "../_lib/wa-ask.js";
+import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
 const DAY = 86400;
@@ -130,36 +127,8 @@ async function maybeReply(m, env) {
   const messages = toMessages(history);
   if (!messages.length || messages[messages.length - 1].role !== "user") return;
 
-  const lastText = messages[messages.length - 1].content;
-  const asked = messages.filter(x => x.role === "user").slice(-2).map(x => x.content).join("\n");
-  const found = guideExcerpts(asked, "en");
-  let live = "Cairo local date and time now: " + cairoNow() + ".";
-  if (asksWeather(lastText)) { const w = await cairoWeather(); live += "\n" + (w || "Live weather is not available right now."); }
-  if (m.name) live += "\nThe guest's WhatsApp name: " + m.name.slice(0, 60) + ".";
-  const extra = [{ type: "text", text: "<live_info>\n" + live + "\n</live_info>" }];
-  if (found) extra.push({ type: "text", text: "<guide_excerpts>\n" + found + "\n</guide_excerpts>" });
-  messages[messages.length - 1] = { role: "user", content: [{ type: "text", text: lastText }, ...extra] };
-
-  const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 20e3 });
-  const model = env.WA_MODEL || env.CLAUDE_MODEL || "claude-opus-5-5";
-  const fallback = /haiku/.test(model) ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
-  const today = new Date().toISOString().slice(0, 10);
-  let reply;
-  try {
-    const res = await client.beta.messages.create({
-      model, max_tokens: 1500, output_config: { effort: "low" }, ...fallback,
-      system: [
-        { type: "text", text: systemPrompt(today), cache_control: { type: "ephemeral" } },
-        { type: "text", text: WHATSAPP_NOTE }
-      ],
-      messages
-    });
-    if (res.stop_reason === "refusal") return;
-    reply = res.content.filter(b => b.type === "text").map(b => b.text).join("").trim();
-  } catch (e) {
-    console.log("wa claude error", e && e.status, e && e.message);
-    return;                                                 // stay quiet; the owner sees the message anyway
-  }
+  const reply = await askOmar(env, messages, m.name);
+  if (!reply) return;
   const split = splitBooking(reply);
   const booking = split.booking;
   const { text, photos, pins } = splitMedia(split.text);
