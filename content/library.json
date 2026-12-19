@@ -1483,6 +1483,54 @@
       }
     },
     {
+      "slug": "jetour-x90-plus-2026-front-side",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور X90 Plus موديل 2026 من عربياتنا، زاوية أمامية",
+        "en": "Our Jetour X90 Plus, 2026 model, front three-quarter view",
+        "fr": "Notre Jetour X90 Plus, modèle 2026, vue avant trois quarts",
+        "de": "Unser Jetour X90 Plus, Modell 2026, Frontansicht schräg",
+        "it": "La nostra Jetour X90 Plus, modello 2026, vista anteriore tre quarti"
+      },
+      "full": "/media/library/jetour-x90-plus-2026-front-side-full.webp"
+    },
+    {
+      "slug": "jetour-x90-plus-2026-green-side",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور X90 Plus موديل 2026 بلونها الأخضر الغامق وقت المغرب في القاهرة",
+        "en": "Jetour X90 Plus 2026 in dark green at dusk in Cairo",
+        "fr": "Jetour X90 Plus 2026 vert foncé au crépuscule au Caire",
+        "de": "Jetour X90 Plus 2026 in Dunkelgrün in der Abenddämmerung in Kairo",
+        "it": "Jetour X90 Plus 2026 verde scuro al tramonto al Cairo"
+      },
+      "full": "/media/library/jetour-x90-plus-2026-green-side-full.webp"
+    },
+    {
+      "slug": "jetour-x90-plus-2026-front",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور X90 Plus موديل 2026 من الأمام",
+        "en": "Jetour X90 Plus 2026, front view",
+        "fr": "Jetour X90 Plus 2026, vue de face",
+        "de": "Jetour X90 Plus 2026, Frontansicht",
+        "it": "Jetour X90 Plus 2026, vista frontale"
+      },
+      "full": "/media/library/jetour-x90-plus-2026-front-full.webp"
+    },
+    {
+      "slug": "jetour-x90-plus-2026-rear",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور X90 Plus موديل 2026 من الخلف",
+        "en": "Jetour X90 Plus 2026, rear three-quarter view",
+        "fr": "Jetour X90 Plus 2026, vue arrière trois quarts",
+        "de": "Jetour X90 Plus 2026, Heckansicht schräg",
+        "it": "Jetour X90 Plus 2026, vista posteriore tre quarti"
+      },
+      "full": "/media/library/jetour-x90-plus-2026-rear-full.webp"
+    },
+    {
       "slug": "place-hanging-church",
       "category": "cairo",
       "place": "hanging-church",
