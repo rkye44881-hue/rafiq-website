@@ -87,12 +87,15 @@
   function pin(p) { add("him pin", "📍 " + p.name + "\n" + p.address); }
   function ask() {
     var text = q.value.trim(); if (!text || btn.disabled) return;
-    q.value = ""; add("me", text); history.push({ role: "user", text: text });
+    q.value = ""; var mine = add("me", text); history.push({ role: "user", text: text });
     btn.disabled = true;
     var typing = document.createElement("div"); typing.className = "typing"; typing.textContent = "عمر بيكتب…"; log.appendChild(typing); log.scrollTop = log.scrollHeight;
-    fetch("/api/wa-test", { method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ history: history, name: document.getElementById("name").value }) })
-      .then(function (r) { return r.json(); })
+    var payload = JSON.stringify({ history: history, name: document.getElementById("name").value });
+    function call() {
+      return fetch("/api/wa-test", { method: "POST", headers: { "content-type": "application/json" }, body: payload })
+        .then(function (r) { if (r.status >= 500) throw new Error("server " + r.status); return r.json(); });
+    }
+    call().catch(function () { return new Promise(function (ok) { setTimeout(ok, 1500); }).then(call); })   // one automatic retry
       .then(function (j) {
         typing.remove();
         if (j.error) { sys("خطأ: " + j.error); return; }
@@ -106,7 +109,7 @@
           sys("🔔 هنا عمر بيسلّم المحادثة ليك ويقف عن الرد، ويوصلك على رقمك التاني:\nطلب حجز جديد من عمر\nالاسم: " + (document.getElementById("name").value || "-") + "\nالطلب: " + j.booking);
         }
       })
-      .catch(function () { typing.remove(); sys("مفيش اتصال، جرّب تاني"); })
+      .catch(function () { typing.remove(); history.pop(); mine.remove(); q.value = text; sys("النت قطع أو السيرفر اتأخر. الرسالة رجعت في الخانة، دوس إرسال تاني."); })
       .then(function () { btn.disabled = false; q.focus(); });
   }
   document.getElementById("f").onsubmit = function (e) { e.preventDefault(); ask(); };
