@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>تجربة عمر على الواتساب</title>
+<style>
+  :root { --bg:#efeae2; --head:#075e54; --me:#d9fdd3; --him:#fff; --ink:#111b21; --muted:#667781; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; color:var(--ink); }
+  body { display:flex; flex-direction:column; background:var(--bg); }
+  header { background:var(--head); color:#fff; padding:10px 14px; display:flex; align-items:center; gap:10px; }
+  header .av { width:40px; height:40px; border-radius:50%; background:#25d366; display:grid; place-items:center; font-weight:700; }
+  header .t { flex:1; line-height:1.2; }
+  header .t b { display:block; font-size:16px; }
+  header .t small { opacity:.8; font-size:12px; }
+  header button { background:rgba(255,255,255,.15); color:#fff; border:0; border-radius:8px; padding:7px 10px; font-size:13px; }
+  .bar { background:#fff8c5; font-size:13px; padding:8px 14px; border-bottom:1px solid #e5d98a; }
+  .bar input { font:inherit; padding:4px 6px; width:120px; border:1px solid #ccc; border-radius:6px; }
+  #log { flex:1; overflow-y:auto; padding:12px 10px 6px; display:flex; flex-direction:column; gap:6px; }
+  .msg { max-width:82%; padding:7px 10px 18px; border-radius:8px; position:relative; white-space:pre-wrap; word-wrap:break-word; font-size:15px; line-height:1.4; box-shadow:0 1px .5px rgba(0,0,0,.13); }
+  .msg time { position:absolute; bottom:3px; font-size:11px; color:var(--muted); inset-inline-end:8px; }
+  .me { align-self:flex-start; background:var(--me); }      /* guest (you) on the right in RTL */
+  .him { align-self:flex-end; background:var(--him); }     /* Omar on the left */
+  .msg[dir=ltr] { text-align:left; }
+  .photo { padding:4px 4px 18px; }
+  .photo img { display:block; max-width:240px; width:100%; border-radius:6px; }
+  .photo span { display:block; padding:4px 4px 0; font-size:13px; }
+  .pin { font-size:14px; }
+  .sys { align-self:center; background:#ffeecd; color:#54656f; font-size:13px; padding:6px 10px; border-radius:8px; max-width:92%; white-space:pre-wrap; text-align:center; }
+  .typing { align-self:flex-end; background:#fff; padding:8px 12px; border-radius:8px; color:var(--muted); font-size:13px; }
+  .chips { display:flex; gap:6px; overflow-x:auto; padding:6px 10px; }
+  .chips button { flex:none; background:#fff; border:1px solid #d1d7db; border-radius:16px; padding:6px 10px; font-size:13px; }
+  form { display:flex; gap:8px; padding:8px 10px calc(8px + env(safe-area-inset-bottom)); background:#f0f2f5; }
+  textarea { flex:1; resize:none; border:0; border-radius:20px; padding:10px 14px; font:inherit; font-size:15px; max-height:120px; }
+  form button { width:46px; height:46px; border-radius:50%; border:0; background:#00a884; color:#fff; font-size:20px; }
+  form button:disabled { opacity:.5; }
+</style>
+</head>
+<body>
+<header>
+  <div class="av">ع</div>
+  <div class="t"><b>Go2Cairo · عمر</b><small>صفحة تجربة: مفيش حاجة بتتبعت على الواتساب</small></div>
+  <button id="reset" type="button">محادثة جديدة</button>
+</header>
+<div class="bar">اكتب كأنك زبون، بأي لغة. اسم الزبون: <input id="name" value="John" aria-label="اسم الزبون"></div>
+<div id="log" aria-live="polite"></div>
+<div class="chips" id="chips"></div>
+<form id="f">
+  <textarea id="q" rows="1" placeholder="اكتب رسالة" aria-label="رسالة"></textarea>
+  <button id="send" aria-label="إرسال">➤</button>
+</form>
+<script>
+(function () {
+  var log = document.getElementById("log"), q = document.getElementById("q"), btn = document.getElementById("send");
+  var history = [];
+  var samples = [
+    "Hi, how much is a full day with a driver?",
+    "Can I see photos of your cars?",
+    "I land at Terminal 2 tomorrow 10am, where do I meet the driver?",
+    "السلام عليكم، عايز عربية يوم كامل للأهرامات بكام؟",
+    "We are 6 people with 6 big bags, which car?",
+    "Can you book us a hotel?",
+    "I want to book airport pickup on 22 Dec, flight MS986, 3 people, to Giza"
+  ];
+  var chips = document.getElementById("chips");
+  samples.forEach(function (s) {
+    var b = document.createElement("button"); b.type = "button"; b.textContent = s;
+    b.onclick = function () { q.value = s; ask(); }; chips.appendChild(b);
+  });
+  function now() { var d = new Date(); return d.toTimeString().slice(0, 5); }
+  function dirOf(t) { return /[\u0600-\u06FF]/.test(t) ? "rtl" : "ltr"; }
+  function add(cls, text) {
+    var d = document.createElement("div"); d.className = "msg " + cls; d.dir = dirOf(text);
+    d.textContent = text; var t = document.createElement("time"); t.textContent = now(); d.appendChild(t);
+    log.appendChild(d); log.scrollTop = log.scrollHeight; return d;
+  }
+  function sys(text) { var d = document.createElement("div"); d.className = "sys"; d.textContent = text; log.appendChild(d); log.scrollTop = log.scrollHeight; }
+  function photo(p) {
+    var d = document.createElement("div"); d.className = "msg him photo";
+    var i = document.createElement("img"); i.src = p.url; i.alt = p.caption; i.onload = function () { log.scrollTop = log.scrollHeight; };
+    var s = document.createElement("span"); s.textContent = p.caption; s.dir = "ltr";
+    var t = document.createElement("time"); t.textContent = now();
+    d.appendChild(i); d.appendChild(s); d.appendChild(t); log.appendChild(d);
+  }
+  function pin(p) { add("him pin", "📍 " + p.name + "\n" + p.address); }
+  function ask() {
+    var text = q.value.trim(); if (!text || btn.disabled) return;
+    q.value = ""; add("me", text); history.push({ role: "user", text: text });
+    btn.disabled = true;
+    var typing = document.createElement("div"); typing.className = "typing"; typing.textContent = "عمر بيكتب…"; log.appendChild(typing); log.scrollTop = log.scrollHeight;
+    fetch("/api/wa-test", { method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ history: history, name: document.getElementById("name").value }) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        typing.remove();
+        if (j.error) { sys("خطأ: " + j.error); return; }
+        if (!j.text) { sys(j.note || "عمر ما ردش"); return; }
+        add("him", j.text);
+        var saved = j.text;
+        (j.photos || []).forEach(function (p) { photo(p); saved += "\n[sent photo: " + p.caption + "]"; });
+        (j.pins || []).forEach(function (p) { pin(p); saved += "\n[sent location: " + p.name + "]"; });
+        history.push({ role: "omar", text: saved });
+        if (j.booking) {
+          sys("🔔 هنا عمر بيسلّم المحادثة ليك ويقف عن الرد، ويوصلك على رقمك التاني:\nطلب حجز جديد من عمر\nالاسم: " + (document.getElementById("name").value || "-") + "\nالطلب: " + j.booking);
+        }
+      })
+      .catch(function () { typing.remove(); sys("مفيش اتصال، جرّب تاني"); })
+      .then(function () { btn.disabled = false; q.focus(); });
+  }
+  document.getElementById("f").onsubmit = function (e) { e.preventDefault(); ask(); };
+  q.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); } });
+  document.getElementById("reset").onclick = function () { history = []; log.innerHTML = ""; sys("محادثة جديدة"); };
+  fetch("/api/wa-test").then(function (r) { return r.json(); }).then(function (j) {
+    sys(j.on ? "اكتب رسالة أو اضغط على سؤال جاهز تحت" : "الصفحة دي بتشتغل على رابط التجربة بس، مش على الموقع الأساسي");
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>
