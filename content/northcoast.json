@@ -709,7 +709,7 @@
           {
             "id": "family",
             "title": "عربية للعيلة الكبيرة",
-            "desc": "هيونداي H1 أو جيلي ٧ مقاعد للعيلة والأصحاب والشنط الكتير.",
+            "desc": "هيونداي H1 لحد ٧ ركاب، للعيلة والأصحاب والشنط الكتير.",
             "points": [
               "لحد ٧ ركاب",
               "شنط كتير"
@@ -910,9 +910,9 @@
           {
             "id": "family",
             "title": "Cars for big families",
-            "desc": "Hyundai H1 or a 7-seat Geely for families, friends and plenty of bags.",
+            "desc": "The Hyundai H1 takes up to 7 people, for families, friends and plenty of bags.",
             "points": [
-              "Up to 7 seats",
+              "Up to 7 passengers",
               "Lots of luggage"
             ]
           },
@@ -1111,9 +1111,9 @@
           {
             "id": "family",
             "title": "Voitures pour grandes familles",
-            "desc": "Hyundai H1 ou Geely 7 places pour familles, amis et bagages.",
+            "desc": "Le Hyundai H1 prend jusqu'à 7 personnes, pour familles, amis et bagages.",
             "points": [
-              "Jusqu'à 7 places",
+              "Jusqu'à 7 passagers",
               "Beaucoup de bagages"
             ]
           },
@@ -1312,9 +1312,9 @@
           {
             "id": "family",
             "title": "Autos für große Familien",
-            "desc": "Hyundai H1 oder Geely mit 7 Sitzen für Familien, Freunde und viel Gepäck.",
+            "desc": "Der Hyundai H1 nimmt bis zu 7 Personen mit, für Familien, Freunde und viel Gepäck.",
             "points": [
-              "Bis 7 Sitze",
+              "Bis 7 Personen",
               "Viel Gepäck"
             ]
           },
@@ -1513,9 +1513,9 @@
           {
             "id": "family",
             "title": "Auto per famiglie numerose",
-            "desc": "Hyundai H1 o Geely a 7 posti per famiglie, amici e tanti bagagli.",
+            "desc": "L'Hyundai H1 porta fino a 7 persone, per famiglie, amici e tanti bagagli.",
             "points": [
-              "Fino a 7 posti",
+              "Fino a 7 passeggeri",
               "Molto spazio per i bagagli"
             ]
           },
