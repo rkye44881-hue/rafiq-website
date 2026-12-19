@@ -7,28 +7,28 @@
     "headers": [
       "Car",
       "10 hours or 120 km",
-      "Seats"
+      "Passengers"
     ],
     "rows": [
       [
         "Geely Okavango",
         "$80",
-        "7 seats"
+        "4 passengers"
       ],
       [
         "Jetour X70 Plus",
         "$80",
-        "7 seats"
+        "4 passengers"
       ],
       [
         "Jetour X90 Plus",
         "$90",
-        "7 seats"
+        "4 passengers"
       ],
       [
         "Jetour T2",
         "$100",
-        "5 seats"
+        "4 passengers"
       ]
     ],
     "includes_title": "What you get",
@@ -66,28 +66,28 @@
     "headers": [
       "العربية",
       "10 ساعات أو 120 كم",
-      "المقاعد"
+      "الركاب"
     ],
     "rows": [
       [
         "Geely Okavango",
         "80$",
-        "7 مقاعد"
+        "4 ركاب"
       ],
       [
         "Jetour X70 Plus",
         "80$",
-        "7 مقاعد"
+        "4 ركاب"
       ],
       [
         "Jetour X90 Plus",
         "90$",
-        "7 مقاعد"
+        "4 ركاب"
       ],
       [
         "Jetour T2",
         "100$",
-        "5 مقاعد"
+        "4 ركاب"
       ]
     ],
     "includes_title": "اللي هتاخده",
@@ -125,28 +125,28 @@
     "headers": [
       "Voiture",
       "10 heures ou 120 km",
-      "Places"
+      "Passagers"
     ],
     "rows": [
       [
         "Geely Okavango",
         "80 $",
-        "7 places"
+        "4 passagers"
       ],
       [
         "Jetour X70 Plus",
         "80 $",
-        "7 places"
+        "4 passagers"
       ],
       [
         "Jetour X90 Plus",
         "90 $",
-        "7 places"
+        "4 passagers"
       ],
       [
         "Jetour T2",
         "100 $",
-        "5 places"
+        "4 passagers"
       ]
     ],
     "includes_title": "Ce que vous obtenez",
@@ -184,28 +184,28 @@
     "headers": [
       "Auto",
       "10 Stunden oder 120 km",
-      "Sitze"
+      "Personen"
     ],
     "rows": [
       [
         "Geely Okavango",
         "80 $",
-        "7 Sitze"
+        "4 Personen"
       ],
       [
         "Jetour X70 Plus",
         "80 $",
-        "7 Sitze"
+        "4 Personen"
       ],
       [
         "Jetour X90 Plus",
         "90 $",
-        "7 Sitze"
+        "4 Personen"
       ],
       [
         "Jetour T2",
         "100 $",
-        "5 Sitze"
+        "4 Personen"
       ]
     ],
     "includes_title": "Das bekommen Sie",
@@ -243,28 +243,28 @@
     "headers": [
       "Auto",
       "10 ore o 120 km",
-      "Posti"
+      "Passeggeri"
     ],
     "rows": [
       [
         "Geely Okavango",
         "80 $",
-        "7 posti"
+        "4 passeggeri"
       ],
       [
         "Jetour X70 Plus",
         "80 $",
-        "7 posti"
+        "4 passeggeri"
       ],
       [
         "Jetour X90 Plus",
         "90 $",
-        "7 posti"
+        "4 passeggeri"
       ],
       [
         "Jetour T2",
         "100 $",
-        "5 posti"
+        "4 passeggeri"
       ]
     ],
     "includes_title": "Cosa ottenete",
