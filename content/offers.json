@@ -39,25 +39,6 @@
       "points_it": "10 ore o 120 km di guida\nTasse e servizio inclusi"
     },
     {
-      "id": "2027-01-x70",
-      "start": "2027-01-01",
-      "end": "2027-01-31",
-      "price": 60,
-      "old_price": 70,
-      "discount": 14,
-      "image": "/media/library/jetour-x70-plus-front.webp",
-      "title_ar": "عرض يناير: جيتور X70 Plus",
-      "points_ar": "العمل لمدة 10 ساعات أو 120 كيلومتر\nشامل الضريبة والخدمة",
-      "title_en": "January offer: Jetour X70 Plus",
-      "points_en": "10 hours or 120 km of driving\nTaxes and service included",
-      "title_fr": "Offre de janvier : Jetour X70 Plus",
-      "points_fr": "10 heures ou 120 km de route\nTaxes et service inclus",
-      "title_de": "Januar-Angebot: Jetour X70 Plus",
-      "points_de": "10 Stunden oder 120 km Fahrt\nSteuern und Service inklusive",
-      "title_it": "Offerta di gennaio: Jetour X70 Plus",
-      "points_it": "10 ore o 120 km di guida\nTasse e servizio inclusi"
-    },
-    {
       "id": "2026-12-x90",
       "start": "2026-12-01",
       "end": "2026-12-31",
@@ -94,25 +75,6 @@
       "points_de": "10 Stunden oder 120 km Fahrt\nMineralwasser gratis\nSteuern und Service inklusive",
       "title_it": "Offerta di dicembre: Jetour T2, modello 2027",
       "points_it": "10 ore o 120 km di guida\nAcqua minerale gratis\nTasse e servizio inclusi"
-    },
-    {
-      "id": "2026-12-geely",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "price": 72,
-      "old_price": 80,
-      "discount": 10,
-      "image": "/media/car-geely-okavango.webp",
-      "title_ar": "عرض ديسمبر: جيلي أوكافانجو",
-      "points_ar": "العمل لمدة 10 ساعات أو 120 كيلومتر\nشامل الضريبة والخدمة",
-      "title_en": "December offer: Geely Okavango",
-      "points_en": "10 hours or 120 km of driving\nTaxes and service included",
-      "title_fr": "Offre de décembre : Geely Okavango",
-      "points_fr": "10 heures ou 120 km de route\nTaxes et service inclus",
-      "title_de": "Dezember-Angebot: Geely Okavango",
-      "points_de": "10 Stunden oder 120 km Fahrt\nSteuern und Service inklusive",
-      "title_it": "Offerta di dicembre: Geely Okavango",
-      "points_it": "10 ore o 120 km di guida\nTasse e servizio inclusi"
     },
     {
       "id": "2026-12-10days",
