@@ -8,6 +8,7 @@
 //   WA_WEBHOOK_SECRET  long random text; 360dialog sends it back in the X-Omar-Secret header (secret)
 //   WA_ENABLED=1       Omar only answers when this is 1 (otherwise he reads and stores, but stays quiet)
 //   WA_SILENT          optional numbers Omar must never answer, e.g. "971501234567, 447700900123"
+//   WA_SITE            optional, base URL for car photos (default https://cairovoyage.com)
 //   WA_SKIP_PREFIXES   optional, default "20" (no replies to Egyptian numbers; owner's rule)
 //   WA_PAUSE_HOURS     optional, default 12: Omar stays quiet in a chat this long after the owner writes in it
 //   WA_MODEL           optional, default CLAUDE_MODEL, then claude-opus-5-5
@@ -21,7 +22,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { systemPrompt } from "../_lib/knowledge.js";
 import { guideExcerpts } from "../_lib/guide-search.js";
 import { cairoNow, asksWeather, cairoWeather } from "../_lib/live.js";
-import { parseWebhook, isSilent, isResume, splitBooking, toMessages, WHATSAPP_NOTE, sleep, digits } from "../_lib/wa.js";
+import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages, WHATSAPP_NOTE, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
 const DAY = 86400;
@@ -159,7 +160,9 @@ async function maybeReply(m, env) {
     console.log("wa claude error", e && e.status, e && e.message);
     return;                                                 // stay quiet; the owner sees the message anyway
   }
-  const { text, booking } = splitBooking(reply);
+  const split = splitBooking(reply);
+  const booking = split.booking;
+  const { text, photos, pins } = splitMedia(split.text);
   if (!text) return;
   // last check: the owner may have answered while Claude was thinking
   if (await kv.get("pause:" + m.from)) return;
@@ -167,7 +170,11 @@ async function maybeReply(m, env) {
 
   const sent = await send(env, m.from, text);
   if (!sent) return;
-  await addHistory(kv, m.from, { role: "omar", text, ts: Math.floor(Date.now() / 1000) });
+  const base = siteBase(env);
+  const extras = [];
+  for (const k of photos) if (await sendMedia(env, m.from, { type: "image", image: { link: base + "/media/wa/" + CAR_PHOTOS[k].file, caption: CAR_PHOTOS[k].caption } })) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]");
+  for (const k of pins) { const p = PINS[k]; if (await sendMedia(env, m.from, { type: "location", location: { latitude: p.lat, longitude: p.lng, name: p.name, address: p.address } })) extras.push("[sent location: " + p.name + "]"); }
+  await addHistory(kv, m.from, { role: "omar", text: [text, ...extras].join("\n"), ts: Math.floor(Date.now() / 1000) });
   if (booking) {
     // hand over: Omar steps back in this chat and the request is kept for the owner
     await kv.put("pause:" + m.from, "handover", { expirationTtl: DAY });
@@ -228,6 +235,20 @@ async function send(env, to, text) {
     body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", to, type: "text", text: { body: text.slice(0, 4000) } })
   });
   if (!r.ok) console.log("wa send error", r.status, (await r.text()).slice(0, 300));
+  return r.ok;
+}
+
+function siteBase(env) {
+  return String(env.WA_SITE || "https://cairovoyage.com").replace(/\/+$/, "");
+}
+
+async function sendMedia(env, to, payload) {
+  const r = await fetch(SEND_URL, {
+    method: "POST",
+    headers: { "D360-API-KEY": env.D360_API_KEY, "content-type": "application/json" },
+    body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", to, ...payload })
+  });
+  if (!r.ok) console.log("wa media error", r.status, (await r.text()).slice(0, 300));
   return r.ok;
 }
 

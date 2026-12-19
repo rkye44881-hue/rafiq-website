@@ -80,6 +80,38 @@ export function splitBooking(reply) {
 
 // Build Claude's message list from the stored chat (oldest first). The owner's own replies
 // count as ours (assistant side), so Omar knows what was already said.
+// Car photos Omar may send (JPEG, served from the site). Keys are what Omar writes in [[PHOTO: key]].
+export const CAR_PHOTOS = {
+  "t2": { file: "t2.jpg", caption: "Jetour T2" },
+  "t2-inside": { file: "t2-inside.jpg", caption: "Jetour T2 (inside)" },
+  "x70": { file: "x70.jpg", caption: "Jetour X70 Plus 2027" },
+  "x90": { file: "x90.jpg", caption: "Jetour X90 Plus" },
+  "okavango": { file: "okavango.jpg", caption: "Geely Okavango" },
+  "h1": { file: "h1.jpg", caption: "Hyundai H1" }
+};
+
+// Meeting-point pins Omar may send with [[PIN: key]]. A pin with no lat/lng is not sent
+// (owner sends the exact spots before launch).
+export const PINS = {
+  "t2": { lat: null, lng: null, name: "Cairo Airport Terminal 2, Gate 7", address: "Terminal 2 exit, Gate 7. Message the driver on WhatsApp when you come out." },
+  "t3": { lat: null, lng: null, name: "Cairo Airport Terminal 3, arrivals exit", address: "Terminal 3 arrivals exit. The driver waits outside the door with your name sign." }
+};
+
+// Pull [[PHOTO: ...]] and [[PIN: ...]] tags out of a reply. Unknown keys are dropped.
+export function splitMedia(text) {
+  const photos = [], pins = [];
+  let t = String(text || "").replace(/\[\[PHOTO:\s*([^\]]*?)\]\]/gi, (_, k) => {
+    for (const key of k.toLowerCase().split(/[\s,]+/)) if (CAR_PHOTOS[key] && !photos.includes(key) && photos.length < 3) photos.push(key);
+    return "";
+  });
+  t = t.replace(/\[\[PIN:\s*([^\]]*?)\]\]/gi, (_, k) => {
+    const key = k.trim().toLowerCase();
+    if (PINS[key] && PINS[key].lat != null && !pins.includes(key)) pins.push(key);
+    return "";
+  });
+  return { text: t.replace(/\n{3,}/g, "\n\n").trim(), photos, pins };
+}
+
 export function toMessages(history, maxTurns = 16, maxChars = 6000) {
   const out = [];
   for (const h of history.slice(-maxTurns)) {
@@ -110,6 +142,8 @@ You are now answering on our WhatsApp Business number (shown to guests as Go2Cai
 - Hotels (owner, 19 Dec): if the guest asks for help with a hotel, say: send us the names of up to 5 hotels you like, and we will get you their prices as soon as possible. Only hotels the guest chooses (max 5); never suggest hotels or give hotel prices yourself.
 - Cancellation (owner, 19 Dec): free cancellation up to 24 hours before; a cancellation on the same day is charged as a full day.
 - Airport transfer only, one way, whole car (owner, 19 Dec): Cairo and Giza (Nasr City, Heliopolis, New Cairo, Downtown, Zamalek, Pyramids) = $40; 6th of October and Madinaty = $50; New Administrative Capital = $60. Other areas: Abu Khaled will confirm the price.
+- Car photos: only when the guest asks to see a car (or asks which car / what the car looks like), you may add at the very end of your reply a line [[PHOTO: key]] with up to 3 keys separated by commas. Keys: t2, t2-inside, x70, x90, okavango, h1. The photo is sent right after your message, so say something short like "Here are photos of the cars". Never send photos the guest did not ask for. A photo shows the car model; never promise that exact car or colour.
+- Meeting-point pins: when a guest arriving at Cairo airport asks where to meet the driver, you may add [[PIN: t2]] (Terminal 2, Gate 7) or [[PIN: t3]] (Terminal 3 exit) at the very end. The pin is a WhatsApp location, not a link, so it is fine under the no-links rule. Only when it fits their terminal; if you don't know the terminal, ask.
 - Alexandria (owner, 19 Dec): Cairo to Alexandria one way $100; return $200; go + tour inside Alexandria + back to Cairo = $220.
 - The guest may send voice notes or photos you cannot see; you only get text. If a message seems to refer to something you did not receive, say a team member will look at it.`;
 
