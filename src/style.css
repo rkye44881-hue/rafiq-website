@@ -1057,7 +1057,7 @@ p,li,.sub,.meta,small{color:inherit}
 .ar .v2-eyebrow{letter-spacing:0;font-size:.95rem}
 .v2-sub{font-size:.8rem;line-height:1.55;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--v2-grey);max-width:36ch}
 .ar .v2-sub{font-size:1rem;letter-spacing:0;text-transform:none;font-weight:500;max-width:40ch;line-height:1.8}
-.v2-ctas{display:flex;flex-wrap:wrap;gap:0}
+.v2-ctas{display:flex;flex-wrap:wrap;gap:10px 0}
 .v2-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;transition:transform .2s,background .2s;border:1.5px solid var(--v2-grey)}
 .v2-btn svg{width:18px;height:18px}
 .v2-btn.dark{background:var(--v2-grey);color:#fff}

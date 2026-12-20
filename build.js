@@ -6,7 +6,7 @@ const path = require("path");
 const { renderLayover } = require("./src/layover.js");
 const { renderRamadan } = require("./src/ramadan.js");
 const { renderGulf } = require("./src/gulf.js");
-const { renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderReview, renderReviewRedirect, analytics, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
+const { renderBook, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderReview, renderReviewRedirect, analytics, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia, encTopics } = require("./src/encyclopedia.js");
 const ROOT = __dirname;
@@ -135,6 +135,8 @@ fs.copyFileSync(path.join(ROOT, "fleet/firebase-config.json"), path.join(OUT, "f
 const pixelId = (content.settings.tiktok_pixel_id || "").replace(/[^A-Za-z0-9]/g, "");
 if (pixelId) fs.writeFileSync(path.join(OUT, "tiktok-pixel.js"), fs.readFileSync(path.join(ROOT, "src/tiktok-pixel.js"), "utf8").replace("__PIXEL_ID__", pixelId));
 if (fs.existsSync(path.join(ROOT, "media"))) fs.cpSync(path.join(ROOT, "media"), path.join(OUT, "media"), { recursive: true });
+// booking page: every language
+for (const lang of LANGS) { fs.mkdirSync(path.join(OUT, lang, "book"), { recursive: true }); fs.writeFileSync(path.join(OUT, lang, "book", "index.html"), renderBook(lang, content)); }
 // videos page: every language (French, German and Italian show the English videos)
 for (const lang of LANGS) {
   fs.mkdirSync(path.join(OUT, lang, "videos"), { recursive: true });
@@ -152,7 +154,7 @@ const base = (content.settings.site_url || "").replace(/\/$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + ["", "cairo-layover/", "ramadan-private-driver-cairo/", "family-private-driver-cairo/", "offers/", "hieroglyphs/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
+  + ["", "cairo-layover/", "ramadan-private-driver-cairo/", "family-private-driver-cairo/", "offers/", "hieroglyphs/", "north-coast/", "guide/", "gallery/", "private-driver-cairo/", "pyramids-gem-private-driver/", "reviews/", "about/", "blog/", "prices/", "book/", "terms/"].map(pg => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/" + pg + "</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/" + pg + '"/>').join("") + "</url>").join("\n")).join("\n")
   + "\n" + LANGS.map(l => "  <url><loc>" + base + "/" + l + "/videos/</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + '/videos/"/>').join("") + "</url>").join("\n")
   + "\n</urlset>\n");
 { const pwa = require("./src/place-pages.js").pwaFiles(content); fs.writeFileSync(path.join(OUT, "manifest.webmanifest"), pwa.manifest); fs.writeFileSync(path.join(OUT, "sw.js"), pwa.sw); }
