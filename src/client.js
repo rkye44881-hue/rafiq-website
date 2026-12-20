@@ -688,3 +688,12 @@
     setTimeout(function () { b.classList.remove("cv-tap"); }, 650);
   }, { passive: true });
 })();
+/* VIP reel: loads and plays only when it scrolls into view, pauses when it leaves (luxury touch 12-20) */
+(function () {
+  var v = document.querySelector(".vip-v"); if (!v || !("IntersectionObserver" in window)) return;
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  new IntersectionObserver(function (es) { es.forEach(function (e) {
+    if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; if (!still) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.controls = true; }
+    else if (!v.paused) v.pause();
+  }); }, { threshold: 0.35 }).observe(v);
+})();

@@ -89,7 +89,7 @@
     var cv = document.createElement("canvas"); cv.className = "fw-canvas"; cv.setAttribute("aria-hidden", "true"); document.body.appendChild(cv);
     var x = cv.getContext("2d"), dpr = Math.min(2, window.devicePixelRatio || 1), W, H;
     var size = function () { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0); }; size();
-    var COLS = ["#F6C453", "#F48FB8", "#9FD3F7", "#ffffff", "#D9467F", "#3E8ED8"], rockets = [], sparks = [], t0 = performance.now(), last = 0;
+    var COLS = ["#F6C453", "#E8C879", "#C9A04A", "#F7F5EF", "#F3DFA8", "#ffffff"], rockets = [], sparks = [], t0 = performance.now(), last = 0;
     var launch = function () { rockets.push({ x: W * (0.15 + Math.random() * 0.7), y: H, vy: -(H * 0.011 + Math.random() * H * 0.004), ty: H * (0.12 + Math.random() * 0.3), c: COLS[Math.random() * COLS.length | 0] }); };
     var burst = function (r) { var n = 60 + (Math.random() * 24 | 0); for (var i = 0; i < n; i++) { var a = Math.PI * 2 * i / n, sp = 2 + Math.random() * 3.2; sparks.push({ x: r.x, y: r.y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, life: 1, c: Math.random() < .25 ? "#ffffff" : r.c }); } };
     var frame = function (t) {

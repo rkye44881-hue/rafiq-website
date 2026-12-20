@@ -118,6 +118,10 @@ function skyline(){
 }
 /* Cairo Voyage mark: an open C in currentColor around a road (gold) with a dashed centre line */
 const rMark = () => '<svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M76 24 A36 36 0 1 0 76 76" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/><path class="leg" d="M38 80 H62 L52 34 H48z"/><path class="cut" d="M50 42 V76" fill="none" stroke-width="2.4" stroke-dasharray="4 4"/></svg>';
-const Shared = {rMark, esc, md, arDigits, waLink, prettyPhone, IC, ic, scene, carSvg, skyline};
+/* gold seal "since 2017 · Cairo" (luxury touch 12-20; company opened August 2017 per the Google profile) */
+const SEAL = { ar: ["منذ ٢٠١٧", "القاهرة"], en: ["Since 2017", "Cairo"], fr: ["Depuis 2017", "Le Caire"], de: ["Seit 2017", "Kairo"], it: ["Dal 2017", "Il Cairo"] };
+const seal = lang => { const S = SEAL[lang] || SEAL.en; return '<span class="cv-seal">' + rMark() + '<span><b>' + S[0] + '</b><small>' + S[1] + '</small></span></span>'; };
+const Shared = {seal, rMark, esc, md, arDigits, waLink, prettyPhone, IC, ic, scene, carSvg, skyline};
 if (typeof module !== "undefined" && module.exports) module.exports = Shared; else root.Shared = Shared;
 })(typeof window !== "undefined" ? window : this);
+

@@ -2,7 +2,7 @@
 "use strict";
 /* headline words that rise in one after another (each word wrapped at build time, CSS does the motion) */
 const kinetic = html => { let i = 0; return html.split(/(<[^>]+>)/).map(part => part.startsWith("<") ? part : part.split(/(\s+)/).map(w => w && !/^\s+$/.test(w) ? '<span class="kw" style="--i:' + (i++) + '">' + w + '</span>' : w).join("")).join(""); };
-const { esc, md, arDigits, waLink, prettyPhone, ic, scene, carSvg, skyline, rMark } = require("./shared.js");
+const { esc, md, arDigits, waLink, prettyPhone, ic, scene, carSvg, skyline, rMark, seal } = require("./shared.js");
 const { founderCard } = require("./founder-card.js");
 const PP = require("./place-pages.js");
 
@@ -173,11 +173,11 @@ const touristBadge = (lang) => '<a class="tb-badge" href="https://tourist.com/p/
 
 /* ---------- monthly offers page: interface words per language ---------- */
 const OFFERS_UI = {
-  ar: { nav: "العروض", title: "عروض رحلة القاهرة", intro: "عروض لفترة محدودة على سيارة بسائق خاص. احجز قبل ما العرض يخلص.", past: "عروض سابقة", ended: "انتهى", ends: "ينتهي {d}", endedOn: "انتهى {d}", left: "باقي {n} يوم", last: "آخر يوم في العرض!", book: "احجز العرض على واتساب", msg: "مرحبًا {B}، أريد حجز العرض: {t}", emptyT: "عروض جديدة قريبًا ✨", emptyP: "اسألنا على واتساب عن أفضل سعر لرحلتك.", emptyBtn: "اسألنا على واتساب", strip: "🔥 {t} بـ {p}", off: "خصم", seoTitle: "عروض رحلة القاهرة | خصومات سائق خاص في القاهرة", seoDesc: "عروض شهرية على سيارة بسائق خاص في القاهرة: خصومات لفترة محدودة، سعر ثابت شامل الضريبة والخدمة، والحجز على واتساب.", locale: "ar-EG" },
-  en: { nav: "Offers", title: "Cairo Voyage offers", intro: "Limited-time deals on a private car with driver. Book before the offer ends.", past: "Past offers", ended: "Ended", ends: "Ends {d}", endedOn: "Ended {d}", left: "{n} days left", last: "Last day of the offer!", book: "Book this offer on WhatsApp", msg: "Hello {B}, I'd like to book the offer: {t}", emptyT: "New offers coming soon ✨", emptyP: "Ask us on WhatsApp for the best price for your trip.", emptyBtn: "Ask on WhatsApp", strip: "🔥 {t} for {p}", off: "off", seoTitle: "Offers | Private driver deals in Cairo | Cairo Voyage", seoDesc: "Monthly deals on a private car with driver in Cairo: limited-time discounts, fixed price with taxes and service included, book on WhatsApp.", locale: "en-GB" },
-  it: { nav: "Offerte", title: "Offerte Cairo Voyage", intro: "Offerte a tempo limitato su un'auto privata con autista. Prenota prima che l'offerta finisca.", past: "Offerte passate", ended: "Terminata", ends: "Termina il {d}", endedOn: "Terminata il {d}", left: "Mancano {n} giorni", last: "Ultimo giorno dell'offerta!", book: "Prenota questa offerta su WhatsApp", msg: "Ciao {B}, vorrei prenotare l'offerta: {t}", emptyT: "Nuove offerte in arrivo ✨", emptyP: "Chiedici su WhatsApp il prezzo migliore per il tuo viaggio.", emptyBtn: "Chiedi su WhatsApp", strip: "🔥 {t} a {p}", off: "di sconto", seoTitle: "Offerte | Autista privato al Cairo | Cairo Voyage", seoDesc: "Offerte mensili su un'auto privata con autista al Cairo: sconti a tempo limitato, prezzo fisso con tasse e servizio inclusi, prenota su WhatsApp.", locale: "it-IT" },
-  fr: { nav: "Offres", title: "Offres Cairo Voyage", intro: "Offres à durée limitée sur une voiture privée avec chauffeur. Réservez avant la fin de l'offre.", past: "Offres passées", ended: "Terminée", ends: "Se termine le {d}", endedOn: "Terminée le {d}", left: "Plus que {n} jours", last: "Dernier jour de l'offre !", book: "Réserver cette offre sur WhatsApp", msg: "Bonjour {B}, je souhaite réserver l'offre : {t}", emptyT: "Nouvelles offres bientôt ✨", emptyP: "Demandez-nous sur WhatsApp le meilleur prix pour votre voyage.", emptyBtn: "Demander sur WhatsApp", strip: "🔥 {t} à {p}", off: "de remise", seoTitle: "Offres | Chauffeur privé au Caire | Cairo Voyage", seoDesc: "Offres mensuelles sur une voiture privée avec chauffeur au Caire : remises à durée limitée, prix fixe taxes et service compris, réservation sur WhatsApp.", locale: "fr-FR" },
-  de: { nav: "Angebote", title: "Cairo Voyage Angebote", intro: "Zeitlich begrenzte Angebote für ein Privatauto mit Fahrer. Buchen Sie, bevor das Angebot endet.", past: "Frühere Angebote", ended: "Beendet", ends: "Endet am {d}", endedOn: "Beendet am {d}", left: "Noch {n} Tage", last: "Letzter Tag des Angebots!", book: "Dieses Angebot auf WhatsApp buchen", msg: "Hallo {B}, ich möchte das Angebot buchen: {t}", emptyT: "Neue Angebote in Kürze ✨", emptyP: "Fragen Sie uns auf WhatsApp nach dem besten Preis für Ihre Reise.", emptyBtn: "Auf WhatsApp fragen", strip: "🔥 {t} für {p}", off: "Rabatt", seoTitle: "Angebote | Privatfahrer in Kairo günstiger | Cairo Voyage", seoDesc: "Monatliche Angebote für ein Privatauto mit Fahrer in Kairo: zeitlich begrenzte Rabatte, Festpreis inkl. Steuern und Service, Buchung per WhatsApp.", locale: "de-DE" }
+  ar: { nav: "العروض", title: "عروض رحلة القاهرة", intro: "عروض لفترة محدودة على سيارة بسائق خاص. احجز قبل ما العرض يخلص.", past: "عروض سابقة", ended: "انتهى", ends: "ينتهي {d}", endedOn: "انتهى {d}", left: "باقي {n} يوم", last: "آخر يوم في العرض!", book: "احجز العرض على واتساب", msg: "مرحبًا {B}، أريد حجز العرض: {t}", emptyT: "عروض جديدة قريبًا ✨", emptyP: "اسألنا على واتساب عن أفضل سعر لرحلتك.", emptyBtn: "اسألنا على واتساب", strip: "✦ {t} بـ {p}", off: "خصم", seoTitle: "عروض رحلة القاهرة | خصومات سائق خاص في القاهرة", seoDesc: "عروض شهرية على سيارة بسائق خاص في القاهرة: خصومات لفترة محدودة، سعر ثابت شامل الضريبة والخدمة، والحجز على واتساب.", locale: "ar-EG" },
+  en: { nav: "Offers", title: "Cairo Voyage offers", intro: "Limited-time deals on a private car with driver. Book before the offer ends.", past: "Past offers", ended: "Ended", ends: "Ends {d}", endedOn: "Ended {d}", left: "{n} days left", last: "Last day of the offer!", book: "Book this offer on WhatsApp", msg: "Hello {B}, I'd like to book the offer: {t}", emptyT: "New offers coming soon ✨", emptyP: "Ask us on WhatsApp for the best price for your trip.", emptyBtn: "Ask on WhatsApp", strip: "✦ {t} for {p}", off: "off", seoTitle: "Offers | Private driver deals in Cairo | Cairo Voyage", seoDesc: "Monthly deals on a private car with driver in Cairo: limited-time discounts, fixed price with taxes and service included, book on WhatsApp.", locale: "en-GB" },
+  it: { nav: "Offerte", title: "Offerte Cairo Voyage", intro: "Offerte a tempo limitato su un'auto privata con autista. Prenota prima che l'offerta finisca.", past: "Offerte passate", ended: "Terminata", ends: "Termina il {d}", endedOn: "Terminata il {d}", left: "Mancano {n} giorni", last: "Ultimo giorno dell'offerta!", book: "Prenota questa offerta su WhatsApp", msg: "Ciao {B}, vorrei prenotare l'offerta: {t}", emptyT: "Nuove offerte in arrivo ✨", emptyP: "Chiedici su WhatsApp il prezzo migliore per il tuo viaggio.", emptyBtn: "Chiedi su WhatsApp", strip: "✦ {t} a {p}", off: "di sconto", seoTitle: "Offerte | Autista privato al Cairo | Cairo Voyage", seoDesc: "Offerte mensili su un'auto privata con autista al Cairo: sconti a tempo limitato, prezzo fisso con tasse e servizio inclusi, prenota su WhatsApp.", locale: "it-IT" },
+  fr: { nav: "Offres", title: "Offres Cairo Voyage", intro: "Offres à durée limitée sur une voiture privée avec chauffeur. Réservez avant la fin de l'offre.", past: "Offres passées", ended: "Terminée", ends: "Se termine le {d}", endedOn: "Terminée le {d}", left: "Plus que {n} jours", last: "Dernier jour de l'offre !", book: "Réserver cette offre sur WhatsApp", msg: "Bonjour {B}, je souhaite réserver l'offre : {t}", emptyT: "Nouvelles offres bientôt ✨", emptyP: "Demandez-nous sur WhatsApp le meilleur prix pour votre voyage.", emptyBtn: "Demander sur WhatsApp", strip: "✦ {t} à {p}", off: "de remise", seoTitle: "Offres | Chauffeur privé au Caire | Cairo Voyage", seoDesc: "Offres mensuelles sur une voiture privée avec chauffeur au Caire : remises à durée limitée, prix fixe taxes et service compris, réservation sur WhatsApp.", locale: "fr-FR" },
+  de: { nav: "Angebote", title: "Cairo Voyage Angebote", intro: "Zeitlich begrenzte Angebote für ein Privatauto mit Fahrer. Buchen Sie, bevor das Angebot endet.", past: "Frühere Angebote", ended: "Beendet", ends: "Endet am {d}", endedOn: "Beendet am {d}", left: "Noch {n} Tage", last: "Letzter Tag des Angebots!", book: "Dieses Angebot auf WhatsApp buchen", msg: "Hallo {B}, ich möchte das Angebot buchen: {t}", emptyT: "Neue Angebote in Kürze ✨", emptyP: "Fragen Sie uns auf WhatsApp nach dem besten Preis für Ihre Reise.", emptyBtn: "Auf WhatsApp fragen", strip: "✦ {t} für {p}", off: "Rabatt", seoTitle: "Angebote | Privatfahrer in Kairo günstiger | Cairo Voyage", seoDesc: "Monatliche Angebote für ein Privatauto mit Fahrer in Kairo: zeitlich begrenzte Rabatte, Festpreis inkl. Steuern und Service, Buchung per WhatsApp.", locale: "de-DE" }
 };
 /* today's date in Cairo as YYYY-MM-DD (offers switch on Cairo time) */
 const cairoToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo" }).format(new Date());
@@ -511,7 +511,32 @@ const HERO_PRICE = { ar: "من 80$ · 10 ساعات أو 120 كم · السعر 
     return '<span class="v2-finfo"><span class="v2-fi-spec"><span>' + ic("user") + num(f.seats) + '</span>' + (f.bags != null ? '<span>' + ic("bag") + num(f.bags) + '</span>' : '') + '</span>'
       + (d ? '<span class="v2-fi-pr"><b>' + esc(d) + '</b><small>' + esc((P.headers_hourly || [])[1] || "") + '</small></span>' : '')
       + (a ? '<span class="v2-fi-pr v2-fi-air"><b>' + esc(a) + '</b><small>' + esc((P.headers_air || [])[1] || "") + '</small></span>' : '') + '</span>'; };
-  const v2Fleet = () => '<section class="v2-fleet sec" id="s-fleet"><div class="wrap">' + secHead(X.sections.fleet)
+  /* luxury touches 12-20: VIP meet & assist with the real welcome reel, and "meet your driver" cards (owner facts only) */
+  const VIPT = {
+    ar: { k: "استقبال مميز VIP", t: "من باب الطيارة لحد باب العربية", p: "فريقنا يستقبلك جوه مطار القاهرة، يساعدك في التأشيرة والجوازات والشنط، ويمشي معاك لحد العربية. وبره، السواق مستنيك بيافطة عليها اسمك.", c: ["يافطة باسمك عند باب الخروج", "نكلمك على واتساب قبل ما تنزل", "مساعدة في الشنط لحد العربية", "مياه باردة في العربية"], pr: "$30", per: "للفرد", note: "رسوم التأشيرة مش داخلة", b: "احجز الاستقبال المميز", v: "فيديو حقيقي من استقبال ضيوفنا في مطار القاهرة" },
+    en: { k: "VIP meet & assist", t: "From the plane door to the car door", p: "Our team meets you inside Cairo Airport, helps with the visa, passports and bags, and walks you to the car. Outside, your driver waits with a sign showing your name.", c: ["A sign with your name at the exit", "A WhatsApp message before you land", "Help with your bags to the car", "Cold water in the car"], pr: "$30", per: "per person", note: "Visa fee not included", b: "Book VIP meet & assist", v: "Real video of our guests' welcome at Cairo Airport" },
+    fr: { k: "Accueil VIP à l'aéroport", t: "De la porte de l'avion à la portière de la voiture", p: "Notre équipe vous accueille dans l'aéroport du Caire, vous aide pour le visa, les passeports et les bagages, puis vous accompagne jusqu'à la voiture. Dehors, votre chauffeur attend avec une pancarte à votre nom.", c: ["Une pancarte à votre nom à la sortie", "Un message WhatsApp avant l'atterrissage", "Aide avec les bagages jusqu'à la voiture", "De l'eau fraîche dans la voiture"], pr: "30 $", per: "par personne", note: "Frais de visa non inclus", b: "Réserver l'accueil VIP", v: "Vraie vidéo de l'accueil de nos clients à l'aéroport du Caire" },
+    de: { k: "VIP-Empfang am Flughafen", t: "Von der Flugzeugtür bis zur Autotür", p: "Unser Team empfängt Sie im Flughafen Kairo, hilft bei Visum, Pässen und Gepäck und begleitet Sie zum Auto. Draußen wartet Ihr Fahrer mit einem Schild mit Ihrem Namen.", c: ["Ein Schild mit Ihrem Namen am Ausgang", "Eine WhatsApp-Nachricht vor der Landung", "Hilfe mit dem Gepäck bis zum Auto", "Kaltes Wasser im Auto"], pr: "30 $", per: "pro Person", note: "Visagebühr nicht inbegriffen", b: "VIP-Empfang buchen", v: "Echtes Video vom Empfang unserer Gäste am Flughafen Kairo" },
+    it: { k: "Accoglienza VIP in aeroporto", t: "Dalla porta dell'aereo alla portiera dell'auto", p: "Il nostro team ti accoglie dentro l'aeroporto del Cairo, ti aiuta con visto, passaporti e bagagli e ti accompagna all'auto. Fuori, l'autista ti aspetta con un cartello con il tuo nome.", c: ["Un cartello con il tuo nome all'uscita", "Un messaggio WhatsApp prima dell'atterraggio", "Aiuto con i bagagli fino all'auto", "Acqua fresca in auto"], pr: "30 $", per: "a persona", note: "Costo del visto non incluso", b: "Prenota l'accoglienza VIP", v: "Video reale dell'accoglienza dei nostri ospiti all'aeroporto del Cairo" }
+  };
+  const vipSec = () => { const T = VIPT[lang] || VIPT.en, vl = ar ? "ar" : "en";
+    return '<section class="vip-sec" id="s-vip"><div class="wrap vip-grid"><div class="vip-phone"><video class="vip-v" muted playsinline loop preload="none" poster="/media/vip/vip-welcome-' + vl + '-poster.webp" data-src="/media/vip/vip-welcome-' + vl + '.mp4" width="540" height="960" aria-label="' + esc(T.v) + '"></video></div>'
+      + '<div class="vip-tx"><p class="vip-k">' + esc(T.k) + '</p><h2>' + esc(T.t) + '</h2><p>' + esc(T.p) + '</p><ul class="vip-c">' + T.c.map(x => '<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>' + esc(x) + '</li>').join("") + '</ul>'
+      + '<div class="vip-row"><p class="vip-pr"><b class="gold-num">' + esc(T.pr) + '</b> <span>' + esc(T.per) + '</span><small>' + esc(T.note) + '</small></p><a class="v2-btn gold vip-btn" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", T.k)) + '">' + esc(T.b) + '</a></div></div></div></section>'; };
+  const DRV = [["هيثم", "Haitham", "x70", "2027"], ["أبو حنين", "Abu Hanin", "x90", "2026"], ["محمد رمضان", "Mohamed Ramadan", "minivan", "2024"]];
+  const DRT = {
+    ar: { k: "سواقك الخاص", t: "تعرّف على فريق السواقين", p: "قبل رحلتك بيوصلك كارت فيه اسم السواق وعربيته، عشان تعرف مين هيستقبلك.", m: "موديل", s: "بيعرف القاهرة ومصر كويس" },
+    en: { k: "Your private driver", t: "Meet our drivers", p: "Before your trip you get a card with your driver's name and car, so you know who will meet you.", m: "model", s: "Knows Cairo and Egypt well" },
+    fr: { k: "Votre chauffeur privé", t: "Nos chauffeurs", p: "Avant le voyage, vous recevez une carte avec le nom de votre chauffeur et sa voiture, pour savoir qui vous accueille.", m: "modèle", s: "Connaît bien Le Caire et l'Égypte" },
+    de: { k: "Ihr Privatfahrer", t: "Unsere Fahrer", p: "Vor der Reise erhalten Sie eine Karte mit dem Namen Ihres Fahrers und seinem Auto, damit Sie wissen, wer Sie abholt.", m: "Modell", s: "Kennt Kairo und Ägypten gut" },
+    it: { k: "Il tuo autista privato", t: "I nostri autisti", p: "Prima del viaggio ricevi una scheda con il nome dell'autista e la sua auto, così sai chi ti accoglierà.", m: "modello", s: "Conosce bene il Cairo e l'Egitto" }
+  };
+  const driversSec = () => { const T = DRT[lang] || DRT.en;
+    return '<section class="drv-sec sec" id="s-drivers"><div class="wrap"><div class="sec-head"><p class="eyebrow">' + esc(T.k) + '</p><h2>' + esc(T.t) + '</h2><p>' + esc(T.p) + '</p></div><div class="drv-grid">'
+      + DRV.map(([na, nl, id, yr]) => { const f = c.fleet.find(x => x.id === id); if (!f) return ""; const n = ar ? na : nl;
+        return '<article class="drv-card"><div class="drv-pic">' + img(f.image, carShort(f["name_" + lang])) + '</div><div class="drv-body"><span class="drv-av" aria-hidden="true">' + esc(n.replace(/^(أبو|Abu) /, "").charAt(0)) + '</span><h3>' + esc(n) + '</h3><p class="drv-car">' + esc(carShort(f["name_" + lang]).split(",")[0].replace(/ موديل \d+/, "")) + ' · ' + esc(T.m) + ' ' + num(yr) + '</p><p class="drv-s">' + esc(T.s) + '</p></div></article>'; }).join("")
+      + '</div></div></section>'; };
+  const v2Fleet = () => '<section class="v2-fleet sec dark-band" id="s-fleet"><div class="wrap">' + secHead(X.sections.fleet)
     + '<div class="v2-ftabs" role="tablist">' + c.fleet.map((f, i) => '<button type="button" role="tab" data-car="' + i + '" aria-selected="' + (i === 0) + '">' + esc(carShort(f["name_" + lang])) + '</button>').join("") + '</div>'
     + '<div class="v2-fstage">' + c.fleet.map((f, i) => '<article class="v2-fcar" data-car="' + i + '"' + (i ? ' hidden' : '') + '><div class="v2-fpic"><button type="button" class="v2-farr prev" aria-label="&lsaquo;">' + "&lsaquo;" + '</button><span class="v2-fframe">' + img(f.image, f["name_" + lang]) + carInfo(f) + '</span><button type="button" class="v2-farr next" aria-label="&rsaquo;">' + "&rsaquo;" + '</button><p class="v2-fcap">' + esc(carShort(f["name_" + lang])) + '</p></div>'
       + '<div class="v2-ftx"><p class="eyebrow">' + esc(String(f["name_" + lang]).split("·")[0].trim()) + '</p><h3>' + esc(carShort(f["name_" + lang])) + '</h3><p>' + esc(f["desc_" + lang]) + '</p><div class="v2-fspec"><span>' + ic("user") + num(f.seats) + ' ' + esc(L.seats) + '</span>' + (f.bags != null ? '<span>' + ic("bag") + num(f.bags) + ' ' + esc(L.bags) + '</span>' : '') + '</div><a class="v2-fbook" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", f["name_" + lang])) + '">' + esc(V.book) + '</a></div></article>').join("") + '</div>'
@@ -646,7 +671,7 @@ const HERO_PRICE = { ar: "من 80$ · 10 ساعات أو 120 كم · السعر 
       + '</div>' + (set.maps_url ? '<p class="map-row">' + mapLink(set, lang, "btn btn-ghost map-btn") + '</p>' : '') + '</div></section>';
   };
 
-  const footer = () => '<footer class="foot"><div class="wrap"><span class="logo">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></span><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '. ' + esc(X.footer) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+  const footer = () => '<footer class="foot"><div class="wrap">' + seal(lang) + '<span class="logo">' + rMark() + '<span class="l1">' + esc(ar ? set.brand_ar : set.brand_latin.toUpperCase()) + '</span></span><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '. ' + esc(X.footer) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + '<a class="fab" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '" aria-label="WhatsApp">' + ic("chat") + '<span>' + esc(L.whatsapp) + '</span></a>';
 
   const ncPromo = () => { const P = N.promo; return '<section class="nc-promo" id="s-north-coast"><div class="wrap"><a class="nc-card" href="/' + lang + '/north-coast/"><div class="nc-pic">' + (NC.hero_image ? '<img src="' + esc(NC.hero_image) + '" alt="' + esc(N.nav) + '" loading="lazy">' : scene("sahel")) + '</div><div class="nc-tx"><p class="eyebrow">' + esc(P.eyebrow) + '</p><h2>' + md(P.title) + '</h2><p>' + esc(P.text) + '</p><div class="hero-pills">' + P.chips.map((t, i) => '<span>' + ic(["car", "clock", "fork", "music"][i % 4]) + esc(t) + '</span>').join("") + '</div><span class="btn btn-acc">' + ic("wave") + esc(P.button) + arrow + '</span></div></a></div></section>'; };
@@ -762,7 +787,7 @@ const HERO_PRICE = { ar: "من 80$ · 10 ساعات أو 120 كم · السعر 
 
   const body = hieroPg ? hieroSec() + contact() : offersPg ? offersPage() + contact() : sahel
     ? sHero() + sServices() + sCalc() + sCoast() + sExplore() + sTips() + faq(N.faq, N.faq.items) + contact()
-    : offerStrip + v2Hero() + v2Marquee() + artLine() + v2Places() + v2Book() + loCard() + founderCard(lang, set, clientsNow(set)) + servicesSec() + planSec() + weeklySec() + v2Fleet() + calcSection(lang, c, set, secHead) + v2TA() + hieroCard() + stepsAndPromises() + artLine("art-end") + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
+    : offerStrip + v2Hero() + v2Marquee() + artLine() + v2Places() + v2Book() + vipSec() + loCard() + founderCard(lang, set, clientsNow(set)) + servicesSec() + planSec() + weeklySec() + v2Fleet() + driversSec() + calcSection(lang, c, set, secHead) + v2TA() + hieroCard() + stepsAndPromises() + artLine("art-end") + '<div class="combo combo-end">' + faq() + contact() + '</div>' + explore() + ncPromo() + blogTeaser(lang, c);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + (sahel ? " page-nc" : offersPg ? " page-of" : hieroPg ? " page-of page-hg" : " v2") + '">' + header() + body + libraryStrip(lang, c) + footer() + mobileBar(lang, set) + waChat(lang, set) + '</div>' + analytics(lang, c.settings).body
     + '<script type="application/json" id="data">' + JSON.stringify(clientData).replace(/</g, "\\u003c") + '</script>'
     + (!sahel && !offersPg && !hieroPg ? '<script src="/assets/site-search.js?v=' + c.version + '" defer></script>' : '') + '<script src="/assets/app.js?v=' + c.version + '" defer></script>' + (!sahel && !offersPg && !hieroPg ? '<script src="/assets/motion.js?v=' + c.version + '" defer></script>' : '') + clientsScript + '</body></html>';
@@ -809,7 +834,7 @@ function renderGuide(lang, c) {
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(U.title) + '</h1><p class="sub">' + esc(U.intro) + '</p></div></section>'
     + '<section class="sec guide-list"><div class="wrap">' + cities.map(([cn, cat, first]) => city(cat, cn, first)).join("") + tips + svc + '</div></section>'
     + libraryStrip(lang, c)
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body
     + '<script type="application/json" id="data">' + JSON.stringify({ lang, brand, whatsapp: set.whatsapp, labels: c.labels[lang], categories: [], places: {}, tours: [] }).replace(/</g, "\\u003c") + '</script>'
     + '</body></html>';
@@ -866,7 +891,7 @@ function renderGallery(lang, c) {
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(G.title) + '</h1><p class="sub">' + esc(G.intro) + '</p><p class="sub">' + esc(G.more) + '</p></div></section>'
     + '<section class="sec gal-sec"><div class="wrap">' + stats + chips + '<div class="gal">' + figs + '</div></div></section>' + lightbox
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
@@ -904,7 +929,7 @@ function renderDriverPage(lang, c) {
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.faq_title) + '</h2>' + T.faq.map(f => '<details class="gcity"><summary><span>' + esc(f[0]) + '</span></summary><p class="gp-h" style="padding:14px 18px">' + esc(f[1]) + '</p></details>').join("") + '</div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + longCopy(lang, "driver")
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
@@ -946,7 +971,7 @@ function renderLanding(lang, c, LPx) {
     + '<section class="sec"><div class="wrap"><h2 class="svc-h">' + esc(T.faqTitle) + '</h2>' + T.faq.map(f => '<details class="gcity"><summary><span>' + esc(f[0]) + '</span></summary><p class="gp-h" style="padding:14px 18px">' + esc(f[1]) + '</p></details>').join("")
     + (links ? '<h2 class="svc-h">' + esc(T.linksTitle) + '</h2><div class="pp-cards">' + links + '</div>' : '') + '</div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
@@ -1011,7 +1036,7 @@ function renderReviews(lang, c) {
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(R.title) + '</h1><p class="sub">' + esc(R.intro) + '</p></div></section>'
     + '<section class="sec"><div class="wrap"><div class="ta-row">' + TA + IG + '</div>' + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
     + longCopy(lang, "reviews")
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 const L_HELLO = lang => ({ ar: "مرحبًا {B}، عايز أحجز رحلة.", en: "Hello {B}, I'd like to book a trip.", fr: "Bonjour {B}, je souhaite réserver un voyage.", de: "Hallo {B}, ich möchte eine Reise buchen.", it: "Ciao {B}, vorrei prenotare un viaggio." })[lang];
@@ -1041,7 +1066,7 @@ function renderAbout(lang, c) {
     + '<blockquote class="ab-quote">' + esc(A.quote) + '</blockquote>'
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(A.cta) + '</a></p></div></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '' + clientsScript + '</body></html>';
 }
 
@@ -1081,7 +1106,7 @@ function blogHeader(lang, c, section) {
 }
 function blogFoot(lang, c) {
   const set = c.settings, ar = lang === "ar", brand = ar ? set.brand_ar : set.brand_latin;
-  return '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>';
+  return '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>';
 }
 function renderBlog(lang, c) {
   const B = BLOG_UI[lang], set = c.settings, base = (set.site_url || "").replace(/\/$/, "");
@@ -1188,7 +1213,7 @@ function renderPrices(lang, c) {
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa("Hello {B}") + '">' + ic("chat") + esc(P.cta) + '</a> <a class="svc-more" href="/' + lang + '/offers/">' + esc(P.offer_link) + '</a></p></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + longCopy(lang, "prices")
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
@@ -1240,7 +1265,7 @@ function renderEncyclopedia(lang, c) {
     + PP.topPlacesSection(lang, c)
     + '<section class="sec enc-sec enc-main"><div class="wrap">' + toc + front + body + cta + '</div></section>'
     + guideListOnly(lang, c)
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '<script src="/assets/site-search.js?v=' + c.version + '" defer></script><script src="/assets/guide-search.js?v=' + c.version + '" defer></script>' + (PP.PP_LANGS.includes(lang) ? PP.PP_SCRIPT : '') + '</body></html>';
 }
 
@@ -1267,7 +1292,7 @@ function renderTerms(lang, c) {
     + '<div class="tm-grid">' + T.sections.map((s, i) => '<div class="tm-card"><h2><span>' + arDigits(i + 1, lang) + '</span>' + esc(s.h) + '</h2><ul>' + s.items.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul></div>').join("") + '</div>'
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, ask) + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
 
@@ -1304,7 +1329,7 @@ function renderVideos(lang, c) {
     + '<p class="svc-cta"><a class="v2-btn gold" target="_blank" rel="noopener" href="' + wa(W.msg) + '">' + ic("chat") + esc(W.cta) + '</a></p></div></section>';
   const play = '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wv-play");if(!a)return;e.preventDefault();var v=document.createElement("video");v.setAttribute("controlsList","nodownload noplaybackrate");v.setAttribute("disablePictureInPicture","");v.src=a.getAttribute("href");v.poster=a.querySelector("img").src;v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute("playsinline","");v.width=540;v.height=960;a.parentNode.replaceChild(v,a);var p=v.play();if(p&&p.catch)p.catch(function(){});});</script>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
-    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + play + '</body></html>';
 }
 
@@ -1312,7 +1337,7 @@ function renderVideos(lang, c) {
 function ppHelpers(lang, c) {
   const set = c.settings, brand = lang === "ar" ? set.brand_ar : set.brand_latin;
   return { header: p => siteHeader(lang, c, p), waKit: waKit(lang, c), analytics: analytics(lang, set),
-    footer: '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>' };
+    footer: '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>' };
 }
 const renderPlace = (lang, c, p) => PP.renderPlacePage(lang, c, p, ppHelpers(lang, c));
 const renderMyDay = (lang, c) => PP.renderMyDayPage(lang, c, ppHelpers(lang, c));
