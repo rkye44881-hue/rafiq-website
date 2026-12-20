@@ -672,3 +672,28 @@
     if (document.fonts && document.fonts.load) document.fonts.load("100px Hiero", glyphs.join("")).then(go, go); else go();
   });
 })();
+/* floating glass header (design touch 12-20): adds .is-float once the page scrolls, for a stronger glass and shadow */
+(function () {
+  var h = document.getElementById("hdr"); if (!h) return;
+  var t = 0, f = function () { t = 0; h.classList.toggle("is-float", window.scrollY > 12); };
+  window.addEventListener("scroll", function () { if (!t) { t = 1; requestAnimationFrame(f); } }, { passive: true }); f();
+})();
+
+/* tap feedback on booking / WhatsApp buttons (design touch 12-20): a light sweep and a soft gold ring on each press */
+(function () {
+  var SEL = ".v2-btn,.v2-send,.v2-fbook,.cc-book,.btn-wa-h,.m-book,.loh-btn,.mm-wa,.hdr .btn";
+  document.addEventListener("pointerdown", function (e) {
+    var b = e.target && e.target.closest && e.target.closest(SEL); if (!b) return;
+    b.classList.remove("cv-tap"); void b.offsetWidth; b.classList.add("cv-tap");
+    setTimeout(function () { b.classList.remove("cv-tap"); }, 650);
+  }, { passive: true });
+})();
+/* VIP reel: loads and plays only when it scrolls into view, pauses when it leaves (luxury touch 12-20) */
+(function () {
+  var v = document.querySelector(".vip-v"); if (!v || !("IntersectionObserver" in window)) return;
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  new IntersectionObserver(function (es) { es.forEach(function (e) {
+    if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; if (!still) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.controls = true; }
+    else if (!v.paused) v.pause();
+  }); }, { threshold: 0.35 }).observe(v);
+})();
