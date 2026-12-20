@@ -2441,3 +2441,66 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 @media (min-width:640px){.bl-grid{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1000px){.bl-grid{grid-template-columns:repeat(3,1fr)}}
 @media (min-width:820px){.bl-feat{grid-column:1/-1;flex-direction:row;align-items:stretch}.bl-feat figure{flex:0 0 56%;aspect-ratio:auto;min-height:340px}.bl-feat .bl-txt{justify-content:center;padding:18px 14px}.bl-feat h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}.bl-feat p{-webkit-line-clamp:4;font-size:1.02rem}.bl-feat .bl-more{margin-top:6px}}
+
+/* ===== design touches 12-20 (owner's 4 ideas): floating glass header, button micro-interactions, car photo info, glass panels. CSS only + a tiny scroll/tap script in nav.js / client.js ===== */
+/* 1. floating glass header: the bar becomes a rounded glass pill that floats over the page */
+#hdr{background:transparent;border-bottom:0;padding:8px 10px 0;pointer-events:none;box-shadow:none}
+#hdr>.wrap{pointer-events:auto;min-height:60px;max-width:1240px;border-radius:22px;padding-inline:16px;background:rgba(16,63,73,.82);border:1px solid rgba(220,203,178,.3);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 6px 20px rgba(8,36,42,.14),inset 0 1px 0 rgba(255,255,255,.12);transition:background .3s,box-shadow .3s}
+#hdr.is-float>.wrap{background:rgba(16,63,73,.74);box-shadow:0 14px 34px rgba(8,36,42,.28),inset 0 1px 0 rgba(255,255,255,.14)}
+.v2 #hdr>.wrap{background:rgba(251,250,247,.74);border-color:rgba(255,255,255,.85);box-shadow:0 6px 22px rgba(16,63,73,.08),inset 0 1px 0 rgba(255,255,255,.9)}
+.v2 #hdr.is-float>.wrap{background:rgba(251,250,247,.8);box-shadow:0 14px 34px rgba(16,63,73,.16),inset 0 1px 0 #fff}
+#hdr .btn,#hdr .btn-wa-h{flex:none}
+@media (min-width:981px){#hdr>.wrap{max-width:1320px;gap:12px;padding-inline:14px}}
+@media (min-width:981px) and (max-width:1280px){#hdr .nav a{font-size:.86rem}}
+#hdr.open{pointer-events:auto}
+#hdr.open>.wrap{-webkit-backdrop-filter:none;backdrop-filter:none}
+@media (max-width:980px){#hdr{padding:6px 8px 0}#hdr>.wrap{min-height:58px;border-radius:20px;padding-inline:10px}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#hdr>.wrap{background:rgba(16,63,73,.96)}.v2 #hdr>.wrap{background:rgba(251,250,247,.97)}}
+
+/* 2. button micro-interactions: a light sweep on hover / tap, a small lift, a press-in, icon wiggle */
+.v2-btn,.v2-send,.v2-fbook,.cc-book,.btn-wa-h,.m-book,.loh-btn,.mm-wa,.hdr .btn{position:relative;overflow:hidden;isolation:isolate;transition:transform .2s,translate .25s,scale .15s,box-shadow .25s,background .2s,color .2s}
+.v2-btn::after,.v2-send::after,.v2-fbook::after,.cc-book::after,.btn-wa-h::after,.m-book::after,.loh-btn::after,.mm-wa::after,.hdr .btn::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(105deg,transparent 32%,rgba(255,255,255,.55) 50%,transparent 68%);transform:translateX(-130%)}
+.v2-btn:active,.v2-send:active,.v2-fbook:active,.cc-book:active,.btn-wa-h:active,.m-book:active,.loh-btn:active,.mm-wa:active,.hdr .btn:active{scale:.96}
+.cv-tap::after{animation:cvSweep .6s ease-out}
+.cv-tap{animation:cvRing .6s ease-out}
+@keyframes cvSweep{from{transform:translateX(-130%)}to{transform:translateX(130%)}}
+@keyframes cvRing{from{box-shadow:0 0 0 0 rgba(201,160,74,.55)}to{box-shadow:0 0 0 12px rgba(201,160,74,0)}}
+@keyframes cvWig{0%,100%{rotate:0deg}25%{rotate:-14deg}55%{rotate:10deg}80%{rotate:-4deg}}
+@keyframes cvIdle{0%,84%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.v2-hero .v2-btn.dark:not(:hover)::after,.v2-send:not(:hover)::after{animation:cvIdle 6.5s ease-in-out 3s infinite}
+@media (hover:hover) and (pointer:fine){
+  .v2-btn:hover::after,.v2-send:hover::after,.v2-fbook:hover::after,.cc-book:hover::after,.btn-wa-h:hover::after,.m-book:hover::after,.loh-btn:hover::after,.mm-wa:hover::after,.hdr .btn:hover::after{transform:translateX(130%);transition:transform .75s ease}
+  .v2-btn:hover,.v2-send:hover,.v2-fbook:hover,.cc-book:hover,.btn-wa-h:hover,.loh-btn:hover{translate:0 -2px;box-shadow:0 12px 26px -10px rgba(16,63,73,.45)}
+  .v2-btn:hover svg,.v2-send:hover svg,.cc-book:hover svg,.btn-wa-h:hover svg,.mm-wa:hover svg{animation:cvWig .55s ease}
+}
+.v2-btn:focus-visible::after,.v2-send:focus-visible::after,.cc-book:focus-visible::after{transform:translateX(130%);transition:transform .75s ease}
+
+/* 3. car photos: on desktop the photo zooms a little and a glass card shows seats, bags and prices; on phones the card is always shown */
+.v2-fpic .v2-fframe{position:relative;display:block;width:100%;max-width:520px;aspect-ratio:4/3;border-radius:22px;overflow:hidden;isolation:isolate;box-shadow:0 18px 40px rgba(0,0,0,.12)}
+.v2-fpic .v2-fframe img{display:block;width:100%;height:100%;max-width:none;aspect-ratio:auto;object-fit:cover;border-radius:0;box-shadow:none;transition:scale .7s cubic-bezier(.2,.7,.2,1)}
+.v2-finfo{position:absolute;inset-inline:12px;bottom:12px;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding:10px 14px;border-radius:16px;background:rgba(11,47,55,.72);-webkit-backdrop-filter:blur(12px) saturate(1.4);backdrop-filter:blur(12px) saturate(1.4);border:1px solid rgba(255,255,255,.25);box-shadow:0 10px 24px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.15);color:#fff;font-size:.85rem;line-height:1.25;text-align:start}
+.v2-fi-spec{display:inline-flex;gap:12px;font-weight:600}
+.v2-fi-spec span{display:inline-flex;align-items:center;gap:5px}
+.v2-fi-spec svg{width:16px;height:16px;flex:none}
+.v2-fi-pr{display:inline-flex;align-items:baseline;gap:6px}
+.v2-fi-pr b{font-size:1.15rem;font-weight:700;color:#F3DFA8}
+.v2-fi-pr small{font-size:.76rem;color:#F7F5EF}
+.v2-fi-spec+.v2-fi-pr{margin-inline-start:auto}
+@media (hover:hover) and (pointer:fine) and (min-width:761px){
+  .v2-finfo{opacity:0;translate:0 16px;transition:opacity .35s ease,translate .45s cubic-bezier(.2,.7,.2,1)}
+  .v2-fframe:hover .v2-finfo,.v2-fpic:focus-within .v2-finfo{opacity:1;translate:0 0}
+  .v2-fframe:hover img{scale:1.06}
+}
+@media (max-width:760px){.v2-finfo{inset-inline:8px;bottom:8px;padding:8px 11px;gap:4px 12px;border-radius:14px;font-size:.8rem}.v2-fi-pr b{font-size:1.02rem}}
+
+/* 4. glass panels: the airport booking box over the photo, the price calculator and its result */
+.v2-air-bg::after{background:linear-gradient(180deg,rgba(16,63,73,.86),rgba(11,47,55,.66) 55%,rgba(8,36,42,.9))}
+.v2-air .v2-bar{background:linear-gradient(150deg,rgba(255,255,255,.82),rgba(247,245,239,.66));-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgba(255,255,255,.75);box-shadow:0 30px 60px rgba(8,36,42,.35),inset 0 1px 0 rgba(255,255,255,.95)}
+.v2-air .v2-f{background:rgba(255,255,255,.78);border-color:rgba(255,255,255,.95);box-shadow:0 4px 14px rgba(16,63,73,.06)}
+.v2-terms li{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.32);-webkit-backdrop-filter:blur(12px) saturate(1.3);backdrop-filter:blur(12px) saturate(1.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.15)}
+#s-price{position:relative;isolation:isolate}
+#s-price::before{content:"";position:absolute;inset:6% 0;z-index:-1;pointer-events:none;background:radial-gradient(28% 32% at 14% 30%,rgba(66,118,111,.22),transparent 70%),radial-gradient(26% 30% at 88% 22%,rgba(154,76,38,.16),transparent 70%),radial-gradient(30% 30% at 70% 85%,rgba(201,160,74,.2),transparent 70%)}
+#s-price .cc-form{background:linear-gradient(150deg,rgba(255,255,255,.78),rgba(255,255,255,.5));-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.9);box-shadow:0 20px 44px -26px rgba(16,63,73,.4),inset 0 1px 0 #fff}
+#s-price .cc-chip:not([aria-pressed="true"]),#s-price .cc-opt:not([aria-pressed="true"]),#s-price .cc-step,#s-price .cc-tabs{background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#s-price .cc-res{background:linear-gradient(160deg,rgba(16,63,73,.9),rgba(27,83,96,.84));-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);border:1px solid rgba(255,255,255,.22);box-shadow:0 22px 46px -24px rgba(16,63,73,.6),inset 0 1px 0 rgba(255,255,255,.18)}
+@media (prefers-reduced-motion:reduce){.v2-btn::after,.v2-send::after,.v2-fbook::after,.cc-book::after,.btn-wa-h::after,.m-book::after,.loh-btn::after,.mm-wa::after,.hdr .btn::after{display:none}.cv-tap{animation:none}.v2-finfo,.v2-fpic .v2-fframe img{transition:none}.v2-fframe:hover img{scale:1}}

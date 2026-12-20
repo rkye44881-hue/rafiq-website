@@ -102,7 +102,7 @@
 
     /* ---- 4. fleet photos: grow a little and drift gently while you scroll past ---- */
     var stage = document.querySelector(".v2-fstage");
-    if (stage) gsap.fromTo(stage.querySelectorAll(".v2-fpic img"), { scale: 0.93, yPercent: 4 }, { scale: 1.03, yPercent: -3, ease: "none",
+    if (stage) gsap.fromTo(stage.querySelectorAll(".v2-fpic .v2-fframe"), { scale: 0.93, yPercent: 4 }, { scale: 1.03, yPercent: -3, ease: "none",
       scrollTrigger: { trigger: stage, start: "top bottom", end: "bottom top", scrub: 1 } });
 
     /* ---- 5. section headings: words appear one after another (inline spans, so line breaks and
