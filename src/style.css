@@ -2598,3 +2598,7 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 @view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+/* small polish 12-20 evening */
+#s-fleet .v2-fcap{display:none}
+#s-book .dt-ph{color:rgba(255,255,255,.78)}
+@media (max-width:760px){.vip-row{justify-content:center;text-align:center}.vip-pr{width:100%;justify-content:center;grid-template-columns:auto auto}.vip-pr small{text-align:center}}
