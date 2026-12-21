@@ -2602,3 +2602,93 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #s-fleet .v2-fcap{display:none}
 #s-book .dt-ph{color:rgba(255,255,255,.78)}
 @media (max-width:760px){.vip-row{justify-content:center;text-align:center}.vip-pr{width:100%;justify-content:center;grid-template-columns:auto auto}.vip-pr small{text-align:center}}
+
+/* ===== calm look 12-21 (owner's reference image): home page only (#site.v2). CSS only: colours, spacing, cards, buttons, mobile menu.
+   No text, link, heading or element is added, removed or hidden here. ===== */
+#site.v2{--cl-petrol:#103F49;--cl-dark:#0B2F37;--cl-cream:#F7F5EF;--cl-sand:#DCCBB2;--cl-terra:#9A4C26;--cl-ink:#24343A;--cl-card:0 1px 2px rgba(16,63,73,.06),0 10px 26px -14px rgba(16,63,73,.22);background:var(--cl-cream)}
+/* header: solid petrol bar, cream logo, quiet controls */
+#site.v2 #hdr>.wrap,#site.v2 #hdr.is-float>.wrap{background:var(--cl-petrol);border:1px solid rgba(220,203,178,.22);border-radius:16px;box-shadow:0 10px 26px -12px rgba(11,47,55,.45);-webkit-backdrop-filter:none;backdrop-filter:none}
+#site.v2 #hdr .logo .l1,#site.v2.ar #hdr .logo .l1{color:var(--cl-cream)}
+#site.v2 #hdr .logo .l2{color:var(--cl-sand)}
+#site.v2 #hdr .logo .mark{color:var(--cl-cream)}
+#site.v2 #hdr .logo .mark .cut{stroke:var(--cl-petrol)}
+#site.v2 #hdr .wrap>.langs{background:transparent;border:1px solid rgba(220,203,178,.35);box-shadow:none}
+#site.v2 #hdr .wrap>.langs a{color:var(--cl-cream);background:transparent}
+#site.v2 #hdr .wrap>.langs a[aria-current="true"]{background:var(--cl-cream);color:var(--cl-petrol)}
+#site.v2 #hdr .hdr-clock{background:transparent;border-color:rgba(220,203,178,.35);color:var(--cl-cream)}
+#site.v2 #hdr .hdr-clock small{color:var(--cl-sand)}
+#site.v2 #hdr .wrap>.menu-btn{background:transparent;border-color:rgba(220,203,178,.4);color:var(--cl-cream)}
+@media (min-width:981px){#site.v2 #hdr .nav-list a{color:var(--cl-cream);opacity:.9}#site.v2 #hdr .nav-list a:hover{opacity:1;color:var(--cl-sand)}}
+/* offer strip: dark petrol line instead of gold */
+#site.v2 .of-strip{background:var(--cl-dark);color:var(--cl-cream);border-bottom:1px solid rgba(220,203,178,.18);animation:none;background-image:none}
+#site.v2 .of-strip b{color:var(--cl-sand)}
+#site.v2 .of-strip.of-gold{background:var(--cl-dark)!important;color:var(--cl-cream)!important}
+#site.v2 .of-strip.of-gold b{color:var(--cl-sand)!important}
+#site.v2 .of-strip.of-gold::after{animation:none;background:none}
+/* new-year pill: cream with a sand border */
+#site.v2 .ny-pill:not(.cd){background:#fff;color:var(--cl-petrol);border:1px solid var(--cl-sand);box-shadow:var(--cl-card)}
+/* section rhythm + headings with a short terracotta rule */
+@media (max-width:760px){#site.v2 main>.sec,#site.v2 main>section.sec{padding-block:56px}}
+#site.v2 .sec-head h2::after,#site.v2 .v2-head h2::after,#site.v2 .v2-air-head h2::after{width:44px;height:2px;border-radius:2px;background:var(--cl-terra)}
+#site.v2 .dark-band .sec-head h2::after,#site.v2 .dark-band .v2-head h2::after{background:var(--cl-sand)}
+#site.v2 .v2-head h2,#site.v2 .sec-head h2{color:var(--cl-petrol)}
+#site.v2 .dark-band .v2-head h2,#site.v2 .dark-band .sec-head h2{color:#fff}
+/* buttons: one shape, petrol primary, terracotta for booking */
+#site.v2 .v2-btn{border-radius:12px;padding:12px 22px;font-weight:700;box-shadow:none}
+#site.v2 .v2-btn.dark{background:var(--cl-petrol);border-color:var(--cl-petrol);color:#fff}
+#site.v2 .v2-btn.dark:hover{background:var(--cl-dark)}
+#site.v2 .v2-btn.line{background:#fff;border-color:var(--cl-sand);color:var(--cl-petrol)}
+#site.v2 .v2-btn.gold,#site.v2 .v2-send,#site.v2 .v2-fbook,#site.v2 .cc-book{border-radius:12px}
+/* place cards: white frame, soft shadow, terracotta arrow */
+#site.v2 .v2-pc{border-radius:16px;border:5px solid #fff;box-shadow:var(--cl-card)}
+#site.v2 .v2-pc-go{background:#fff;color:var(--cl-terra);box-shadow:0 2px 8px rgba(11,47,55,.18)}
+#site.v2 .v2-pc:hover .v2-pc-go{background:var(--cl-terra);color:#fff}
+/* generic white cards on the page share one look */
+#site.v2 .drv-card,#site.v2 .svc-card:not(.feat),#site.v2 .v2-ta-card,#site.v2 .bl-card,#site.v2 .ex-card{border-radius:16px;background:#fff;box-shadow:0 0 0 1px rgba(220,203,178,.7),var(--cl-card)}
+#site.v2 .vip-row{border-radius:16px;box-shadow:var(--cl-card)}
+/* mobile menu: cream drawer, every tile a calm white card with petrol text */
+@media (max-width:980px){
+  #site.v2 .hdr.open .nav{background:var(--cl-cream);box-shadow:0 0 0 100vmax rgba(11,47,55,.5)}
+  #site.v2 .mm-book{border-radius:16px}
+  #site.v2 .mm-book::after{border-radius:11px}
+  #site.v2 .mm-more-h{color:var(--cl-petrol)}
+  #site.v2 .mm-more-h span{color:var(--cl-terra)}
+  #site.v2 .hdr.open .nav .mt{background:#fff;border:1px solid var(--cl-sand);border-radius:16px;box-shadow:var(--cl-card);animation:none;min-height:96px}
+  #site.v2 .mt .mt-tx{text-shadow:none}
+  #site.v2 .mt .mt-tx b,#site.v2 .mt-lo .mt-tx b,#site.v2 .mt-gf .mt-tx b,#site.v2 .mt-of .mt-tx b,#site.v2 .mt-hg .mt-tx b{color:var(--cl-petrol)}
+  #site.v2 .mt .mt-tx small,#site.v2 .mt-gf .mt-tx small,#site.v2 .mt-of .mt-tx small,#site.v2 .mt-hg .mt-tx small{color:#4A5A60;opacity:1}
+  #site.v2 .mt .mt-art{opacity:.45}
+  #site.v2 .mt .mt-img{opacity:.4}
+  #site.v2 .mm-card{border-radius:16px;box-shadow:var(--cl-card)}
+  #site.v2 .mm-ic{background:rgba(154,76,38,.1);color:var(--cl-terra)}
+}
+/* calm look: layover card in brand petrol instead of navy + orange */
+#site.v2 .loh{background:linear-gradient(160deg,#134B57,#0B2F37);border-radius:16px;box-shadow:var(--cl-card),inset 0 0 0 1px rgba(220,203,178,.25)}
+#site.v2 .loh-k{border-color:rgba(220,203,178,.5);color:var(--cl-sand)}
+#site.v2 .loh-k::before{background:var(--cl-sand);box-shadow:none}
+#site.v2 .loh p,#site.v2 .loh-pr{color:#D6DEDD}
+#site.v2 .loh-pr b{color:var(--cl-sand)}
+#site.v2 .loh-btn{background:var(--cl-terra);color:#fff;border-radius:12px;box-shadow:none}
+#site.v2 .loh-plane{color:var(--cl-sand);filter:none}
+#site.v2 .loh-path path{stroke:rgba(220,203,178,.4)}
+#site.v2 .loh-pic{border-radius:12px;border-color:rgba(220,203,178,.25)}
+#site.v2 .v2-terms-more .lo-link{color:var(--cl-sand)!important}
+/* calm look: daytime sky over the hero in warm sand instead of blue (other times of day unchanged) */
+#site.v2 .sky[data-sky="day"]{background:linear-gradient(180deg,rgba(220,203,178,.42),rgba(236,226,210,.2) 45%,rgba(247,245,239,0))}
+/* calm look 12-21 (owner): first screen. Eyebrow, title, price and description sit on a solid ivory panel; title is the strongest element (#0B3F46).
+   Panel texture = a faint linen weave + a very light Cairo line drawing (pyramids, minarets, dome, palm, felucca) at the bottom, inline <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 120' fill='none' stroke='%230B3F46' stroke-opacity='.2' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 112H600'/><path d='M40 112L98 52L156 112M78 112L98 52M132 112L170 74L208 112'/><path d='M250 112V70H262V112M256 70V40M252 40H260M256 40L256 30'/><path d='M280 112V86Q310 58 340 86V112M310 64V56'/><path d='M362 112V64H372V112M367 64V38M363 38H371M367 38V28'/><path d='M430 112V84M430 84Q418 76 410 80M430 84Q440 74 452 78M430 84Q424 70 414 68M430 84Q438 68 450 66'/><path d='M480 104Q500 96 520 104L512 112H488Z M500 100V76L520 98'/></svg>, no download.
+   Done with CSS grid on .v2-copy and its ::before; no element added, moved in the HTML, or hidden. */
+#site.v2 .v2-copy{display:grid;grid-template-columns:minmax(0,1fr);gap:16px 0;align-content:start;position:relative}
+#site.v2 .v2-copy>.v2-eyebrow{grid-row:1}#site.v2 .v2-copy>h1{grid-row:2}#site.v2 .v2-copy>.v2-price{grid-row:3}#site.v2 .v2-copy>.v2-sub{grid-row:4}
+#site.v2 .v2-copy>.v2-ctas{grid-row:5}#site.v2 .v2-copy>.v2-trust{grid-row:6}#site.v2 .v2-copy>.v2-search{grid-row:7}#site.v2 .v2-copy>.v2-guide-links{grid-row:8}#site.v2 .v2-copy>.v2-happy{grid-row:9}
+#site.v2 .v2-copy>.v2-eyebrow,#site.v2 .v2-copy>h1,#site.v2 .v2-copy>.v2-price,#site.v2 .v2-copy>.v2-sub{grid-column:1;position:relative;z-index:1;margin:0;padding-inline:clamp(18px,2.4vw,30px)}
+#site.v2 .v2-copy>.v2-eyebrow{padding-top:clamp(20px,2.6vw,30px)}
+#site.v2 .v2-copy>.v2-sub{padding-bottom:clamp(68px,6vw,84px)}
+#site.v2 .v2-copy::before{content:"";grid-column:1;grid-row:1/5;border:1px solid #E6D9C3;border-radius:18px;box-shadow:0 1px 2px rgba(16,63,73,.05),0 14px 30px -18px rgba(16,63,73,.25);
+  background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 120' fill='none' stroke='%230B3F46' stroke-opacity='.2' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><path d='M0 112H600'/><path d='M40 112L98 52L156 112M78 112L98 52M132 112L170 74L208 112'/><path d='M250 112V70H262V112M256 70V40M252 40H260M256 40L256 30'/><path d='M280 112V86Q310 58 340 86V112M310 64V56'/><path d='M362 112V64H372V112M367 64V38M363 38H371M367 38V28'/><path d='M430 112V84M430 84Q418 76 410 80M430 84Q440 74 452 78M430 84Q424 70 414 68M430 84Q438 68 450 66'/><path d='M480 104Q500 96 520 104L512 112H488Z M500 100V76L520 98'/></svg>") right 22px bottom 12px/min(68%,340px) auto no-repeat,
+    repeating-linear-gradient(45deg,rgba(11,63,70,.022) 0 1px,transparent 1px 7px),repeating-linear-gradient(-45deg,rgba(11,63,70,.022) 0 1px,transparent 1px 7px),#F8F3EA;opacity:1}
+[dir=rtl] #site.v2 .v2-copy::before{background-position:left 22px bottom 12px,0 0,0 0,0 0}
+#site.v2 .v2-hero h1,#site.v2 .v2-hero h1 em,#site.v2 .v2-hero h1 .kw{color:#0B3F46;-webkit-text-fill-color:#0B3F46}
+#site.v2 .v2-hero .v2-eyebrow,#site.v2 .v2-hero .v2-price{color:#2B5953}
+#site.v2 .v2-hero .v2-sub{color:#24343A}
+#site.v2 .v2-hero .sky{opacity:.35}
