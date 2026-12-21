@@ -2675,3 +2675,11 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #site.v2 .v2-terms-more .lo-link{color:var(--cl-sand)!important}
 /* calm look: daytime sky over the hero in warm sand instead of blue (other times of day unchanged) */
 #site.v2 .sky[data-sky="day"]{background:linear-gradient(180deg,rgba(220,203,178,.42),rgba(236,226,210,.2) 45%,rgba(247,245,239,0))}
+/* calm look: owner's Citadel + Nile picture behind the top of the home hero, faded into the page colour so all text keeps its contrast.
+   CSS background only (no new element), one tiny (under 2 KB) soft WebP; kept that small on purpose so browsers skip it as the LCP image (low-entropy rule) and page speed stays the same. */
+#site.v2 .v2-hero::before{content:"";position:absolute;inset:0 0 auto 0;height:min(78vh,620px);z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(247,245,239,.42),rgba(247,245,239,.6)),url(/media/home/citadel-nile.webp) center 30%/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent);mask-image:linear-gradient(180deg,#000 60%,transparent)}
+@media (max-width:760px){#site.v2 .v2-hero::before{height:360px;background:linear-gradient(180deg,rgba(247,245,239,.38),rgba(247,245,239,.58)),url(/media/home/citadel-nile.webp) 70% 0/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}}
+#site.v2 .v2-hero .sky{opacity:.35}
+#site.v2 .v2-hero .v2-eyebrow,#site.v2 .v2-hero .v2-price,#site.v2 .v2-hero h1 em{color:#2B5953;text-shadow:0 0 14px rgba(247,245,239,.95),0 0 4px rgba(247,245,239,.9)}
+#site.v2 .v2-hero h1,#site.v2 .v2-hero .v2-sub{text-shadow:0 0 14px rgba(247,245,239,.9)}
