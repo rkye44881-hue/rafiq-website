@@ -2692,3 +2692,8 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #site.v2 .v2-hero .v2-eyebrow,#site.v2 .v2-hero .v2-price{color:#2B5953}
 #site.v2 .v2-hero .v2-sub{color:#24343A}
 #site.v2 .v2-hero .sky{opacity:.35}
+/* drivers with a real photo (12-21): photo replaces the car picture, no initial badge; 4 cards = 2x2 on desktop */
+.drv-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+@media (min-width:1000px){.drv-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.drv-ph .drv-pic img{height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 30%}
+.drv-ph .drv-body{padding-top:20px}
