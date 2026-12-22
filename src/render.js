@@ -11,6 +11,7 @@ const LANG_BTN = { ar: "ع", en: "EN", fr: "FR", de: "DE", it: "IT" };
 const HTML_LANG = { ar: "ar", en: "en", fr: "fr", de: "de", it: "it" };
 /* hero search: the service words and day trips open guide pages too (owner 2026-12-09: every result leads into the guide, not WhatsApp) */
 const heroWhereUrls = lang => [PP.ppUrl(lang, "cairo-airport"), PP.ppUrl(lang, "giza-pyramids"), "/" + lang + "/north-coast/", "/" + lang + "/guide/map/#days"];
+const { fayoumMap } = require("./fayoum-map.js");
 const HERO_TOUR_URL = { giza: l => PP.ppUrl(l, "giza-pyramids"), gem: l => PP.ppUrl(l, "grand-egyptian-museum"), old: l => "/" + l + "/guide/map/#day-islamic-cairo", alex: l => "/" + l + "/guide/#ch-15", sahel: l => "/" + l + "/north-coast/", fayoum: l => PP.ppUrl(l, "fayoum-wadi-el-hitan") };
 const heroTourUrl = (lang, id) => (HERO_TOUR_URL[id] || (l => "/" + l + "/guide/map/#days"))(lang);
 /* hero search: a place opens its own guide page when it has one, otherwise the guide searched for its name */
@@ -1144,18 +1145,6 @@ const postWords = body => body.reduce((n, b) => n + JSON.stringify(b.slice(1)).s
 const coverSm = cover => { try { const p = require("path"), f = p.join(__dirname, "..", cover.replace(/\.webp$/, "-sm.webp")); return /\.webp$/.test(cover) && require("fs").existsSync(f) ? cover.replace(/\.webp$/, "-sm.webp") : ""; } catch (e) { return ""; } };
 /* tap to play: the poster is a link to the file, and the player is created only when it is tapped */
 const TAP_PLAY = '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wv-play");if(!a)return;e.preventDefault();var v=document.createElement("video");v.setAttribute("controlsList","nodownload noplaybackrate");v.setAttribute("disablePictureInPicture","");v.src=a.getAttribute("href");v.poster=a.querySelector("img").src;v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute("playsinline","");v.width=540;v.height=960;a.parentNode.replaceChild(v,a);var p=v.play();if(p&&p.catch)p.catch(function(){});});</script>';
-/* Fayoum route sketch (from real coordinates). names = [Cairo, Tunis Village, Wadi Al-Hitan, Lake Qarun, Nile, caption] */
-function routeMap(n) {
-  const pj = (lo, la) => [Math.round(60 + (lo - 29.8) * 409), Math.round(60 + (30.25 - la) * 560)];
-  const C = pj(31.24, 30.04), T = pj(30.49, 29.41), H = pj(30.03, 29.27), Q = pj(30.62, 29.475);
-  const road = 'M' + C + ' C' + (C[0] - 50) + ' ' + (C[1] + 190) + ' ' + (T[0] + 250) + ' ' + (T[1] + 10) + ' ' + (T[0] + 150) + ' ' + (T[1] + 22) + ' S' + (T[0] + 40) + ' ' + (T[1] + 16) + ' ' + T + ' S' + (H[0] + 110) + ' ' + (H[1] + 20) + ' ' + H + ' C' + (H[0] + 20) + ' ' + (H[1] - 130) + ' ' + (T[0] - 70) + ' ' + (Q[1] - 110) + ' ' + Q;
-  const nile = 'M' + [[31.23, 30.25], [31.23, 30.05], [31.27, 29.85], [31.25, 29.6], [31.22, 29.4], [31.15, 29.2]].map(p => pj(p[0], p[1])).join('L');
-  const lake = 'M' + pj(30.40, 29.44) + ' Q' + pj(30.52, 29.50) + ' ' + pj(30.66, 29.50) + ' T' + pj(30.84, 29.53) + ' Q' + pj(30.74, 29.43) + ' ' + pj(30.60, 29.45) + ' T' + pj(30.40, 29.44) + 'Z';
-  const pt = (p, k, x, y, a) => '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="19" fill="#9A4C26" stroke="#F7F5EF" stroke-width="4"/>' + (k ? '<text x="' + p[0] + '" y="' + (p[1] + 8) + '" text-anchor="middle" class="n">' + k + '</text>' : '') + '<text x="' + x + '" y="' + y + '" text-anchor="' + a + '">' + esc(n[k]) + '</text>';
-  return '<figure class="bl-route"><svg viewBox="0 0 760 720" role="img" aria-label="' + esc(n[5]) + '"><rect width="760" height="720" rx="24" fill="#103F49"/><path d="' + nile + '" fill="none" stroke="#6FB3BF" stroke-width="11" stroke-linecap="round" opacity=".7"/><path d="' + lake + '" fill="#6FB3BF" opacity=".85"/><path d="' + road + '" fill="none" stroke="#E2B455" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 15"/>'
-    + '<text x="' + (pj(31.25, 29.75)[0] + 22) + '" y="' + pj(31.25, 29.75)[1] + '" text-anchor="start" class="r">' + esc(n[4]) + '</text>'
-    + pt(C, 0, C[0] - 34, C[1] - 8, "end") + pt(T, 1, T[0] + 80, T[1] + 66, "middle") + pt(H, 2, H[0] + 10, H[1] + 62, "middle") + pt(Q, 3, Q[0] + 40, Q[1] - 44, "middle") + '</svg><figcaption>' + esc(n[5]) + '</figcaption></figure>';
-}
 function renderPost(lang, c, post) {
   const B = BLOG_UI[lang], U = POST_UI[lang], set = c.settings, base = (set.site_url || "").replace(/\/$/, "");
   const t = post.title[lang], ex = post.excerpt[lang], body = post.body[lang];
@@ -1174,7 +1163,7 @@ function renderPost(lang, c, post) {
       return '<h2 id="s-faq">' + esc(U.faq) + '</h2><div class="bl-faq">' + b[1].map(q => '<details><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>').join("") + '</div>'; }
     if (b[0] === "duo") return '<div class="bl-duo">' + b[1].map(g => '<figure><img src="' + esc(g[0]) + '" alt="' + esc(g[1]) + '" loading="lazy" decoding="async" width="640" height="800"><figcaption>' + esc(g[1]) + '</figcaption></figure>').join("") + '</div>';
     if (b[0] === "times") return '<ol class="bl-times">' + b[1].map(r => '<li><time>' + esc(r[0]) + '</time><span>' + esc(r[1]) + '</span></li>').join("") + '</ol>';
-    if (b[0] === "route") return routeMap(b[1]);
+    if (b[0] === "map") return fayoumMap(b[1]);
     if (b[0] === "clip") { clipLd = { "@context": "https://schema.org", "@type": "VideoObject", name: b[3], description: b[4], inLanguage: b[6], thumbnailUrl: base + b[2], contentUrl: base + b[1], uploadDate: post.date + "T00:00:00+02:00", duration: "PT" + b[5] + "S" };
       return '<figure class="bl-clip"><div class="wv-media"><a class="wv-play" href="' + esc(b[1]) + '" aria-label="' + esc(WEEKLY_UI[lang].play + ": " + b[3]) + '"><img src="' + esc(b[2]) + '" alt="' + esc(b[3]) + '" width="540" height="960" loading="lazy" decoding="async"><span class="wv-btn" aria-hidden="true"></span></a></div><figcaption><b>' + esc(b[3]) + '</b><span>' + esc(b[4]) + '</span></figcaption></figure>'; }
     if (b[0] === "video") return '<figure class="bl-video"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="' + esc(b[1]) + '" controls playsinline preload="metadata"' + (post.video && post.video.poster ? ' poster="' + esc(post.video.poster) + '"' : '') + '></video></figure>';

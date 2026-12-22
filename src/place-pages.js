@@ -2,6 +2,7 @@
    Owner rule 2026-12-09: no ticket prices and no opening hours here; every page links to the official website instead. */
 "use strict";
 const { esc, ic, waLink } = require("./shared.js");
+const { fayoumMap } = require("./fayoum-map.js");
 
 const PP_LANGS = ["ar", "en", "fr", "de", "it"];
 const PP_UI = {
@@ -213,6 +214,7 @@ function renderPlacePage(lang, c, p, h) {
     + T.intro.map(t => '<p>' + esc(t) + '</p>').join("")
     + (p.sites && p.sites.length ? '<h2>' + esc(U.sitesH + " (" + p.sites.length + ")") + '</h2><p class="pp-sites-sub">' + esc(U.sitesSub) + '</p><ol class="pp-sites">' + p.sites.map(x => '<li><b>' + esc(x[lang][0]) + '</b><span>' + esc(x[lang][1]) + '</span></li>').join("") + '</ol>' : '')
     + '<h2>' + esc(U.highlights) + '</h2><ul class="pp-list">' + T.highlights.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
+    + (p.dayMap ? '<h2>' + esc(p.dayMap[lang].title) + '</h2>' + fayoumMap(p.dayMap[lang].names) + '<p class="bl-link"><a href="/' + lang + '/blog/' + esc(p.dayMap.article) + '/">' + esc(p.dayMap[lang].link) + '</a></p>' : '')
     + (p.gallery && p.gallery.length ? '<h2>' + esc(U.galH) + '</h2><div class="pp-gal">' + p.gallery.map(g => '<a href="' + esc(g.src.replace(".webp", "-lg.webp")) + '" target="_blank" rel="noopener"><img src="' + esc(g.src) + '" alt="' + esc(g[lang]) + '" width="420" height="560" loading="lazy" decoding="async"><span>' + esc(g[lang]) + '</span></a>').join("") + '</div>' : '')
     + (p.videos && p.videos.length ? '<h2>' + esc(U.vidH) + '</h2><div class="pp-vids">' + p.videos.map(v => '<video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline muted preload="none" width="360" height="640" poster="/media/' + esc(v) + '-poster-sm.webp" src="/media/' + esc(v) + '.mp4"></video>').join("") + '</div>' : '')
     + '<h2>' + esc(U.tips) + '</h2><ul class="pp-list pp-tips">' + T.tips.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
