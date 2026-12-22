@@ -2777,3 +2777,17 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
   .fm-n i{width:5.2cqw;height:5.2cqw;font-size:3.1cqw}
   .fm-q{font-size:4cqw;max-width:none}
 }
+/* mobile menu: blog card with the three newest articles, under the places guide */
+@media (max-width:980px){
+  .mb-card{margin-top:10px;padding:6px 16px;background:#fff;border:1px solid #DCCBB2;border-radius:16px;box-shadow:0 10px 22px -16px rgba(11,47,55,.45)}
+  .hdr.open .nav .mb-card a{display:flex;align-items:center;gap:12px;min-height:44px;padding:10px 0;border:0;border-top:1px solid #EFE6D8;color:#103F49;text-decoration:none;opacity:1}
+  .hdr.open .nav .mb-card .mb-top{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;border-top:0}
+  .mb-top b{font-size:1.02rem;line-height:1.3}
+  .mb-top small{font-size:.78rem;line-height:1.35;color:#4A5A60}
+  .mb-post img{flex:none;width:84px;height:56px;object-fit:cover;border-radius:10px}
+  .mb-post span{flex:1;min-width:0;font-size:.88rem;font-weight:600;line-height:1.45}
+  .hdr.open .nav .mb-card .mb-all{justify-content:center;gap:6px;font-size:.88rem;font-weight:700;color:#9A4C26}
+}
+/* desktop top bar: room for the blog link. Narrower desktops drop one same-page shortcut (still on the page itself), so the bar gets no wider */
+@media (min-width:981px) and (max-width:1700px){#site.v2 .nav-list a[href$="#s-steps"]{display:none}}
+@media (min-width:981px) and (max-width:1240px){#site.page-guide .nav-list a[href$="#s-book"]{display:none}}

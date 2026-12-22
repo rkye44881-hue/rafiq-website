@@ -22,7 +22,8 @@ const guidePagesNotInPlaces = (lang, c) => { const m = ppSlugByName(c), used = n
   return ((c.placePages && c.placePages.places) || []).filter(p => !used.has(p.slug)).map(p => ({ n: p[lang].name, a: lang === "ar" ? "" : p.ar.name, area: p[lang].area, u: PP.ppUrl(lang, p.slug) })); };
 const GUIDE_HERO = { ar: ["تصفّح الدليل السياحي", "خريطة المزارات"], en: ["Browse the visitor guide", "Map of the sights"], fr: ["Parcourir le guide", "Carte des sites"], de: ["Zum Reiseführer", "Karte der Sehenswürdigkeiten"], it: ["Sfoglia la guida", "Mappa dei luoghi"] };
 const GUIDE_NAV = { ar: ["الدليل السياحي", "الخريطة"], en: ["Guide", "Map"], fr: ["Guide", "Carte"], de: ["Reiseführer", "Karte"], it: ["Guida", "Mappa"] };
-const guideNavLinks = lang => '<a class="nav-guide" href="/' + lang + '/guide/">' + esc(GUIDE_NAV[lang][0]) + '</a>';
+const BLOG_NAV = { ar: "المدونة", en: "Blog", fr: "Blog", de: "Blog", it: "Blog" };
+const guideNavLinks = lang => '<a class="nav-guide" href="/' + lang + '/guide/">' + esc(GUIDE_NAV[lang][0]) + '</a>' + '<a class="nav-blog" href="/' + lang + '/blog/">' + esc(BLOG_NAV[lang]) + '</a>';
 const NAV_IDS = ["s-services", "s-explore", "s-cities", "s-fleet", "s-steps", "s-faq", "s-contact"];
 const SVC_ICONS = { driver: "wheel", airport: "plane", yourday: "compass", tours: "pyramid", intercity: "route" };
 const CAT_ICONS = { villages: "pin", hotels: "bed", restaurants: "fork", beaches: "wave", events: "music", trips: "route", museums: "museum", sites: "pyramid", mosques: "mosque", landmarks: "pin", malls: "bag", parks: "tree", markets: "lamp", tours: "compass" };
@@ -199,6 +200,15 @@ const clientsNow = set => { const base = +set.clients_count || 887, per = +(set.
   if (!per || !start) return base; const days = Math.floor((Date.parse(cairoToday()) - Date.parse(start)) / 864e5); return base + Math.max(0, days) * per; };
 const clientsAttrs = set => ' data-clients="' + (+set.clients_count || 887) + '" data-cstart="' + esc(set.clients_start_date || "") + '" data-cper="' + (+(set.clients_per_day || 0)) + '"';
 const clientsScript = '<script>(function(){var t=new Intl.DateTimeFormat("en-CA",{timeZone:"Africa/Cairo"}).format(new Date());document.querySelectorAll("[data-clients]").forEach(function(e){var b=+e.dataset.clients,p=+e.dataset.cper||0,s=e.dataset.cstart;if(!p||!s)return;var n=b+Math.max(0,Math.floor((Date.parse(t)-Date.parse(s))/864e5))*p;var v=String(n);if(/[٠-٩]/.test(e.textContent))v=v.replace(/[0-9]/g,function(d){return"٠١٢٣٤٥٦٧٨٩"[d]});e.textContent=v+(e.dataset.plus===undefined?"":"+");});})();</script>';
+/* blog card in the menu, under the places guide: always the three newest published articles */
+const MENU_BLOG = { ar: ["المدونة والمقالات", "نصايح قبل ما تنزل القاهرة", "كل المقالات"], en: ["Blog and articles", "Tips for your Cairo trip", "All articles"], fr: ["Blog et articles", "Conseils pour votre séjour au Caire", "Tous les articles"], de: ["Blog und Artikel", "Tipps für Ihre Kairo-Reise", "Alle Artikel"], it: ["Blog e articoli", "Consigli per il tuo viaggio al Cairo", "Tutti gli articoli"] };
+function menuBlog(lang, c) {
+  const posts = blogPosts(c, lang).slice(0, 3), T = MENU_BLOG[lang], url = "/" + lang + "/blog/";
+  if (!posts.length) return "";
+  return '<div class="mb-card"><a class="mb-top" href="' + url + '"><b>' + esc(T[0]) + '</b><small>' + esc(T[1]) + '</small></a>'
+    + posts.map(p => '<a class="mb-post" href="' + url + esc(p.slug) + '/"><img src="' + esc(coverSm(p.cover) || p.cover) + '" alt="" width="84" height="56" loading="lazy" decoding="async"><span>' + esc(p.title[lang]) + '</span></a>').join("")
+    + '<a class="mb-all" href="' + url + '">' + esc(T[2]) + ' <span aria-hidden="true">' + (lang === "ar" ? "&larr;" : "&rarr;") + '</span></a></div>';
+}
 /* mobile menu v3 (shared by every page): one big "book a car" card, six icon cards, more links, call / WhatsApp */
 function menuDrawer(lang, c, pre) {
   const ar = lang === "ar", set = c.settings, L = c.labels[lang], OU = OFFERS_UI[lang];
@@ -243,7 +253,7 @@ function menuDrawer(lang, c, pre) {
   };
   const MT_ORDER = ["lo", "rm", "gf", "of", "nc", "pg", "pr", "vd", "rv", "ga", "hg", "gd"];
   const MT_H = { ar: "صفحات مميزة", en: "Featured pages", fr: "Pages à découvrir", de: "Besondere Seiten", it: "Pagine speciali" }[lang];
-  const tiles = '<p class="mm-more-h"><span>✦</span>' + esc(MT_H) + '<span>✦</span></p><div class="mt-grid">' + MT_ORDER.map((k, i) => '<a class="mt mt-' + k + '" href="/' + lang + MT[k].h + '" style="--d:' + i + '"><span class="mt-art" aria-hidden="true">' + MT_ART[k] + '</span><span class="mt-tx"><b>' + esc(MT[k][lang][0]) + '</b><small>' + esc(MT[k][lang][1]) + '</small></span></a>').join("") + '</div>';
+  const tiles = '<p class="mm-more-h"><span>✦</span>' + esc(MT_H) + '<span>✦</span></p><div class="mt-grid">' + MT_ORDER.map((k, i) => '<a class="mt mt-' + k + '" href="/' + lang + MT[k].h + '" style="--d:' + i + '"><span class="mt-art" aria-hidden="true">' + MT_ART[k] + '</span><span class="mt-tx"><b>' + esc(MT[k][lang][0]) + '</b><small>' + esc(MT[k][lang][1]) + '</small></span></a>').join("") + '</div>' + menuBlog(lang, c);
   const navM = '<div class="nav-m"><span class="mm-glass" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></span>'
     + '<a class="mm-book" href="' + pre + '#s-book"><span class="mm-book-tx"><b>' + esc(MM.book[0]) + '</b><small>' + esc(MM.book[1]) + '</small></span><span class="mm-book-go" aria-hidden="true">' + (ar ? "&larr;" : "&rarr;") + '</span></a>'
     + tiles
