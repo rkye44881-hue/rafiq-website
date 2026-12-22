@@ -523,7 +523,7 @@ const HERO_PRICE = { ar: "من 80$ · 10 ساعات أو 120 كم · السعر 
     return '<section class="vip-sec" id="s-vip"><div class="wrap vip-grid"><div class="vip-phone"><video class="vip-v" muted playsinline loop preload="none" poster="/media/vip/vip-welcome-' + vl + '-poster.webp" data-src="/media/vip/vip-welcome-' + vl + '.mp4" width="540" height="960" aria-label="' + esc(T.v) + '"></video></div>'
       + '<div class="vip-tx"><p class="vip-k">' + esc(T.k) + '</p><h2>' + esc(T.t) + '</h2><p>' + esc(T.p) + '</p><ul class="vip-c">' + T.c.map(x => '<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>' + esc(x) + '</li>').join("") + '</ul>'
       + '<div class="vip-row"><p class="vip-pr"><b class="gold-num">' + esc(T.pr) + '</b> <span>' + esc(T.per) + '</span><small>' + esc(T.note) + '</small></p><a class="v2-btn gold vip-btn" target="_blank" rel="noopener" href="' + wa(L.wa.service.replace("{t}", T.k)) + '">' + esc(T.b) + '</a></div></div></div></section>'; };
-  const DRV = [["هيثم", "Haitham", "x70", "2027"], ["أبو حنين", "Abu Hanin", "x90", "2026"], ["محمد رمضان", "Mohamed Ramadan", "minivan", "2024"]];
+  const DRV = [["بندق", "Bondok", "suv", "", "/media/drivers/bondok.webp"], ["هيثم", "Haitham", "x70", "2027"], ["أبو حنين", "Abu Hanin", "x90", "2026", "/media/drivers/abu-hanin.webp"], ["محمد رمضان", "Mohamed Ramadan", "minivan", "2024"]];
   const DRT = {
     ar: { k: "سواقك الخاص", t: "تعرّف على فريق السواقين", p: "قبل رحلتك بيوصلك كارت فيه اسم السواق وعربيته، عشان تعرف مين هيستقبلك.", m: "موديل", s: "بيعرف القاهرة ومصر كويس" },
     en: { k: "Your private driver", t: "Meet our drivers", p: "Before your trip you get a card with your driver's name and car, so you know who will meet you.", m: "model", s: "Knows Cairo and Egypt well" },
@@ -533,8 +533,8 @@ const HERO_PRICE = { ar: "من 80$ · 10 ساعات أو 120 كم · السعر 
   };
   const driversSec = () => { const T = DRT[lang] || DRT.en;
     return '<section class="drv-sec sec" id="s-drivers"><div class="wrap"><div class="sec-head"><p class="eyebrow">' + esc(T.k) + '</p><h2>' + esc(T.t) + '</h2><p>' + esc(T.p) + '</p></div><div class="drv-grid">'
-      + DRV.map(([na, nl, id, yr]) => { const f = c.fleet.find(x => x.id === id); if (!f) return ""; const n = ar ? na : nl;
-        return '<article class="drv-card"><div class="drv-pic">' + img(f.image, carShort(f["name_" + lang])) + '</div><div class="drv-body"><span class="drv-av" aria-hidden="true">' + esc(n.replace(/^(أبو|Abu) /, "").charAt(0)) + '</span><h3>' + esc(n) + '</h3><p class="drv-car">' + esc(carShort(f["name_" + lang]).split(",")[0].replace(/ موديل \d+/, "")) + ' · ' + esc(T.m) + ' ' + num(yr) + '</p><p class="drv-s">' + esc(T.s) + '</p></div></article>'; }).join("")
+      + DRV.map(([na, nl, id, yr, ph]) => { const f = c.fleet.find(x => x.id === id); if (!f) return ""; const n = ar ? na : nl;
+        return '<article class="drv-card' + (ph ? ' drv-ph' : '') + '"><div class="drv-pic">' + (ph ? '<img src="' + ph + '" alt="' + esc(n) + '" width="960" height="600" loading="lazy" decoding="async">' : img(f.image, carShort(f["name_" + lang]))) + '</div><div class="drv-body">' + (ph ? '' : '<span class="drv-av" aria-hidden="true">' + esc(n.replace(/^(أبو|Abu) /, "").charAt(0)) + '</span>') + '<h3>' + esc(n) + '</h3><p class="drv-car">' + esc(carShort(f["name_" + lang]).split(",")[0].replace(/ موديل \d+/, "")) + (yr ? ' · ' + esc(T.m) + ' ' + num(yr) : '') + '</p><p class="drv-s">' + esc(T.s) + '</p></div></article>'; }).join("")
       + '</div></div></section>'; };
   const v2Fleet = () => '<section class="v2-fleet sec dark-band" id="s-fleet"><div class="wrap">' + secHead(X.sections.fleet)
     + '<div class="v2-ftabs" role="tablist">' + c.fleet.map((f, i) => '<button type="button" role="tab" data-car="' + i + '" aria-selected="' + (i === 0) + '">' + esc(carShort(f["name_" + lang])) + '</button>').join("") + '</div>'
