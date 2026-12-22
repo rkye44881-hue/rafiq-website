@@ -1,19 +1,19 @@
 /* Fayoum day map: a 3D-style picture with the route (SVG) and the place names (HTML) on top, so one picture serves all 5 languages.
-   n = [Cairo, Tunis village, Wadi Al-Hitan, waterfalls, Al-Mudawara, Magic Lake, Lake Qarun, our car, local 4x4, caption]
+   n = [Cairo, Tunis village, Wadi Al-Hitan, Magic Lake, Al-Mudawara, waterfalls, Lake Qarun, our car, local 4x4, caption]
    Two pictures: a wide one (1500 x 996 grid) and a tall one for phones (1000 x 1506 grid). */
 const esc = s => String(s).replace(/[&<>"]/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]));
 const MAPS = {
   wide: { w: 1500, h: 996, r: 17,
     /* pins: x, y of the dot on the ground; the label stands above it (below it when there is a 3rd value; 2 = below and to the left) */
-    pins: [[1128, 178], [640, 452], [352, 648, 1], [1105, 662], [800, 742, 1], [505, 838, 1]], lake: [420, 150],
+    pins: [[1128, 178], [640, 452], [352, 648, 1], [505, 838, 1], [800, 742, 1], [1105, 662]], lake: [420, 150],
     car: "M1128 178C1090 262 1010 250 930 318S770 440 640 452",
-    jeep: ["M640 452C610 540 500 640 352 648", "M352 648C480 700 560 560 720 552S960 600 1105 662", "M1105 662C1050 740 1010 760 950 762S850 775 800 742", "M800 742C720 800 620 850 505 838"],
-    back: "M505 838C600 780 560 700 590 640S660 520 640 452", icons: [[985, 268], [545, 560]] },
+    jeep: ["M640 452C610 540 500 640 352 648", "M352 648C450 660 540 740 505 838", "M505 838C620 850 720 800 800 742", "M800 742C850 775 910 775 950 762S1050 740 1105 662"],
+    back: "M1105 662C1010 560 800 560 640 452", icons: [[985, 268], [545, 560]] },
   tall: { w: 1000, h: 1506, r: 21,
-    pins: [[590, 172], [420, 632], [440, 930, 2], [740, 962], [740, 1240, 1], [425, 1290, 2]], lake: [330, 300],
+    pins: [[590, 172], [420, 632], [440, 930, 2], [425, 1290, 2], [740, 1240, 1], [740, 962]], lake: [330, 300],
     car: "M590 172C520 235 640 290 720 370S700 500 600 540S500 620 420 632",
-    jeep: ["M420 632C480 700 560 850 440 930", "M440 930C520 1010 640 995 740 962", "M740 962C880 960 985 1040 965 1140S860 1275 740 1240", "M740 1240C660 1330 540 1340 425 1290"],
-    back: "M425 1290C570 1200 650 1080 620 940S540 700 420 632", icons: [[708, 440], [498, 740]] }
+    jeep: ["M420 632C480 700 560 850 440 930", "M440 930C620 1000 600 1180 425 1290", "M425 1290C540 1340 660 1330 740 1240", "M740 1240C860 1275 985 1240 965 1120S880 960 740 962"],
+    back: "M740 962C680 840 560 740 420 632", icons: [[708, 440], [498, 740]] }
 };
 const CAR = '<path d="M-27 6V-3Q-27-6-23-7L-15-8L-8-17Q-6-19-2-19H17Q21-19 22-15L25-6Q27-5 27-2V6Z"/><path class="g" d="M-11-8L-5-15H2V-8ZM5-8V-15H16L19-8Z"/><circle class="w" cx="-15" cy="7" r="6"/><circle class="w" cx="15" cy="7" r="6"/>';
 const JEEP = '<path d="M-26 6V-7H-13V-19H25V6Z"/><path d="M-10-23H22" stroke-width="3"/><path class="g" d="M-9-8V-15H3V-8ZM7-8V-15H20V-8Z"/><circle class="w" cx="-14" cy="7" r="7"/><circle class="w" cx="14" cy="7" r="7"/>';

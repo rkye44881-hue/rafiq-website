@@ -6943,14 +6943,15 @@
         "faq": [
           [
             "الرحلة دي تنفع في يوم؟",
-            "أيوه، بس يوم كامل من الصبح بدري. يوم السواق عندنا 10 ساعات أو 120 كم، والمشاوير الأبعد بنتفق عليها قبلها."
+            "أيوه، يوم كامل من الصبح بدري. وسعر عربيتنا للفيوم للسفرية كلها، رايح وانتظار وراجع، ومش مربوط بعدد ساعات. جيب الصحراء حسابه لوحده."
           ],
           [
             "ينفع للأطفال؟",
             "أيوه، الممشى سهل والأطفال بيحبوا الحفريات، بس الحر في الصيف شديد."
           ]
         ],
-        "imageAlt": "تلال الصحراء في وادي الحيتان"
+        "imageAlt": "تلال الصحراء في الفيوم",
+        "planRule": "الفيوم: سعر ثابت للسفرية كلها، من غير حد ساعات"
       },
       "en": {
         "name": "Fayoum & Wadi El Hitan (Whale Valley)",
@@ -6974,14 +6975,15 @@
         "faq": [
           [
             "Can it be done in one day?",
-            "Yes, as a full day starting early. Our driver day is 10 hours or 120 km; longer trips are agreed in advance."
+            "Yes, as a full day starting early. Our price for the Fayoum car covers the whole trip, there and back with the waiting, with no hour limit. The desert 4x4 is separate."
           ],
           [
             "Is it good for children?",
             "Yes, the trail is easy and kids love the fossils, but summer heat is strong."
           ]
         ],
-        "imageAlt": "Flat-topped hills in the desert at Wadi Al-Hitan"
+        "imageAlt": "Flat-topped hills in the Fayoum desert",
+        "planRule": "Fayoum: one price for the whole trip, no hour limit"
       },
       "imageTall": false,
       "card": "/media/place-fayoum-wadi-el-hitan-card.webp",
@@ -7011,14 +7013,15 @@
         "faq": [
           [
             "Est-ce faisable en une journée ?",
-            "Oui, en journée entière avec un départ tôt. Notre journée chauffeur est de 10 heures ou 120 km ; les trajets plus longs se conviennent à l'avance."
+            "Oui, en journée entière avec un départ tôt. Le prix de notre voiture pour le Fayoum couvre tout le trajet, aller, attente et retour, sans limite d'heures. Le 4x4 du désert est à part."
           ],
           [
             "Est-ce adapté aux enfants ?",
             "Oui, le sentier est facile et les enfants adorent les fossiles, mais la chaleur d'été est forte."
           ]
         ],
-        "imageAlt": "Collines tabulaires dans le désert, à Wadi Al-Hitan"
+        "imageAlt": "Collines tabulaires dans le désert du Fayoum",
+        "planRule": "Fayoum : un seul prix pour tout le trajet, sans limite d'heures"
       },
       "de": {
         "name": "Fayum und Wadi al-Hitan (Tal der Wale)",
@@ -7042,14 +7045,15 @@
         "faq": [
           [
             "Ist das an einem Tag machbar?",
-            "Ja, als ganzer Tag mit frühem Start. Unser Fahrertag umfasst 10 Stunden oder 120 km; längere Fahrten werden vorher vereinbart."
+            "Ja, als ganzer Tag mit frühem Start. Der Preis für unser Auto nach Fayum gilt für die ganze Fahrt, hin, warten und zurück, ohne Stundenbegrenzung. Der Geländewagen für die Wüste kommt extra dazu."
           ],
           [
             "Ist es für Kinder geeignet?",
             "Ja, der Pfad ist leicht und Kinder lieben die Fossilien, aber im Sommer ist es sehr heiß."
           ]
         ],
-        "imageAlt": "Tafelberge in der Wüste bei Wadi al-Hitan"
+        "imageAlt": "Tafelberge in der Wüste von Fayum",
+        "planRule": "Fayum: ein Preis für die ganze Fahrt, ohne Stundenlimit"
       },
       "it": {
         "name": "Fayyum e Wadi El Hitan (Valle delle Balene)",
@@ -7073,14 +7077,15 @@
         "faq": [
           [
             "Si può fare in un giorno?",
-            "Sì, come giornata intera con partenza presto. La nostra giornata con autista è di 10 ore o 120 km; i viaggi più lunghi si concordano prima."
+            "Sì, come giornata intera con partenza presto. Il prezzo della nostra auto per il Fayyum copre tutto il viaggio, andata, attesa e ritorno, senza limite di ore. Il 4x4 nel deserto è a parte."
           ],
           [
             "È adatto ai bambini?",
             "Sì, il sentiero è facile e i bambini adorano i fossili, ma d'estate fa molto caldo."
           ]
         ],
-        "imageAlt": "Colline dalla cima piatta nel deserto, a Wadi Al-Hitan"
+        "imageAlt": "Colline dalla cima piatta nel deserto del Fayyum",
+        "planRule": "Fayyum: un solo prezzo per tutto il viaggio, senza limite di ore"
       },
       "zone": "outside",
       "gallery": [
@@ -7142,9 +7147,9 @@
             "القاهرة",
             "قرية تونس",
             "وادي الحيتان",
-            "شلالات وادي الريان",
-            "جبل المدورة",
             "البحيرة المسحورة",
+            "جبل المدورة",
+            "شلالات وادي الريان",
             "بحيرة قارون",
             "عربيتنا",
             "جيب 4×4",
@@ -7158,9 +7163,9 @@
             "Cairo",
             "Tunis village",
             "Wadi Al-Hitan",
-            "Wadi El Rayan waterfalls",
-            "Jabal Al-Mudawara",
             "The Magic Lake",
+            "Jabal Al-Mudawara",
+            "Wadi El Rayan waterfalls",
             "Lake Qarun",
             "Our car",
             "Local 4x4",
@@ -7174,9 +7179,9 @@
             "Le Caire",
             "Village de Tunis",
             "Wadi Al-Hitan",
-            "Cascades de Wadi El Rayan",
-            "Jabal Al-Mudawara",
             "Le lac Magique",
+            "Jabal Al-Mudawara",
+            "Cascades de Wadi El Rayan",
             "Lac Qaroun",
             "Notre voiture",
             "4x4 local",
@@ -7190,9 +7195,9 @@
             "Kairo",
             "Dorf Tunis",
             "Wadi al-Hitan",
-            "Wasserfälle Wadi el-Rayan",
-            "Jabal al-Mudawara",
             "Der Magische See",
+            "Jabal al-Mudawara",
+            "Wasserfälle Wadi el-Rayan",
             "Qarun-See",
             "Unser Auto",
             "Geländewagen",
@@ -7206,9 +7211,9 @@
             "Il Cairo",
             "Villaggio di Tunis",
             "Wadi Al-Hitan",
-            "Cascate di Wadi El Rayan",
-            "Jabal Al-Mudawara",
             "Il lago Magico",
+            "Jabal Al-Mudawara",
+            "Cascate di Wadi El Rayan",
             "Lago Qarun",
             "La nostra auto",
             "4x4 locale",

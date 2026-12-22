@@ -94,6 +94,7 @@
       "id": "fayoum",
       "city": "egypt",
       "hours": 10,
+      "flat": true,
       "price": "‏150$",
       "visible": true,
       "title_ar": "الفيوم: وادي الريان ووادي الحيتان",
