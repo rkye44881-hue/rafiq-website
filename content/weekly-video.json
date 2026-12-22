@@ -36,7 +36,7 @@
     },
     {
       "lang": "ar",
-      "start": "2026-12-22",
+      "start": "2026-12-21",
       "title": "القاهرة الإسلامية مع سواقك الخاص",
       "description": "خان الخليلي، وشارع المعز، ومسجد محمد علي، والسلطان حسن، والقلعة… لف القاهرة القديمة براحتك مع سواق خاص وسعر ثابت.",
       "video": "/media/weekly/ar-islamic-cairo.mp4",
@@ -80,7 +80,7 @@
     },
     {
       "lang": "en",
-      "start": "2026-12-22",
+      "start": "2026-12-21",
       "title": "A day at Egypt's Grand Mosque",
       "description": "The road in, two minarets 140 metres tall, and a chandelier 22 metres wide. Full day with your own driver: 10 hours or 120 km, from $80 per car.",
       "video": "/media/weekly/en-grand-mosque.mp4",
@@ -93,12 +93,36 @@
       "lang": "ar",
       "start": "2027-01-19",
       "title": "يوم في مسجد مصر الكبير",
-      "description": "الطريق للمسجد، ومئذنتين طول كل واحدة ١٤٠ مترًا، وثريا عرضها ٢٢ مترًا. يوم كامل مع سواقك الخاص: ١٠ ساعات أو ١٢٠ كم، من ٧٠ دولار للعربية.",
+      "description": "الطريق للمسجد، ومئذنتين طول كل واحدة ١٤٠ مترًا، وثريا عرضها ٢٢ مترًا. يوم كامل مع سواقك الخاص: ١٠ ساعات أو ١٢٠ كم، من ٨٠ دولار للعربية.",
       "video": "/media/weekly/ar-grand-mosque.mp4",
       "poster": "/media/weekly/ar-grand-mosque-poster.webp",
       "seconds": 28,
       "added": "2026-12-16",
       "visible": true
+    },
+    {
+      "lang": "ar",
+      "start": "2026-12-22",
+      "title": "رحلة الفيوم في يوم واحد",
+      "description": "قرية تونس والفخار، والصحراء، ووادي الحيتان، وبحيرة قارون وقت الغروب. تصويرنا من رحلتنا، في 49 ثانية.",
+      "video": "/media/weekly/ar-fayoum.mp4",
+      "poster": "/media/weekly/ar-fayoum-poster.webp",
+      "seconds": 49,
+      "visible": true,
+      "added": "2026-12-22",
+      "article": "fayoum-day-trip-from-cairo"
+    },
+    {
+      "lang": "en",
+      "start": "2026-12-22",
+      "title": "Fayoum in one day from Cairo",
+      "description": "Tunis village and its potters, the desert, Wadi Al-Hitan and Lake Qarun at sunset. Filmed on our own trip.",
+      "video": "/media/weekly/en-fayoum.mp4",
+      "poster": "/media/weekly/en-fayoum-poster.webp",
+      "seconds": 49,
+      "visible": true,
+      "added": "2026-12-22",
+      "article": "fayoum-day-trip-from-cairo"
     }
   ]
 }

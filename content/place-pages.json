@@ -6950,7 +6950,7 @@
             "أيوه، الممشى سهل والأطفال بيحبوا الحفريات، بس الحر في الصيف شديد."
           ]
         ],
-        "imageAlt": "رسم فني توضيحي لـالفيوم ووادي الحيتان (صورة مؤقتة لحد ما نصوّره بنفسنا)"
+        "imageAlt": "تلال الصحراء في وادي الحيتان"
       },
       "en": {
         "name": "Fayoum & Wadi El Hitan (Whale Valley)",
@@ -6981,10 +6981,9 @@
             "Yes, the trail is easy and kids love the fossils, but summer heat is strong."
           ]
         ],
-        "imageAlt": "Artistic illustration of Fayoum & Wadi El Hitan (Whale Valley) (temporary, until we photograph it ourselves)"
+        "imageAlt": "Flat-topped hills in the desert at Wadi Al-Hitan"
       },
       "imageTall": false,
-      "imageAi": true,
       "card": "/media/place-fayoum-wadi-el-hitan-card.webp",
       "geo": [
         29.2706,
@@ -7019,7 +7018,7 @@
             "Oui, le sentier est facile et les enfants adorent les fossiles, mais la chaleur d'été est forte."
           ]
         ],
-        "imageAlt": "Illustration artistique de « Le Fayoum et Wadi El Hitan (vallée des Baleines) » (image provisoire, en attendant de le photographier nous-mêmes)"
+        "imageAlt": "Collines tabulaires dans le désert, à Wadi Al-Hitan"
       },
       "de": {
         "name": "Fayum und Wadi al-Hitan (Tal der Wale)",
@@ -7050,7 +7049,7 @@
             "Ja, der Pfad ist leicht und Kinder lieben die Fossilien, aber im Sommer ist es sehr heiß."
           ]
         ],
-        "imageAlt": "Künstlerische Illustration: Fayum und Wadi al-Hitan (Tal der Wale) (vorläufiges Bild, bis wir es selbst fotografieren)"
+        "imageAlt": "Tafelberge in der Wüste bei Wadi al-Hitan"
       },
       "it": {
         "name": "Fayyum e Wadi El Hitan (Valle delle Balene)",
@@ -7081,9 +7080,43 @@
             "Sì, il sentiero è facile e i bambini adorano i fossili, ma d'estate fa molto caldo."
           ]
         ],
-        "imageAlt": "Illustrazione artistica di «Fayyum e Wadi El Hitan (Valle delle Balene)» (immagine provvisoria, finché non lo fotograferemo noi)"
+        "imageAlt": "Colline dalla cima piatta nel deserto, a Wadi Al-Hitan"
       },
-      "zone": "outside"
+      "zone": "outside",
+      "gallery": [
+        {
+          "src": "/media/fayoum/lake.webp",
+          "ar": "الميّه تحت الجبل والصحراء من كل ناحية",
+          "en": "Water below the ridge, desert on every side",
+          "fr": "L'eau sous la crête, le désert tout autour",
+          "de": "Wasser unter dem Felsrücken, Wüste ringsum",
+          "it": "L'acqua sotto la cresta, il deserto tutto intorno"
+        },
+        {
+          "src": "/media/fayoum/house.webp",
+          "ar": "بيت طين بأبراج حمام في الفيوم",
+          "en": "A mud-brick house with dovecotes in Fayoum",
+          "fr": "Une maison en brique crue avec des pigeonniers, au Fayoum",
+          "de": "Ein Lehmhaus mit Taubenschlägen in Fayum",
+          "it": "Una casa di mattoni crudi con piccionaie, nel Fayyum"
+        },
+        {
+          "src": "/media/fayoum/pots.webp",
+          "ar": "حلل وطواجن فخار ملونة",
+          "en": "Glazed pots and tagines",
+          "fr": "Pots et tajines émaillés",
+          "de": "Glasierte Töpfe und Tajines",
+          "it": "Pentole e tajine smaltate"
+        },
+        {
+          "src": "/media/fayoum/boat.webp",
+          "ar": "مركب صيد على شط البحيرة",
+          "en": "A fishing boat on the lake shore",
+          "fr": "Une barque de pêche au bord du lac",
+          "de": "Ein Fischerboot am Seeufer",
+          "it": "Una barca da pesca sulla riva del lago"
+        }
+      ]
     },
     {
       "slug": "wadi-natrun-monasteries",

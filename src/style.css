@@ -1564,8 +1564,8 @@ p,li,.sub,.meta,small{color:inherit}
 .vp-card{background:#fff;border-radius:30px;padding:14px;box-shadow:0 1px 0 rgba(0,0,0,.02),0 18px 40px rgba(16,63,73,.12)}
 .vp-tx{padding:16px 8px 8px}
 .vp-tx time{font-size:.8rem;color:#42766F;font-weight:600}
-.vp-tx h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.5rem;line-height:1.25;color:#103F49;margin:6px 0 8px}
-.ar .vp-tx h2{font-family:"Amiri","IBM Plex Sans Arabic",serif;line-height:1.45}
+.vp-tx h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.5rem;line-height:1.25;color:#103F49;margin:6px 0 8px}
+.ar .vp-tx h3{font-family:"Amiri","IBM Plex Sans Arabic",serif;line-height:1.45}
 .vp-tx p{font-size:.95rem;line-height:1.75;color:#4b5b60;margin:0}
 .vp-sec .svc-cta{text-align:center;margin-top:36px}
 
@@ -2692,3 +2692,46 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 #site.v2 .v2-hero .v2-eyebrow,#site.v2 .v2-hero .v2-price{color:#2B5953}
 #site.v2 .v2-hero .v2-sub{color:#24343A}
 #site.v2 .v2-hero .sky{opacity:.35}
+
+/* ---------- videos page: newest video large, then trips, then short clips ---------- */
+.vp-h{font-size:clamp(1.35rem,3vw,1.8rem);color:#103F49;margin:clamp(36px,6vw,60px) 0 20px}
+.vp-feat{display:grid;grid-template-columns:minmax(0,330px) 1fr;gap:clamp(20px,4vw,48px);align-items:center;max-width:900px;margin:0 auto}
+.vp-feat .vp-tx h3{font-size:clamp(1.8rem,4vw,2.6rem)}
+.vp-feat .vp-tx p{font-size:1.05rem}
+.vp-more{margin-top:20px!important}
+@media (max-width:720px){
+  .vp-feat{grid-template-columns:1fr;justify-items:center}
+  .vp-feat .vp-tx{width:100%}
+  .vp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .vp-grid .vp-card{padding:8px;border-radius:20px}
+  .vp-grid .wv-media{width:100%;border-width:2px;border-radius:14px}
+  .vp-grid .wv-btn{width:48px;height:48px}
+  .vp-grid .vp-tx{padding:10px 6px 6px}
+  .vp-grid .vp-tx h3{font-size:1.12rem}
+  .vp-grid .vp-tx div p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.85rem;line-height:1.6}
+}
+@media (min-width:721px){.vp-mini{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}}
+.vp-mini .vp-tx h3{font-size:1.1rem}
+.vp-mini .vp-tx div p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.85rem;line-height:1.6}
+/* ---------- article blocks: photo pair, tap-to-play video, route sketch ---------- */
+.bl-duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0}
+.bl-duo figure{margin:0}
+.bl-duo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block}
+.bl-duo figcaption,.bl-route figcaption{font-size:.88rem;line-height:1.6;color:#5b6a6e;margin-top:8px}
+.bl-clip{display:grid;grid-template-columns:minmax(0,230px) 1fr;gap:22px;align-items:center;margin:28px 0;padding:16px;background:#fff;border-radius:24px;box-shadow:0 14px 34px rgba(16,63,73,.12)}
+.bl-clip .wv-media{width:100%}
+.bl-clip figcaption b{display:block;font-size:1.25rem;line-height:1.5;color:#103F49;margin-bottom:6px}
+.bl-clip figcaption span{line-height:1.8;color:#4b5b60}
+@media (max-width:520px){.bl-clip{grid-template-columns:44% 1fr;gap:14px;padding:12px}.bl-clip figcaption b{font-size:1.05rem}.bl-clip figcaption span{font-size:.92rem}.bl-clip .wv-btn{width:54px;height:54px}}
+.bl-route{margin:24px auto;max-width:560px}
+.bl-route svg{width:100%;height:auto;display:block}
+.bl-route text{font-size:34px;font-weight:700;fill:#F7F5EF;direction:ltr}
+.bl-route text.n{font-size:23px}
+.bl-route text.r{font-size:26px;font-weight:500;fill:#A9D3DA}
+.bl-times{list-style:none;margin:6px 0 20px;padding:0;position:relative}
+.bl-times li{display:grid;grid-template-columns:86px 1fr;gap:28px;padding:11px 0;position:relative;font-size:1.05rem;line-height:1.6}
+.bl-times time{font-weight:800;color:#103F49;font-variant-numeric:tabular-nums}
+.bl-times li::before{content:"";position:absolute;inset-inline-start:93px;top:0;bottom:0;width:2px;background:#DCCBB2}
+.bl-times li:first-child::before{top:20px}
+.bl-times li:last-child::before{bottom:calc(100% - 20px)}
+.bl-times li::after{content:"";position:absolute;inset-inline-start:88px;top:14px;width:12px;height:12px;border-radius:50%;background:#9A4C26;box-shadow:0 0 0 3px #F7F5EF}

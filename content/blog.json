@@ -1,6 +1,1521 @@
 {
   "posts": [
     {
+      "slug": "fayoum-day-trip-from-cairo",
+      "draft": false,
+      "date": "2026-12-22",
+      "cover": "/media/blog/fayoum-day-trip-from-cairo.webp",
+      "cover_alt": {
+        "ar": "البحيرة والصحراء من فوق الجبل في الفيوم",
+        "en": "The lake and the desert seen from the ridge in Fayoum",
+        "fr": "Le lac et le désert vus depuis la crête, au Fayoum",
+        "de": "Der See und die Wüste vom Felsrücken aus, Fayum",
+        "it": "Il lago e il deserto visti dalla cresta, nel Fayyum"
+      },
+      "keywords": [
+        "fayoum day trip from cairo",
+        "wadi el hitan",
+        "tunis village fayoum",
+        "lake qarun",
+        "رحلة الفيوم من القاهرة",
+        "قرية تونس",
+        "وادي الحيتان"
+      ],
+      "title": {
+        "ar": "رحلة الفيوم من القاهرة في يوم واحد: فخار، وعضم حيتان، وغروب على البحيرة",
+        "en": "Fayoum day trip from Cairo: potters, whale bones and a lake at sunset",
+        "fr": "Le Fayoum en un jour depuis Le Caire : potiers, baleines fossiles et coucher de soleil",
+        "de": "Fayum als Tagesausflug ab Kairo: Töpfer, Walknochen und Sonnenuntergang am See",
+        "it": "Il Fayyum in un giorno dal Cairo: vasai, ossa di balena e tramonto sul lago"
+      },
+      "excerpt": {
+        "ar": "إزاي تشوف قرية تونس والصحراء ووادي الحيتان وبحيرة قارون في يوم واحد من القاهرة: الترتيب الصح، وجدول بالساعة، والسعر، وإيه اللي تسيبه لو وقتك قليل.",
+        "en": "How to see Tunis village, the desert, Wadi Al-Hitan and Lake Qarun in one day from Cairo: the order that works, a timetable, what it costs and what to skip.",
+        "fr": "Le village de Tunis, le désert, Wadi Al-Hitan et le lac Qaroun en une journée depuis Le Caire : l'ordre des étapes, les horaires, le prix et ce qu'on peut laisser de côté.",
+        "de": "Das Dorf Tunis, die Wüste, Wadi al-Hitan und der Qarun-See an einem Tag ab Kairo: die richtige Reihenfolge, ein Zeitplan, der Preis und was Sie weglassen können.",
+        "it": "Il villaggio di Tunis, il deserto, Wadi Al-Hitan e il lago Qarun in un giorno dal Cairo: l'ordine giusto, gli orari, il prezzo e che cosa potete saltare."
+      },
+      "seo_title": {
+        "ar": "رحلة الفيوم من القاهرة: البرنامج والسعر",
+        "en": "Fayoum Day Trip from Cairo: Route, Stops, Cost",
+        "fr": "Excursion au Fayoum depuis Le Caire : trajet et prix",
+        "de": "Fayum Tagesausflug ab Kairo: Route, Stopps, Preis",
+        "it": "Escursione al Fayyum dal Cairo: percorso e prezzo"
+      },
+      "body": {
+        "ar": [
+          [
+            "answer",
+            "أيوه، تقدر تشوف الفيوم في يوم واحد من القاهرة. ابدأ بقرية تونس، وبعدها وادي الحيتان وقت الضهر، وخلي بحيرة قارون للآخر عشان الغروب. ده كله حوالي 12 ساعة. لو معاك 10 بس، سيب محطة منهم."
+          ],
+          [
+            "facts",
+            [
+              [
+                "من القاهرة",
+                "حوالي 90 كم للفيوم، و150 كم لوادي الحيتان"
+              ],
+              [
+                "الوقت",
+                "من 10 لـ 12 ساعة"
+              ],
+              [
+                "أحسن شهور",
+                "من أكتوبر لأبريل"
+              ],
+              [
+                "عربية بسواق",
+                "150 دولار للعربية"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/ar-fayoum.mp4",
+            "/media/weekly/ar-fayoum-poster.webp",
+            "يوم الفيوم في 49 ثانية",
+            "تصويرنا من رحلتنا: قرية تونس، والصحراء، ووادي الحيتان، وبحيرة قارون.",
+            49,
+            "ar"
+          ],
+          [
+            "h2",
+            "خط السير، وليه الترتيب مهم"
+          ],
+          [
+            "p",
+            "الفيوم واحة جنوب غرب القاهرة، وأماكنها بعيدة عن بعض. قرية تونس فوق البحيرة على طول، ووادي الحيتان أبعد بكتير جوه الصحراء. وأكتر وقت بيضيع في الرحلة دي لما تمشي نفس الطريق مرتين."
+          ],
+          [
+            "route",
+            [
+              "القاهرة",
+              "قرية تونس",
+              "وادي الحيتان",
+              "بحيرة قارون",
+              "النيل",
+              "خط سير الفيوم من القاهرة: قرية تونس، ثم وادي الحيتان، ثم بحيرة قارون. رسم تقريبي."
+            ]
+          ],
+          [
+            "p",
+            "عشان كده بنروح القرية الصبح والجو لسه حلو، وبعدها نعدي على الصحراء، ونسيب البحيرة لسكة الرجوع. أحلى نور هناك في آخر ساعة من النهار."
+          ],
+          [
+            "h2",
+            "قرية تونس: ابدأ بالفخار"
+          ],
+          [
+            "p",
+            "قرية تونس مالهاش دعوة بشكل القاهرة. بيوت طين، وبعضها بقباب وأبراج حمام على السطح، وتقدر تلفها كلها على رجلك."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "بيت طين بأبراج حمام في الفيوم",
+            640,
+            800
+          ],
+          [
+            "p",
+            "والفخار هنا أصغر من ما الناس فاكرة. في التمانينات جت خزّافة سويسرية اسمها إيفلين بوريه وعاشت في القرية، وشافت العيال بيلعبوا بالطين جنب البحيرة، ففتحت لهم مدرسة. التلامذة كبروا وفتحوا ورش بتاعتهم. وفي منها ورش بتخليك تقعد على الدولاب وتجرب بإيدك."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "حلل وطواجن فخار ملونة"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "كوبايات وأطباق فخار قدام محل"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "اشتري الفخار من هنا مش من المطار، واطلب ورق يتلف فيه. وسيبه في العربية وإنت في الصحراء، السواق بيفضل جنبها."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/bags.webp",
+                "شنط شغل إيد على حيطة حجر"
+              ],
+              [
+                "/media/fayoum/baskets.webp",
+                "سبتات من خوص النخل"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "جوه الصحراء: وادي الحيتان"
+          ],
+          [
+            "p",
+            "بعد القرية الزرع بيخلص والرمل بيبدأ. من حوالي 40 مليون سنة الأرض دي كانت قاع بحر، والحيتان اللي ماتت فيه عضمها لسه في مكانه."
+          ],
+          [
+            "p",
+            "أكبرهم اسمه باسيلوسورس، وأكبر هيكل اتلقى في الوادي طوله لحد 21 متر. بتمشي في ممر رمل متعلّم وتعدي على حوالي 12 هيكل، سايبينهم في الهوا زي ما اتلقوا."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "تلال الصحراء في وادي الحيتان",
+            640,
+            800
+          ],
+          [
+            "p",
+            "حاجتين تعرفهم قبل ما تروح. الضل هناك تقريباً مفيش. وآخر حتة من الطريق صحراوي، فقول لنا وقت الحجز إنك عاوز وادي الحيتان عشان نبعت لك العربية المناسبة."
+          ],
+          [
+            "link",
+            "وادي الحيتان في الدليل: الحفريات والمتحف ونصايح",
+            "/ar/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "الوقفة اللي ناس كتير بتعدي عليها"
+          ],
+          [
+            "p",
+            "في رحلتنا الأخيرة، الصورة اللي الكل وقف ياخدها ماكانتش عند بوابة ولا تذكرة. كانت فوق جبل صخري، وتحته شريط ميّه أزرق غامق والرمل من كل ناحية. اطلب من السواق عشر دقايق في مكان زي ده. ببلاش، وهتفهم منه المكان كبير قد إيه."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "الميّه تحت الجبل والصحراء من كل ناحية",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "بحيرة قارون في الساعة الصح"
+          ],
+          [
+            "p",
+            "بحيرة قارون ميّتها مالحة، وواسعة وهادية. مراكب الصيد واقفة على الرمل، وتقدر تتفق مع صاحب مركب على لفة صغيرة. اتفق على السعر قبل ما تركب."
+          ],
+          [
+            "p",
+            "في الشتا الشمس بتغيب حوالي الساعة 5. اوصل قبلها بساعة. وبعدها الرجوع للقاهرة بالليل، نام إنت في العربية."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "مركب صيد على شط البحيرة"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "آخر نور على الميّه"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "جدول تقدر تمشي عليه"
+          ],
+          [
+            "times",
+            [
+              [
+                "7:00 ص",
+                "نستلمك من فندقك في القاهرة أو الجيزة"
+              ],
+              [
+                "9:00 ص",
+                "قرية تونس: الورش، ولفة، وكوباية شاي"
+              ],
+              [
+                "10:30 ص",
+                "على الصحراء"
+              ],
+              [
+                "12:00 م",
+                "وادي الحيتان: ممر الحفريات والمتحف"
+              ],
+              [
+                "1:45 م",
+                "الغدا، وبعدها ناحية البحيرة"
+              ],
+              [
+                "4:00 م",
+                "بحيرة قارون والغروب"
+              ],
+              [
+                "7:00 م",
+                "في فندقك"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "دي مواعيد الشتا، ووقت الطريق تقريبي. ويوم الجمعة القرية بتبقى زحمة أكتر."
+          ],
+          [
+            "h2",
+            "تسيب إيه لو معاك 10 ساعات بس"
+          ],
+          [
+            "list",
+            [
+              "جاي عشان الحيتان: سيب الغروب، وامشي من البحيرة الساعة 3.",
+              "معاك أطفال صغيرين: سيب وادي الحيتان. القرية والبحيرة ووقفة على الرمل يكفوا يوم.",
+              "جاي عشان الفخار: خلي الصبح كله في قرية تونس، واتغدى هناك، واختم بالبحيرة."
+            ]
+          ],
+          [
+            "h2",
+            "اليوم بيتكلف كام"
+          ],
+          [
+            "p",
+            "يوم الفيوم عندنا بـ 150 دولار للعربية كلها، مش للفرد، لمدة 10 ساعات. بتدفع في آخر اليوم، والإلغاء مجاني لحد 24 ساعة قبلها."
+          ],
+          [
+            "p",
+            "تذاكر الدخول والغدا والمركب لوحدهم. ولو عاوز يوم أطول عشان الغروب، بنتفق عليه قبل ما نتحرك. السواق بيوصلك ويستناك في كل محطة. ولو عاوز مرشد سياحي مرخّص، قول لنا وقت الحجز."
+          ],
+          [
+            "link",
+            "كل الأسعار",
+            "/ar/prices/"
+          ],
+          [
+            "h2",
+            "تروح إمتى وتاخد معاك إيه"
+          ],
+          [
+            "list",
+            [
+              "من أكتوبر لأبريل الجو مريح. في الصيف حرارة الصحراء دي بعد الضهر ممكن تعدي 45 درجة.",
+              "ميّه وكاب وكريم شمس. واشتري الميّه قبل ما تسيب القرية.",
+              "جزمة مقفولة عشان الرمل، وجاكيت في الشتا: الجو بيبرد أول ما الشمس تغيب.",
+              "كاش بالجنيه للورش والتذاكر.",
+              "نزّل الخريطة على موبايلك، الشبكة ضعيفة في الصحراء."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "الفيوم تبعد قد إيه عن القاهرة؟",
+                "حوالي 90 كم للواحة، يعني حوالي ساعتين بالعربية لقرية تونس. ووادي الحيتان حوالي 150 كم من القاهرة، يعني حوالي 3 ساعات."
+              ],
+              [
+                "ينفع الفيوم والأهرامات في نفس اليوم؟",
+                "ينفع، بس هتجري في الاتنين. خلي للأهرامات صبح لوحدها."
+              ],
+              [
+                "لازم عربية دفع رباعي؟",
+                "لقرية تونس وبحيرة قارون لأ. لو هتدخل الصحراء المفتوحة آه، فقول لنا خطتك قبل ما تحجز."
+              ],
+              [
+                "معايا 3 أيام في القاهرة، أروح الفيوم؟",
+                "التلات أيام خليهم للقاهرة والجيزة وسقارة. الفيوم حلوة في اليوم الرابع أو الخامس."
+              ],
+              [
+                "ينفع أعمل فخار بإيدي في قرية تونس؟",
+                "أيوه، في كذا ورشة بتخلي الزوار يجربوا. اسأل على السعر الأول."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "القاهرة محتاجة كام يوم؟",
+            "/ar/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "رتب يوم الفيوم معانا على واتساب"
+          ]
+        ],
+        "en": [
+          [
+            "answer",
+            "Yes, you can see Fayoum in one day from Cairo. Go to Tunis village first, Wadi Al-Hitan at midday and Lake Qarun last, for the sunset. All of it takes about 12 hours. If you have 10, leave one stop out."
+          ],
+          [
+            "facts",
+            [
+              [
+                "From Cairo",
+                "About 90 km to the oasis, 150 km to Wadi Al-Hitan"
+              ],
+              [
+                "Time needed",
+                "10 to 12 hours"
+              ],
+              [
+                "Best months",
+                "October to April"
+              ],
+              [
+                "Car with driver",
+                "$150 per car"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/en-fayoum.mp4",
+            "/media/weekly/en-fayoum-poster.webp",
+            "Our Fayoum day in 49 seconds",
+            "Filmed on our own trip: Tunis village, the desert, Wadi Al-Hitan and Lake Qarun.",
+            49,
+            "en"
+          ],
+          [
+            "h2",
+            "The route, and why the order matters"
+          ],
+          [
+            "p",
+            "Fayoum is an oasis south-west of Cairo, and its sights are spread out. Tunis village sits above the lake. Wadi Al-Hitan is much further out, in the desert. Most lost time on this trip comes from driving the same road twice."
+          ],
+          [
+            "route",
+            [
+              "Cairo",
+              "Tunis Village",
+              "Wadi Al-Hitan",
+              "Lake Qarun",
+              "Nile",
+              "Fayoum route from Cairo: Tunis village, Wadi Al-Hitan, then Lake Qarun. A sketch, not to scale."
+            ]
+          ],
+          [
+            "p",
+            "So we go to the village while the morning is cool, cross to the desert next, and keep the lake for the way home. The light is best there in the last hour of the day."
+          ],
+          [
+            "h2",
+            "Tunis village: start with the potters"
+          ],
+          [
+            "p",
+            "Tunis looks nothing like Cairo. The houses are mud-brick, some with domes and dovecotes on the roof, and you can walk from one end to the other."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "A mud-brick house with dovecotes in Fayoum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "The pottery is younger than people expect. A Swiss potter, Evelyne Porret, moved here in the 1980s and opened a school for the village children after watching them play with the wet clay by the lake. Her students grew up and opened workshops of their own. Several of them let you sit at the wheel and try."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "Glazed pots and tagines"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "Clay cups and bowls outside a shop"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "Buy fragile pieces here, not at the airport, and ask for paper to wrap them. Leave them in the car while you visit the desert. The driver stays with it."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/bags.webp",
+                "Handmade bags on a stone wall"
+              ],
+              [
+                "/media/fayoum/baskets.webp",
+                "Palm-leaf baskets"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Into the desert: Wadi Al-Hitan"
+          ],
+          [
+            "p",
+            "After the village the fields stop and the sand begins. Wadi Al-Hitan means the valley of the whales. Around 40 million years ago this ground was the floor of a sea, and the animals that died in it are still lying here."
+          ],
+          [
+            "p",
+            "The big one is Basilosaurus. The largest skeleton found in the valley is up to 21 metres long. A marked sandy path takes you past about a dozen skeletons, left in the open where they were found."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "Flat-topped hills in the desert at Wadi Al-Hitan",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Two things to know. There is almost no shade. And the last stretch is a desert road, so tell us you want this stop when you book and we will send a car that suits it."
+          ],
+          [
+            "link",
+            "Wadi Al-Hitan in our guide: fossils, museum and tips",
+            "/en/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "The stop most people drive past"
+          ],
+          [
+            "p",
+            "On our last trip the picture everyone took was not at a ticket gate. It was on a rocky ridge with a strip of dark blue water below and sand on every side. Ask the driver for ten minutes at a viewpoint like this. It costs nothing, and it is where the size of the place makes sense."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "Water below the ridge, desert on every side",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "Lake Qarun, at the right hour"
+          ],
+          [
+            "p",
+            "Lake Qarun is salty, wide and quiet. Fishing boats are pulled up on the sand, and you can agree on a short boat ride with the owner. Settle the price before you step in."
+          ],
+          [
+            "p",
+            "In winter the sun goes down at about 5 pm. Arrive an hour before that. Then the drive back to Cairo starts in the dark, and you sleep in the car."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "A fishing boat on the lake shore"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "The last light over the water"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "A timetable you can copy"
+          ],
+          [
+            "times",
+            [
+              [
+                "07:00",
+                "Pick-up at your hotel in Cairo or Giza"
+              ],
+              [
+                "09:00",
+                "Tunis village: workshops, a walk, tea"
+              ],
+              [
+                "10:30",
+                "Drive to the desert"
+              ],
+              [
+                "12:00",
+                "Wadi Al-Hitan: the fossil path and the museum"
+              ],
+              [
+                "13:45",
+                "Lunch, then back towards the lake"
+              ],
+              [
+                "16:00",
+                "Lake Qarun and the sunset"
+              ],
+              [
+                "19:00",
+                "Back at your hotel"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "These are winter times and the driving is approximate. Friday is busier in the village."
+          ],
+          [
+            "h2",
+            "What to drop if you only have 10 hours"
+          ],
+          [
+            "list",
+            [
+              "You came for the whales: skip the sunset and leave the lake at 3 pm.",
+              "You are with small children: skip Wadi Al-Hitan. The village, the lake and a stop in the sand are enough for one day.",
+              "You came for the pottery: spend the whole morning in Tunis, eat there, and finish at the lake."
+            ]
+          ],
+          [
+            "h2",
+            "What the day costs"
+          ],
+          [
+            "p",
+            "Our Fayoum day is $150 per car, not per person, for 10 hours. You pay at the end of the day, and you can cancel free of charge up to 24 hours before."
+          ],
+          [
+            "p",
+            "Entry tickets, lunch and any boat ride are separate. A longer day, for the sunset at the lake, is agreed before we leave. Our driver takes you and waits at each stop. If you also want a licensed guide, ask us when you book."
+          ],
+          [
+            "link",
+            "All our prices",
+            "/en/prices/"
+          ],
+          [
+            "h2",
+            "When to go and what to bring"
+          ],
+          [
+            "list",
+            [
+              "October to April is comfortable. Summer afternoons in this desert can pass 45°C.",
+              "Water, a hat and sunscreen. Buy the water before you leave the village.",
+              "Closed shoes for the sand, and a jacket in winter: it gets cold as soon as the sun is down.",
+              "Some cash in Egyptian pounds for the potters and the tickets.",
+              "Download your map. The signal is weak in the desert."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "How far is Fayoum from Cairo?",
+                "About 90 km to the oasis, usually around two hours by car to Tunis village. Wadi Al-Hitan is about 150 km from Cairo, around three hours."
+              ],
+              [
+                "Can I see Fayoum and the Pyramids on the same day?",
+                "You can, but both suffer. Give the Pyramids their own morning."
+              ],
+              [
+                "Do I need a 4x4 for Fayoum?",
+                "Not for Tunis village and Lake Qarun. For the open desert, yes, so tell us your plan before you book."
+              ],
+              [
+                "Is Fayoum worth it if I have three days in Cairo?",
+                "With three days, use them for Cairo, Giza and Saqqara. Fayoum is a good fourth or fifth day."
+              ],
+              [
+                "Can I try making pottery in Tunis village?",
+                "Yes. Several workshops let visitors try the wheel. Ask for the price first."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "How many days do you need in Cairo?",
+            "/en/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "Plan your Fayoum day on WhatsApp"
+          ]
+        ],
+        "fr": [
+          [
+            "answer",
+            "Oui, le Fayoum se visite en une journée depuis Le Caire. Commencez par le village de Tunis, allez à Wadi Al-Hitan vers midi et gardez le lac Qaroun pour le coucher du soleil. Comptez environ 12 heures. Si vous n'en avez que 10, supprimez une étape."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Depuis Le Caire",
+                "Environ 90 km jusqu'à l'oasis, 150 km jusqu'à Wadi Al-Hitan"
+              ],
+              [
+                "Durée",
+                "10 à 12 heures"
+              ],
+              [
+                "Meilleurs mois",
+                "D'octobre à avril"
+              ],
+              [
+                "Voiture avec chauffeur",
+                "150 $ par voiture"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/en-fayoum.mp4",
+            "/media/weekly/en-fayoum-poster.webp",
+            "Notre journée au Fayoum en 49 secondes",
+            "Filmé pendant notre propre voyage (vidéo en anglais).",
+            49,
+            "en"
+          ],
+          [
+            "h2",
+            "Le trajet, et pourquoi l'ordre compte"
+          ],
+          [
+            "p",
+            "Le Fayoum est une oasis au sud-ouest du Caire, et ses sites sont dispersés. Le village de Tunis domine le lac. Wadi Al-Hitan est bien plus loin, dans le désert. On perd surtout du temps quand on fait deux fois la même route."
+          ],
+          [
+            "route",
+            [
+              "Le Caire",
+              "Village de Tunis",
+              "Wadi Al-Hitan",
+              "Lac Qaroun",
+              "Nil",
+              "Le trajet depuis Le Caire : village de Tunis, Wadi Al-Hitan, puis lac Qaroun. Croquis, pas à l'échelle."
+            ]
+          ],
+          [
+            "p",
+            "Nous allons donc au village le matin, à la fraîche, puis au désert, et nous gardons le lac pour le retour. La lumière y est la plus belle pendant la dernière heure du jour."
+          ],
+          [
+            "h2",
+            "Le village de Tunis : commencez par les potiers"
+          ],
+          [
+            "p",
+            "Tunis ne ressemble pas au Caire. Les maisons sont en brique crue, certaines avec des coupoles et des pigeonniers sur le toit, et tout se parcourt à pied."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "Une maison en brique crue avec des pigeonniers, au Fayoum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "La poterie y est plus récente qu'on ne le croit. Une potière suisse, Evelyne Porret, s'est installée ici dans les années 1980. Elle a ouvert une école pour les enfants du village après les avoir vus jouer avec l'argile au bord du lac. Ses élèves ont grandi et ouvert leurs propres ateliers. Plusieurs vous laissent essayer le tour."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "Pots et tajines émaillés"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "Tasses et bols en argile devant une boutique"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "Achetez les pièces fragiles ici et non à l'aéroport, et demandez du papier pour les emballer. Laissez-les dans la voiture pendant la visite du désert : le chauffeur reste à côté."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/bags.webp",
+                "Sacs faits main sur un mur de pierre"
+              ],
+              [
+                "/media/fayoum/baskets.webp",
+                "Paniers en feuilles de palmier"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Dans le désert : Wadi Al-Hitan"
+          ],
+          [
+            "p",
+            "Après le village, les champs s'arrêtent et le sable commence. Wadi Al-Hitan veut dire la vallée des baleines. Il y a environ 40 millions d'années, ce sol était le fond d'une mer, et les animaux qui y sont morts sont toujours là."
+          ],
+          [
+            "p",
+            "Le plus grand s'appelle Basilosaurus. Le plus long squelette trouvé dans la vallée atteint 21 mètres. Un sentier de sable balisé passe devant une douzaine de squelettes, laissés à l'air libre là où on les a trouvés."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "Collines tabulaires dans le désert, à Wadi Al-Hitan",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Deux choses à savoir. Il n'y a presque pas d'ombre. Et la fin de la route est désertique : dites-nous à la réservation que vous voulez cet arrêt, et nous enverrons une voiture adaptée."
+          ],
+          [
+            "link",
+            "Wadi Al-Hitan dans notre guide : fossiles, musée et conseils",
+            "/fr/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "L'arrêt que beaucoup de gens manquent"
+          ],
+          [
+            "p",
+            "Lors de notre dernier voyage, la photo que tout le monde a prise n'était pas devant un guichet. C'était sur une crête rocheuse, avec une bande d'eau bleu foncé en dessous et du sable de tous les côtés. Demandez dix minutes au chauffeur dans un endroit comme celui-là. C'est gratuit, et on y comprend la taille du lieu."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "L'eau sous la crête, le désert tout autour",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "Le lac Qaroun, à la bonne heure"
+          ],
+          [
+            "p",
+            "Le lac Qaroun est salé, large et calme. Des barques de pêche sont tirées sur le sable, et vous pouvez convenir d'un petit tour avec un batelier. Fixez le prix avant de monter."
+          ],
+          [
+            "p",
+            "En hiver, le soleil se couche vers 17 h. Arrivez une heure avant. Le retour au Caire se fait ensuite de nuit, et vous pouvez dormir dans la voiture."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "Une barque de pêche au bord du lac"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "La dernière lumière sur l'eau"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Un horaire à copier"
+          ],
+          [
+            "times",
+            [
+              [
+                "7 h 00",
+                "Départ de votre hôtel au Caire ou à Gizeh"
+              ],
+              [
+                "9 h 00",
+                "Village de Tunis : ateliers, promenade, thé"
+              ],
+              [
+                "10 h 30",
+                "Route vers le désert"
+              ],
+              [
+                "12 h 00",
+                "Wadi Al-Hitan : le sentier des fossiles et le musée"
+              ],
+              [
+                "13 h 45",
+                "Déjeuner, puis retour vers le lac"
+              ],
+              [
+                "16 h 00",
+                "Lac Qaroun et coucher du soleil"
+              ],
+              [
+                "19 h 00",
+                "De retour à votre hôtel"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Ce sont des horaires d'hiver et les temps de route sont approximatifs. Le village est plus fréquenté le vendredi."
+          ],
+          [
+            "h2",
+            "Que supprimer si vous n'avez que 10 heures"
+          ],
+          [
+            "list",
+            [
+              "Vous venez pour les baleines : renoncez au coucher du soleil et quittez le lac à 15 h.",
+              "Vous voyagez avec de jeunes enfants : renoncez à Wadi Al-Hitan. Le village, le lac et un arrêt dans le sable suffisent.",
+              "Vous venez pour la poterie : passez toute la matinée à Tunis, déjeunez sur place et finissez au lac."
+            ]
+          ],
+          [
+            "h2",
+            "Combien coûte la journée"
+          ],
+          [
+            "p",
+            "Notre journée au Fayoum coûte 150 $ par voiture, et non par personne, pour 10 heures. Vous payez à la fin de la journée, et l'annulation est gratuite jusqu'à 24 heures avant."
+          ],
+          [
+            "p",
+            "Les billets d'entrée, le déjeuner et la barque sont en plus. Une journée plus longue, pour le coucher du soleil, se convient avant le départ. Le chauffeur vous conduit et vous attend à chaque arrêt. Si vous voulez aussi un guide agréé, demandez-le à la réservation."
+          ],
+          [
+            "link",
+            "Tous nos tarifs",
+            "/fr/prices/"
+          ],
+          [
+            "h2",
+            "Quand partir et quoi emporter"
+          ],
+          [
+            "list",
+            [
+              "D'octobre à avril, il fait bon. En été, l'après-midi dans ce désert peut dépasser 45 °C.",
+              "De l'eau, un chapeau et de la crème solaire. Achetez l'eau avant de quitter le village.",
+              "Des chaussures fermées pour le sable, et une veste en hiver : il fait froid dès que le soleil est couché.",
+              "Un peu d'argent liquide en livres égyptiennes pour les potiers et les billets.",
+              "Téléchargez votre carte. Le réseau est faible dans le désert."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "Quelle est la distance entre Le Caire et le Fayoum ?",
+                "Environ 90 km jusqu'à l'oasis, soit à peu près deux heures de voiture jusqu'au village de Tunis. Wadi Al-Hitan est à environ 150 km du Caire, soit trois heures."
+              ],
+              [
+                "Peut-on voir le Fayoum et les pyramides le même jour ?",
+                "C'est possible, mais vous courrez partout. Réservez une matinée aux pyramides."
+              ],
+              [
+                "Faut-il un 4x4 pour le Fayoum ?",
+                "Pas pour le village de Tunis ni pour le lac Qaroun. Pour le désert ouvert, oui : dites-nous votre programme avant de réserver."
+              ],
+              [
+                "Le Fayoum vaut-il le coup avec trois jours au Caire ?",
+                "Avec trois jours, restez sur Le Caire, Gizeh et Saqqarah. Le Fayoum convient bien à un quatrième ou cinquième jour."
+              ],
+              [
+                "Peut-on essayer la poterie à Tunis ?",
+                "Oui. Plusieurs ateliers laissent les visiteurs essayer le tour. Demandez d'abord le prix."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "Combien de jours faut-il au Caire ?",
+            "/fr/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "Organisez votre journée au Fayoum sur WhatsApp"
+          ]
+        ],
+        "de": [
+          [
+            "answer",
+            "Ja, Fayum geht an einem Tag ab Kairo. Fahren Sie zuerst ins Dorf Tunis, mittags nach Wadi al-Hitan und zuletzt an den Qarun-See, zum Sonnenuntergang. Alles zusammen dauert etwa 12 Stunden. Mit 10 Stunden lassen Sie einen Stopp weg."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Ab Kairo",
+                "Etwa 90 km bis zur Oase, 150 km bis Wadi al-Hitan"
+              ],
+              [
+                "Zeitbedarf",
+                "10 bis 12 Stunden"
+              ],
+              [
+                "Beste Monate",
+                "Oktober bis April"
+              ],
+              [
+                "Auto mit Fahrer",
+                "150 $ pro Auto"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/en-fayoum.mp4",
+            "/media/weekly/en-fayoum-poster.webp",
+            "Unser Tag in Fayum in 49 Sekunden",
+            "Gefilmt auf unserer eigenen Fahrt (Video auf Englisch).",
+            49,
+            "en"
+          ],
+          [
+            "h2",
+            "Die Route und warum die Reihenfolge zählt"
+          ],
+          [
+            "p",
+            "Fayum ist eine Oase südwestlich von Kairo, und die Orte liegen weit auseinander. Das Dorf Tunis liegt oberhalb des Sees. Wadi al-Hitan liegt viel weiter draußen in der Wüste. Die meiste Zeit verliert man, wenn man dieselbe Straße zweimal fährt."
+          ],
+          [
+            "route",
+            [
+              "Kairo",
+              "Dorf Tunis",
+              "Wadi al-Hitan",
+              "Qarun-See",
+              "Nil",
+              "Die Route ab Kairo: Dorf Tunis, Wadi al-Hitan, dann Qarun-See. Skizze, nicht maßstabsgetreu."
+            ]
+          ],
+          [
+            "p",
+            "Deshalb fahren wir morgens ins Dorf, solange es kühl ist, danach in die Wüste, und heben uns den See für den Rückweg auf. Das Licht ist dort in der letzten Stunde des Tages am schönsten."
+          ],
+          [
+            "h2",
+            "Dorf Tunis: Beginnen Sie bei den Töpfern"
+          ],
+          [
+            "p",
+            "Tunis sieht ganz anders aus als Kairo. Die Häuser sind aus Lehmziegeln, manche mit Kuppeln und Taubenschlägen auf dem Dach, und Sie können alles zu Fuß ablaufen."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "Ein Lehmhaus mit Taubenschlägen in Fayum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Die Töpferei ist jünger, als viele denken. Die Schweizer Töpferin Evelyne Porret zog in den 1980er Jahren hierher. Sie sah die Kinder am See mit dem nassen Lehm spielen und eröffnete für sie eine Schule. Ihre Schüler wurden erwachsen und gründeten eigene Werkstätten. In einigen dürfen Sie selbst an die Drehscheibe."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "Glasierte Töpfe und Tajines"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "Tonbecher und Schalen vor einem Laden"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "Kaufen Sie zerbrechliche Stücke hier und nicht am Flughafen, und lassen Sie sie in Papier wickeln. Während Sie in der Wüste sind, bleiben sie im Auto. Der Fahrer bleibt dabei."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/bags.webp",
+                "Handgemachte Taschen an einer Steinwand"
+              ],
+              [
+                "/media/fayoum/baskets.webp",
+                "Körbe aus Palmblättern"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "In die Wüste: Wadi al-Hitan"
+          ],
+          [
+            "p",
+            "Hinter dem Dorf hören die Felder auf und der Sand beginnt. Wadi al-Hitan heißt Tal der Wale. Vor rund 40 Millionen Jahren war dieser Boden Meeresgrund, und die Tiere, die dort starben, liegen noch immer hier."
+          ],
+          [
+            "p",
+            "Das größte heißt Basilosaurus. Das längste Skelett im Tal misst bis zu 21 Meter. Ein markierter Sandweg führt an etwa einem Dutzend Skeletten vorbei, die unter freiem Himmel am Fundort liegen."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "Tafelberge in der Wüste bei Wadi al-Hitan",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Zwei Dinge sollten Sie wissen. Es gibt kaum Schatten. Und das letzte Stück ist eine Wüstenstraße: Sagen Sie uns bei der Buchung, dass Sie dorthin möchten, dann schicken wir ein passendes Auto."
+          ],
+          [
+            "link",
+            "Wadi al-Hitan in unserem Reiseführer: Fossilien, Museum, Tipps",
+            "/de/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "Der Stopp, an dem viele vorbeifahren"
+          ],
+          [
+            "p",
+            "Auf unserer letzten Fahrt entstand das Foto, das alle machten, nicht an einem Ticketschalter. Es war auf einem Felsrücken, unten ein Streifen dunkelblaues Wasser und Sand auf allen Seiten. Bitten Sie den Fahrer an so einer Stelle um zehn Minuten. Das kostet nichts, und Sie verstehen, wie groß die Gegend ist."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "Wasser unter dem Felsrücken, Wüste ringsum",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "Der Qarun-See zur richtigen Stunde"
+          ],
+          [
+            "p",
+            "Der Qarun-See ist salzig, weit und ruhig. Fischerboote liegen auf dem Sand, und Sie können mit einem Bootsbesitzer eine kurze Fahrt vereinbaren. Klären Sie den Preis, bevor Sie einsteigen."
+          ],
+          [
+            "p",
+            "Im Winter geht die Sonne gegen 17 Uhr unter. Seien Sie eine Stunde vorher da. Die Rückfahrt nach Kairo ist dann im Dunkeln, und Sie können im Auto schlafen."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "Ein Fischerboot am Seeufer"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "Das letzte Licht über dem Wasser"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Ein Zeitplan zum Übernehmen"
+          ],
+          [
+            "times",
+            [
+              [
+                "7:00",
+                "Abholung am Hotel in Kairo oder Gizeh"
+              ],
+              [
+                "9:00",
+                "Dorf Tunis: Werkstätten, Spaziergang, Tee"
+              ],
+              [
+                "10:30",
+                "Fahrt in die Wüste"
+              ],
+              [
+                "12:00",
+                "Wadi al-Hitan: Fossilienpfad und Museum"
+              ],
+              [
+                "13:45",
+                "Mittagessen, dann zurück Richtung See"
+              ],
+              [
+                "16:00",
+                "Qarun-See und Sonnenuntergang"
+              ],
+              [
+                "19:00",
+                "Zurück am Hotel"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Das sind Winterzeiten, die Fahrzeiten sind ungefähr. Freitags ist im Dorf mehr los."
+          ],
+          [
+            "h2",
+            "Was Sie bei 10 Stunden weglassen"
+          ],
+          [
+            "list",
+            [
+              "Sie kommen wegen der Wale: Lassen Sie den Sonnenuntergang aus und verlassen Sie den See um 15 Uhr.",
+              "Sie reisen mit kleinen Kindern: Lassen Sie Wadi al-Hitan aus. Dorf, See und ein Stopp im Sand reichen für einen Tag.",
+              "Sie kommen wegen der Töpferei: Bleiben Sie den ganzen Vormittag in Tunis, essen Sie dort und enden Sie am See."
+            ]
+          ],
+          [
+            "h2",
+            "Was der Tag kostet"
+          ],
+          [
+            "p",
+            "Unser Tag in Fayum kostet 150 $ pro Auto, nicht pro Person, für 10 Stunden. Sie zahlen am Ende des Tages und können bis 24 Stunden vorher kostenlos stornieren."
+          ],
+          [
+            "p",
+            "Eintritt, Mittagessen und eine Bootsfahrt kommen dazu. Einen längeren Tag mit Sonnenuntergang vereinbaren wir vor der Abfahrt. Der Fahrer bringt Sie hin und wartet an jedem Stopp. Wenn Sie zusätzlich einen lizenzierten Guide möchten, fragen Sie bei der Buchung."
+          ],
+          [
+            "link",
+            "Alle Preise",
+            "/de/prices/"
+          ],
+          [
+            "h2",
+            "Wann Sie fahren und was Sie mitnehmen"
+          ],
+          [
+            "list",
+            [
+              "Von Oktober bis April ist es angenehm. Im Sommer kann es in dieser Wüste nachmittags über 45 °C heiß werden.",
+              "Wasser, Kopfbedeckung und Sonnencreme. Kaufen Sie das Wasser, bevor Sie das Dorf verlassen.",
+              "Geschlossene Schuhe für den Sand und im Winter eine Jacke: Nach Sonnenuntergang wird es sofort kalt.",
+              "Etwas Bargeld in ägyptischen Pfund für die Töpfer und die Tickets.",
+              "Laden Sie Ihre Karte herunter. In der Wüste ist das Netz schwach."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "Wie weit ist Fayum von Kairo entfernt?",
+                "Etwa 90 km bis zur Oase, rund zwei Stunden mit dem Auto bis zum Dorf Tunis. Wadi al-Hitan liegt etwa 150 km von Kairo, rund drei Stunden."
+              ],
+              [
+                "Kann ich Fayum und die Pyramiden am selben Tag sehen?",
+                "Möglich ist es, aber beides kommt zu kurz. Geben Sie den Pyramiden einen eigenen Vormittag."
+              ],
+              [
+                "Brauche ich für Fayum einen Geländewagen?",
+                "Für das Dorf Tunis und den Qarun-See nicht. Für die offene Wüste schon. Nennen Sie uns Ihren Plan vor der Buchung."
+              ],
+              [
+                "Lohnt sich Fayum, wenn ich drei Tage in Kairo habe?",
+                "Drei Tage brauchen Sie für Kairo, Gizeh und Sakkara. Fayum passt gut an einen vierten oder fünften Tag."
+              ],
+              [
+                "Kann ich in Tunis selbst töpfern?",
+                "Ja. In mehreren Werkstätten dürfen Besucher an die Drehscheibe. Fragen Sie vorher nach dem Preis."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "Wie viele Tage braucht man in Kairo?",
+            "/de/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "Planen Sie Ihren Tag in Fayum per WhatsApp"
+          ]
+        ],
+        "it": [
+          [
+            "answer",
+            "Sì, il Fayyum si visita in un giorno dal Cairo. Andate prima al villaggio di Tunis, a mezzogiorno a Wadi Al-Hitan e per ultimo al lago Qarun, per il tramonto. In tutto servono circa 12 ore. Se ne avete 10, togliete una tappa."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Dal Cairo",
+                "Circa 90 km fino all'oasi, 150 km fino a Wadi Al-Hitan"
+              ],
+              [
+                "Tempo necessario",
+                "Da 10 a 12 ore"
+              ],
+              [
+                "Mesi migliori",
+                "Da ottobre ad aprile"
+              ],
+              [
+                "Auto con autista",
+                "150 $ per auto"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/en-fayoum.mp4",
+            "/media/weekly/en-fayoum-poster.webp",
+            "La nostra giornata nel Fayyum in 49 secondi",
+            "Girato durante il nostro viaggio (video in inglese).",
+            49,
+            "en"
+          ],
+          [
+            "h2",
+            "Il percorso, e perché l'ordine conta"
+          ],
+          [
+            "p",
+            "Il Fayyum è un'oasi a sud-ovest del Cairo, e i suoi luoghi sono lontani tra loro. Il villaggio di Tunis sta sopra il lago. Wadi Al-Hitan è molto più in là, nel deserto. Si perde tempo soprattutto quando si fa due volte la stessa strada."
+          ],
+          [
+            "route",
+            [
+              "Il Cairo",
+              "Villaggio di Tunis",
+              "Wadi Al-Hitan",
+              "Lago Qarun",
+              "Nilo",
+              "Il percorso dal Cairo: villaggio di Tunis, Wadi Al-Hitan, poi lago Qarun. Schizzo non in scala."
+            ]
+          ],
+          [
+            "p",
+            "Per questo andiamo al villaggio al mattino, con il fresco, poi nel deserto, e teniamo il lago per il ritorno. Lì la luce migliore è nell'ultima ora del giorno."
+          ],
+          [
+            "h2",
+            "Il villaggio di Tunis: iniziate dai vasai"
+          ],
+          [
+            "p",
+            "Tunis non somiglia affatto al Cairo. Le case sono di mattoni crudi, alcune con cupole e piccionaie sul tetto, e si gira tutto a piedi."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "Una casa di mattoni crudi con piccionaie, nel Fayyum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "La ceramica qui è più giovane di quanto si pensi. Una ceramista svizzera, Evelyne Porret, si trasferì nel villaggio negli anni Ottanta. Vide i bambini giocare con l'argilla vicino al lago e aprì una scuola per loro. I suoi allievi sono cresciuti e hanno aperto laboratori propri. In alcuni potete provare il tornio."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "Pentole e tajine smaltate"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "Tazze e ciotole d'argilla davanti a un negozio"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "Comprate qui i pezzi fragili, non in aeroporto, e chiedete della carta per avvolgerli. Lasciateli in auto mentre visitate il deserto: l'autista resta lì."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/bags.webp",
+                "Borse fatte a mano su un muro di pietra"
+              ],
+              [
+                "/media/fayoum/baskets.webp",
+                "Cesti di foglie di palma"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Nel deserto: Wadi Al-Hitan"
+          ],
+          [
+            "p",
+            "Dopo il villaggio finiscono i campi e comincia la sabbia. Wadi Al-Hitan significa valle delle balene. Circa 40 milioni di anni fa questo terreno era il fondo di un mare, e gli animali che vi morirono sono ancora qui."
+          ],
+          [
+            "p",
+            "Il più grande si chiama Basilosaurus. Lo scheletro più lungo trovato nella valle arriva a 21 metri. Un sentiero di sabbia segnato passa accanto a una dozzina di scheletri, lasciati all'aperto dove sono stati trovati."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "Colline dalla cima piatta nel deserto, a Wadi Al-Hitan",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Due cose da sapere. Non c'è quasi ombra. E l'ultimo tratto è una strada nel deserto: diteci alla prenotazione che volete questa tappa e manderemo un'auto adatta."
+          ],
+          [
+            "link",
+            "Wadi Al-Hitan nella nostra guida: fossili, museo e consigli",
+            "/it/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "La sosta che molti saltano"
+          ],
+          [
+            "p",
+            "Nel nostro ultimo viaggio la foto che tutti hanno scattato non era davanti a una biglietteria. Era su una cresta rocciosa, con una striscia d'acqua blu scuro sotto e sabbia da ogni lato. Chiedete all'autista dieci minuti in un punto così. Non costa niente, e lì si capisce quanto è grande il posto."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "L'acqua sotto la cresta, il deserto tutto intorno",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "Il lago Qarun, all'ora giusta"
+          ],
+          [
+            "p",
+            "Il lago Qarun è salato, largo e tranquillo. Le barche da pesca sono tirate sulla sabbia, e potete accordarvi con un barcaiolo per un giro breve. Fissate il prezzo prima di salire."
+          ],
+          [
+            "p",
+            "In inverno il sole tramonta verso le 17. Arrivate un'ora prima. Il ritorno al Cairo è con il buio, e potete dormire in auto."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "Una barca da pesca sulla riva del lago"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "L'ultima luce sull'acqua"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Un orario da copiare"
+          ],
+          [
+            "times",
+            [
+              [
+                "7:00",
+                "Partenza dal vostro hotel al Cairo o a Giza"
+              ],
+              [
+                "9:00",
+                "Villaggio di Tunis: laboratori, passeggiata, tè"
+              ],
+              [
+                "10:30",
+                "In auto verso il deserto"
+              ],
+              [
+                "12:00",
+                "Wadi Al-Hitan: il sentiero dei fossili e il museo"
+              ],
+              [
+                "13:45",
+                "Pranzo, poi verso il lago"
+              ],
+              [
+                "16:00",
+                "Lago Qarun e tramonto"
+              ],
+              [
+                "19:00",
+                "Di nuovo in hotel"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Sono orari invernali e i tempi di guida sono approssimativi. Il venerdì il villaggio è più affollato."
+          ],
+          [
+            "h2",
+            "Che cosa togliere se avete solo 10 ore"
+          ],
+          [
+            "list",
+            [
+              "Venite per le balene: rinunciate al tramonto e lasciate il lago alle 15.",
+              "Viaggiate con bambini piccoli: rinunciate a Wadi Al-Hitan. Il villaggio, il lago e una sosta sulla sabbia bastano per un giorno.",
+              "Venite per la ceramica: passate tutta la mattina a Tunis, pranzate lì e finite al lago."
+            ]
+          ],
+          [
+            "h2",
+            "Quanto costa la giornata"
+          ],
+          [
+            "p",
+            "La nostra giornata nel Fayyum costa 150 $ per auto, non a persona, per 10 ore. Pagate a fine giornata e potete cancellare gratis fino a 24 ore prima."
+          ],
+          [
+            "p",
+            "Biglietti, pranzo e giro in barca sono a parte. Una giornata più lunga, per il tramonto, si concorda prima di partire. L'autista vi accompagna e vi aspetta a ogni tappa. Se volete anche una guida abilitata, chiedetela alla prenotazione."
+          ],
+          [
+            "link",
+            "Tutti i prezzi",
+            "/it/prices/"
+          ],
+          [
+            "h2",
+            "Quando andare e che cosa portare"
+          ],
+          [
+            "list",
+            [
+              "Da ottobre ad aprile si sta bene. D'estate, di pomeriggio, questo deserto può superare i 45 °C.",
+              "Acqua, cappello e crema solare. Comprate l'acqua prima di lasciare il villaggio.",
+              "Scarpe chiuse per la sabbia, e una giacca in inverno: appena cala il sole fa freddo.",
+              "Un po' di contanti in sterline egiziane per i vasai e i biglietti.",
+              "Scaricate la mappa. Nel deserto il segnale è debole."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "Quanto dista il Fayyum dal Cairo?",
+                "Circa 90 km fino all'oasi, più o meno due ore di auto fino al villaggio di Tunis. Wadi Al-Hitan è a circa 150 km dal Cairo, circa tre ore."
+              ],
+              [
+                "Posso vedere il Fayyum e le piramidi nello stesso giorno?",
+                "Si può, ma correrete dappertutto. Date alle piramidi una mattina tutta loro."
+              ],
+              [
+                "Serve un 4x4 per il Fayyum?",
+                "Non per il villaggio di Tunis e il lago Qarun. Per il deserto aperto sì: diteci il vostro programma prima di prenotare."
+              ],
+              [
+                "Vale la pena se ho tre giorni al Cairo?",
+                "Con tre giorni restate su Cairo, Giza e Saqqara. Il Fayyum va bene come quarto o quinto giorno."
+              ],
+              [
+                "Posso provare a fare ceramica a Tunis?",
+                "Sì. Diversi laboratori fanno provare il tornio ai visitatori. Chiedete prima il prezzo."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "Quanti giorni servono al Cairo?",
+            "/it/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "Organizzate la giornata nel Fayyum su WhatsApp"
+          ]
+        ]
+      }
+    },
+    {
       "slug": "tipping-in-egypt",
       "draft": false,
       "date": "2026-12-28",
@@ -1425,6 +2940,11 @@
             "ضيف المتحف القومي للحضارة المصرية، وفيه المومياوات الملكية، وسهرة على النيل. أو رحلة يوم لإسكندرية، حوالي 220 كم من القاهرة، يعني حوالي 3 ساعات في كل اتجاه. والفيوم ووادي الحيتان يوم كامل تاني."
           ],
           [
+            "link",
+            "رحلة الفيوم من القاهرة في يوم واحد: فخار، وعضم حيتان، وغروب على البحيرة",
+            "/ar/blog/fayoum-day-trip-from-cairo/"
+          ],
+          [
             "table",
             [
               "الأيام",
@@ -1567,6 +3087,11 @@
           [
             "p",
             "Add the National Museum of Egyptian Civilization, where the royal mummies are, and an evening on the Nile. Or take a day trip to Alexandria, about 220 km from Cairo, around three hours each way. Fayoum and Wadi El Hitan, the valley of the whales, is another full day."
+          ],
+          [
+            "link",
+            "Fayoum day trip from Cairo: potters, whale bones and a lake at sunset",
+            "/en/blog/fayoum-day-trip-from-cairo/"
           ],
           [
             "table",
@@ -1713,6 +3238,11 @@
             "Ajoutez le Musée national de la civilisation égyptienne, où sont les momies royales, et une soirée sur le Nil. Ou une excursion à Alexandrie, à environ 220 km, soit trois heures de route dans chaque sens. Le Fayoum et le Wadi El Hitan, la vallée des baleines, font une autre journée complète."
           ],
           [
+            "link",
+            "Le Fayoum en un jour depuis Le Caire : potiers, baleines fossiles et coucher de soleil",
+            "/fr/blog/fayoum-day-trip-from-cairo/"
+          ],
+          [
             "table",
             [
               "Jours",
@@ -1855,6 +3385,11 @@
           [
             "p",
             "Ergänzen Sie das Nationalmuseum der ägyptischen Zivilisation mit den Königsmumien und einen Abend am Nil. Oder machen Sie einen Tagesausflug nach Alexandria, etwa 220 km von Kairo, rund drei Stunden pro Richtung. Fayum und Wadi El Hitan, das Tal der Wale, füllen einen weiteren Tag."
+          ],
+          [
+            "link",
+            "Fayum als Tagesausflug ab Kairo: Töpfer, Walknochen und Sonnenuntergang am See",
+            "/de/blog/fayoum-day-trip-from-cairo/"
           ],
           [
             "table",
@@ -2001,6 +3536,11 @@
             "Aggiungete il Museo nazionale della civiltà egizia, dove si trovano le mummie reali, e una serata sul Nilo. Oppure una gita ad Alessandria, a circa 220 km dal Cairo, circa tre ore per tratta. Il Fayoum e Wadi El Hitan, la valle delle balene, sono un'altra giornata intera."
           ],
           [
+            "link",
+            "Il Fayyum in un giorno dal Cairo: vasai, ossa di balena e tramonto sul lago",
+            "/it/blog/fayoum-day-trip-from-cairo/"
+          ],
+          [
             "table",
             [
               "Giorni",
@@ -2059,7 +3599,8 @@
             "Organizza i tuoi giorni al Cairo con noi su WhatsApp"
           ]
         ]
-      }
+      },
+      "updated": "2026-12-22"
     },
     {
       "slug": "uber-in-cairo",
