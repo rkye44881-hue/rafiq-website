@@ -748,7 +748,7 @@ const HERO_PRICE = { ar: "من 80$ · 10 ساعات أو 120 كم · السعر 
     places: Object.fromEntries(Object.entries(c.places).map(([k, list]) => [k, list.filter(p => p.visible).map(p => { const pg = ppPageFor(c, p); return { n: pg ? pg[lang].name : ar ? p.name_ar : p.name_en, a: ar ? "" : p.name_ar, area: pg ? pg[lang].area : ar ? p.area_ar : p.area_en, g: p.governorate, t: p.type || "", img: p.image || "", u: placeUrl(lang, c, p) }; })])),
     pages: guidePagesNotInPlaces(lang, c),
     whereU: heroWhereUrls(lang),
-    tours: c.tours.filter(t => t.visible).map(t => ({ u: heroTourUrl(lang, t.id), n: t["title_" + lang], d: t["desc_" + lang], h: t.hours, price: t.price || "", city: (X.cities.find(x => x.id === t.city) || {}).name || "", img: t.image || "" }))
+    tours: c.tours.filter(t => t.visible).map(t => ({ u: heroTourUrl(lang, t.id), n: t["title_" + lang], d: t["desc_" + lang], h: t.hours, ...(t.flat ? { w: { ar: "السفرية كلها، من غير حد ساعات", en: "Whole trip, no hour limit", fr: "Tout le trajet, sans limite d'heures", de: "Ganze Fahrt, ohne Stundenlimit", it: "Tutto il viaggio, senza limite di ore" }[lang] } : {}), price: t.price || "", city: (X.cities.find(x => x.id === t.city) || {}).name || "", img: t.image || "" }))
   };
 
   const base = (set.site_url || "").replace(/\/$/, "");
