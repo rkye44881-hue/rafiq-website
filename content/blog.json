@@ -50,7 +50,7 @@
         "ar": [
           [
             "answer",
-            "أيوه، تقدر تشوف الفيوم في يوم واحد من القاهرة. اوصل قرية تونس، واركب من هناك جيب 4×4، وابدأ بوادي الحيتان، وبعده الشلالات والبحيرة المسحورة، وارجع القرية على الغروب. اليوم ده حوالي 14 ساعة. لو معاك 10 ساعات، شوف القرية والشلالات والبحيرة من غير الحيتان."
+            "أيوه، تقدر تشوف الفيوم في يوم واحد من القاهرة. اوصل قرية تونس، واركب من هناك جيب 4×4، وابدأ بوادي الحيتان، وبعده الشلالات والبحيرة المسحورة، وارجع القرية على الغروب. اليوم ده حوالي 12 ساعة. لو معاك 10 ساعات، شوف القرية والشلالات والبحيرة من غير الحيتان."
           ],
           [
             "facts",
@@ -61,11 +61,11 @@
               ],
               [
                 "الوقت",
-                "10 ساعات، أو 14 مع الصحراء"
+                "10 ساعات، أو 12 مع الصحراء"
               ],
               [
                 "جيب الصحراء",
-                "من 80 لـ 100 دولار للجيب"
+                "من 80 لـ 100 دولار للجيب، من 4 لـ 5 ساعات"
               ],
               [
                 "عربية بسواق من القاهرة",
@@ -166,7 +166,7 @@
           ],
           [
             "p",
-            "آخر حتة من الطريق مدق صحراوي، والضل في الممر تقريباً مفيش. عشان كده بنروح الصبح، ومع سواق محلي عارف السكة."
+            "آخر حتة من الطريق مدق صحراوي، والضل في الممر تقريباً مفيش. خد ميّه معاك. وسواق الجيب من أهل المكان وعارف السكة."
           ],
           [
             "link",
@@ -190,7 +190,7 @@
           ],
           [
             "p",
-            "مكان الفرجة قريب من موقف العربيات. وبعد الضهر الشمس بتبقى على الميّه. وده كمان أسهل مكان تقف فيه للغدا."
+            "مكان الفرجة قريب من موقف العربيات. وبعد الضهر الشمس بتبقى على الميّه."
           ],
           [
             "h2",
@@ -221,7 +221,7 @@
           ],
           [
             "p",
-            "في الشتا الشمس بتغيب حوالي الساعة 5. بعدها في وقت لورش الفخار، وفي سكة القاهرة نام إنت في العربية."
+            "في الشتا الشمس بتغيب حوالي الساعة 5. وإنت بترجع القرية قبلها بحوالي ساعة، فتلحق تتغدى وتلف على ورش الفخار. وفي سكة القاهرة نام إنت في العربية."
           ],
           [
             "duo",
@@ -244,28 +244,24 @@
             "times",
             [
               [
-                "6:00 ص",
+                "7:30 ص",
                 "نستلمك من فندقك في القاهرة أو الجيزة"
               ],
               [
-                "8:30 ص",
+                "10:00 ص",
                 "قرية تونس: فطار، وبعده تقابل الجيب"
               ],
               [
-                "9:15 ص",
+                "10:45 ص",
                 "على الصحراء"
               ],
               [
-                "10:45 ص",
+                "12:00 م",
                 "وادي الحيتان: ممر الحفريات والمتحف"
               ],
               [
-                "12:30 م",
-                "على وادي الريان"
-              ],
-              [
-                "1:30 م",
-                "الشلالات والغدا"
+                "2:00 م",
+                "شلالات وادي الريان"
               ],
               [
                 "2:45 م",
@@ -273,18 +269,18 @@
               ],
               [
                 "3:45 م",
-                "الرجوع لقرية تونس"
+                "قرية تونس: غدا متأخر وورش الفخار"
               ],
               [
                 "4:45 م",
-                "الغروب على بحيرة قارون، وبعده الفخار"
+                "الغروب على بحيرة قارون"
               ],
               [
-                "5:45 م",
+                "5:15 م",
                 "على القاهرة"
               ],
               [
-                "8:15 م",
+                "7:45 م",
                 "في فندقك"
               ]
             ]
@@ -315,7 +311,7 @@
           ],
           [
             "p",
-            "الجيب من 80 لـ 100 دولار للجيب كله، وبنتفق عليه قبل الرحلة. التذاكر والأكل والمركب والمشتريات مش داخلين في السعر، والساعات الزيادة ليوم الصحراء الكامل بنتفق عليها برضه. قول لنا إنتو كام واحد وعاوزين أنهي محطات، ونبعت لك سعر واحد شامل قبل ما تحجز. ولو عاوز مرشد سياحي مرخّص، قول لنا وقتها."
+            "جولة الجيب 4×4 بتبدأ من قرية تونس وبتاخد من 4 لـ 5 ساعات، وسعرها من 80 لـ 100 دولار للجيب كله، وبنتفق عليها قبل الرحلة. التذاكر والأكل والمركب والمشتريات مش داخلين في السعر، والساعات الزيادة ليوم الصحراء الكامل بنتفق عليها برضه. قول لنا إنتو كام واحد وعاوزين أنهي محطات، ونبعت لك سعر واحد شامل قبل ما تحجز. ولو عاوز مرشد سياحي مرخّص، قول لنا وقتها."
           ],
           [
             "table",
@@ -398,7 +394,7 @@
         "en": [
           [
             "answer",
-            "Yes, you can see Fayoum in one day from Cairo. Drive to Tunis village, change to a local 4x4, go to Wadi Al-Hitan first, then the waterfalls and the Magic Lake, and be back in the village for the sunset. That is a 14-hour day. In 10 hours you can do the village, the waterfalls and the lake, without the whales."
+            "Yes, you can see Fayoum in one day from Cairo. Drive to Tunis village, change to a local 4x4, go to Wadi Al-Hitan first, then the waterfalls and the Magic Lake, and be back in the village for the sunset. That is about 12 hours. In 10 hours you can do the village, the waterfalls and the lake, without the whales."
           ],
           [
             "facts",
@@ -409,11 +405,11 @@
               ],
               [
                 "Time needed",
-                "10 hours, or 14 with the desert"
+                "10 hours, or 12 with the desert"
               ],
               [
                 "Local 4x4",
-                "$80 to $100 per jeep"
+                "$80 to $100 per jeep, 4 to 5 hours"
               ],
               [
                 "Car with driver from Cairo",
@@ -514,7 +510,7 @@
           ],
           [
             "p",
-            "The last part of the road is a desert track, and there is almost no shade on the path. That is why we go in the morning, with a local driver who knows the way."
+            "The last part of the road is a desert track, and there is almost no shade on the path. Take water with you. The 4x4 driver is local and knows the way."
           ],
           [
             "link",
@@ -538,7 +534,7 @@
           ],
           [
             "p",
-            "The viewing area is a short walk from the car park. The sun is on the water in the afternoon. This is also the easiest place to stop for lunch."
+            "The viewing area is a short walk from the car park. The sun is on the water in the afternoon."
           ],
           [
             "h2",
@@ -569,7 +565,7 @@
           ],
           [
             "p",
-            "In winter the sun goes down at about 5 pm. After that there is time for the pottery workshops, and then you can sleep in the car on the way to Cairo."
+            "In winter the sun goes down at about 5 pm. You are back about an hour before that, with time for a late lunch and the pottery workshops. Then you can sleep in the car on the way to Cairo."
           ],
           [
             "duo",
@@ -592,28 +588,24 @@
             "times",
             [
               [
-                "06:00",
+                "07:30",
                 "Pick-up at your hotel in Cairo or Giza"
               ],
               [
-                "08:30",
+                "10:00",
                 "Tunis village: breakfast, then you meet the 4x4"
               ],
               [
-                "09:15",
+                "10:45",
                 "Drive into the desert"
               ],
               [
-                "10:45",
+                "12:00",
                 "Wadi Al-Hitan: the fossil path and the museum"
               ],
               [
-                "12:30",
-                "Drive to Wadi El Rayan"
-              ],
-              [
-                "13:30",
-                "The waterfalls and lunch"
+                "14:00",
+                "The Wadi El Rayan waterfalls"
               ],
               [
                 "14:45",
@@ -621,18 +613,18 @@
               ],
               [
                 "15:45",
-                "Back to Tunis village"
+                "Tunis village: late lunch and the potters"
               ],
               [
                 "16:45",
-                "Sunset over Lake Qarun, then the potters"
+                "Sunset over Lake Qarun"
               ],
               [
-                "17:45",
+                "17:15",
                 "Drive to Cairo"
               ],
               [
-                "20:15",
+                "19:45",
                 "Back at your hotel"
               ]
             ]
@@ -663,7 +655,7 @@
           ],
           [
             "p",
-            "The local 4x4 is $80 to $100 per jeep, agreed before the trip. Tickets, meals, boat rides and shopping are not included, and the extra hours of the full desert day are agreed with you too. Tell us how many you are and which stops you want. We send you one total before you book. If you also want a licensed guide, ask us then."
+            "The local 4x4 tour starts in Tunis village, takes 4 to 5 hours and costs $80 to $100 per jeep, agreed before the trip. Tickets, meals, boat rides and shopping are not included, and the extra hours of the full desert day are agreed with you too. Tell us how many you are and which stops you want. We send you one total before you book. If you also want a licensed guide, ask us then."
           ],
           [
             "table",
@@ -746,7 +738,7 @@
         "fr": [
           [
             "answer",
-            "Oui, le Fayoum se visite en une journée depuis Le Caire. Allez au village de Tunis, prenez là un 4x4 local, commencez par Wadi Al-Hitan, puis voyez les cascades et le lac Magique, et revenez au village pour le coucher du soleil. Comptez 14 heures. En 10 heures, on voit le village, les cascades et le lac Qaroun, sans les baleines."
+            "Oui, le Fayoum se visite en une journée depuis Le Caire. Allez au village de Tunis, prenez là un 4x4 local, commencez par Wadi Al-Hitan, puis voyez les cascades et le lac Magique, et revenez au village pour le coucher du soleil. Comptez environ 12 heures. En 10 heures, on voit le village, les cascades et le lac Qaroun, sans les baleines."
           ],
           [
             "facts",
@@ -757,11 +749,11 @@
               ],
               [
                 "Durée",
-                "10 heures, ou 14 avec le désert"
+                "10 heures, ou 12 avec le désert"
               ],
               [
                 "4x4 local",
-                "80 à 100 $ par 4x4"
+                "80 à 100 $ par 4x4, 4 à 5 heures"
               ],
               [
                 "Voiture avec chauffeur depuis Le Caire",
@@ -862,7 +854,7 @@
           ],
           [
             "p",
-            "La fin de la route est une piste, et il n'y a presque pas d'ombre sur le sentier. Nous y allons donc le matin, avec un chauffeur local qui connaît le chemin."
+            "La fin de la route est une piste, et il n'y a presque pas d'ombre sur le sentier. Prenez de l'eau. Le chauffeur du 4x4 est de la région et connaît le chemin."
           ],
           [
             "link",
@@ -886,7 +878,7 @@
           ],
           [
             "p",
-            "Le point de vue est à quelques pas du parking. L'après-midi, le soleil éclaire l'eau. C'est aussi l'endroit le plus simple pour déjeuner."
+            "Le point de vue est à quelques pas du parking. L'après-midi, le soleil éclaire l'eau."
           ],
           [
             "h2",
@@ -917,7 +909,7 @@
           ],
           [
             "p",
-            "En hiver, le soleil se couche vers 17 h. Il reste ensuite du temps pour les ateliers de poterie, et vous pouvez dormir dans la voiture jusqu'au Caire."
+            "En hiver, le soleil se couche vers 17 h. Vous revenez environ une heure avant, avec le temps de déjeuner tard et de voir les ateliers de poterie. Vous pouvez ensuite dormir dans la voiture jusqu'au Caire."
           ],
           [
             "duo",
@@ -940,28 +932,24 @@
             "times",
             [
               [
-                "6 h 00",
+                "7 h 30",
                 "Départ de votre hôtel au Caire ou à Gizeh"
               ],
               [
-                "8 h 30",
+                "10 h 00",
                 "Village de Tunis : petit déjeuner, puis le 4x4"
               ],
               [
-                "9 h 15",
+                "10 h 45",
                 "Route vers le désert"
               ],
               [
-                "10 h 45",
+                "12 h 00",
                 "Wadi Al-Hitan : le sentier des fossiles et le musée"
               ],
               [
-                "12 h 30",
-                "Route vers Wadi El Rayan"
-              ],
-              [
-                "13 h 30",
-                "Les cascades et le déjeuner"
+                "14 h 00",
+                "Les cascades de Wadi El Rayan"
               ],
               [
                 "14 h 45",
@@ -969,18 +957,18 @@
               ],
               [
                 "15 h 45",
-                "Retour au village de Tunis"
+                "Village de Tunis : déjeuner tardif et potiers"
               ],
               [
                 "16 h 45",
-                "Coucher du soleil sur le lac Qaroun, puis les potiers"
+                "Coucher du soleil sur le lac Qaroun"
               ],
               [
-                "17 h 45",
+                "17 h 15",
                 "Route vers Le Caire"
               ],
               [
-                "20 h 15",
+                "19 h 45",
                 "De retour à votre hôtel"
               ]
             ]
@@ -1011,7 +999,7 @@
           ],
           [
             "p",
-            "Le 4x4 local coûte 80 à 100 $ par véhicule, prix convenu avant le départ. Les billets, les repas, la barque et les achats ne sont pas compris. Les heures supplémentaires de la grande journée dans le désert se conviennent aussi à l'avance. Dites-nous combien vous êtes et quelles étapes vous voulez. Nous vous envoyons un prix total avant la réservation. Si vous voulez aussi un guide agréé, demandez-le à ce moment-là."
+            "Le tour en 4x4 local part du village de Tunis, dure 4 à 5 heures et coûte 80 à 100 $ par véhicule, prix convenu avant le départ. Les billets, les repas, la barque et les achats ne sont pas compris. Les heures supplémentaires de la grande journée dans le désert se conviennent aussi à l'avance. Dites-nous combien vous êtes et quelles étapes vous voulez. Nous vous envoyons un prix total avant la réservation. Si vous voulez aussi un guide agréé, demandez-le à ce moment-là."
           ],
           [
             "table",
@@ -1094,7 +1082,7 @@
         "de": [
           [
             "answer",
-            "Ja, Fayum geht an einem Tag ab Kairo. Fahren Sie ins Dorf Tunis und steigen Sie dort in einen örtlichen Geländewagen um. Zuerst kommt Wadi al-Hitan, danach die Wasserfälle und der Magische See, und zum Sonnenuntergang sind Sie zurück im Dorf. Das dauert 14 Stunden. In 10 Stunden schaffen Sie das Dorf, die Wasserfälle und den Qarun-See, ohne die Wale."
+            "Ja, Fayum geht an einem Tag ab Kairo. Fahren Sie ins Dorf Tunis und steigen Sie dort in einen örtlichen Geländewagen um. Zuerst kommt Wadi al-Hitan, danach die Wasserfälle und der Magische See, und zum Sonnenuntergang sind Sie zurück im Dorf. Das dauert etwa 12 Stunden. In 10 Stunden schaffen Sie das Dorf, die Wasserfälle und den Qarun-See, ohne die Wale."
           ],
           [
             "facts",
@@ -1105,11 +1093,11 @@
               ],
               [
                 "Zeitbedarf",
-                "10 Stunden, mit Wüste 14"
+                "10 Stunden, mit Wüste 12"
               ],
               [
                 "Geländewagen",
-                "80 bis 100 $ pro Wagen"
+                "80 bis 100 $ pro Wagen, 4 bis 5 Stunden"
               ],
               [
                 "Auto mit Fahrer ab Kairo",
@@ -1210,7 +1198,7 @@
           ],
           [
             "p",
-            "Das letzte Stück der Strecke ist eine Wüstenpiste, und auf dem Weg gibt es fast keinen Schatten. Darum fahren wir morgens hin, mit einem örtlichen Fahrer, der die Strecke kennt."
+            "Das letzte Stück der Strecke ist eine Wüstenpiste, und auf dem Weg gibt es fast keinen Schatten. Nehmen Sie Wasser mit. Der Fahrer des Geländewagens ist von hier und kennt die Strecke."
           ],
           [
             "link",
@@ -1234,7 +1222,7 @@
           ],
           [
             "p",
-            "Vom Parkplatz ist es nur ein kurzer Weg. Nachmittags steht die Sonne auf dem Wasser. Hier lässt sich auch am einfachsten zu Mittag essen."
+            "Vom Parkplatz ist es nur ein kurzer Weg. Nachmittags steht die Sonne auf dem Wasser."
           ],
           [
             "h2",
@@ -1265,7 +1253,7 @@
           ],
           [
             "p",
-            "Im Winter geht die Sonne gegen 17 Uhr unter. Danach bleibt Zeit für die Töpferwerkstätten, und auf der Fahrt nach Kairo können Sie schlafen."
+            "Im Winter geht die Sonne gegen 17 Uhr unter. Sie sind etwa eine Stunde vorher zurück und haben Zeit für ein spätes Mittagessen und die Töpferwerkstätten. Auf der Fahrt nach Kairo können Sie schlafen."
           ],
           [
             "duo",
@@ -1288,28 +1276,24 @@
             "times",
             [
               [
-                "6:00",
+                "7:30",
                 "Abholung am Hotel in Kairo oder Gizeh"
               ],
               [
-                "8:30",
+                "10:00",
                 "Dorf Tunis: Frühstück, dann der Geländewagen"
               ],
               [
-                "9:15",
+                "10:45",
                 "Fahrt in die Wüste"
               ],
               [
-                "10:45",
+                "12:00",
                 "Wadi al-Hitan: Fossilienweg und Museum"
               ],
               [
-                "12:30",
-                "Fahrt nach Wadi el-Rayan"
-              ],
-              [
-                "13:30",
-                "Wasserfälle und Mittagessen"
+                "14:00",
+                "Die Wasserfälle von Wadi el-Rayan"
               ],
               [
                 "14:45",
@@ -1317,18 +1301,18 @@
               ],
               [
                 "15:45",
-                "Zurück ins Dorf Tunis"
+                "Dorf Tunis: spätes Mittagessen und Töpfer"
               ],
               [
                 "16:45",
-                "Sonnenuntergang über dem Qarun-See, dann die Töpfer"
+                "Sonnenuntergang über dem Qarun-See"
               ],
               [
-                "17:45",
+                "17:15",
                 "Fahrt nach Kairo"
               ],
               [
-                "20:15",
+                "19:45",
                 "Wieder am Hotel"
               ]
             ]
@@ -1359,7 +1343,7 @@
           ],
           [
             "p",
-            "Der örtliche Geländewagen kostet 80 bis 100 $ pro Wagen, vorher vereinbart. Tickets, Essen, Bootsfahrt und Einkäufe sind nicht enthalten. Auch die zusätzlichen Stunden für den langen Wüstentag vereinbaren wir vorher. Sagen Sie uns, wie viele Sie sind und welche Stopps Sie möchten. Sie bekommen vor der Buchung einen Gesamtpreis. Wenn Sie auch einen lizenzierten Guide möchten, fragen Sie gleich mit."
+            "Die Tour im örtlichen Geländewagen beginnt im Dorf Tunis, dauert 4 bis 5 Stunden und kostet 80 bis 100 $ pro Wagen, vorher vereinbart. Tickets, Essen, Bootsfahrt und Einkäufe sind nicht enthalten. Auch die zusätzlichen Stunden für den langen Wüstentag vereinbaren wir vorher. Sagen Sie uns, wie viele Sie sind und welche Stopps Sie möchten. Sie bekommen vor der Buchung einen Gesamtpreis. Wenn Sie auch einen lizenzierten Guide möchten, fragen Sie gleich mit."
           ],
           [
             "table",
@@ -1442,7 +1426,7 @@
         "it": [
           [
             "answer",
-            "Sì, il Fayyum si visita in un giorno dal Cairo. Andate al villaggio di Tunis e lì salite su un 4x4 locale. Prima Wadi Al-Hitan, poi le cascate e il lago Magico, e di nuovo al villaggio per il tramonto. Servono 14 ore. In 10 ore si vedono il villaggio, le cascate e il lago Qarun, senza le balene."
+            "Sì, il Fayyum si visita in un giorno dal Cairo. Andate al villaggio di Tunis e lì salite su un 4x4 locale. Prima Wadi Al-Hitan, poi le cascate e il lago Magico, e di nuovo al villaggio per il tramonto. Servono circa 12 ore. In 10 ore si vedono il villaggio, le cascate e il lago Qarun, senza le balene."
           ],
           [
             "facts",
@@ -1453,11 +1437,11 @@
               ],
               [
                 "Tempo necessario",
-                "10 ore, o 14 con il deserto"
+                "10 ore, o 12 con il deserto"
               ],
               [
                 "4x4 locale",
-                "Da 80 a 100 $ per jeep"
+                "Da 80 a 100 $ per jeep, 4 o 5 ore"
               ],
               [
                 "Auto con autista dal Cairo",
@@ -1558,7 +1542,7 @@
           ],
           [
             "p",
-            "L'ultimo tratto è una pista nel deserto, e sul sentiero non c'è quasi ombra. Per questo ci andiamo al mattino, con un autista locale che conosce la strada."
+            "L'ultimo tratto è una pista nel deserto, e sul sentiero non c'è quasi ombra. Portate dell'acqua. L'autista del 4x4 è del posto e conosce la strada."
           ],
           [
             "link",
@@ -1582,7 +1566,7 @@
           ],
           [
             "p",
-            "Il punto panoramico è a pochi passi dal parcheggio. Il pomeriggio il sole illumina l'acqua. È anche il posto più comodo per pranzare."
+            "Il punto panoramico è a pochi passi dal parcheggio. Il pomeriggio il sole illumina l'acqua."
           ],
           [
             "h2",
@@ -1613,7 +1597,7 @@
           ],
           [
             "p",
-            "In inverno il sole tramonta verso le 17. Dopo c'è tempo per i laboratori di ceramica, e poi potete dormire in auto fino al Cairo."
+            "In inverno il sole tramonta verso le 17. Tornate circa un'ora prima, con il tempo per un pranzo tardi e per i laboratori di ceramica. Poi potete dormire in auto fino al Cairo."
           ],
           [
             "duo",
@@ -1636,28 +1620,24 @@
             "times",
             [
               [
-                "6:00",
+                "7:30",
                 "Partenza dal vostro hotel al Cairo o a Giza"
               ],
               [
-                "8:30",
+                "10:00",
                 "Villaggio di Tunis: colazione, poi il 4x4"
               ],
               [
-                "9:15",
+                "10:45",
                 "In viaggio nel deserto"
               ],
               [
-                "10:45",
+                "12:00",
                 "Wadi Al-Hitan: il sentiero dei fossili e il museo"
               ],
               [
-                "12:30",
-                "In viaggio verso Wadi El Rayan"
-              ],
-              [
-                "13:30",
-                "Le cascate e il pranzo"
+                "14:00",
+                "Le cascate di Wadi El Rayan"
               ],
               [
                 "14:45",
@@ -1665,18 +1645,18 @@
               ],
               [
                 "15:45",
-                "Ritorno al villaggio di Tunis"
+                "Villaggio di Tunis: pranzo tardi e vasai"
               ],
               [
                 "16:45",
-                "Tramonto sul lago Qarun, poi i vasai"
+                "Tramonto sul lago Qarun"
               ],
               [
-                "17:45",
+                "17:15",
                 "In viaggio verso il Cairo"
               ],
               [
-                "20:15",
+                "19:45",
                 "Di nuovo in hotel"
               ]
             ]
@@ -1707,7 +1687,7 @@
           ],
           [
             "p",
-            "Il 4x4 locale costa da 80 a 100 $ per jeep, da concordare prima del viaggio. Biglietti, pasti, giro in barca e acquisti non sono compresi. Anche le ore in più per la giornata lunga nel deserto si concordano prima. Diteci in quanti siete e quali tappe volete. Vi mandiamo un prezzo totale prima della prenotazione. Se volete anche una guida abilitata, chiedetela in quel momento."
+            "Il giro in 4x4 locale parte dal villaggio di Tunis, dura 4 o 5 ore e costa da 80 a 100 $ per jeep, da concordare prima del viaggio. Biglietti, pasti, giro in barca e acquisti non sono compresi. Anche le ore in più per la giornata lunga nel deserto si concordano prima. Diteci in quanti siete e quali tappe volete. Vi mandiamo un prezzo totale prima della prenotazione. Se volete anche una guida abilitata, chiedetela in quel momento."
           ],
           [
             "table",
