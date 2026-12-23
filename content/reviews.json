@@ -1,6 +1,67 @@
 {
   "reviews": [
     {
+      "video": "cairo-private-driver-guest-review",
+      "name": "",
+      "city": "",
+      "trip": null,
+      "quote": null,
+      "featured": true,
+      "page": "private-driver-cairo-mohamed",
+      "title": {
+        "ar": "ضيوف بيتكلموا فرنساوي: محمد سواق ممتاز",
+        "en": "French-speaking guests on Mohamed, their driver in Cairo",
+        "fr": "« Un superbe conducteur » : nos voyageurs parlent de Mohamed",
+        "de": "Französischsprachige Gäste über Mohamed, ihren Fahrer in Kairo",
+        "it": "Ospiti di lingua francese parlano di Mohamed, il loro autista al Cairo"
+      },
+      "desc": {
+        "ar": "ضيوفنا صوّروا الفيديو ده من جوه العربية في القاهرة. بيقولوا إن محمد سواق ممتاز، حريص وصبور، وإن المشوار عجبهم وبينصحوا بيه. الكلام بالفرنساوي ومعاه ترجمة عربي وإنجليزي.",
+        "en": "Our guests filmed this from the car in Cairo. They call Mohamed a superb driver, very careful and very patient. They loved the ride and recommend him. In French, with Arabic and English text on screen.",
+        "fr": "Nos voyageurs ont filmé cette vidéo dans la voiture, au Caire. Pour eux, Mohamed est un superbe conducteur, très prudent et très patient. Ils ont adoré leur course et le recommandent. En français, avec textes arabe et anglais à l'écran.",
+        "de": "Unsere Gäste haben das Video in Kairo im Auto aufgenommen. Mohamed ist für sie ein hervorragender Fahrer, sehr vorsichtig und sehr geduldig. Die Fahrt hat ihnen gefallen und sie empfehlen ihn. Auf Französisch, mit arabischem und englischem Text im Bild.",
+        "it": "I nostri ospiti hanno girato il video in auto, al Cairo. Per loro Mohamed è un ottimo autista, molto prudente e molto paziente. Il viaggio è piaciuto e lo consigliano. In francese, con testi in arabo e inglese sullo schermo."
+      },
+      "highlight": {
+        "ar": "سواق ممتاز، حريص جدًا وصبور جدًا.",
+        "en": "A superb driver, very careful, very patient.",
+        "fr": "Un superbe conducteur, très prudent, très patient.",
+        "de": "Ein hervorragender Fahrer, sehr vorsichtig, sehr geduldig.",
+        "it": "Un ottimo autista, molto prudente, molto paziente."
+      },
+      "seo": {
+        "ar": [
+          "رأي ضيوفنا في محمد، سواق خاص في القاهرة | فيديو",
+          "فيديو حقيقي من جوه العربية: ضيوف بيتكلموا فرنساوي بيحكوا عن محمد، سواقهم الخاص في القاهرة. سواق حريص وصبور وبينصحوا بيه. مع الترجمة والنص كامل."
+        ],
+        "en": [
+          "Private driver in Cairo: guest video review of Mohamed",
+          "Real guest video from the car: Mohamed, their private driver in Cairo, is \"superb, very careful, very patient\". Watch it and read the full transcript."
+        ],
+        "fr": [
+          "Avis chauffeur privé au Caire : Mohamed, en vidéo",
+          "« Un superbe conducteur, très prudent, très patient » : l'avis vidéo de voyageurs francophones sur Mohamed, leur chauffeur privé au Caire. Texte complet."
+        ],
+        "de": [
+          "Privatfahrer in Kairo: Video-Bewertung zu Mohamed",
+          "Echtes Gästevideo aus dem Auto: Mohamed, Privatfahrer in Kairo, ist hervorragend, sehr vorsichtig und sehr geduldig. Mit vollständigem Transkript."
+        ],
+        "it": [
+          "Autista privato al Cairo: recensione video di Mohamed",
+          "Video reale degli ospiti in auto: Mohamed, autista privato al Cairo, è ottimo, molto prudente e molto paziente. Con la trascrizione completa."
+        ]
+      },
+      "date": "2026-12-23",
+      "duration": "PT31S",
+      "transcript": {
+        "ar": "إحنا النهارده مع محمد، سواق ممتاز، حريص جدًا وصبور جدًا. المشوار عجبنا جدًا. بنصحكم بيه بشدة. لو عاوزين تزوروا مصر، حاجة جميلة. شكرًا.",
+        "en": "Today we're with Mohamed, who is a superb driver, very careful, very patient. We loved our ride. I highly recommend him. If you want to visit Egypt, it's great. Thank you.",
+        "fr": "On est aujourd'hui avec Mohamed, qui est un superbe conducteur, très prudent, très patient. On a adoré notre course. Je vous le conseille vivement. Si vous voulez visiter l'Égypte, c'est top. Merci.",
+        "de": "Wir sind heute mit Mohamed unterwegs, einem hervorragenden Fahrer, sehr vorsichtig, sehr geduldig. Die Fahrt hat uns sehr gefallen. Ich empfehle ihn sehr. Wenn Sie Ägypten besuchen möchten, das ist super. Danke.",
+        "it": "Oggi siamo con Mohamed, un ottimo autista, molto prudente, molto paziente. Il viaggio ci è piaciuto moltissimo. Ve lo consiglio vivamente. Se volete visitare l'Egitto, è fantastico. Grazie."
+      }
+    },
+    {
       "video": "review-13",
       "name": "",
       "city": "Brasil",
