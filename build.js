@@ -218,6 +218,18 @@ if (content.settings.tidio_script && content.settings.tidio_enabled !== false) {
     let h = fs.readFileSync(f, "utf8"), o = h;
     h = h.replace(/<title>([^<]*)<\/title>/, (m, t) => { const u = unesc(t); return u.length > 65 && BRAND.test(u) ? "<title>" + reesc(u.replace(BRAND, "")) + "</title>" : m; });
     h = h.replace(/(<meta (?:name="description"|property="og:description") content=")([^"]*)(")/g, (m, a, d, b) => { const u = unesc(d); return u.length > 160 ? a + reesc(fitDesc(u)) + b : m; });
+    // Sharing preview (WhatsApp, Facebook, X): a page that has no picture of its own gets the site's main photo,
+    // and a page with no sharing tags at all gets its own title, description and address.
+    if (h.includes("</head>") && !/<meta name="robots" content="[^"]*noindex/.test(h)) {
+      const title = (h.match(/<title>([^<]*)<\/title>/) || [])[1], desc = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1], canon = (h.match(/<link rel="canonical" href="([^"]*)"/) || [])[1];
+      let add = "";
+      if (title && !h.includes('property="og:title"')) add += '<meta property="og:title" content="' + title + '">';
+      if (desc && !h.includes('property="og:description"')) add += '<meta property="og:description" content="' + desc + '">';
+      if (canon && !h.includes('property="og:url"')) add += '<meta property="og:url" content="' + canon + '">';
+      if (!h.includes('property="og:image"')) add += '<meta property="og:image" content="' + base + '/media/hero-jetour-black.webp">';
+      if (!h.includes('name="twitter:card"')) add += '<meta name="twitter:card" content="summary_large_image">';
+      if (add) h = h.replace("</head>", add + "</head>");
+    }
     if (h !== o) fs.writeFileSync(f, h);
   }
 }
