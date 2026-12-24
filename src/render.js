@@ -1,6 +1,10 @@
 /* Builds the full HTML page for one language from the content files. */
 "use strict";
 /* headline words that rise in one after another (each word wrapped at build time, CSS does the motion) */
+/* Arabic home title: the word «طريقتك» ("your way") is stretched with a kashida, the classic lengthening stroke of Arabic
+   calligraphy, so the word itself draws the road; a small pin marks the end of it (styles: "road in the word" in style.css).
+   The kashida letters are ordinary Arabic text, and search engines read the word the same with or without them. */
+const roadWord = (html, lang) => lang !== "ar" ? html : html.replace(/<span class="kw"( style="[^"]*")>طريقتك<\/span>/, '<span class="kw rd"$1>طريقت' + "ـ".repeat(11) + 'ك<i class="rd-dot" aria-hidden="true"></i><i class="rd-pin" aria-hidden="true"></i></span>');
 const kinetic = html => { let i = 0; return html.split(/(<[^>]+>)/).map(part => part.startsWith("<") ? part : part.split(/(\s+)/).map(w => w && !/^\s+$/.test(w) ? '<span class="kw" style="--i:' + (i++) + '">' + w + '</span>' : w).join("")).join(""); };
 const { esc, md, arDigits, waLink, prettyPhone, ic, scene, carSvg, skyline, rMark, seal } = require("./shared.js");
 const { founderCard } = require("./founder-card.js");
@@ -469,7 +473,7 @@ const HERO_PRICE = { ar: "من 80$ · 10 ساعات أو 120 كم · السعر 
       + '</svg>';
   };
   const v2Hero = () => '<section class="v2-hero" id="top"><div class="sky" aria-hidden="true"><i class="sky-sun"></i><i class="sky-moon"></i><span class="sky-stars"></span></div><div class="v2-frame">'
-    + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><h1>' + kinetic(md(X.hero.title)) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
+    + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><h1>' + roadWord(kinetic(md(X.hero.title)), lang) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
     + '<div class="v2-ctas"><a class="v2-btn dark" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
     + '<ul class="v2-trust">' + V.terms.map(t => '<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>' + esc(t) + '</li>').join("") + '</ul>'
     + '<div class="v2-search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="v2q" type="search" autocomplete="off" placeholder="' + esc(V.searchPh) + '" aria-label="' + esc(V.searchPh) + '" data-empty="' + esc(V.searchWa) + '"><div class="v2-qr" id="v2qr" hidden></div></div>'

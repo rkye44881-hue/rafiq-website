@@ -2801,3 +2801,23 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .rv-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.rv-links a{padding:12px 20px;border:1px solid #DCCBB2;border-radius:999px;color:#103F49;font-weight:600;text-decoration:none;background:#fff}
 @media (max-width:760px){.rv-feat{grid-template-columns:1fr;padding:26px 20px 30px;border-radius:22px}.rv-frame{width:min(100%,300px);margin:0 auto}}
 #site .rv-act .btn{background:#15803D;border-color:#15803D;color:#fff}
+
+/* ===== Arabic home title: "the road in the word" =====
+   «يومك» sits small above; «على طريقتـك» is the big line, and the stretched stroke inside «طريقتك» is the road.
+   On load the line is written from right to left, a light travels along the road, and a pin lands at its end. Once only. */
+#site.v2.ar .v2-hero .v2-copy>h1{font-size:min(4.6rem,calc((100vw - 68px) / 6.05));line-height:1.6;padding-block:4px 0}
+@supports (container-type:inline-size){#site.v2.ar .v2-hero .v2-copy{container-type:inline-size}#site.v2.ar .v2-hero .v2-copy>h1{font-size:min(4.6rem,calc((100cqw - 64px) / 6.05))}}
+#site.v2.ar .v2-hero .v2-copy>h1>.kw{display:block;font-size:.58em;font-weight:400;line-height:1.25;margin-bottom:-.3em;color:#42766F;-webkit-text-fill-color:#42766F}
+#site.v2.ar .v2-hero .v2-copy>h1 em{display:block;white-space:nowrap}
+#site.v2.ar .v2-hero .v2-copy>h1 em .kw{animation:none}
+#site.v2.ar .v2-hero .v2-copy>h1 em{animation:rdWrite 1.5s .35s cubic-bezier(.45,.05,.2,1) both}
+@keyframes rdWrite{from{clip-path:inset(-20% 0 -20% 100%)}to{clip-path:inset(-20% 0 -20% -2%)}}
+.rd{position:relative}
+.rd-pin{position:absolute;inset-inline-end:var(--rd-end,.82em);bottom:.63em;width:.27em;height:.27em;margin-inline-end:-.135em;border-radius:50% 50% 50% 0;background:#9A4C26;transform:rotate(-45deg);transform-origin:50% 50%;animation:rdPin .7s 2.55s cubic-bezier(.3,1.5,.5,1) both}
+.rd-pin::after{content:"";position:absolute;inset:29%;border-radius:50%;background:#F8F3EA}
+.rd-pin::before{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid #9A4C26;opacity:0;animation:rdRing 1.1s 3.1s ease-out both}
+@keyframes rdPin{from{opacity:0;transform:translateY(-.9em) rotate(-45deg)}}
+@keyframes rdRing{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(3.2)}}
+.rd-dot{position:absolute;inset-inline-start:var(--rd-start,1.84em);bottom:.56em;width:.15em;height:.15em;border-radius:50%;background:#F3DFA8;box-shadow:0 0 0 .03em #F8F3EA,0 0 .35em .08em rgba(201,160,74,.75);opacity:0;animation:rdDrive 1.25s 1.5s cubic-bezier(.5,0,.3,1) both}
+@keyframes rdDrive{0%{opacity:0;inset-inline-start:var(--rd-start,1.84em)}12%{opacity:1}88%{opacity:1}100%{opacity:0;inset-inline-start:calc(100% - var(--rd-end,.82em) - .1em)}}
+@media (prefers-reduced-motion:reduce){#site.v2.ar .v2-hero .v2-copy>h1 em,.rd-pin,.rd-pin::before{animation:none}.rd-dot{display:none}}
