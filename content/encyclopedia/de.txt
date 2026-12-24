@@ -1,6 +1,6 @@
 SUB|Geschichte • Monumente • Museen • Stadtteile • Architektur • Kultur • Essen • Märkte • Natur • Unterhaltung
 FRONT|Touristische Enzyklopädie von Kairo und Giza
-FRONT|CAIRO &amp; GIZA – THE COMPREHENSIVE TOURISM ENCYCLOPEDIA
+FRONT|CAIRO & GIZA – THE COMPREHENSIVE TOURISM ENCYCLOPEDIA
 FRONT|Geschichte • Monumente • Museen • Stadtteile • Architektur • Kultur • Natur • Märkte • Essen • Unterhaltung
 FRONT|Ein umfassendes Nachschlagewerk für Tourismus, Orientierung und Reiseplanung
 FRONT|Einleitung und Methode

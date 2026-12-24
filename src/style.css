@@ -2835,3 +2835,19 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 /* desktop top bar: room for the blog link. Narrower desktops drop one same-page shortcut (still on the page itself), so the bar gets no wider */
 @media (min-width:981px) and (max-width:1700px){#site.v2 .nav-list a[href$="#s-steps"]{display:none}}
 @media (min-width:981px) and (max-width:1240px){#site.page-guide .nav-list a[href$="#s-book"]{display:none}}
+/* hero proof row: the faces keep their own width, so the counter never sits on top of them; on narrow phones the row wraps */
+.v2-happy{flex-wrap:wrap;row-gap:12px}
+.v2-faces{flex:none}
+.v2-happy>span:not(.v2-faces){min-width:0}
+/* phones, Latin languages: the TripAdvisor score sits on its own tidy line under the counter instead of a stray second column */
+@media (max-width:520px){
+  html[dir="ltr"] .v2-happy .v2-ta-chip{flex:1 0 100%;display:flex;align-items:center;gap:10px;margin:0;padding:10px 0 0;border-inline-start:0;border-top:1px solid #DCCBB2}
+  html[dir="ltr"] .v2-happy .v2-ta-chip small{text-transform:uppercase;letter-spacing:.08em}
+}
+/* reviews video card: a long button can no longer stretch the text column wider than the card on phones */
+.rv-tx{grid-template-columns:minmax(0,1fr)}
+.rv-act{max-width:100%}
+.rv-act .btn{white-space:normal;max-width:100%;text-align:center}
+@media (max-width:365px){
+  html[dir="rtl"] .v2-happy .v2-ta-chip{flex:1 0 100%;display:flex;align-items:center;gap:10px;margin:0;padding:10px 0 0;border-inline-start:0;border-top:1px solid #DCCBB2}
+}

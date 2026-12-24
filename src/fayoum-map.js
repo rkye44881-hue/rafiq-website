@@ -28,7 +28,7 @@ function layer(kind, n) {
     + m.pins.map((p, i) => '<span class="fm-n' + (p[2] ? ' dn' : '') + (p[2] === 2 ? ' lf' : '') + '" style="' + at(p) + '"><i>' + (i + 1) + '</i><b>' + esc(n[i]) + '</b></span>').join("") + '</div>';
 }
 function fayoumMap(n) {
-  const alt = n[9] + " " + n.slice(0, 6).map((x, i) => (i + 1) + ". " + x).join(", ");
+  const alt = n[9] + " " + n.slice(0, 6).map((x, i) => (i + 1) + ". " + x).join(/[\u0600-\u06FF]/.test(n[0]) ? "، " : ", ");
   return '<figure class="fm"><div class="fm-v"><picture><source media="(max-width:640px)" srcset="/media/fayoum/map-tall-720.webp 720w, /media/fayoum/map-tall-1080.webp 1080w" sizes="100vw" width="1080" height="1626">'
     + '<img src="/media/fayoum/map-wide-1000.webp" srcset="/media/fayoum/map-wide-1000.webp 1000w, /media/fayoum/map-wide-1600.webp 1600w" sizes="(max-width:1160px) 94vw, 1080px" width="1600" height="1062" alt="' + esc(alt) + '" loading="lazy" decoding="async"></picture>'
     + '<div aria-hidden="true">' + layer("wide", n) + layer("tall", n) + '</div></div>'

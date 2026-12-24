@@ -278,7 +278,7 @@
       card.classList.remove("is-ended"); now.appendChild(card); running++;
       const left = card.querySelector(".of-left");
       const days = Math.round((Date.parse(e + "T00:00:00Z") - Date.parse(today + "T00:00:00Z")) / 86400000);
-      if (left) left.textContent = days === 0 ? left.dataset.last : left.dataset.left.replace("{n}", digits(days));
+      if (left) left.textContent = days === 0 ? left.dataset.last : (D.lang === "ar" ? (days === 1 ? "باقي يوم واحد" : days === 2 ? "باقي يومين" : days <= 10 ? "باقي {n} أيام" : left.dataset.left) : days === 1 ? left.dataset.left.replace(/days\b|jours\b|giorni\b|Tage\b/, function (w) { return { days: "day", jours: "jour", giorni: "giorno", Tage: "Tag" }[w]; }) : left.dataset.left).replace("{n}", digits(days));
     }
   });
   empty.hidden = running > 0;
@@ -526,7 +526,8 @@
   var pick = [], ar = document.documentElement.lang === "ar";
   var route = sec.querySelector(".pl-route"), car = sec.querySelector(".pl-car"), list = sec.querySelector(".pl-list"),
       sum = sec.querySelector(".pl-sum"), send = sec.querySelector(".pl-send"), map = sec.querySelector(".pl-map");
-  var dg = function (n) { var t = String(n); return ar ? t.replace(/\d/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[d]; }).replace(".", "٫") : t; };
+  var lg = document.documentElement.lang || "";
+  var dg = function (n) { var t = String(n); return ar ? t.replace(/\d/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[d]; }).replace(".", "٫") : (/^(fr|de|it)/.test(lg) ? t.replace(".", ",") : t); };
   var hours = function () {
     var t = 0; pick.forEach(function (id, i) { var s = by[id]; t += s.h; if (i) { var p = by[pick[i - 1]]; t += (8 + Math.hypot(s.x - p.x, s.y - p.y) * 0.17) / 60; } });
     return Math.max(0.5, Math.round(t * 2) / 2);
@@ -552,7 +553,7 @@
     var h = hours();
     sum.hidden = !pick.length;
     var unit = ar ? (h >= 3 && h <= 10 ? ui.hrs : ui.hr) : (h <= 1 ? ui.hr : ui.hrs);
-    sum.querySelector(".pl-t").textContent = ui.total + ": " + dg(h) + " " + unit;
+    sum.querySelector(".pl-t").textContent = ui.total + (/^fr/.test(lg) ? "\u00a0: " : ": ") + dg(h) + " " + unit;
     var f = sum.querySelector(".pl-fit"); f.textContent = h > 10 ? ui.over : ui.fits; f.className = "pl-fit" + (h > 10 ? " over" : "");
     var msg = ui.msg + "\n" + pick.map(function (id, i) { return (i + 1) + ") " + by[id].n; }).join("\n") + (pick.length ? "\n" + ui.time + " " + h + " " + unit : "");
     send.href = ui.wa + encodeURIComponent(msg); send.setAttribute("aria-disabled", pick.length ? "false" : "true");
