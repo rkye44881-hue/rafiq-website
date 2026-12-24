@@ -2,7 +2,7 @@
   "ui": {
     "ar": {
       "name": "رحلة النهارده",
-      "kicker": "سلسلة كرتون من رحلة القاهرة",
+      "kicker": "مصر في 20 ثانية",
       "h1": "رحلة النهارده",
       "lead": "كل رحلة مكان واحد في 20 ثانية: 3 حاجات هتشوفها هناك، بالأرقام، قبل ما تروح.",
       "seo_title": "رحلة النهارده: أماكن القاهرة في 20 ثانية | رحلة القاهرة",
@@ -36,7 +36,7 @@
     },
     "en": {
       "name": "Today's Trip",
-      "kicker": "A cartoon series by Cairo Voyage",
+      "kicker": "Egypt in 20 seconds",
       "h1": "Today's Trip",
       "lead": "Each trip is one place in 20 seconds: 3 things you will see there, with the numbers, before you go.",
       "seo_title": "Today's Trip: Cairo sights in 20 seconds | Cairo Voyage",
@@ -70,7 +70,7 @@
     },
     "fr": {
       "name": "Le voyage du jour",
-      "kicker": "Une série dessinée de Cairo Voyage",
+      "kicker": "L'Égypte en 20 secondes",
       "h1": "Le voyage du jour",
       "lead": "Chaque voyage, un seul lieu en 20 secondes : 3 choses à voir sur place, avec les chiffres, avant d'y aller.",
       "seo_title": "Le voyage du jour : Le Caire en 20 secondes | Cairo Voyage",
@@ -104,7 +104,7 @@
     },
     "de": {
       "name": "Ausflug des Tages",
-      "kicker": "Eine Zeichentrick-Reihe von Cairo Voyage",
+      "kicker": "Ägypten in 20 Sekunden",
       "h1": "Ausflug des Tages",
       "lead": "Jeder Ausflug zeigt einen Ort in 20 Sekunden: 3 Dinge, die Sie dort sehen, mit Zahlen, bevor Sie hinfahren.",
       "seo_title": "Ausflug des Tages: Kairo in 20 Sekunden | Cairo Voyage",
@@ -138,7 +138,7 @@
     },
     "it": {
       "name": "Il viaggio di oggi",
-      "kicker": "Una serie a disegni di Cairo Voyage",
+      "kicker": "L'Egitto in 20 secondi",
       "h1": "Il viaggio di oggi",
       "lead": "Ogni viaggio è un solo luogo in 20 secondi: 3 cose che vedrete sul posto, con i numeri, prima di andarci.",
       "seo_title": "Il viaggio di oggi: Il Cairo in 20 secondi | Cairo Voyage",
