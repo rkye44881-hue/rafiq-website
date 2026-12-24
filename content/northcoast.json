@@ -212,7 +212,7 @@
       },
       {
         "name_ar": "مدينة مرسى مطروح",
-        "name_en": "Marsa Matrouh city",
+        "name_en": "Marsa Matrouh City",
         "area_ar": "مرسى مطروح",
         "area_en": "Marsa Matrouh",
         "zone": "matrouh",
@@ -681,7 +681,7 @@
           {
             "id": "day",
             "title": "عربية بسائق باليوم",
-            "desc": "العربية والسائق معاك طول اليوم في الساحل: البيتش الصبح، الغدا في المارينا، والحفلة بالليل. ٨ أو ١٢ ساعة، أو طول الإجازة.",
+            "desc": "العربية والسائق معاك طول اليوم في الساحل: البيتش الصبح، الغدا في المارينا، والحفلة بالليل. ١٠ ساعات أو ١٢٠ كم، أو طول الإجازة.",
             "points": [
               "بين كل القرى",
               "انتظار بدون عداد",
@@ -789,7 +789,7 @@
         "items": [
           {
             "question": "بتشتغلوا في الساحل باليوم؟",
-            "answer": "أيوه. عربية بسائق معاك ٨ أو ١٢ ساعة في اليوم، أو طول الإجازة، وتتنقل بين أي قرى ومطاعم وشواطئ."
+            "answer": "أيوه. عربية بسائق معاك ١٠ ساعات أو ١٢٠ كم في اليوم، أو طول الإجازة، وتتنقل بين أي قرى ومطاعم وشواطئ."
           },
           {
             "question": "كام ساعة من القاهرة للعلمين؟",
@@ -882,7 +882,7 @@
           {
             "id": "day",
             "title": "Car with driver by the day",
-            "desc": "Your car and driver stay with you all day: the beach in the morning, lunch at the marina, a concert at night. 8 or 12 hours, or your whole holiday.",
+            "desc": "Your car and driver stay with you all day: the beach in the morning, lunch at the marina, a concert at night. 10 hours or 120 km, or your whole holiday.",
             "points": [
               "Between all resorts",
               "Waiting included",
@@ -990,7 +990,7 @@
         "items": [
           {
             "question": "Can I hire a car with driver by the day on the coast?",
-            "answer": "Yes. A car and driver for 8 or 12 hours a day, or your whole stay, between any resorts, restaurants and beaches."
+            "answer": "Yes. A car and driver for 10 hours or 120 km a day, or your whole stay, between any resorts, restaurants and beaches."
           },
           {
             "question": "How long is the drive from Cairo?",
@@ -1083,7 +1083,7 @@
           {
             "id": "day",
             "title": "Voiture avec chauffeur à la journée",
-            "desc": "La voiture et le chauffeur restent avec vous : plage le matin, déjeuner à la marina, concert le soir. 8 ou 12 heures, ou tout votre séjour.",
+            "desc": "La voiture et le chauffeur restent avec vous : plage le matin, déjeuner à la marina, concert le soir. 10 heures ou 120 km, ou tout votre séjour.",
             "points": [
               "Entre toutes les stations",
               "Attente comprise",
@@ -1191,7 +1191,7 @@
         "items": [
           {
             "question": "Peut-on réserver une voiture avec chauffeur à la journée ?",
-            "answer": "Oui, pour 8 ou 12 heures par jour, ou tout votre séjour, entre stations, restaurants et plages."
+            "answer": "Oui, pour 10 heures ou 120 km par jour, ou tout votre séjour, entre stations, restaurants et plages."
           },
           {
             "question": "Combien de temps depuis Le Caire ?",
@@ -1284,7 +1284,7 @@
           {
             "id": "day",
             "title": "Auto mit Fahrer tageweise",
-            "desc": "Auto und Fahrer bleiben den ganzen Tag bei Ihnen: morgens Strand, mittags Marina, abends Konzert. 8 oder 12 Stunden oder den ganzen Urlaub.",
+            "desc": "Auto und Fahrer bleiben den ganzen Tag bei Ihnen: morgens Strand, mittags Marina, abends Konzert. 10 Stunden oder 120 km, oder den ganzen Urlaub.",
             "points": [
               "Zwischen allen Orten",
               "Wartezeit inklusive",
@@ -1392,7 +1392,7 @@
         "items": [
           {
             "question": "Kann ich an der Küste ein Auto mit Fahrer tageweise buchen?",
-            "answer": "Ja, für 8 oder 12 Stunden pro Tag oder den ganzen Aufenthalt, zwischen allen Orten, Restaurants und Stränden."
+            "answer": "Ja, für 10 Stunden oder 120 km pro Tag oder den ganzen Aufenthalt, zwischen allen Orten, Restaurants und Stränden."
           },
           {
             "question": "Wie lange dauert die Fahrt ab Kairo?",
@@ -1485,7 +1485,7 @@
           {
             "id": "day",
             "title": "Auto con autista a giornata",
-            "desc": "Auto e autista restano con voi tutto il giorno: la spiaggia al mattino, pranzo alla marina, un concerto la sera. 8 o 12 ore, oppure per tutta la vacanza.",
+            "desc": "Auto e autista restano con voi tutto il giorno: la spiaggia al mattino, pranzo alla marina, un concerto la sera. 10 ore o 120 km, oppure per tutta la vacanza.",
             "points": [
               "Tra tutti i resort",
               "Attesa inclusa",
@@ -1593,7 +1593,7 @@
         "items": [
           {
             "question": "Posso noleggiare un'auto con autista a giornata sulla costa?",
-            "answer": "Sì. Auto e autista per 8 o 12 ore al giorno, oppure per tutto il soggiorno, tra qualsiasi resort, ristorante e spiaggia."
+            "answer": "Sì. Auto e autista per 10 ore o 120 km al giorno, oppure per tutto il soggiorno, tra qualsiasi resort, ristorante e spiaggia."
           },
           {
             "question": "Quanto dura il viaggio da Cairo?",

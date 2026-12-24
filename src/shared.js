@@ -3,7 +3,7 @@
 "use strict";
 const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const md = s => esc(s).replace(/\*(.+?)\*/g,"<em>$1</em>");
-const arDigits = (n, lang) => lang==="ar" ? String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]) : String(n);
+const arDigits = (n, lang) => { const t = String(n), dec = /^\d+\.\d+$/.test(t); return lang==="ar" ? t.replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]).replace(dec ? "." : "\u0000", "٫") : dec && /^(fr|de|it)$/.test(lang) ? t.replace(".", ",") : t; };
 const waLink = (number, text) => "https://wa.me/" + String(number).replace(/\D/g,"") + "?text=" + encodeURIComponent(text);
 const prettyPhone = number => { const d = String(number).replace(/\D/g,""); return "+" + d.replace(/^(\d{2})(\d{3})(\d{3})(\d+)$/,"$1 $2 $3 $4"); };
 const IC = {
