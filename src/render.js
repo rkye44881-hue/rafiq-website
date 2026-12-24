@@ -1006,19 +1006,19 @@ const REVIEWS_UI = {
 const isoDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d) ? d + "T12:00:00+02:00" : d;
 /* the featured review: a framed video beside the guests' own words; the same block opens the review's own page */
 const FEAT_UI = {
-  ar: { k: "أحدث رأي بالفيديو", said: "كلام الضيف بالفرنساوي", more: "اقرأ الكلام كامل", tx: "كلام الضيوف كامل", txo: "النص الأصلي بالفرنساوي", cta: "احجز سواقك على واتساب", all: "كل آراء الضيوف", driver: "سواق خاص في القاهرة: التفاصيل", prices: "الأسعار", msg: "مرحبًا {B}، شفت فيديو الضيوف عن محمد وعايز أحجز سواق خاص في القاهرة." },
-  en: { k: "Newest video review", said: "In the guest's own French", more: "Read the full transcript", tx: "Full transcript", txo: "Original in French", cta: "Book your driver on WhatsApp", all: "All guest reviews", driver: "Private driver in Cairo: how it works", prices: "Prices", msg: "Hello {B}, I saw the guest video about Mohamed and I'd like to book a private driver in Cairo." },
-  fr: { k: "Dernier avis vidéo", said: "", more: "Lire le texte complet", tx: "Le texte complet", txo: "", cta: "Réserver votre chauffeur sur WhatsApp", all: "Tous les avis", driver: "Chauffeur privé au Caire : comment ça marche", prices: "Tarifs", msg: "Bonjour {B}, j'ai vu la vidéo sur Mohamed et je souhaite réserver un chauffeur privé au Caire." },
-  de: { k: "Neueste Video-Bewertung", said: "Im französischen Original", more: "Ganzes Transkript lesen", tx: "Vollständiges Transkript", txo: "Original auf Französisch", cta: "Fahrer per WhatsApp buchen", all: "Alle Bewertungen", driver: "Privatfahrer in Kairo: so geht es", prices: "Preise", msg: "Hallo {B}, ich habe das Video über Mohamed gesehen und möchte einen Privatfahrer in Kairo buchen." },
-  it: { k: "Ultima recensione video", said: "Nel francese originale", more: "Leggi la trascrizione completa", tx: "Trascrizione completa", txo: "Originale in francese", cta: "Prenota il tuo autista su WhatsApp", all: "Tutte le recensioni", driver: "Autista privato al Cairo: come funziona", prices: "Prezzi", msg: "Ciao {B}, ho visto il video su Mohamed e vorrei prenotare un autista privato al Cairo." }
+  ar: { k2: "رأي بالفيديو", k: "أحدث رأي بالفيديو", said: "كلام الضيف بالفرنساوي", more: "اقرأ الكلام كامل", tx: "كلام الضيوف كامل", txo: "النص الأصلي بالفرنساوي", cta: "احجز سواقك على واتساب", all: "كل آراء الضيوف", driver: "سواق خاص في القاهرة: التفاصيل", prices: "الأسعار", msg: "مرحبًا {B}، شفت فيديو الضيوف عن محمد وعايز أحجز سواق خاص في القاهرة." },
+  en: { k2: "Video review", k: "Newest video review", said: "In the guest's own French", more: "Read the full transcript", tx: "Full transcript", txo: "Original in French", cta: "Book your driver on WhatsApp", all: "All guest reviews", driver: "Private driver in Cairo: how it works", prices: "Prices", msg: "Hello {B}, I saw the guest video about Mohamed and I'd like to book a private driver in Cairo." },
+  fr: { k2: "Avis vidéo", k: "Dernier avis vidéo", said: "", more: "Lire le texte complet", tx: "Le texte complet", txo: "", cta: "Réserver votre chauffeur sur WhatsApp", all: "Tous les avis", driver: "Chauffeur privé au Caire : comment ça marche", prices: "Tarifs", msg: "Bonjour {B}, j'ai vu la vidéo sur Mohamed et je souhaite réserver un chauffeur privé au Caire." },
+  de: { k2: "Video-Bewertung", k: "Neueste Video-Bewertung", said: "Im französischen Original", more: "Ganzes Transkript lesen", tx: "Vollständiges Transkript", txo: "Original auf Französisch", cta: "Fahrer per WhatsApp buchen", all: "Alle Bewertungen", driver: "Privatfahrer in Kairo: so geht es", prices: "Preise", msg: "Hallo {B}, ich habe das Video über Mohamed gesehen und möchte einen Privatfahrer in Kairo buchen." },
+  it: { k2: "Recensione video", k: "Ultima recensione video", said: "Nel francese originale", more: "Leggi la trascrizione completa", tx: "Trascrizione completa", txo: "Originale in francese", cta: "Prenota il tuo autista su WhatsApp", all: "Tutte le recensioni", driver: "Autista privato al Cairo: come funziona", prices: "Prezzi", msg: "Ciao {B}, ho visto il video su Mohamed e vorrei prenotare un autista privato al Cairo." }
 };
-function featuredReview(lang, r, wa, own) {
+function featuredReview(lang, r, wa, own, n) {
   const U = FEAT_UI[lang], pick = o => (o && (o[lang] || o.en)) || "", H = own ? "h1" : "h2", src = "/media/reviews/" + r.video;
-  return '<article class="rv-feat' + (own ? ' rv-own' : '') + '"><div class="rv-frame"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="' + esc(src) + '.mp4" poster="' + esc(src) + '-poster.webp" width="720" height="1280" controls playsinline preload="none" aria-label="' + esc(pick(r.title)) + '"></video></div>'
-    + '<div class="rv-tx"><p class="rv-k">' + esc(U.k) + '</p><' + H + ' class="rv-t">' + esc(pick(r.title)) + '</' + H + '>'
+  return '<article class="rv-feat' + (own ? ' rv-own' : '') + (n % 2 ? ' rv-alt' : '') + '"><div class="rv-frame"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="' + esc(src) + '.mp4" poster="' + esc(src) + '-poster.webp" width="720" height="1280" controls playsinline preload="none" aria-label="' + esc(pick(r.title)) + '"></video></div>'
+    + '<div class="rv-tx"><p class="rv-k">' + esc(n ? U.k2 : U.k) + '</p><' + H + ' class="rv-t">' + esc(pick(r.title)) + '</' + H + '>'
     + '<blockquote class="rv-q"><p>' + esc(pick(r.highlight)) + '</p>' + (U.said ? '<footer>' + esc(U.said) + ': <span lang="fr" dir="ltr">' + esc(r.highlight.fr) + '</span></footer>' : '') + '</blockquote>'
     + '<p class="rv-d">' + esc(pick(r.desc)) + '</p>'
-    + '<div class="rv-act"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.cta) + '</a>'
+    + '<div class="rv-act"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(pick(r.wa) || U.msg) + '">' + ic("chat") + esc(U.cta) + '</a>'
     + (own ? '' : '<a class="rv-more" href="/' + lang + '/reviews/' + esc(r.page) + '/">' + esc(U.more) + '</a>') + '</div></div></article>';
 }
 /* a review with its own address: the video is the main content of the page, which is what Google needs to index a video */
@@ -1051,8 +1051,8 @@ function renderReviews(lang, c) {
   const wa = text => waLink(set.whatsapp, text.split("{B}").join(brand));
   const pick = o => (o && (o[lang] || o.en)) || "";
   const TR = { ar: "نص الفيديو بالعربي", en: "Video transcript (English)", fr: "Transcription (anglais)", de: "Transkript (Englisch)", it: "Trascrizione (inglese)" }[lang];
-  const feat = c.reviews.find(r => r.featured);
-  const cards = c.reviews.filter(r => r !== feat).map(r => {
+  const feat = c.reviews.filter(r => r.featured);
+  const cards = c.reviews.filter(r => !feat.includes(r)).map(r => {
     const who = (r.name ? esc(r.name) : esc({ ar: "عميل", en: "Client", fr: "Client", de: "Kunde", it: "Cliente" }[lang])) + (r.city ? " · " + esc(r.city) : "");
     const ttl = pick(r.title), tx = r.transcript && (r.transcript[lang] || r.transcript.en);
     return '<figure class="rev-card"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="/media/reviews/' + esc(r.video) + '.mp4" poster="/media/reviews/' + esc(r.video) + '-poster.webp" controls playsinline preload="none" aria-label="' + (ttl ? esc(ttl) : who) + '"></video>'
@@ -1094,7 +1094,7 @@ function renderReviews(lang, c) {
 
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(R.title) + '</h1><p class="sub">' + esc(R.intro) + '</p></div></section>'
-    + '<section class="sec"><div class="wrap">' + (feat ? featuredReview(lang, feat, wa) : '') + '<div class="ta-row">' + TA + IG + '</div>' + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
+    + '<section class="sec"><div class="wrap">' + feat.map((r, i) => featuredReview(lang, r, wa, false, i)).join("") + '<div class="ta-row">' + TA + IG + '</div>' + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
     + longCopy(lang, "reviews")
     + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
