@@ -31,8 +31,9 @@ const guidePagesNotInPlaces = (lang, c) => { const m = ppSlugByName(c), used = n
   return ((c.placePages && c.placePages.places) || []).filter(p => !used.has(p.slug)).map(p => ({ n: p[lang].name, a: lang === "ar" ? "" : p.ar.name, area: p[lang].area, u: PP.ppUrl(lang, p.slug) })); };
 const GUIDE_HERO = { ar: ["تصفّح الدليل السياحي", "خريطة المزارات"], en: ["Browse the visitor guide", "Map of the sights"], fr: ["Parcourir le guide", "Carte des sites"], de: ["Zum Reiseführer", "Karte der Sehenswürdigkeiten"], it: ["Sfoglia la guida", "Mappa dei luoghi"] };
 const GUIDE_NAV = { ar: ["الدليل السياحي", "الخريطة"], en: ["Guide", "Map"], fr: ["Guide", "Carte"], de: ["Reiseführer", "Karte"], it: ["Guida", "Mappa"] };
+const TRIPS_NAV = { ar: "رحلة النهارده", en: "Today's Trip", fr: "Le voyage du jour", de: "Ausflug des Tages", it: "Il viaggio di oggi" };
 const BLOG_NAV = { ar: "المدونة", en: "Blog", fr: "Blog", de: "Blog", it: "Blog" };
-const guideNavLinks = lang => '<a class="nav-guide" href="/' + lang + '/guide/">' + esc(GUIDE_NAV[lang][0]) + '</a>' + '<a class="nav-blog" href="/' + lang + '/blog/">' + esc(BLOG_NAV[lang]) + '</a>';
+const guideNavLinks = lang => '<a class="nav-guide" href="/' + lang + '/guide/">' + esc(GUIDE_NAV[lang][0]) + '</a>' + '<a class="nav-blog" href="/' + lang + '/blog/">' + esc(BLOG_NAV[lang]) + '</a>' + '<a class="nav-trips" href="/' + lang + '/trips/">' + esc(TRIPS_NAV[lang]) + '</a>';
 const NAV_IDS = ["s-services", "s-explore", "s-cities", "s-fleet", "s-steps", "s-faq", "s-contact"];
 const SVC_ICONS = { driver: "wheel", airport: "plane", yourday: "compass", tours: "pyramid", intercity: "route" };
 const CAT_ICONS = { villages: "pin", hotels: "bed", restaurants: "fork", beaches: "wave", events: "music", trips: "route", museums: "museum", sites: "pyramid", mosques: "mosque", landmarks: "pin", malls: "bag", parks: "tree", markets: "lamp", tours: "compass" };
@@ -105,7 +106,7 @@ const REV_LINK = { ar: "آراء العملاء", en: "Client reviews", fr: "Avi
 const ABOUT_LINK = { ar: "عنّا", en: "About", fr: "À propos", de: "Über uns", it: "Chi siamo" };
 const BLOG_LINK = { ar: "المدونة", en: "Blog", fr: "Blog", de: "Blog", it: "Blog" };
 const TERMS_LINK = { ar: "شروط الحجز والإلغاء", en: "Booking & cancellation", fr: "Réservation et annulation", de: "Buchung & Stornierung", it: "Prenotazione e cancellazione" };
-const revLink = lang => '<a class="rev-link" href="/' + lang + '/prices/">' + PRICE_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/reviews/">' + REV_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/about/">' + ABOUT_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/blog/">' + BLOG_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/terms/">' + TERMS_LINK[lang] + '</a>';
+const revLink = lang => '<a class="rev-link" href="/' + lang + '/prices/">' + PRICE_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/reviews/">' + REV_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/about/">' + ABOUT_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/blog/">' + BLOG_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/trips/">' + esc(TRIPS_NAV[lang]) + '</a><a class="rev-link" href="/' + lang + '/terms/">' + TERMS_LINK[lang] + '</a>';
 /* the founder line shown in every footer */
 const FOUNDER_LABEL = { ar: "المؤسس", en: "Founder", fr: "Fondateur", de: "Gründer", it: "Fondatore" };
 const founderLine = (set, lang) => '<span>' + esc(FOUNDER_LABEL[lang]) + CL(lang) + esc(lang === "ar" ? set.founder_ar : set.founder_en) + '</span>';
