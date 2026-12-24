@@ -140,3 +140,21 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;color:va
 .cookie[hidden]{display:none}.cookie p{margin:0;flex:1 1 260px;font-size:.9rem}.cookie-b{display:flex;gap:8px}
 .cookie button{font:inherit;font-weight:700;border-radius:999px;padding:9px 16px;cursor:pointer;border:2px solid var(--petrol);background:transparent;color:var(--petrol)}
 .cookie button[data-consent="granted"]{background:var(--petrol);color:#fff}
+
+/* one-page layout: today's trip on top, earlier trips as small cards with their own video */
+.tp-headline{max-width:46em;margin-bottom:30px}
+.tp-feat{display:grid;grid-template-columns:minmax(240px,330px) 1fr;gap:44px;align-items:center;background:#fff;border:3px solid var(--petrol);border-radius:34px;padding:30px;box-shadow:9px 9px 0 var(--sand);scroll-margin-top:80px}
+[dir=rtl] .tp-feat{box-shadow:-9px 9px 0 var(--sand)}
+.tp-feat h2{font-size:clamp(38px,5.4vw,64px);margin:12px 0 2px}
+.tp-feat .tp-phone{width:100%}
+.tp-nums li{background:#fff;border:2px solid var(--petrol);border-radius:18px;padding:12px 12px 10px;box-shadow:4px 4px 0 var(--petrol)}
+[dir=rtl] .tp-nums li{box-shadow:-4px 4px 0 var(--petrol)}
+.tp-nums li:nth-child(2){background:var(--sand)}.tp-nums li:nth-child(3){background:var(--sky)}
+.tp-act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.tp-cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr))}
+.tp-card{scroll-margin-top:80px;align-items:center}
+.tp-shot video{width:100%;height:auto;aspect-ratio:9/16;background:var(--dark)}
+.tp-ctx h3{font-size:clamp(26px,3.4vw,34px);margin:8px 0 2px}
+.tp-desc{font-size:15px;line-height:1.55;margin-bottom:10px}
+@media (max-width:860px){.tp-feat{grid-template-columns:1fr;gap:22px;padding:18px;border-radius:28px}.tp-feat .tp-phone{width:min(82%,300px)}.tp-headline{margin-bottom:20px}}
+@media (max-width:520px){.tp-nums li{padding:10px 8px 8px;border-radius:14px}}
