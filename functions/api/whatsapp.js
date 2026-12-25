@@ -5,6 +5,8 @@
 // Settings in Cloudflare Pages (Settings > Variables and Secrets), nothing secret in the repo:
 //   ANTHROPIC_API_KEY  already there for the website chat
 //   D360_API_KEY       360dialog API key of the number (secret)
+//   (GET /api/whatsapp?setup=1 registers the webhook at 360dialog; the secret header is derived from
+//    D360_API_KEY when WA_WEBHOOK_SECRET is not set)
 //   WA_WEBHOOK_SECRET  long random text; 360dialog sends it back in the X-Omar-Secret header (secret)
 //   WA_ENABLED=1       Omar only answers when this is 1 (otherwise he reads and stores, but stays quiet)
 //   WA_SILENT          optional numbers Omar must never answer, e.g. "971501234567, 447700900123"
@@ -30,7 +32,8 @@ const WAIT_MS = 6000;      // wait a little so several quick messages get one an
 const ok = () => new Response("ok", { status: 200 });
 
 export async function onRequestPost({ request, env, waitUntil }) {
-  if (env.WA_WEBHOOK_SECRET && request.headers.get("x-omar-secret") !== env.WA_WEBHOOK_SECRET) {
+  const secret = await webhookSecret(env);
+  if (secret && request.headers.get("x-omar-secret") !== secret) {
     return new Response("forbidden", { status: 403 });
   }
   let body;
@@ -44,11 +47,14 @@ export async function onRequestPost({ request, env, waitUntil }) {
 // returns the stored old chats or handed-over booking requests (for training Omar; names stay out).
 export async function onRequestGet({ request, env }) {
   const head = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
-  const what = new URL(request.url).searchParams.get("export");
+  const url = new URL(request.url);
+  if (url.searchParams.get("setup") === "1") return setupWebhook(env, head);
+  const what = url.searchParams.get("export");
+  const secret = await webhookSecret(env);
   if (!what) return new Response(JSON.stringify({
     enabled: env.WA_ENABLED === "1", kv: !!env.WA_KV, key360: !!env.D360_API_KEY, claude: !!env.ANTHROPIC_API_KEY
   }), { headers: head });
-  if (!env.WA_KV || !env.WA_WEBHOOK_SECRET || request.headers.get("x-omar-secret") !== env.WA_WEBHOOK_SECRET) {
+  if (!env.WA_KV || !secret || request.headers.get("x-omar-secret") !== secret) {
     return new Response("forbidden", { status: 403 });
   }
   if (what === "report") {   // for a daily timer: sends the last 24 h report to the owner
@@ -64,6 +70,30 @@ export async function onRequestGet({ request, env }) {
     cursor = page.list_complete ? null : page.cursor;
   } while (cursor && out.length < 2000);
   return new Response(JSON.stringify(out), { headers: head });
+}
+
+// The secret 360dialog sends back with every webhook. If WA_WEBHOOK_SECRET is not set it is derived
+// from the 360dialog key, so nobody has to invent or paste a second secret.
+async function webhookSecret(env) {
+  if (env.WA_WEBHOOK_SECRET) return env.WA_WEBHOOK_SECRET;
+  if (!env.D360_API_KEY) return "";
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("omar-wa:" + env.D360_API_KEY));
+  return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+// GET ?setup=1 : tells 360dialog to send this number's webhooks here, with our secret header.
+// Safe to open by anyone: it can only point the webhook at this site's own fixed address.
+async function setupWebhook(env, head) {
+  if (!env.D360_API_KEY) return new Response(JSON.stringify({ ok: false, why: "D360_API_KEY is not set" }), { headers: head });
+  if (!env.WA_KV) return new Response(JSON.stringify({ ok: false, why: "WA_KV is not bound" }), { headers: head });
+  const target = siteBase(env) + "/api/whatsapp";
+  const r = await fetch("https://waba-v2.360dialog.io/v1/configs/webhook", {
+    method: "POST",
+    headers: { "D360-API-KEY": env.D360_API_KEY, "content-type": "application/json" },
+    body: JSON.stringify({ url: target, headers: { "X-Omar-Secret": await webhookSecret(env) } })
+  });
+  const text = r.ok ? "" : (await r.text()).slice(0, 300);
+  return new Response(JSON.stringify({ ok: r.ok, status: r.status, webhook: target, error: text || undefined }), { headers: head });
 }
 
 async function handle(body, env) {
