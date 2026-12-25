@@ -283,8 +283,10 @@ async function maybeReply(m, env, origin) {
     // hand over: the request is kept for the owner and he is alerted. Omar is not silenced: he keeps
     // answering what he can (photos, program) and is told the request is already with the owner.
     await kv.put("handed:" + m.from, booking.slice(0, 600), { expirationTtl: DAY });
-    if (await kv.get("alerted:" + m.from)) return;         // at most one alert per guest every 10 minutes
-    await kv.put("alerted:" + m.from, "1", { expirationTtl: 600 });
+    // at most one alert per guest every 10 minutes; a confirmed booking has its own limit so it is never swallowed
+    const akey = (/^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
+    if (await kv.get(akey)) return;
+    await kv.put(akey, "1", { expirationTtl: 600 });
     await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking }), { expirationTtl: 60 * DAY });
     await notifyOwner(env, (/^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
