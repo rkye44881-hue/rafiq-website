@@ -200,12 +200,12 @@
     },
     {
       "question": "Proposez-vous des transports hors du Caire ?",
-      "answer": "Notre service principal couvre le Grand Caire. Vous pouvez nous demander des trajets vers d'autres villes : nous vérifierons la faisabilité et vous enverrons un devis séparé.",
+      "answer": "Oui. Nous travaillons chaque jour au Caire, à Gizeh, à Alexandrie et sur la Côte Nord, et nous vous conduisons de porte à porte vers n'importe quelle ville d'Égypte, comme Hurghada, Charm el-Cheikh, Ain Sokhna ou Louxor, à un prix fixe convenu avant le départ.",
       "group": "book"
     },
     {
       "question": "Proposez-vous l'accueil à l'aéroport du Caire ?",
-      "answer": "Oui, nous assurons l'accueil privé à l'aéroport du Caire jusqu'à votre hôtel, ainsi que le transfert de l'hôtel vers l'aéroport.",
+      "answer": "Oui. Nous vous accueillons à l'aéroport du Caire, à tous les terminaux, et à l'aéroport Sphinx, puis nous vous conduisons à votre hôtel. Nous assurons aussi le trajet de l'hôtel vers l'aéroport. Les prix commencent à 40 $ par voiture. Nous venons aussi aux aéroports de Borg El Arab et d'El Alamein.",
       "group": "air"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "question": "Proposez-vous un accueil VIP dans l'aéroport ?",
-      "answer": "Oui, un service d'accueil et d'assistance VIP dans l'aéroport peut être demandé, en supplément, avec un tarif précisé à la réservation.",
+      "answer": "Oui. Notre équipe vous accueille dans l'aéroport du Caire et vous aide pour le visa, le contrôle des passeports et les bagages, jusqu'à la voiture. Le service coûte 30 $ par personne, frais de visa non compris.",
       "group": "air"
     },
     {
@@ -255,7 +255,7 @@
     },
     {
       "question": "Le prix comprend-il le chauffeur et le carburant ?",
-      "answer": "Notre service est une voiture privée avec chauffeur. Le devis précise ce qui est inclus, dont le carburant et tout frais ou service supplémentaire.",
+      "answer": "Oui. Le prix vaut pour toute la voiture et comprend le chauffeur, le carburant et les taxes. Les billets d'entrée et les repas restent à votre charge.",
       "group": "pay"
     },
     {

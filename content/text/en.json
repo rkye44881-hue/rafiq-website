@@ -200,12 +200,12 @@
     },
     {
       "question": "Do you offer transport outside Cairo?",
-      "answer": "Our core service is getting around Greater Cairo. You can ask about trips to other cities; we'll check whether we can do it and send you a separate quote.",
+      "answer": "Yes. We work every day in Cairo, Giza, Alexandria and on the North Coast, and we drive door to door to any city in Egypt, such as Hurghada, Sharm El Sheikh, Ain Sokhna and Luxor, at a fixed price agreed before the trip.",
       "group": "book"
     },
     {
       "question": "Do you offer pick-up at Cairo Airport?",
-      "answer": "Yes, we offer private pick-up from Cairo Airport to your hotel or accommodation, and drop-off from your hotel to the airport.",
+      "answer": "Yes. We meet you at Cairo Airport, at any terminal, and at Sphinx Airport, and take you to your hotel or accommodation. We also drive you from your hotel to the airport. Prices start from $40 per car. We pick up at Borg El Arab and El Alamein airports too.",
       "group": "air"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "question": "Do you offer VIP meet & assist inside the airport?",
-      "answer": "Yes, VIP meet & assist inside the airport can be requested. It is an extra service with a separate fee, explained when you book.",
+      "answer": "Yes. Our team meets you inside Cairo Airport and helps with the visa, passport control and bags all the way to the car. It costs $30 per person, and the visa fee is not included.",
       "group": "air"
     },
     {
@@ -255,7 +255,7 @@
     },
     {
       "question": "Does the price include the driver and fuel?",
-      "answer": "Our service is a private car with a driver. The quote we send you details what the price includes, including fuel and any extra fees or services that apply to your trip.",
+      "answer": "Yes. The price is for the whole car and includes the driver, fuel and taxes. Entry tickets and meals are on you.",
       "group": "pay"
     },
     {
