@@ -29,6 +29,7 @@ import { askOmar, relayOwner } from "../_lib/wa-ask.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
+const MEDIA_URL = "https://waba-v2.360dialog.io/media";
 const DAY = 86400;
 const KEEP = 40;           // messages kept per chat
 const WAIT_MS = 6000;      // wait a little so several quick messages get one answer
@@ -197,9 +198,10 @@ async function maybeReply(m, env) {
 
   const sent = await send(env, m.from, text);
   if (!sent) return;
+  if (!photos.length && /photo|صور/i.test(text)) await noteError(env, "reply mentions photos but has no PHOTO tag: " + reply.slice(-200));
   const base = siteBase(env);
   const extras = [];
-  for (const k of photos) if (await sendMedia(env, m.from, { type: "image", image: { link: base + "/media/wa/" + CAR_PHOTOS[k].file, caption: CAR_PHOTOS[k].caption } })) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]");
+  for (const k of photos) if (await sendPhoto(env, m.from, base, CAR_PHOTOS[k])) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]");
   for (const k of pins) { const p = PINS[k]; if (await sendMedia(env, m.from, { type: "location", location: { latitude: p.lat, longitude: p.lng, name: p.name, address: p.address } })) extras.push("[sent location: " + p.name + "]"); }
   await addHistory(kv, m.from, { role: "omar", text: [text, ...extras].join("\n"), ts: Math.floor(Date.now() / 1000) });
   if (booking) {
@@ -371,13 +373,46 @@ function siteBase(env) {
   return String(env.WA_SITE || "https://cairovoyage.com").replace(/\/+$/, "");
 }
 
+// A car photo: uploaded once to WhatsApp (the id is kept in KV for 25 days) and sent by id, so WhatsApp
+// never has to download it from our site; if the upload fails, falls back to the public link.
+async function sendPhoto(env, to, base, photo) {
+  const kv = env.WA_KV, key = "media:" + photo.file;
+  let id = kv ? await kv.get(key) : null;
+  if (!id) {
+    try {
+      const url = base + "/media/wa/" + photo.file;
+      let img = env.ASSETS ? await env.ASSETS.fetch(new Request(url)) : null;
+      if (!img || !img.ok) img = await fetch(url);
+      if (!img.ok) throw new Error("photo file " + img.status);
+      const form = new FormData();
+      form.append("messaging_product", "whatsapp");
+      form.append("type", "image/jpeg");
+      form.append("file", new Blob([await img.arrayBuffer()], { type: "image/jpeg" }), photo.file);
+      const up = await fetch(MEDIA_URL, { method: "POST", headers: { "D360-API-KEY": env.D360_API_KEY }, body: form });
+      const j = await up.json().catch(() => ({}));
+      if (!up.ok || !j.id) throw new Error("upload " + up.status + " " + JSON.stringify(j).slice(0, 200));
+      id = String(j.id);
+      if (kv) await kv.put(key, id, { expirationTtl: 25 * DAY });
+    } catch (e) { await noteError(env, "photo upload " + photo.file + ": " + (e && e.message)); }
+  }
+  if (id && await sendMedia(env, to, { type: "image", image: { id, caption: photo.caption } })) return true;
+  if (id && kv) await kv.delete(key);                        // a stale id: forget it and try the link
+  return sendMedia(env, to, { type: "image", image: { link: base + "/media/wa/" + photo.file, caption: photo.caption } });
+}
+
+// Last problems, kept one day in KV (key err:<time>) so they can be read without live logs.
+async function noteError(env, text) {
+  console.log("wa note", text);
+  try { if (env.WA_KV) await env.WA_KV.put("err:" + Date.now(), String(text).slice(0, 500), { expirationTtl: DAY }); } catch {}
+}
+
 async function sendMedia(env, to, payload) {
   const r = await fetch(SEND_URL, {
     method: "POST",
     headers: { "D360-API-KEY": env.D360_API_KEY, "content-type": "application/json" },
     body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", to, ...payload })
   });
-  if (!r.ok) console.log("wa media error", r.status, (await r.text()).slice(0, 300));
+  if (!r.ok) await noteError(env, "media send " + r.status + " " + (await r.text()).slice(0, 300));
   return r.ok;
 }
 
