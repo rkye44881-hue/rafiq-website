@@ -145,10 +145,10 @@ async function handle(body, env) {
       else if (/^\s*(تجربة|تجربه|test)\s*$/i.test(m.text)) {
         // test mode: for 30 minutes this alert number is treated as a guest, so the owner can try Omar
         await kv.put("test:" + m.from, "1", { expirationTtl: 1800 });
-        await kv.delete("chat:" + m.from); await kv.delete("pause:" + m.from);
+        await kv.delete("chat:" + m.from); await kv.delete("pause:" + m.from); await kv.delete("handed:" + m.from); await kv.delete("alerted:" + m.from);
         await send(env, m.from, "🧪 وضع التجربة اشتغل لمدة نص ساعة.\nاكتب دلوقتي كأنك زبون (بأي لغة) وعمر هيرد عليك.\nعشان تخرج اكتب: خلاص");
       } else if (testing && /^\s*(خلاص|خروج|stop)\s*$/i.test(m.text)) {
-        await kv.delete("test:" + m.from); await kv.delete("chat:" + m.from); await kv.delete("pause:" + m.from);
+        await kv.delete("test:" + m.from); await kv.delete("chat:" + m.from); await kv.delete("pause:" + m.from); await kv.delete("handed:" + m.from); await kv.delete("alerted:" + m.from);
         await send(env, m.from, "✅ خرجت من وضع التجربة.");
       } else if (testing && !answersAlert) {
         await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name });
@@ -165,27 +165,34 @@ async function handle(body, env) {
   }
 }
 
+// "handover" pauses were written by an older version; a handover no longer silences Omar.
+async function paused(kv, num) {
+  const p = await kv.get("pause:" + num);
+  return !!p && p !== "handover";
+}
+
 async function maybeReply(m, env) {
   const kv = env.WA_KV;
   if (env.WA_ENABLED !== "1" || !env.D360_API_KEY || !env.ANTHROPIC_API_KEY) return;
   if (isSilent(m.from, env) && !m.test) return;
   await sleep(WAIT_MS);
   if ((await kv.get("last:" + m.from)) !== m.id) return;   // a newer message came; that run answers
-  if (await kv.get("pause:" + m.from)) return;             // the owner is handling this chat
+  if (await paused(kv, m.from)) return;                    // the owner is handling this chat
 
   const history = await getHistory(kv, m.from);
   const messages = toMessages(history);
   if (!messages.length || messages[messages.length - 1].role !== "user") return;
   if (!(await underCaps(env, m))) return;
 
-  const reply = await askOmar(env, messages, m.name);
+  const handed = await kv.get("handed:" + m.from);
+  const reply = await askOmar(env, messages, m.name, handed);
   if (!reply) return;
   const split = splitBooking(reply);
   const booking = split.booking;
   const { text, photos, pins } = splitMedia(split.text);
   if (!text) return;
   // last check: the owner may have answered while Claude was thinking
-  if (await kv.get("pause:" + m.from)) return;
+  if (await paused(kv, m.from)) return;
   if ((await kv.get("last:" + m.from)) !== m.id) return;
 
   const sent = await send(env, m.from, text);
@@ -196,11 +203,14 @@ async function maybeReply(m, env) {
   for (const k of pins) { const p = PINS[k]; if (await sendMedia(env, m.from, { type: "location", location: { latitude: p.lat, longitude: p.lng, name: p.name, address: p.address } })) extras.push("[sent location: " + p.name + "]"); }
   await addHistory(kv, m.from, { role: "omar", text: [text, ...extras].join("\n"), ts: Math.floor(Date.now() / 1000) });
   if (booking) {
-    // hand over: Omar steps back in this chat and the request is kept for the owner
-    await kv.put("pause:" + m.from, "handover", { expirationTtl: DAY });
+    // hand over: the request is kept for the owner and he is alerted. Omar is not silenced: he keeps
+    // answering what he can (photos, program) and is told the request is already with the owner.
+    await kv.put("handed:" + m.from, booking.slice(0, 600), { expirationTtl: DAY });
+    if (await kv.get("alerted:" + m.from)) return;         // at most one alert per guest every 10 minutes
+    await kv.put("alerted:" + m.from, "1", { expirationTtl: 600 });
     await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking }), { expirationTtl: 60 * DAY });
     await notifyOwner(env, "🔔 زبون محتاجك (من عمر)\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from +
-      "\n\n↩️ للرد عليه من هنا: اعمل «رد» على الرسالة دي واكتب كلامك بالعربي، وعمر يبعتهوله بلغته.", m.from, m.name);
+      "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
   }
 }
 
@@ -267,12 +277,18 @@ async function ownerRelay(m, env) {
   let says = m.text;
   const num = says.match(/^\s*\+?(\d[\d\s]{7,16}\d)\s*[:،,\-]?\s+/);   // "+1 424 ... : tell him ..."
   if (!target && num) { target = { guest: digits(num[1]), name: "" }; says = says.slice(num[0].length); }
+  // easiest way for the owner: the word «رد» then his words, answers the latest alert
+  const quick = says.match(/^\s*(?:رد|ردّ|reply)\s*[:،,\-]?\s+([\s\S]+)/i);
+  if (quick) {
+    says = quick[1];
+    try { if (!target) target = JSON.parse((await kv.get("asklast")) || "null"); } catch {}
+  }
   if (!target || !target.guest || !says.trim()) {
     // never guess which guest he means: a stray message must not reach a customer
     let last = null;
     try { last = JSON.parse((await kv.get("asklast")) || "null"); } catch {}
     await send(env, m.from, (last ? "آخر زبون مستني رد: " + (last.name || "") + " +" + last.guest + "\n" : "") +
-      "عشان ترد على زبون: اسحب رسالة التنبيه بتاعته واعمل «رد» عليها، واكتب كلامك بالعربي.\nوعشان التقرير اكتب: تقرير");
+      "عشان ترد على آخر زبون اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعشان التقرير اكتب: تقرير\nوعشان تجرب عمر كأنك زبون اكتب: تجربة");
     return;
   }
   if (!env.ANTHROPIC_API_KEY) return;
@@ -288,6 +304,7 @@ async function ownerRelay(m, env) {
   }
   await addHistory(kv, target.guest, { role: "omar", text, ts: Math.floor(Date.now() / 1000) });
   await kv.delete("pause:" + target.guest);                 // answered: Omar may carry on with this guest
+  await kv.delete("handed:" + target.guest);
   const done = "✅ اتبعت للزبون " + (target.name || "") + " +" + target.guest + ":\n\n" + text + (ar ? "\n\nيعني بالعربي:\n" + ar.trim() : "");
   for (const o of ownerNumbers(env)) await send(env, o, o === m.from ? done : "ℹ️ الرقم التاني رد على الزبون ده.\n" + done);
 }

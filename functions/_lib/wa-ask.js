@@ -6,13 +6,17 @@ import { cairoNow, asksWeather, cairoWeather } from "./live.js";
 import { WHATSAPP_NOTE } from "./wa.js";
 
 // messages: [{role:"user"|"assistant", content:"text"}], last one from the guest. Returns the raw reply or "".
-export async function askOmar(env, messages, guestName) {
+export async function askOmar(env, messages, guestName, handed) {
   const lastText = messages[messages.length - 1].content;
   const asked = messages.filter(x => x.role === "user").slice(-2).map(x => x.content).join("\n");
   const found = guideExcerpts(asked, "en");
   let live = "Cairo local date and time now: " + cairoNow() + ".";
   if (asksWeather(lastText)) { const w = await cairoWeather(); live += "\n" + (w || "Live weather is not available right now."); }
   if (guestName) live += "\nThe guest's WhatsApp name: " + String(guestName).slice(0, 60) + ".";
+  // a request of this guest already went to the owner and he has not answered yet: keep helping meanwhile
+  if (handed) live += "\nAlready passed to Abu Khaled for this guest, still waiting for his answer: " + String(handed).slice(0, 600) +
+    "\nDo not pass the same thing again and do not keep repeating that he will answer. Keep helping the guest with everything else you can answer yourself (car photos, a suggested program, general questions). " +
+    "Never give the price or confirmation he is waiting for. Add a [[BOOK: ...]] line only if the guest now gives new details for that request or needs something new from Abu Khaled.";
   const extra = [{ type: "text", text: "<live_info>\n" + live + "\n</live_info>" }];
   if (found) extra.push({ type: "text", text: "<guide_excerpts>\n" + found + "\n</guide_excerpts>" });
   messages[messages.length - 1] = { role: "user", content: [{ type: "text", text: lastText }, ...extra] };
