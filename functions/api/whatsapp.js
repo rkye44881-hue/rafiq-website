@@ -16,12 +16,13 @@
 //   WA_MODEL           optional, default CLAUDE_MODEL, then claude-opus-5-5
 //   WA_OWNER           optional, the owner's OTHER WhatsApp number (digits, e.g. 2010...); several numbers
 //                      may be given, separated by commas. Each gets an alert
-//                      for every booking request, and a report when he writes «تقرير» to the business number
+//                      for every booking request, and a report when he writes «تقرير» to the business number.
+//                      Anything else he writes there answers an alert: Omar words it for that guest (ownerRelay)
 //   WA_OWNER_TEMPLATE  optional, name of an approved utility template (Arabic, one body variable {{1}}),
 //                      used for alerts when the owner has not written to the business number in the last 24 h
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
-import { askOmar } from "../_lib/wa-ask.js";
+import { askOmar, relayOwner } from "../_lib/wa-ask.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
@@ -134,7 +135,9 @@ async function handle(body, env) {
     if (await kv.get("seen:" + m.id)) continue;            // WhatsApp can deliver the same event twice
     await kv.put("seen:" + m.id, "1", { expirationTtl: 3 * DAY });
     if (owners.includes(m.from)) {                          // the owner (or a second alert number) asks for the report
-      if (/تقرير|report/i.test(m.text) && env.D360_API_KEY) await send(env, m.from, await buildReport(kv));
+      if (!env.D360_API_KEY) continue;
+      if (/^\s*(تقرير|report)\s*$/i.test(m.text)) await send(env, m.from, await buildReport(kv));
+      else await ownerRelay(m, env);                        // his answer to an alert: Omar passes it to the guest
       continue;
     }
     await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name });
@@ -179,7 +182,8 @@ async function maybeReply(m, env) {
     // hand over: Omar steps back in this chat and the request is kept for the owner
     await kv.put("pause:" + m.from, "handover", { expirationTtl: DAY });
     await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking }), { expirationTtl: 60 * DAY });
-    await notifyOwner(env, "🔔 طلب حجز جديد من عمر\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from);
+    await notifyOwner(env, "🔔 زبون محتاجك (من عمر)\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from +
+      "\n\n↩️ للرد عليه من هنا: اعمل «رد» على الرسالة دي واكتب كلامك بالعربي، وعمر يبعتهوله بلغته.", m.from, m.name);
   }
 }
 
@@ -192,15 +196,56 @@ function ownerNumbers(env) {
 }
 
 // WA_OWNER may hold several numbers separated by commas; each one gets the alert.
-async function notifyOwner(env, text) {
+// With a guest number, the alert is remembered so the owner can answer it (see ownerRelay).
+async function notifyOwner(env, text, guest, name) {
   if (!env.D360_API_KEY) return false;
   let any = false;
-  for (const to of ownerNumbers(env)) if (await notifyOne(env, to, text)) any = true;
+  const kv = env.WA_KV;
+  for (const to of ownerNumbers(env)) {
+    const id = await notifyOne(env, to, text);
+    if (!id) continue;
+    any = true;
+    if (guest && kv && typeof id === "string") await kv.put("ask:" + id, JSON.stringify({ guest, name: name || "" }), { expirationTtl: 3 * DAY });
+  }
+  if (any && guest && kv) await kv.put("asklast", JSON.stringify({ guest, name: name || "" }), { expirationTtl: DAY });
   return any;
 }
 
+// The owner (or the second alert number) wrote to the business number. If it answers an alert
+// (WhatsApp "reply" on it, or the guest's number at the start of the text), Omar words it for the guest.
+async function ownerRelay(m, env) {
+  const kv = env.WA_KV;
+  let target = null;
+  try { if (m.reply) target = JSON.parse((await kv.get("ask:" + m.reply)) || "null"); } catch {}
+  let says = m.text;
+  const num = says.match(/^\s*\+?(\d[\d\s]{7,16}\d)\s*[:،,\-]?\s+/);   // "+1 424 ... : tell him ..."
+  if (!target && num) { target = { guest: digits(num[1]), name: "" }; says = says.slice(num[0].length); }
+  if (!target || !target.guest || !says.trim()) {
+    // never guess which guest he means: a stray message must not reach a customer
+    let last = null;
+    try { last = JSON.parse((await kv.get("asklast")) || "null"); } catch {}
+    await send(env, m.from, (last ? "آخر زبون مستني رد: " + (last.name || "") + " +" + last.guest + "\n" : "") +
+      "عشان ترد على زبون: اسحب رسالة التنبيه بتاعته واعمل «رد» عليها، واكتب كلامك بالعربي.\nوعشان التقرير اكتب: تقرير");
+    return;
+  }
+  if (!env.ANTHROPIC_API_KEY) return;
+  const messages = toMessages(await getHistory(kv, target.guest));
+  const reply = await relayOwner(env, messages, says, target.name);
+  const text = splitMedia(splitBooking(reply).text).text;
+  if (!text) { await send(env, m.from, "⚠️ معرفتش أجهز الرد، جرب تاني أو رد عليه من موبايل الشغل."); return; }
+  if (!(await send(env, target.guest, text))) {
+    await send(env, m.from, "⚠️ الرسالة مااتبعتتش للزبون +" + target.guest + ". غالبًا عدى أكتر من 24 ساعة على آخر رسالة منه. رد عليه من موبايل الشغل.");
+    return;
+  }
+  await addHistory(kv, target.guest, { role: "omar", text, ts: Math.floor(Date.now() / 1000) });
+  await kv.delete("pause:" + target.guest);                 // answered: Omar may carry on with this guest
+  const done = "✅ اتبعت للزبون " + (target.name || "") + " +" + target.guest + ":\n\n" + text;
+  for (const o of ownerNumbers(env)) await send(env, o, o === m.from ? done : "ℹ️ الرقم التاني رد على الزبون ده.\n" + done);
+}
+
 async function notifyOne(env, owner, text) {
-  if (await send(env, owner, text)) return true;
+  const id = await send(env, owner, text);
+  if (id) return id;
   if (!env.WA_OWNER_TEMPLATE) return false;
   const param = text.replace(/\s*\n+\s*/g, " | ").slice(0, 1000);
   const r = await fetch(SEND_URL, {
@@ -210,8 +255,8 @@ async function notifyOne(env, owner, text) {
       name: env.WA_OWNER_TEMPLATE, language: { code: "ar" },
       components: [{ type: "body", parameters: [{ type: "text", text: param }] }] } })
   });
-  if (!r.ok) console.log("wa template error", r.status, (await r.text()).slice(0, 300));
-  return r.ok;
+  if (!r.ok) { console.log("wa template error", r.status, (await r.text()).slice(0, 300)); return false; }
+  return sentId(r);
 }
 
 // Last 24 h: how many guests wrote, and every booking request with name and number.
@@ -246,8 +291,13 @@ async function send(env, to, text) {
     headers: { "D360-API-KEY": env.D360_API_KEY, "content-type": "application/json" },
     body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", to, type: "text", text: { body: text.slice(0, 4000) } })
   });
-  if (!r.ok) console.log("wa send error", r.status, (await r.text()).slice(0, 300));
-  return r.ok;
+  if (!r.ok) { console.log("wa send error", r.status, (await r.text()).slice(0, 300)); return false; }
+  return sentId(r);
+}
+
+// id of the message WhatsApp accepted (truthy even if the reply has no id)
+async function sentId(r) {
+  try { const j = await r.json(); return (j.messages && j.messages[0] && j.messages[0].id) || true; } catch { return true; }
 }
 
 function siteBase(env) {

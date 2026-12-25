@@ -17,6 +17,24 @@ export async function askOmar(env, messages, guestName) {
   if (found) extra.push({ type: "text", text: "<guide_excerpts>\n" + found + "\n</guide_excerpts>" });
   messages[messages.length - 1] = { role: "user", content: [{ type: "text", text: lastText }, ...extra] };
 
+  return callClaude(env, messages);
+}
+
+// The owner answered an alert from his own phone, in Arabic: Omar passes it on to the guest in the
+// guest's language. messages = the chat so far (may be empty); says = the owner's words.
+export async function relayOwner(env, messages, says, guestName) {
+  const note = "<owner_instruction>\n" + String(says).slice(0, 1500) + "\n</owner_instruction>\n" +
+    "Abu Khaled (the owner) has just told you privately, in Arabic, what to tell this guest" + (guestName ? " (WhatsApp name: " + String(guestName).slice(0, 60) + ")" : "") + ". " +
+    "Write the next WhatsApp message to the guest now, in the language the guest has been writing in (English if unknown). " +
+    "Say exactly what he decided, politely and briefly, in your usual voice. Do not add prices, promises, times or facts he did not give, " +
+    "do not mention that you were instructed, and do not add any [[...]] line. If he only tells you to answer the guest yourself, answer the guest's last question from what you know. " +
+    "Cairo local date and time now: " + cairoNow() + ".";
+  const last = messages[messages.length - 1];
+  if (last && last.role === "user") last.content += "\n\n" + note; else messages.push({ role: "user", content: note });
+  return callClaude(env, messages);
+}
+
+async function callClaude(env, messages) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 20e3 });
   const model = env.WA_MODEL || env.CLAUDE_MODEL || "claude-opus-5-5";
   const fallback = /haiku/.test(model) ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };

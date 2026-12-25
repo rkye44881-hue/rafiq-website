@@ -49,7 +49,7 @@ export function parseWebhook(body) {
       for (const c of v.contacts || []) names[digits(c.wa_id)] = c.profile && c.profile.name;
       for (const m of v.messages || []) {
         const from = digits(m.from);
-        const item = { id: m.id, from, name: names[from] || "", type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0 };
+        const item = { id: m.id, from, name: names[from] || "", type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0, reply: (m.context && m.context.id) || "" };
         if (item.text) out.incoming.push(item); else out.other.push(item);
       }
     }
