@@ -266,7 +266,7 @@ function menuDrawer(lang, c, pre) {
   const MT_H = { ar: "صفحات مميزة", en: "Featured pages", fr: "Pages à découvrir", de: "Besondere Seiten", it: "Pagine speciali" }[lang];
   const tiles = '<p class="mm-more-h"><span>✦</span>' + esc(MT_H) + '<span>✦</span></p><div class="mt-grid">' + MT_ORDER.map((k, i) => '<a class="mt mt-' + k + '" href="/' + lang + MT[k].h + '" style="--d:' + i + '"><span class="mt-art" aria-hidden="true">' + MT_ART[k] + '</span><span class="mt-tx"><b>' + esc(MT[k][lang][0]) + '</b><small>' + esc(MT[k][lang][1]) + '</small></span></a>').join("") + '</div>' + menuBlog(lang, c);
   const navM = '<div class="nav-m"><span class="mm-glass" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></span>'
-    + '<a class="mm-book" href="' + pre + '#s-book"><span class="mm-book-tx"><b>' + esc(MM.book[0]) + '</b><small>' + esc(MM.book[1]) + '</small></span><span class="mm-book-go" aria-hidden="true">' + (ar ? "&larr;" : "&rarr;") + '</span></a>'
+    + '<a class="mm-book" href="/' + lang + '/book/"><span class="mm-book-tx"><b>' + esc(MM.book[0]) + '</b><small>' + esc(MM.book[1]) + '</small></span><span class="mm-book-go" aria-hidden="true">' + (ar ? "&larr;" : "&rarr;") + '</span></a>'
     + tiles
     + '<p class="mm-more-h"><span>✦</span>' + esc(MM.more) + '<span>✦</span></p><div class="mm-grid">' + MM.items.map((it, i) => '<a class="mm-card" href="' + mmLinks[i] + '" style="--d:' + (i + 1) + '"><span class="mm-ic">' + ic(mmIcons[i]) + '</span><b>' + esc(it[0]) + '</b><small>' + esc(it[1]) + '</small></a>').join("") + '</div>'
     + '<div class="mm-cta"><a class="mm-wa" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + ic("chat") + esc(L.whatsapp) + '</a><a class="mm-call" href="tel:+' + esc(set.whatsapp) + '">' + esc(MM.call) + '</a></div></div>';
@@ -491,7 +491,7 @@ const HERO_PRICE = { ar: "من 80$ · 10 ساعات أو 120 كم · السعر 
   };
   const v2Hero = () => '<section class="v2-hero" id="top"><div class="sky" aria-hidden="true"><i class="sky-sun"></i><i class="sky-moon"></i><span class="sky-stars"></span></div><div class="v2-frame">'
     + '<div class="v2-copy"><p class="v2-eyebrow">' + esc(X.hero.eyebrow) + '</p><h1>' + roadWord(kinetic(md(X.hero.title)), lang) + '</h1><p class="v2-price">' + esc(HERO_PRICE[lang]) + '</p><p class="v2-sub">' + esc(X.hero.subtitle) + '</p>'
-    + '<div class="v2-ctas"><a class="v2-btn dark" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + esc(X.hero.button_1) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
+    + '<div class="v2-ctas"><a class="v2-btn dark" target="_blank" rel="noopener" href="' + wa(L.wa.hello) + '">' + esc(X.hero.button_1) + '</a><a class="v2-btn gold" href="/' + lang + '/book/">' + esc(BOOK_BTN[lang]) + '</a><a class="v2-btn line" href="#s-services">' + esc(X.hero.button_2) + '</a></div>'
     + '<ul class="v2-trust">' + V.terms.map(t => '<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>' + esc(t) + '</li>').join("") + '</ul>'
     + '<div class="v2-search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="v2q" type="search" autocomplete="off" placeholder="' + esc(V.searchPh) + '" aria-label="' + esc(V.searchPh) + '" data-empty="' + esc(V.searchWa) + '"><div class="v2-qr" id="v2qr" hidden></div></div>'
     + '<p class="v2-guide-links"><a href="/' + lang + '/guide/">' + ic("list") + esc(GUIDE_HERO[lang][0]) + '</a><a href="/' + lang + '/guide/map/">' + ic("pin") + esc(GUIDE_HERO[lang][1]) + '</a></p>'
@@ -1055,11 +1055,12 @@ function renderReviews(lang, c) {
   const pick = o => (o && (o[lang] || o.en)) || "";
   const TR = { ar: "نص الفيديو بالعربي", en: "Video transcript (English)", fr: "Transcription (anglais)", de: "Transkript (Englisch)", it: "Trascrizione (inglese)" }[lang];
   const feat = c.reviews.filter(r => r.featured);
-  const cards = c.reviews.filter(r => !feat.includes(r)).map(r => {
+  const cards = c.reviews.filter(r => !feat.includes(r)).map((r, i) => {
     const who = (r.name ? esc(r.name) : esc({ ar: "عميل", en: "Client", fr: "Client", de: "Kunde", it: "Cliente" }[lang])) + (r.city ? " · " + esc(r.city) : "");
     const ttl = pick(r.title), tx = r.transcript && (r.transcript[lang] || r.transcript.en);
-    return '<figure class="rev-card"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="/media/reviews/' + esc(r.video) + '.mp4" poster="/media/reviews/' + esc(r.video) + '-poster.webp" controls playsinline preload="none" aria-label="' + (ttl ? esc(ttl) : who) + '"></video>'
-      + '<figcaption>' + (ttl ? '<h2 class="rev-h">' + esc(ttl) + '</h2>' : '<strong>' + who + '</strong>') + (pick(r.desc) ? '<p class="rev-d">' + esc(pick(r.desc)) + '</p>' : '') + (r.trip ? '<span class="rev-trip">' + esc(pick(r.trip)) + '</span>' : '') + (pick(r.quote) ? '<q>' + esc(pick(r.quote)) + '</q>' : '')
+    /* each video sits in a gold picture frame with its number on the corner, like the two framed reviews above */
+    return '<figure class="rev-card"><div class="rev-fr"><span class="rev-no" aria-hidden="true">' + arDigits(String(i + 1).padStart(2, "0"), lang) + '</span><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="/media/reviews/' + esc(r.video) + '.mp4" poster="/media/reviews/' + esc(r.video) + '-poster.webp" controls playsinline preload="none" aria-label="' + (ttl ? esc(ttl) : who) + '"></video></div>'
+      + '<figcaption>' + (ttl ? '<h2 class="rev-h">' + esc(ttl) + '</h2>' : '<strong>' + who + '</strong>') + (pick(r.desc) ? '<p class="rev-d">' + esc(pick(r.desc)) + '</p>' : '') + (r.trip ? '<span class="rev-trip">' + esc(pick(r.trip)) + '</span>' : '') + (pick(r.quote) ? '<q dir="auto">' + esc(pick(r.quote)) + '</q>' : '')
       + (tx ? '<details class="rev-tx"><summary>' + esc(TR) + '</summary><p>' + esc(tx) + '</p></details>' : '') + '</figcaption></figure>';
   }).join("");
   /* each video as a schema.org VideoObject so Google can show it in video results */
@@ -1073,7 +1074,8 @@ function renderReviews(lang, c) {
     + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
     + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + vidLd + analytics(lang, set).head + '</head><body>';
   const hdr = siteHeader(lang, c, "reviews/");
-  const list = cards ? '<div class="rev-grid">' + cards + '</div>' : '<p class="rev-empty">' + esc(R.empty) + '</p>';
+  const WALL = { ar: "كل فيديوهات ضيوفنا", en: "All our guest videos", fr: "Toutes les vidéos de nos voyageurs", de: "Alle Videos unserer Gäste", it: "Tutti i video dei nostri ospiti" }[lang];
+  const list = cards ? '<div class="rev-wall"><p class="rev-wall-t"><span>' + esc(WALL) + '</span></p><div class="rev-grid">' + cards + '</div></div>' : '<p class="rev-empty">' + esc(R.empty) + '</p>';
   /* TripAdvisor: a navy card at the top of the page, linking to the Abu Khalid reviews (no third-party script, no review text copied) */
   const TA_URL = set.tripadvisor_url || "https://www.tripadvisor.com.eg/Attraction_Review-g294201-d33028807-Reviews-Abu_Khalid_Tourist_Transport_in_Cairo-Cairo_Cairo_Governorate.html";
   const TA_UI = {
@@ -1280,7 +1282,7 @@ function renderPrices(lang, c) {
     + '<h2 class="svc-h">' + esc(P.h_air) + '</h2>' + table(P.headers_air, P.rows_air)
     + '<ul class="svc-list">' + P.notes.map(n => '<li>' + esc(n) + '</li>').join("") + '</ul>'
     + trustBox(lang, c)
-    + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa("Hello {B}") + '">' + ic("chat") + esc(P.cta) + '</a> <a class="svc-more" href="/' + lang + '/offers/">' + esc(P.offer_link) + '</a></p></div></section>';
+    + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa("Hello {B}") + '">' + ic("chat") + esc(P.cta) + '</a> <a class="btn btn-ghost pr-book" href="/' + lang + '/book/">' + esc(BOOK_BTN[lang]) + '</a> <a class="svc-more" href="/' + lang + '/offers/">' + esc(P.offer_link) + '</a></p></div></section>';
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + longCopy(lang, "prices")
     + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
@@ -1364,6 +1366,35 @@ function renderTerms(lang, c) {
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr + body
     + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
+}
+
+/* ---------- booking page /ar/book/ + /en/book/: car, dates, extras -> total -> WhatsApp. Body, css and js are in src/book/ ---------- */
+const BOOK_BTN = { ar: "احجز وشوف السعر", en: "Book & see the price", fr: "Réserver et voir le prix", de: "Buchen & Preis sehen", it: "Prenota e vedi il prezzo" };
+const BOOK_META = {
+  ar: { t: "احجز سواق خاص في القاهرة | رحلة القاهرة", d: "اختار العربية واليوم وشوف السعر النهائي، وابعت الحجز على واتساب. يوم كامل من 80$، توصيل المطار من 40$، مفيش عربون." },
+  en: { t: "Book a private driver in Cairo | Cairo Voyage", d: "Pick your car and dates, see the final price and send your booking on WhatsApp. Full day from $80, airport transfer from $40, no deposit." },
+  fr: { t: "Réserver un chauffeur privé au Caire | Cairo Voyage", d: "Choisissez la voiture et les dates, voyez le prix final et envoyez la réservation sur WhatsApp. Journée dès 80 $, transfert aéroport dès 40 $, sans acompte." },
+  de: { t: "Privatfahrer in Kairo buchen | Cairo Voyage", d: "Auto und Termine wählen, Endpreis sehen und die Buchung per WhatsApp senden. Ganzer Tag ab 80 $, Flughafentransfer ab 40 $, keine Anzahlung." },
+  it: { t: "Prenota un autista privato al Cairo | Cairo Voyage", d: "Scegli auto e date, vedi il prezzo finale e invia la prenotazione su WhatsApp. Giornata da 80 $, transfer aeroporto da 40 $, nessun acconto." }
+};
+function renderBook(lang, c) {
+  const ar = lang === "ar", set = c.settings, M = BOOK_META[lang];
+  const base = (set.site_url || "").replace(/\/$/, ""), url = base + "/" + lang + "/book/";
+  const B = p => require("fs").readFileSync(require("path").join(__dirname, "book", p), "utf8");
+  const ld = { "@context": "https://schema.org", "@type": "WebPage", name: M.t, description: M.d, url, inLanguage: lang, publisher: { "@type": "Organization", name: set.brand_latin, url: base + "/" } };
+  const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+    + '<title>' + esc(M.t) + '</title><meta name="description" content="' + esc(M.d) + '">'
+    + LANGS.map(k => '<link rel="alternate" hreflang="' + k + '" href="' + base + '/' + k + '/book/">').join("") + '<link rel="alternate" hreflang="x-default" href="' + base + '/en/book/"><link rel="canonical" href="' + url + '">'
+    + '<meta property="og:title" content="' + esc(M.t) + '"><meta property="og:description" content="' + esc(M.d) + '"><meta property="og:type" content="website"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + base + '/media/library/jetour-cars-airport-driver.webp"><meta property="og:site_name" content="' + esc(set.brand_latin) + '">'
+    + '<link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#103F49">'
+    + '<link rel="preload" as="image" href="/media/library/jetour-cars-airport-driver-sm.webp" imagesrcset="/media/library/jetour-cars-airport-driver-sm.webp 360w, /media/library/jetour-cars-airport-driver.webp 720w" imagesizes="(min-width:880px) 480px, 92vw">'
+    + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
+    + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '"><style>' + B("book.css") + '</style>' + analytics(lang, set).head
+    + '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, "\\u003c") + '</script></head><body>';
+  const brand = ar ? set.brand_ar : set.brand_latin;
+  return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide page-book">' + siteHeader(lang, c, "book/") + B("body-" + lang + ".html")
+    + '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
+    + '</div><script>' + B("book.js") + '</script>' + analytics(lang, set).body + '</body></html>';
 }
 
 /* ---------- videos page (ar + en only): every video of that language, newest first; nothing loads until play ---------- */
@@ -1457,4 +1488,4 @@ function renderReview(lang, c) {
 const renderReviewRedirect = () => '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Review</title>'
   + '<script>(function(){var L=["ar","en","fr","de","it"],w=(navigator.languages||[navigator.language||"en"]).map(function(x){return String(x).slice(0,2).toLowerCase()}),k="en";for(var i=0;i<w.length;i++){if(L.indexOf(w[i])>-1){k=w[i];break}}location.replace("/"+k+"/review/")})()</script></head>'
   + '<body><p><a href="/ar/review/">العربية</a> · <a href="/en/review/">English</a> · <a href="/fr/review/">Français</a> · <a href="/de/review/">Deutsch</a> · <a href="/it/review/">Italiano</a></p></body></html>';
-module.exports = { analytics, renderReview, renderReviewRedirect, renderLanding, renderPlace, renderMyDay, renderGuideMap, renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderReviewVideo, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
+module.exports = { renderBook, analytics, renderReview, renderReviewRedirect, renderLanding, renderPlace, renderMyDay, renderGuideMap, renderVideos, clientsNow, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderReviews, renderReviewVideo, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, LANGS };
