@@ -43,8 +43,15 @@ export async function onRequestPost({ request, env, waitUntil }) {
   }
   let body;
   try { body = await request.json(); } catch { return ok(); }
+  const origin = new URL(request.url).origin;
+  if (body && body.more) {                                  // Omar calling himself to send the rest of the car photos
+    const more = body.more, keys = (Array.isArray(more.photos) ? more.photos : []).filter(k => CAR_PHOTOS[k]).slice(0, 6);
+    if (!secret || !digits(more.to) || !keys.length || !(more.depth <= 4)) return new Response("forbidden", { status: 403 });
+    waitUntil(sendPhotos(env, digits(more.to), keys, origin, Number(more.depth) || 1, Date.now()).catch(e => storeTrouble(env, e)));
+    return ok();
+  }
   // 360dialog wants a fast 200; the work continues in the background
-  waitUntil(handle(body, env).catch(e => storeTrouble(env, e)));
+  waitUntil(handle(body, env, origin).catch(e => storeTrouble(env, e)));
   return ok();
 }
 
@@ -114,7 +121,7 @@ async function setupWebhook(env, head) {
   return new Response(JSON.stringify({ ok: r.ok, status: r.status, webhook: target, error: text || undefined }), { headers: head });
 }
 
-async function handle(body, env) {
+async function handle(body, env, origin) {
   const kv = env.WA_KV;
   if (!kv) return;
   const { incoming, other, echoes, history } = parseWebhook(body);
@@ -176,7 +183,7 @@ async function handle(body, env) {
     // a message already in the chat history was delivered twice: skip it (no separate "seen" key, to save writes)
     if (await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name })) latest[m.from] = m;
   }
-  for (const m of Object.values(latest)) await maybeReply(m, env);
+  for (const m of Object.values(latest)) await maybeReply(m, env, origin);
   await followUps(env).catch(e => console.log("wa follow-up error", e && e.message));
 }
 
@@ -240,7 +247,7 @@ async function paused(kv, num, env) {
   return true;
 }
 
-async function maybeReply(m, env) {
+async function maybeReply(m, env, origin) {
   const kv = env.WA_KV, started = Date.now();
   if (env.WA_ENABLED !== "1" || !env.D360_API_KEY || !env.ANTHROPIC_API_KEY) return;
   if (isSilent(m.from, env) && !m.test) return;
@@ -269,14 +276,9 @@ async function maybeReply(m, env) {
   if (!photos.length && /photo|صور/i.test(text)) await noteError(env, "reply mentions photos but has no PHOTO tag: " + reply.slice(-200));
   const base = siteBase(env);
   const extras = [];
-  for (const k of photos) {
-    // the work after a webhook may run about 30 seconds in all; photos that don't fit are left out and noted
-    if (Date.now() - started > 25000) { await noteError(env, "no time left for photo " + k); break; }
-    await sleep(1200);                                      // WhatsApp limits how fast one number may be written to
-    if (await sendPhoto(env, m.from, base, CAR_PHOTOS[k], started)) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]");
-  }
   for (const k of pins) { const p = PINS[k]; if (await sendMedia(env, m.from, { type: "location", location: { latitude: p.lat, longitude: p.lng, name: p.name, address: p.address } })) extras.push("[sent location: " + p.name + "]"); }
   await addHistory(kv, m.from, { role: "omar", text: [text, ...extras].join("\n"), ts: Math.floor(Date.now() / 1000) });
+  if (photos.length) await sendPhotos(env, m.from, photos, origin, 0, started);
   if (booking) {
     // hand over: the request is kept for the owner and he is alerted. Omar is not silenced: he keeps
     // answering what he can (photos, program) and is told the request is already with the owner.
@@ -463,6 +465,29 @@ function siteBase(env) {
 
 // A car photo: uploaded once to WhatsApp (the id is kept in KV for 25 days) and sent by id, so WhatsApp
 // never has to download it from our site; if the upload fails, falls back to the public link.
+// Car photos go out one every 5 seconds: WhatsApp refuses faster sending to one number (429). The work
+// after one request may run about 30 seconds, so what does not fit is handed to a fresh request to this
+// same address (at most 4 hand-overs), until every photo is sent.
+async function sendPhotos(env, to, keys, origin, depth, started) {
+  const kv = env.WA_KV, base = siteBase(env), done = [];
+  let rest = [];
+  for (let i = 0; i < keys.length; i++) {
+    if (Date.now() - started > 19000) { rest = keys.slice(i); break; }
+    await sleep(5000);
+    if (await sendPhoto(env, to, base, CAR_PHOTOS[keys[i]], started)) done.push("[sent photo: " + CAR_PHOTOS[keys[i]].caption + "]");
+  }
+  if (done.length && kv) await addHistory(kv, to, { role: "omar", text: done.join("\n"), ts: Math.floor(Date.now() / 1000) });
+  if (!rest.length) return;
+  if (depth >= 4 || !origin) return noteError(env, "photos left unsent: " + rest.join(","));
+  try {
+    const r = await fetch(origin + "/api/whatsapp", {
+      method: "POST", headers: { "content-type": "application/json", "x-omar-secret": await webhookSecret(env) },
+      body: JSON.stringify({ more: { to, photos: rest, depth: depth + 1 } })
+    });
+    if (!r.ok) await noteError(env, "photo hand-over " + r.status + ", unsent: " + rest.join(","));
+  } catch (e) { await noteError(env, "photo hand-over failed: " + (e && e.message) + ", unsent: " + rest.join(",")); }
+}
+
 async function sendPhoto(env, to, base, photo, started) {
   const kv = env.WA_KV, key = "media:" + photo.file;
   let id = kv ? await kv.get(key) : null;
@@ -487,7 +512,7 @@ async function sendPhoto(env, to, base, photo, started) {
   for (let tries = 0; ; tries++) {
     const st = await sendMedia(env, to, id ? { type: "image", image: { id, caption: photo.caption } } : byLink, true);
     if (st === 200) return true;
-    if (st === 429 && tries < 2 && Date.now() - (started || Date.now()) < 22000) { await sleep(3000 * (tries + 1)); continue; }   // too fast for this number: wait and try again
+    if (st === 429 && tries < 2 && Date.now() - (started || Date.now()) < 24000) { await sleep(3000 * (tries + 1)); continue; }   // too fast for this number: wait and try again
     if (st === 429 || !id) return false;
     if (kv) await kv.delete(key);                            // a stale id: forget it and try the link once
     id = null;
