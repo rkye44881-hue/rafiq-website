@@ -63,8 +63,13 @@ export async function followUp(env, messages, guestName) {
   return callClaude(env, messages);
 }
 
+// Why the last call gave no text (empty when it worked), so the caller can record it.
+let lastError = "";
+export const claudeError = () => lastError;
+
 async function callClaude(env, messages) {
-  const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 20e3 });
+  const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: 18e3 });   // the caller retries; a hidden retry here could outlive the request
+  lastError = "";
   const model = env.WA_MODEL || env.CLAUDE_MODEL || "claude-opus-5-5";
   const fallback = /haiku/.test(model) ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
   const today = new Date().toISOString().slice(0, 10);
@@ -78,11 +83,13 @@ async function callClaude(env, messages) {
       ],
       messages
     });
-    if (res.stop_reason === "refusal") return "";
+    if (res.stop_reason === "refusal") { lastError = "refusal"; return ""; }
     reply = res.content.filter(b => b.type === "text").map(b => b.text).join("").trim();
   } catch (e) {
     console.log("wa claude error", e && e.status, e && e.message);
+    lastError = ((e && e.status) || "") + " " + String((e && e.message) || e).slice(0, 200);
     return "";                                              // stay quiet; the owner sees the message anyway
   }
+  if (!reply) lastError = "empty reply";
   return reply;
 }

@@ -12,7 +12,9 @@
 //   WA_SILENT          optional numbers Omar must never answer, e.g. "971501234567, 447700900123"
 //   WA_SITE            optional, base URL for car photos (default https://cairovoyage.com)
 //   WA_SKIP_PREFIXES   optional, default "20" (no replies to Egyptian numbers; owner's rule)
-//   WA_PAUSE_HOURS     optional, default 12: Omar stays quiet in a chat this long after the owner writes in it
+//   WA_PAUSE_MINUTES   optional, default 15 (owner, 25 Dec): Omar stays quiet in a chat this long after the owner writes in it;
+//   WA_PAUSE_MINUTES_AR optional, default 30: the same for Arabic-speaking guests
+//                      (the old WA_PAUSE_HOURS is no longer read)
 //   WA_MODEL           optional, default CLAUDE_MODEL, then claude-opus-5-5
 //   WA_MAX_PER_DAY     optional, default 300: Omar's answers per day (Cairo date) for all guests together;
 //                      past it he stays quiet until tomorrow and the owner is told once (protects the API credit)
@@ -25,7 +27,7 @@
 //                      used for alerts when the owner has not written to the business number in the last 24 h
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
-import { askOmar, followUp, relayOwner } from "../_lib/wa-ask.js";
+import { askOmar, followUp, relayOwner, claudeError } from "../_lib/wa-ask.js";
 import { newCardKey } from "../_lib/card.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
@@ -146,8 +148,10 @@ async function handle(body, env, origin) {
     if (!e.to) continue;
     if (isResume(e.text)) { await kv.delete("pause:" + e.to); continue; }
     if (e.text) await addHistory(kv, e.to, { role: "owner", text: e.text, ts: e.ts, id: e.id });
-    const hours = Number(env.WA_PAUSE_HOURS) || 12;
-    await kv.put("pause:" + e.to, String(Date.now()), { expirationTtl: Math.max(60, Math.round(hours * 3600)) });
+    // Arabic-speaking guests get the longer pause (owner, 25 Dec): judged from the guest's own last messages
+    const theirs = (await getHistory(kv, e.to)).filter(x => x.role === "user" && !/^\[[^\]]* message\]$/.test(x.text || "")).slice(-3).map(x => x.text).join(" ");
+    const ar = /[\u0600-\u06FF]/.test(theirs || e.text || "");
+    await kv.put("pause:" + e.to, Date.now() + (ar ? ":ar" : ""), { expirationTtl: Math.max(60, pauseMinutes(env, ar) * 60) });
   }
 
   // 2) voice notes, photos, locations...: Omar can't read them, the owner answers
@@ -185,6 +189,7 @@ async function handle(body, env, origin) {
     if (await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name })) latest[m.from] = m;
   }
   for (const m of Object.values(latest)) await maybeReply(m, env, origin);
+  await rescue(env, origin).catch(e => console.log("wa rescue error", e && e.message));
   await followUps(env).catch(e => console.log("wa follow-up error", e && e.message));
 }
 
@@ -193,6 +198,43 @@ async function handle(body, env, origin) {
 // Rules: only once per silence, WA_FOLLOWUP_HOURS (default 3) after Omar's last message, only while WhatsApp
 // still allows a free message (under 23 hours since the guest last wrote), only 9:00 to 21:59 Cairo time,
 // never when the owner wrote last, the chat is paused, or the request is already with the owner.
+// A guest's message that got no answer (Claude was slow or failed, or the request was cut): on a later
+// webhook, at least a minute on and within 45 minutes, it is answered. One more try per guest per hour.
+let rescuedAt = 0;
+async function rescue(env, origin) {
+  const kv = env.WA_KV;
+  if (env.WA_ENABLED !== "1" || !env.D360_API_KEY || !env.ANTHROPIC_API_KEY) return;
+  if (Date.now() - rescuedAt < 60e3) return;
+  rescuedAt = Date.now();
+  const now = Math.floor(Date.now() / 1000), owners = ownerNumbers(env);
+  const waiting = [];
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: "chat:", cursor });
+    for (const k of page.keys) {
+      const d = k.metadata;
+      if (d && d.r === "user" && d.u && now - d.u >= 75 && now - d.u < 2700) waiting.push(k.name.slice(5));
+    }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  let done = 0;
+  for (const num of waiting) {
+    if (done >= 2) break;
+    if (owners.includes(num) || isSilent(num, env)) continue;
+    if (await paused(kv, num, env) || await kv.get("retry:" + num)) continue;
+    const history = await getHistory(kv, num);
+    const last = history[history.length - 1];
+    if (!last || last.role !== "user" || /^\[[^\]]* message\]$/.test(last.text || "")) continue;   // voice notes and photos stay with the owner
+    await kv.put("retry:" + num, "1", { expirationTtl: 3600 });
+    done++;
+    await noteError(env, "rescue: answering late for guest ..." + num.slice(-4));
+    await maybeReply({ from: num, id: lastUserId(history), name: (history.filter(x => x.role === "user" && x.name).pop() || {}).name || "" }, env, origin);
+  }
+}
+
+// Owner, 25 Dec: after his own reply Omar stays quiet 15 minutes with foreign guests, 30 with Arabic-speaking ones.
+const pauseMinutes = (env, arabic) => Math.round(Number(env && (arabic ? env.WA_PAUSE_MINUTES_AR : env.WA_PAUSE_MINUTES)) || (arabic ? 30 : 15));
+
 let sweptAt = 0;
 async function followUps(env) {
   const kv = env.WA_KV;
@@ -238,13 +280,13 @@ async function followUps(env) {
 }
 
 // "handover" pauses were written by an older version; a handover no longer silences Omar.
-// A pause written by the owner's own reply holds its start time, so a shorter WA_PAUSE_HOURS set later
+// A pause written by the owner's own reply holds its start time, so a shorter WA_PAUSE_MINUTES set later
 // also ends pauses that began under the old, longer setting.
 async function paused(kv, num, env) {
   const p = await kv.get("pause:" + num);
   if (!p || p === "handover") return false;
-  const since = Number(p);
-  if (since > 1e12 && env) return Date.now() - since < (Number(env.WA_PAUSE_HOURS) || 12) * 3600e3;
+  const since = parseInt(p, 10);
+  if (since > 1e12 && env) return Date.now() - since < pauseMinutes(env, /:ar$/.test(p)) * 60e3;
   return true;
 }
 
@@ -262,12 +304,14 @@ async function maybeReply(m, env, origin) {
   if (!(await underCaps(env, m, history))) return;
 
   const handed = await kv.get("handed:" + m.from);
-  const reply = await askOmar(env, messages, m.name, handed, await earlierChat(kv, m.from, history));
-  if (!reply) return;
+  const earlier = await earlierChat(kv, m.from, history);
+  let reply = await askOmar(env, messages, m.name, handed, earlier);
+  if (!reply && Date.now() - started < 9000) { await sleep(1500); reply = await askOmar(env, messages, m.name, handed, earlier); }   // one quick second try
+  if (!reply) { await noteError(env, "no answer for guest ..." + String(m.from).slice(-4) + ": " + claudeError()); return; }   // rescue() tries again in a minute or two
   const split = splitBooking(reply);
   const booking = split.booking;
   const { text, photos, pins } = splitMedia(split.text);
-  if (!text) return;
+  if (!text) { await noteError(env, "reply had no text for guest ..." + String(m.from).slice(-4) + ": " + reply.slice(0, 200)); return; }
   // last check: the owner may have answered while Claude was thinking
   if (await paused(kv, m.from, env)) return;
   if (lastUserId(await getHistory(kv, m.from)) !== m.id) return;
