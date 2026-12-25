@@ -1055,11 +1055,12 @@ function renderReviews(lang, c) {
   const pick = o => (o && (o[lang] || o.en)) || "";
   const TR = { ar: "نص الفيديو بالعربي", en: "Video transcript (English)", fr: "Transcription (anglais)", de: "Transkript (Englisch)", it: "Trascrizione (inglese)" }[lang];
   const feat = c.reviews.filter(r => r.featured);
-  const cards = c.reviews.filter(r => !feat.includes(r)).map(r => {
+  const cards = c.reviews.filter(r => !feat.includes(r)).map((r, i) => {
     const who = (r.name ? esc(r.name) : esc({ ar: "عميل", en: "Client", fr: "Client", de: "Kunde", it: "Cliente" }[lang])) + (r.city ? " · " + esc(r.city) : "");
     const ttl = pick(r.title), tx = r.transcript && (r.transcript[lang] || r.transcript.en);
-    return '<figure class="rev-card"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="/media/reviews/' + esc(r.video) + '.mp4" poster="/media/reviews/' + esc(r.video) + '-poster.webp" controls playsinline preload="none" aria-label="' + (ttl ? esc(ttl) : who) + '"></video>'
-      + '<figcaption>' + (ttl ? '<h2 class="rev-h">' + esc(ttl) + '</h2>' : '<strong>' + who + '</strong>') + (pick(r.desc) ? '<p class="rev-d">' + esc(pick(r.desc)) + '</p>' : '') + (r.trip ? '<span class="rev-trip">' + esc(pick(r.trip)) + '</span>' : '') + (pick(r.quote) ? '<q>' + esc(pick(r.quote)) + '</q>' : '')
+    /* each video sits in a gold picture frame with its number on the corner, like the two framed reviews above */
+    return '<figure class="rev-card"><div class="rev-fr"><span class="rev-no" aria-hidden="true">' + arDigits(String(i + 1).padStart(2, "0"), lang) + '</span><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="/media/reviews/' + esc(r.video) + '.mp4" poster="/media/reviews/' + esc(r.video) + '-poster.webp" controls playsinline preload="none" aria-label="' + (ttl ? esc(ttl) : who) + '"></video></div>'
+      + '<figcaption>' + (ttl ? '<h2 class="rev-h">' + esc(ttl) + '</h2>' : '<strong>' + who + '</strong>') + (pick(r.desc) ? '<p class="rev-d">' + esc(pick(r.desc)) + '</p>' : '') + (r.trip ? '<span class="rev-trip">' + esc(pick(r.trip)) + '</span>' : '') + (pick(r.quote) ? '<q dir="auto">' + esc(pick(r.quote)) + '</q>' : '')
       + (tx ? '<details class="rev-tx"><summary>' + esc(TR) + '</summary><p>' + esc(tx) + '</p></details>' : '') + '</figcaption></figure>';
   }).join("");
   /* each video as a schema.org VideoObject so Google can show it in video results */
@@ -1073,7 +1074,8 @@ function renderReviews(lang, c) {
     + '<link rel="stylesheet" href="/media/fonts/fonts.css">'
     + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + vidLd + analytics(lang, set).head + '</head><body>';
   const hdr = siteHeader(lang, c, "reviews/");
-  const list = cards ? '<div class="rev-grid">' + cards + '</div>' : '<p class="rev-empty">' + esc(R.empty) + '</p>';
+  const WALL = { ar: "كل فيديوهات ضيوفنا", en: "All our guest videos", fr: "Toutes les vidéos de nos voyageurs", de: "Alle Videos unserer Gäste", it: "Tutti i video dei nostri ospiti" }[lang];
+  const list = cards ? '<div class="rev-wall"><p class="rev-wall-t"><span>' + esc(WALL) + '</span></p><div class="rev-grid">' + cards + '</div></div>' : '<p class="rev-empty">' + esc(R.empty) + '</p>';
   /* TripAdvisor: a navy card at the top of the page, linking to the Abu Khalid reviews (no third-party script, no review text copied) */
   const TA_URL = set.tripadvisor_url || "https://www.tripadvisor.com.eg/Attraction_Review-g294201-d33028807-Reviews-Abu_Khalid_Tourist_Transport_in_Cairo-Cairo_Cairo_Governorate.html";
   const TA_UI = {
