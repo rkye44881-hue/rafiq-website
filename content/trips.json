@@ -1,0 +1,320 @@
+{
+  "ui": {
+    "ar": {
+      "name": "رحلة النهارده",
+      "kicker": "مصر في 20 ثانية",
+      "h1": "رحلة النهارده",
+      "lead": "كل رحلة مكان واحد في 20 ثانية: 3 حاجات هتشوفها هناك، بالأرقام، قبل ما تروح.",
+      "seo_title": "رحلة النهارده: أماكن القاهرة في 20 ثانية | رحلة القاهرة",
+      "seo_desc": "سلسلة فيديوهات كرتون قصيرة عن أماكن القاهرة والجيزة. كل رحلة مكان واحد و3 حاجات هتشوفها، بخمس لغات، مع سعر العربية الخاصة بالسواق.",
+      "trip": "رحلة",
+      "watch": "شغّل الفيديو",
+      "sec": "ث",
+      "howK": "تروح إزاي",
+      "howT": "اليوم كله بعربية خاصة وسواق",
+      "from": "من",
+      "per": "للعربية كلها في اليوم، مش للفرد",
+      "how": [
+        "لحد 10 ساعات أو 120 كم، من فندقك وترجع له",
+        "السواق مستنيك بره كل مكان",
+        "الدفع آخر اليوم، وإلغاء مجاني قبلها بـ 24 ساعة"
+      ],
+      "cta": "اسأل على واتساب",
+      "msg": "أهلاً، عاوز أروح {p}. رحلة {n}",
+      "msgHub": "أهلاً، شفت رحلة النهارده وعاوز أسأل عن يوم بعربية خاصة",
+      "prices": "الأسعار",
+      "home": "الرئيسية",
+      "why": [
+        "مكان واحد",
+        "20 ثانية",
+        "3 حاجات تشوفها",
+        "5 لغات"
+      ],
+      "foot": "رسم وأرقام فقط، من غير صور حقيقية. الأرقام تقريبية ومراجعة من مصادر منشورة.",
+      "today": "النهارده",
+      "earlier": "رحلات فاتت"
+    },
+    "en": {
+      "name": "Today's Trip",
+      "kicker": "Egypt in 20 seconds",
+      "h1": "Today's Trip",
+      "lead": "Each trip is one place in 20 seconds: 3 things you will see there, with the numbers, before you go.",
+      "seo_title": "Today's Trip: Cairo sights in 20 seconds | Cairo Voyage",
+      "seo_desc": "Short cartoon videos about places in Cairo and Giza. One place per trip, 3 things you will see, in five languages, with the price of a private car and driver.",
+      "trip": "Trip",
+      "watch": "Play the video",
+      "sec": "s",
+      "howK": "How to get there",
+      "howT": "The whole day with a private car and driver",
+      "from": "from",
+      "per": "per car per day, not per person",
+      "how": [
+        "Up to 10 hours or 120 km, from your hotel and back",
+        "The driver waits outside each place",
+        "You pay at the end of the day, free cancellation up to 24 hours before"
+      ],
+      "cta": "Ask on WhatsApp",
+      "msg": "Hello, I would like to visit {p}. Trip {n}",
+      "msgHub": "Hello, I saw Today's Trip and would like to ask about a day with a private car",
+      "prices": "Prices",
+      "home": "Home",
+      "why": [
+        "One place",
+        "20 seconds",
+        "3 things to see",
+        "5 languages"
+      ],
+      "foot": "Drawings and numbers only, no photographs. Figures are approximate and checked against published sources.",
+      "today": "Today",
+      "earlier": "Earlier trips"
+    },
+    "fr": {
+      "name": "Le voyage du jour",
+      "kicker": "L'Égypte en 20 secondes",
+      "h1": "Le voyage du jour",
+      "lead": "Chaque voyage, un seul lieu en 20 secondes : 3 choses à voir sur place, avec les chiffres, avant d'y aller.",
+      "seo_title": "Le voyage du jour : Le Caire en 20 secondes | Cairo Voyage",
+      "seo_desc": "De courtes vidéos dessinées sur les sites du Caire et de Gizeh. Un lieu par voyage, 3 choses à voir, en cinq langues, avec le prix d'une voiture privée avec chauffeur.",
+      "trip": "Voyage",
+      "watch": "Lancer la vidéo",
+      "sec": "s",
+      "howK": "Comment y aller",
+      "howT": "La journée en voiture privée avec chauffeur",
+      "from": "dès",
+      "per": "par voiture et par jour, pas par personne",
+      "how": [
+        "Jusqu'à 10 heures ou 120 km, depuis votre hôtel et retour",
+        "Le chauffeur vous attend devant chaque site",
+        "Paiement en fin de journée, annulation gratuite jusqu'à 24 heures avant"
+      ],
+      "cta": "Demander sur WhatsApp",
+      "msg": "Bonjour, je voudrais visiter {p}. Voyage {n}",
+      "msgHub": "Bonjour, j'ai vu Le voyage du jour et je voudrais un renseignement pour une journée en voiture privée",
+      "prices": "Tarifs",
+      "home": "Accueil",
+      "why": [
+        "Un lieu",
+        "20 secondes",
+        "3 choses à voir",
+        "5 langues"
+      ],
+      "foot": "Dessins et chiffres uniquement, sans photos. Les chiffres sont approximatifs et vérifiés dans des sources publiées.",
+      "today": "Aujourd'hui",
+      "earlier": "Voyages précédents"
+    },
+    "de": {
+      "name": "Ausflug des Tages",
+      "kicker": "Ägypten in 20 Sekunden",
+      "h1": "Ausflug des Tages",
+      "lead": "Jeder Ausflug zeigt einen Ort in 20 Sekunden: 3 Dinge, die Sie dort sehen, mit Zahlen, bevor Sie hinfahren.",
+      "seo_title": "Ausflug des Tages: Kairo in 20 Sekunden | Cairo Voyage",
+      "seo_desc": "Kurze Zeichentrick-Videos über Orte in Kairo und Gizeh. Ein Ort pro Ausflug, 3 Dinge zum Ansehen, in fünf Sprachen, mit dem Preis für einen Privatwagen mit Fahrer.",
+      "trip": "Ausflug",
+      "watch": "Video abspielen",
+      "sec": "s",
+      "howK": "So kommen Sie hin",
+      "howT": "Der ganze Tag mit Privatwagen und Fahrer",
+      "from": "ab",
+      "per": "pro Wagen und Tag, nicht pro Person",
+      "how": [
+        "Bis 10 Stunden oder 120 km, ab Ihrem Hotel und zurück",
+        "Der Fahrer wartet vor jedem Ort",
+        "Bezahlt wird am Ende des Tages, kostenlose Stornierung bis 24 Stunden vorher"
+      ],
+      "cta": "Per WhatsApp fragen",
+      "msg": "Hallo, ich möchte {p} besuchen. Ausflug {n}",
+      "msgHub": "Hallo, ich habe den Ausflug des Tages gesehen und habe eine Frage zu einem Tag mit Privatwagen",
+      "prices": "Preise",
+      "home": "Startseite",
+      "why": [
+        "Ein Ort",
+        "20 Sekunden",
+        "3 Dinge zum Ansehen",
+        "5 Sprachen"
+      ],
+      "foot": "Nur Zeichnungen und Zahlen, keine Fotos. Die Zahlen sind Näherungswerte und mit veröffentlichten Quellen abgeglichen.",
+      "today": "Heute",
+      "earlier": "Frühere Ausflüge"
+    },
+    "it": {
+      "name": "Il viaggio di oggi",
+      "kicker": "L'Egitto in 20 secondi",
+      "h1": "Il viaggio di oggi",
+      "lead": "Ogni viaggio è un solo luogo in 20 secondi: 3 cose che vedrete sul posto, con i numeri, prima di andarci.",
+      "seo_title": "Il viaggio di oggi: Il Cairo in 20 secondi | Cairo Voyage",
+      "seo_desc": "Brevi video a disegni sui luoghi del Cairo e di Giza. Un luogo per viaggio, 3 cose da vedere, in cinque lingue, con il prezzo di un'auto privata con autista.",
+      "trip": "Viaggio",
+      "watch": "Avvia il video",
+      "sec": "s",
+      "howK": "Come arrivarci",
+      "howT": "Tutta la giornata con auto privata e autista",
+      "from": "da",
+      "per": "per auto al giorno, non a persona",
+      "how": [
+        "Fino a 10 ore o 120 km, dal vostro hotel e ritorno",
+        "L'autista vi aspetta fuori da ogni sito",
+        "Si paga a fine giornata, cancellazione gratuita fino a 24 ore prima"
+      ],
+      "cta": "Chiedi su WhatsApp",
+      "msg": "Buongiorno, vorrei visitare {p}. Viaggio {n}",
+      "msgHub": "Buongiorno, ho visto Il viaggio di oggi e vorrei informazioni per una giornata con auto privata",
+      "prices": "Prezzi",
+      "home": "Home",
+      "why": [
+        "Un luogo",
+        "20 secondi",
+        "3 cose da vedere",
+        "5 lingue"
+      ],
+      "foot": "Solo disegni e numeri, niente fotografie. Le cifre sono approssimative e verificate su fonti pubblicate.",
+      "today": "Oggi",
+      "earlier": "Viaggi precedenti"
+    }
+  },
+  "trips": [
+    {
+      "slug": "red-pyramid",
+      "n": 1,
+      "date": "2026-12-24",
+      "guide": "dahshur",
+      "art": "red",
+      "seconds": {
+        "ar": 20,
+        "en": 20,
+        "fr": 21,
+        "de": 22,
+        "it": 20
+      },
+      "ar": {
+        "place": "الهرم الأحمر",
+        "where": "دهشور، جنوب الجيزة",
+        "seo_desc": "الهرم الأحمر في 20 ثانية: أول هرم كامل في مصر بارتفاع 105 متر، تنزل جواه في ممر 60 متر لحد 3 غرف، والهرم المنحني على بعد كيلو واحد.",
+        "intro": "الهرم الأحمر في دهشور بناه الملك سنفرو، أبو خوفو. المكان هادي وزحمته أقل بكتير من أهرامات الجيزة.",
+        "items": [
+          {
+            "h": "أول هرم كامل في مصر",
+            "num": "105",
+            "unit": "م",
+            "cap": "ارتفاع الهرم"
+          },
+          {
+            "h": "تنزل جواه بنفسك",
+            "num": "60",
+            "unit": "م",
+            "cap": "ممر لحد 3 غرف"
+          },
+          {
+            "h": "الهرم المنحني من عنده",
+            "num": "1",
+            "unit": "كم",
+            "cap": "وتشوفه من مكانك"
+          }
+        ]
+      },
+      "en": {
+        "place": "The Red Pyramid",
+        "where": "Dahshur, south of Giza",
+        "seo_desc": "The Red Pyramid in 20 seconds: Egypt's first true pyramid at 105 m, a 60 m passage down to 3 chambers, and the Bent Pyramid 1 km away.",
+        "intro": "The Red Pyramid at Dahshur was built by King Sneferu, the father of Khufu. The site is quiet, with far fewer visitors than the Giza pyramids.",
+        "items": [
+          {
+            "h": "Egypt's first true pyramid",
+            "num": "105",
+            "unit": "m",
+            "cap": "high"
+          },
+          {
+            "h": "You can go inside",
+            "num": "60",
+            "unit": "m",
+            "cap": "passage to 3 chambers"
+          },
+          {
+            "h": "The Bent Pyramid from here",
+            "num": "1",
+            "unit": "km",
+            "cap": "away, seen from here"
+          }
+        ]
+      },
+      "fr": {
+        "place": "La pyramide rouge",
+        "where": "Dahchour, au sud de Gizeh",
+        "seo_desc": "La pyramide rouge en 20 secondes : la première vraie pyramide d'Égypte, 105 m de haut, un couloir de 60 m vers 3 chambres, et la pyramide rhomboïdale à 1 km.",
+        "intro": "La pyramide rouge de Dahchour a été construite par le roi Snéfrou, le père de Khéops. Le site est calme, avec bien moins de visiteurs qu'à Gizeh.",
+        "items": [
+          {
+            "h": "La première vraie pyramide d'Égypte",
+            "num": "105",
+            "unit": "m",
+            "cap": "de haut"
+          },
+          {
+            "h": "On peut y entrer",
+            "num": "60",
+            "unit": "m",
+            "cap": "de couloir, 3 chambres"
+          },
+          {
+            "h": "La pyramide rhomboïdale vue d'ici",
+            "num": "1",
+            "unit": "km",
+            "cap": "visible d'ici"
+          }
+        ]
+      },
+      "de": {
+        "place": "Die Rote Pyramide",
+        "where": "Dahschur, südlich von Gizeh",
+        "seo_desc": "Die Rote Pyramide in 20 Sekunden: Ägyptens erste echte Pyramide, 105 m hoch, ein 60 m langer Gang zu 3 Kammern und die Knickpyramide in 1 km Entfernung.",
+        "intro": "Die Rote Pyramide in Dahschur ließ König Snofru bauen, der Vater von Cheops. Der Ort ist ruhig, mit deutlich weniger Besuchern als in Gizeh.",
+        "items": [
+          {
+            "h": "Ägyptens erste echte Pyramide",
+            "num": "105",
+            "unit": "m",
+            "cap": "hoch"
+          },
+          {
+            "h": "Man kann hineingehen",
+            "num": "60",
+            "unit": "m",
+            "cap": "Gang zu 3 Kammern"
+          },
+          {
+            "h": "Die Knickpyramide von hier aus",
+            "num": "1",
+            "unit": "km",
+            "cap": "entfernt, von hier zu sehen"
+          }
+        ]
+      },
+      "it": {
+        "place": "La Piramide Rossa",
+        "where": "Dahshur, a sud di Giza",
+        "seo_desc": "La Piramide Rossa in 20 secondi: la prima vera piramide d'Egitto, alta 105 m, un corridoio di 60 m verso 3 camere e la Piramide Romboidale a 1 km.",
+        "intro": "La Piramide Rossa di Dahshur fu costruita dal re Snefru, padre di Cheope. Il sito è tranquillo, con molti meno visitatori rispetto a Giza.",
+        "items": [
+          {
+            "h": "La prima vera piramide d'Egitto",
+            "num": "105",
+            "unit": "m",
+            "cap": "di altezza"
+          },
+          {
+            "h": "Si può entrare",
+            "num": "60",
+            "unit": "m",
+            "cap": "di corridoio, 3 camere"
+          },
+          {
+            "h": "La Piramide Romboidale da qui",
+            "num": "1",
+            "unit": "km",
+            "cap": "si vede da qui"
+          }
+        ]
+      }
+    }
+  ]
+}

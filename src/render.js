@@ -31,8 +31,9 @@ const guidePagesNotInPlaces = (lang, c) => { const m = ppSlugByName(c), used = n
   return ((c.placePages && c.placePages.places) || []).filter(p => !used.has(p.slug)).map(p => ({ n: p[lang].name, a: lang === "ar" ? "" : p.ar.name, area: p[lang].area, u: PP.ppUrl(lang, p.slug) })); };
 const GUIDE_HERO = { ar: ["تصفّح الدليل السياحي", "خريطة المزارات"], en: ["Browse the visitor guide", "Map of the sights"], fr: ["Parcourir le guide", "Carte des sites"], de: ["Zum Reiseführer", "Karte der Sehenswürdigkeiten"], it: ["Sfoglia la guida", "Mappa dei luoghi"] };
 const GUIDE_NAV = { ar: ["الدليل السياحي", "الخريطة"], en: ["Guide", "Map"], fr: ["Guide", "Carte"], de: ["Reiseführer", "Karte"], it: ["Guida", "Mappa"] };
+const TRIPS_NAV = { ar: "رحلة النهارده", en: "Today's Trip", fr: "Le voyage du jour", de: "Ausflug des Tages", it: "Il viaggio di oggi" };
 const BLOG_NAV = { ar: "المدونة", en: "Blog", fr: "Blog", de: "Blog", it: "Blog" };
-const guideNavLinks = lang => '<a class="nav-guide" href="/' + lang + '/guide/">' + esc(GUIDE_NAV[lang][0]) + '</a>' + '<a class="nav-blog" href="/' + lang + '/blog/">' + esc(BLOG_NAV[lang]) + '</a>';
+const guideNavLinks = lang => '<a class="nav-guide" href="/' + lang + '/guide/">' + esc(GUIDE_NAV[lang][0]) + '</a>' + '<a class="nav-blog" href="/' + lang + '/blog/">' + esc(BLOG_NAV[lang]) + '</a>' + '<a class="nav-trips" href="/' + lang + '/trips/">' + esc(TRIPS_NAV[lang]) + '</a>';
 const NAV_IDS = ["s-services", "s-explore", "s-cities", "s-fleet", "s-steps", "s-faq", "s-contact"];
 const SVC_ICONS = { driver: "wheel", airport: "plane", yourday: "compass", tours: "pyramid", intercity: "route" };
 const CAT_ICONS = { villages: "pin", hotels: "bed", restaurants: "fork", beaches: "wave", events: "music", trips: "route", museums: "museum", sites: "pyramid", mosques: "mosque", landmarks: "pin", malls: "bag", parks: "tree", markets: "lamp", tours: "compass" };
@@ -105,7 +106,7 @@ const REV_LINK = { ar: "آراء العملاء", en: "Client reviews", fr: "Avi
 const ABOUT_LINK = { ar: "عنّا", en: "About", fr: "À propos", de: "Über uns", it: "Chi siamo" };
 const BLOG_LINK = { ar: "المدونة", en: "Blog", fr: "Blog", de: "Blog", it: "Blog" };
 const TERMS_LINK = { ar: "شروط الحجز والإلغاء", en: "Booking & cancellation", fr: "Réservation et annulation", de: "Buchung & Stornierung", it: "Prenotazione e cancellazione" };
-const revLink = lang => '<a class="rev-link" href="/' + lang + '/prices/">' + PRICE_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/reviews/">' + REV_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/about/">' + ABOUT_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/blog/">' + BLOG_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/terms/">' + TERMS_LINK[lang] + '</a>';
+const revLink = lang => '<a class="rev-link" href="/' + lang + '/prices/">' + PRICE_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/reviews/">' + REV_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/about/">' + ABOUT_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/blog/">' + BLOG_LINK[lang] + '</a><a class="rev-link" href="/' + lang + '/trips/">' + esc(TRIPS_NAV[lang]) + '</a><a class="rev-link" href="/' + lang + '/terms/">' + TERMS_LINK[lang] + '</a>';
 /* the founder line shown in every footer */
 const FOUNDER_LABEL = { ar: "المؤسس", en: "Founder", fr: "Fondateur", de: "Gründer", it: "Fondatore" };
 const founderLine = (set, lang) => '<span>' + esc(FOUNDER_LABEL[lang]) + CL(lang) + esc(lang === "ar" ? set.founder_ar : set.founder_en) + '</span>';
@@ -232,6 +233,7 @@ function menuDrawer(lang, c, pre) {
   const mmIcons = ["route", "car", "plane", "user", "list", "chat"];
   /* the menu drawer: liquid-glass background with slowly moving colour, a tile for every special page drawn in that page's own look */
   const MT = {
+    tp: { h: "/trips/", ar: ["رحلة النهارده", "مكان في 20 ثانية بالكرتون"], en: ["Today's Trip", "One place in 20 seconds"], fr: ["Le voyage du jour", "Un lieu en 20 secondes"], de: ["Ausflug des Tages", "Ein Ort in 20 Sekunden"], it: ["Il viaggio di oggi", "Un luogo in 20 secondi"] },
     lo: { h: "/cairo-layover/", ar: ["ترانزيت في القاهرة", "الأهرامات قبل طيارتك"], en: ["Cairo layover", "Pyramids before your flight"], fr: ["Escale au Caire", "Les Pyramides avant le vol"], de: ["Zwischenstopp Kairo", "Pyramiden vor dem Abflug"], it: ["Scalo al Cairo", "Piramidi prima del volo"] },
     rm: { h: "/ramadan-private-driver-cairo/", ar: ["رمضان في القاهرة", "من الفطار للسحور"], en: ["Ramadan in Cairo", "Iftar to suhoor"], fr: ["Ramadan au Caire", "De l'iftar au sohour"], de: ["Ramadan in Kairo", "Vom Iftar bis Suhur"], it: ["Ramadan al Cairo", "Dall'iftar al suhur"] },
     gf: { h: "/family-private-driver-cairo/", ar: ["العائلات الخليجية", "حيّاكم في القاهرة"], en: ["Gulf families", "One car for the family"], fr: ["Familles du Golfe", "Une voiture pour tous"], de: ["Familien vom Golf", "Ein Auto für alle"], it: ["Famiglie del Golfo", "Un'auto per tutti"] },
@@ -246,6 +248,7 @@ function menuDrawer(lang, c, pre) {
     gd: { h: "/guide/", ar: ["دليل الأماكن", "القاهرة ومصر"], en: ["Places guide", "Cairo and Egypt"], fr: ["Guide des lieux", "Le Caire et l'Égypte"], de: ["Ortsführer", "Kairo und Ägypten"], it: ["Guida ai luoghi", "Il Cairo e l'Egitto"] }
   };
   const MT_ART = {
+    tp: '<svg class="mt-trip" viewBox="0 0 120 70"><circle cx="100" cy="14" r="8" fill="#F1D48A"/><path d="M8 62L44 10l36 52z" fill="#C2674A"/><path d="M44 10l36 52H58z" fill="#A9553A"/><g fill="#3A1C12"><circle cx="38" cy="38" r="2"/><circle cx="46" cy="38" r="2"/></g><path d="M38 44q4 4 8 0" fill="none" stroke="#3A1C12" stroke-width="1.6" stroke-linecap="round"/><path d="M0 62h120" stroke="#DCCBB2" stroke-width="3" stroke-dasharray="7 6"/><g transform="translate(84 50)"><path d="M-17,6 v-6 q0,-4 5,-4 l4,-1 q3,-6 9,-6 h6 q5,0 8,6 l4,1 q3,1 3,4 v6z" fill="#fff" stroke="#103F49" stroke-width="1.5"/><circle cx="-9" cy="7" r="3.6" fill="#24343A"/><circle cx="11" cy="7" r="3.6" fill="#24343A"/></g></svg>',
     lo: '<span class="mt-stars"></span><span class="mt-plane">✈</span>',
     rm: '<svg class="mt-moon" viewBox="0 0 40 40"><path d="M22 4a14 14 0 1 0 12 20A16 16 0 1 1 22 4z" fill="#E8C56A"/></svg><svg class="mt-fan" viewBox="0 0 20 52"><path d="M10 0v10" stroke="#E8C56A" stroke-width="1.2"/><path d="M6 12h8l3 6v16l-3 6H6l-3-6V18z" fill="#F0A93B" stroke="#E8C56A" stroke-width="1.4"/><circle cx="10" cy="26" r="4" fill="#FFF3CF" opacity=".8"/><path d="M7 40h6l-3 7z" fill="#E8C56A"/></svg>',
     gf: '<svg class="mt-palm" viewBox="0 0 40 60"><path d="M20 60c1-16 0-30 2-40" stroke="#5B3A22" stroke-width="3" fill="none"/><g class="fr" fill="#2F6B4F"><path d="M22 20c-6-4-14-4-20 2 6-2 12-2 20-2z"/><path d="M22 20c6-5 14-6 18-2-6-1-12 0-18 2z"/><path d="M22 20c-2-8-10-12-16-10 6 2 11 5 16 10z"/><path d="M22 20c2-8 9-13 15-12-6 3-11 7-15 12z"/></g></svg><span class="mt-sadu"></span>',
@@ -259,7 +262,7 @@ function menuDrawer(lang, c, pre) {
     hg: '<span class="mt-cart">☥ ✦ ☥</span>',
     gd: '<svg class="mt-comp" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"/><g class="nd"><path d="M20 6l4 14h-8z" fill="#FF8A65"/><path d="M20 34l-4-14h8z" fill="#fff"/></g></svg>'
   };
-  const MT_ORDER = ["lo", "rm", "gf", "of", "nc", "pg", "pr", "vd", "rv", "ga", "hg", "gd"];
+  const MT_ORDER = ["tp", "lo", "rm", "gf", "of", "nc", "pg", "pr", "vd", "rv", "ga", "hg", "gd"];
   const MT_H = { ar: "صفحات مميزة", en: "Featured pages", fr: "Pages à découvrir", de: "Besondere Seiten", it: "Pagine speciali" }[lang];
   const tiles = '<p class="mm-more-h"><span>✦</span>' + esc(MT_H) + '<span>✦</span></p><div class="mt-grid">' + MT_ORDER.map((k, i) => '<a class="mt mt-' + k + '" href="/' + lang + MT[k].h + '" style="--d:' + i + '"><span class="mt-art" aria-hidden="true">' + MT_ART[k] + '</span><span class="mt-tx"><b>' + esc(MT[k][lang][0]) + '</b><small>' + esc(MT[k][lang][1]) + '</small></span></a>').join("") + '</div>' + menuBlog(lang, c);
   const navM = '<div class="nav-m"><span class="mm-glass" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></span>'
@@ -1006,19 +1009,19 @@ const REVIEWS_UI = {
 const isoDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d) ? d + "T12:00:00+02:00" : d;
 /* the featured review: a framed video beside the guests' own words; the same block opens the review's own page */
 const FEAT_UI = {
-  ar: { k: "أحدث رأي بالفيديو", said: "كلام الضيف بالفرنساوي", more: "اقرأ الكلام كامل", tx: "كلام الضيوف كامل", txo: "النص الأصلي بالفرنساوي", cta: "احجز سواقك على واتساب", all: "كل آراء الضيوف", driver: "سواق خاص في القاهرة: التفاصيل", prices: "الأسعار", msg: "مرحبًا {B}، شفت فيديو الضيوف عن محمد وعايز أحجز سواق خاص في القاهرة." },
-  en: { k: "Newest video review", said: "In the guest's own French", more: "Read the full transcript", tx: "Full transcript", txo: "Original in French", cta: "Book your driver on WhatsApp", all: "All guest reviews", driver: "Private driver in Cairo: how it works", prices: "Prices", msg: "Hello {B}, I saw the guest video about Mohamed and I'd like to book a private driver in Cairo." },
-  fr: { k: "Dernier avis vidéo", said: "", more: "Lire le texte complet", tx: "Le texte complet", txo: "", cta: "Réserver votre chauffeur sur WhatsApp", all: "Tous les avis", driver: "Chauffeur privé au Caire : comment ça marche", prices: "Tarifs", msg: "Bonjour {B}, j'ai vu la vidéo sur Mohamed et je souhaite réserver un chauffeur privé au Caire." },
-  de: { k: "Neueste Video-Bewertung", said: "Im französischen Original", more: "Ganzes Transkript lesen", tx: "Vollständiges Transkript", txo: "Original auf Französisch", cta: "Fahrer per WhatsApp buchen", all: "Alle Bewertungen", driver: "Privatfahrer in Kairo: so geht es", prices: "Preise", msg: "Hallo {B}, ich habe das Video über Mohamed gesehen und möchte einen Privatfahrer in Kairo buchen." },
-  it: { k: "Ultima recensione video", said: "Nel francese originale", more: "Leggi la trascrizione completa", tx: "Trascrizione completa", txo: "Originale in francese", cta: "Prenota il tuo autista su WhatsApp", all: "Tutte le recensioni", driver: "Autista privato al Cairo: come funziona", prices: "Prezzi", msg: "Ciao {B}, ho visto il video su Mohamed e vorrei prenotare un autista privato al Cairo." }
+  ar: { k2: "رأي بالفيديو", k: "أحدث رأي بالفيديو", said: "كلام الضيف بالفرنساوي", more: "اقرأ الكلام كامل", tx: "كلام الضيوف كامل", txo: "النص الأصلي بالفرنساوي", cta: "احجز سواقك على واتساب", all: "كل آراء الضيوف", driver: "سواق خاص في القاهرة: التفاصيل", prices: "الأسعار", msg: "مرحبًا {B}، شفت فيديو الضيوف عن محمد وعايز أحجز سواق خاص في القاهرة." },
+  en: { k2: "Video review", k: "Newest video review", said: "In the guest's own French", more: "Read the full transcript", tx: "Full transcript", txo: "Original in French", cta: "Book your driver on WhatsApp", all: "All guest reviews", driver: "Private driver in Cairo: how it works", prices: "Prices", msg: "Hello {B}, I saw the guest video about Mohamed and I'd like to book a private driver in Cairo." },
+  fr: { k2: "Avis vidéo", k: "Dernier avis vidéo", said: "", more: "Lire le texte complet", tx: "Le texte complet", txo: "", cta: "Réserver votre chauffeur sur WhatsApp", all: "Tous les avis", driver: "Chauffeur privé au Caire : comment ça marche", prices: "Tarifs", msg: "Bonjour {B}, j'ai vu la vidéo sur Mohamed et je souhaite réserver un chauffeur privé au Caire." },
+  de: { k2: "Video-Bewertung", k: "Neueste Video-Bewertung", said: "Im französischen Original", more: "Ganzes Transkript lesen", tx: "Vollständiges Transkript", txo: "Original auf Französisch", cta: "Fahrer per WhatsApp buchen", all: "Alle Bewertungen", driver: "Privatfahrer in Kairo: so geht es", prices: "Preise", msg: "Hallo {B}, ich habe das Video über Mohamed gesehen und möchte einen Privatfahrer in Kairo buchen." },
+  it: { k2: "Recensione video", k: "Ultima recensione video", said: "Nel francese originale", more: "Leggi la trascrizione completa", tx: "Trascrizione completa", txo: "Originale in francese", cta: "Prenota il tuo autista su WhatsApp", all: "Tutte le recensioni", driver: "Autista privato al Cairo: come funziona", prices: "Prezzi", msg: "Ciao {B}, ho visto il video su Mohamed e vorrei prenotare un autista privato al Cairo." }
 };
-function featuredReview(lang, r, wa, own) {
+function featuredReview(lang, r, wa, own, n) {
   const U = FEAT_UI[lang], pick = o => (o && (o[lang] || o.en)) || "", H = own ? "h1" : "h2", src = "/media/reviews/" + r.video;
-  return '<article class="rv-feat' + (own ? ' rv-own' : '') + '"><div class="rv-frame"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="' + esc(src) + '.mp4" poster="' + esc(src) + '-poster.webp" width="720" height="1280" controls playsinline preload="none" aria-label="' + esc(pick(r.title)) + '"></video></div>'
-    + '<div class="rv-tx"><p class="rv-k">' + esc(U.k) + '</p><' + H + ' class="rv-t">' + esc(pick(r.title)) + '</' + H + '>'
+  return '<article class="rv-feat' + (own ? ' rv-own' : '') + (n % 2 ? ' rv-alt' : '') + '"><div class="rv-frame"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="' + esc(src) + '.mp4" poster="' + esc(src) + '-poster.webp" width="720" height="1280" controls playsinline preload="none" aria-label="' + esc(pick(r.title)) + '"></video></div>'
+    + '<div class="rv-tx"><p class="rv-k">' + esc(n ? U.k2 : U.k) + '</p><' + H + ' class="rv-t">' + esc(pick(r.title)) + '</' + H + '>'
     + '<blockquote class="rv-q"><p>' + esc(pick(r.highlight)) + '</p>' + (U.said ? '<footer>' + esc(U.said) + ': <span lang="fr" dir="ltr">' + esc(r.highlight.fr) + '</span></footer>' : '') + '</blockquote>'
     + '<p class="rv-d">' + esc(pick(r.desc)) + '</p>'
-    + '<div class="rv-act"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(U.msg) + '">' + ic("chat") + esc(U.cta) + '</a>'
+    + '<div class="rv-act"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(pick(r.wa) || U.msg) + '">' + ic("chat") + esc(U.cta) + '</a>'
     + (own ? '' : '<a class="rv-more" href="/' + lang + '/reviews/' + esc(r.page) + '/">' + esc(U.more) + '</a>') + '</div></div></article>';
 }
 /* a review with its own address: the video is the main content of the page, which is what Google needs to index a video */
@@ -1051,8 +1054,8 @@ function renderReviews(lang, c) {
   const wa = text => waLink(set.whatsapp, text.split("{B}").join(brand));
   const pick = o => (o && (o[lang] || o.en)) || "";
   const TR = { ar: "نص الفيديو بالعربي", en: "Video transcript (English)", fr: "Transcription (anglais)", de: "Transkript (Englisch)", it: "Trascrizione (inglese)" }[lang];
-  const feat = c.reviews.find(r => r.featured);
-  const cards = c.reviews.filter(r => r !== feat).map(r => {
+  const feat = c.reviews.filter(r => r.featured);
+  const cards = c.reviews.filter(r => !feat.includes(r)).map(r => {
     const who = (r.name ? esc(r.name) : esc({ ar: "عميل", en: "Client", fr: "Client", de: "Kunde", it: "Cliente" }[lang])) + (r.city ? " · " + esc(r.city) : "");
     const ttl = pick(r.title), tx = r.transcript && (r.transcript[lang] || r.transcript.en);
     return '<figure class="rev-card"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="/media/reviews/' + esc(r.video) + '.mp4" poster="/media/reviews/' + esc(r.video) + '-poster.webp" controls playsinline preload="none" aria-label="' + (ttl ? esc(ttl) : who) + '"></video>'
@@ -1094,7 +1097,7 @@ function renderReviews(lang, c) {
 
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(R.title) + '</h1><p class="sub">' + esc(R.intro) + '</p></div></section>'
-    + '<section class="sec"><div class="wrap">' + (feat ? featuredReview(lang, feat, wa) : '') + '<div class="ta-row">' + TA + IG + '</div>' + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
+    + '<section class="sec"><div class="wrap">' + feat.map((r, i) => featuredReview(lang, r, wa, false, i)).join("") + '<div class="ta-row">' + TA + IG + '</div>' + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
     + longCopy(lang, "reviews")
     + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
