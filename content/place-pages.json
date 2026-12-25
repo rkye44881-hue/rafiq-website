@@ -176,6 +176,38 @@
       },
       "gallery": [
         {
+          "src": "/media/giza/khafre-white-cap.webp",
+          "ar": "هرم خفرع، ولسه على قمته جزء من الكسوة الحجرية الناعمة الأصلية",
+          "en": "The Pyramid of Khafre, with part of its original smooth casing still on the top",
+          "fr": "La pyramide de Khéphren, avec une partie de son revêtement lisse d'origine encore au sommet",
+          "de": "Die Chephren-Pyramide, an der Spitze noch ein Teil der ursprünglichen glatten Verkleidung",
+          "it": "La piramide di Chefren, con parte del rivestimento liscio originale ancora sulla cima"
+        },
+        {
+          "src": "/media/giza/khafre-from-road.webp",
+          "ar": "هرم خفرع من الطريق جوه منطقة الأهرامات",
+          "en": "The Pyramid of Khafre seen from the road on the Giza plateau",
+          "fr": "La pyramide de Khéphren vue depuis la route du plateau de Gizeh",
+          "de": "Die Chephren-Pyramide von der Straße auf dem Gizeh-Plateau aus gesehen",
+          "it": "La piramide di Chefren vista dalla strada sull'altopiano di Giza"
+        },
+        {
+          "src": "/media/giza/camels-pyramid-road.webp",
+          "ar": "جِمال على جنب الطريق في منطقة الأهرامات، ووراها الهرم والقاهرة",
+          "en": "Camels by the road on the Giza plateau, with a pyramid and Cairo behind them",
+          "fr": "Des dromadaires au bord de la route sur le plateau de Gizeh, avec une pyramide et Le Caire derrière",
+          "de": "Kamele am Straßenrand auf dem Gizeh-Plateau, dahinter eine Pyramide und Kairo",
+          "it": "Cammelli a bordo strada sull'altopiano di Giza, con una piramide e Il Cairo sullo sfondo"
+        },
+        {
+          "src": "/media/giza/carriage-pyramid-road.webp",
+          "ar": "حنطور ماشي على الطريق في منطقة الأهرامات، والهرم قدامه",
+          "en": "A horse carriage on the plateau road, heading toward a pyramid",
+          "fr": "Une calèche sur la route du plateau, en direction d'une pyramide",
+          "de": "Eine Pferdekutsche auf der Plateaustraße, unterwegs zu einer Pyramide",
+          "it": "Una carrozza a cavalli sulla strada dell'altopiano, diretta verso una piramide"
+        },
+        {
           "src": "/media/giza/grand-gallery.webp",
           "ar": "البهو الكبير جوه الهرم الأكبر، والزوار طالعين لحجرة الملك",
           "en": "The Grand Gallery inside the Great Pyramid, with visitors climbing to the King's Chamber",
@@ -210,7 +242,10 @@
       ],
       "top": true,
       "landing": true,
-      "zone": "giza"
+      "zone": "giza",
+      "videos": [
+        "giza-pyramids-road-video"
+      ]
     },
     {
       "slug": "grand-egyptian-museum",

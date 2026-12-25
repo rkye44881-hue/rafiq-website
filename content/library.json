@@ -824,6 +824,34 @@
       }
     },
     {
+      "slug": "giza-pyramids-road-video",
+      "category": "giza",
+      "type": "video",
+      "date": "2026-12-25",
+      "seconds": 7,
+      "caption": {
+        "ar": "فيديو: الطريق لهرم خفرع",
+        "en": "Video: the road to Khafre's pyramid",
+        "fr": "Vidéo : la route vers la pyramide de Khéphren",
+        "de": "Video: die Straße zur Chephren-Pyramide",
+        "it": "Video: la strada verso la piramide di Chefren"
+      },
+      "title": {
+        "ar": "من الطريق لحد هرم خفرع في الجيزة",
+        "en": "Along the plateau road to the Pyramid of Khafre in Giza",
+        "fr": "Sur la route du plateau jusqu'à la pyramide de Khéphren à Gizeh",
+        "de": "Über die Plateaustraße zur Chephren-Pyramide in Gizeh",
+        "it": "Lungo la strada dell'altopiano fino alla piramide di Chefren a Giza"
+      },
+      "desc": {
+        "ar": "لقطة قصيرة من منطقة أهرامات الجيزة: جِمال على جنب الطريق، وبعدها هرم خفرع بقمته البيضا. روح الأهرامات مع سواق خاص من رحلة القاهرة.",
+        "en": "A short clip from the Giza plateau: camels by the road, then the Pyramid of Khafre with its white top. Go to the pyramids with a private driver from Cairo Voyage.",
+        "fr": "Un court extrait du plateau de Gizeh : des dromadaires au bord de la route, puis la pyramide de Khéphren et son sommet blanc. Allez aux pyramides avec un chauffeur privé de Cairo Voyage.",
+        "de": "Ein kurzer Clip vom Gizeh-Plateau: Kamele am Straßenrand, dann die Chephren-Pyramide mit ihrer hellen Spitze. Fahren Sie mit einem Privatfahrer von Cairo Voyage zu den Pyramiden.",
+        "it": "Una breve clip dall'altopiano di Giza: cammelli a bordo strada, poi la piramide di Chefren con la cima bianca. Vai alle piramidi con un autista privato di Cairo Voyage."
+      }
+    },
+    {
       "slug": "gem-ramesses-video",
       "category": "museums",
       "type": "video",
@@ -1031,6 +1059,66 @@
         "it": "Statua della Sfinge"
       },
       "place": "giza-pyramids"
+    },
+    {
+      "slug": "place-giza-khafre-white-cap",
+      "category": "giza",
+      "place": "giza-pyramids",
+      "src": "/media/giza/khafre-white-cap.webp",
+      "full": "/media/giza/khafre-white-cap-lg.webp",
+      "caption": {
+        "ar": "أهرامات الجيزة · هرم خفرع، ولسه على قمته جزء من الكسوة الحجرية الناعمة الأصلية",
+        "en": "Giza Pyramids · The Pyramid of Khafre, with part of its original smooth casing still on the top",
+        "fr": "Pyramides de Gizeh · La pyramide de Khéphren, avec une partie de son revêtement lisse d'origine encore au sommet",
+        "de": "Pyramiden von Gizeh · Die Chephren-Pyramide, an der Spitze noch ein Teil der ursprünglichen glatten Verkleidung",
+        "it": "Piramidi di Giza · La piramide di Chefren, con parte del rivestimento liscio originale ancora sulla cima"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-giza-khafre-from-road",
+      "category": "giza",
+      "place": "giza-pyramids",
+      "src": "/media/giza/khafre-from-road.webp",
+      "full": "/media/giza/khafre-from-road-lg.webp",
+      "caption": {
+        "ar": "أهرامات الجيزة · هرم خفرع من الطريق جوه منطقة الأهرامات",
+        "en": "Giza Pyramids · The Pyramid of Khafre seen from the road on the Giza plateau",
+        "fr": "Pyramides de Gizeh · La pyramide de Khéphren vue depuis la route du plateau de Gizeh",
+        "de": "Pyramiden von Gizeh · Die Chephren-Pyramide von der Straße auf dem Gizeh-Plateau aus gesehen",
+        "it": "Piramidi di Giza · La piramide di Chefren vista dalla strada sull'altopiano di Giza"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-giza-camels-pyramid-road",
+      "category": "giza",
+      "place": "giza-pyramids",
+      "src": "/media/giza/camels-pyramid-road.webp",
+      "full": "/media/giza/camels-pyramid-road-lg.webp",
+      "caption": {
+        "ar": "أهرامات الجيزة · جِمال على جنب الطريق في منطقة الأهرامات، ووراها الهرم والقاهرة",
+        "en": "Giza Pyramids · Camels by the road on the Giza plateau, with a pyramid and Cairo behind them",
+        "fr": "Pyramides de Gizeh · Des dromadaires au bord de la route sur le plateau de Gizeh, avec une pyramide et Le Caire derrière",
+        "de": "Pyramiden von Gizeh · Kamele am Straßenrand auf dem Gizeh-Plateau, dahinter eine Pyramide und Kairo",
+        "it": "Piramidi di Giza · Cammelli a bordo strada sull'altopiano di Giza, con una piramide e Il Cairo sullo sfondo"
+      },
+      "strip": false
+    },
+    {
+      "slug": "place-giza-carriage-pyramid-road",
+      "category": "giza",
+      "place": "giza-pyramids",
+      "src": "/media/giza/carriage-pyramid-road.webp",
+      "full": "/media/giza/carriage-pyramid-road-lg.webp",
+      "caption": {
+        "ar": "أهرامات الجيزة · حنطور ماشي على الطريق في منطقة الأهرامات، والهرم قدامه",
+        "en": "Giza Pyramids · A horse carriage on the plateau road, heading toward a pyramid",
+        "fr": "Pyramides de Gizeh · Une calèche sur la route du plateau, en direction d'une pyramide",
+        "de": "Pyramiden von Gizeh · Eine Pferdekutsche auf der Plateaustraße, unterwegs zu einer Pyramide",
+        "it": "Piramidi di Giza · Una carrozza a cavalli sulla strada dell'altopiano, diretta verso una piramide"
+      },
+      "strip": false
     },
     {
       "slug": "place-giza-grand-gallery",
