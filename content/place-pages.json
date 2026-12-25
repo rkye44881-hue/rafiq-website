@@ -6943,14 +6943,15 @@
         "faq": [
           [
             "الرحلة دي تنفع في يوم؟",
-            "أيوه، بس يوم كامل من الصبح بدري. يوم السواق عندنا 10 ساعات أو 120 كم، والمشاوير الأبعد بنتفق عليها قبلها."
+            "أيوه، يوم كامل من الصبح بدري. وسعر عربيتنا للفيوم للسفرية كلها، رايح وانتظار وراجع، ومش مربوط بعدد ساعات. جيب الصحراء حسابه لوحده."
           ],
           [
             "ينفع للأطفال؟",
             "أيوه، الممشى سهل والأطفال بيحبوا الحفريات، بس الحر في الصيف شديد."
           ]
         ],
-        "imageAlt": "رسم فني توضيحي لـالفيوم ووادي الحيتان (صورة مؤقتة لحد ما نصوّره بنفسنا)"
+        "imageAlt": "تلال الصحراء في الفيوم",
+        "planRule": "الفيوم: سعر ثابت للسفرية كلها، من غير حد ساعات"
       },
       "en": {
         "name": "Fayoum & Wadi El Hitan (Whale Valley)",
@@ -6974,17 +6975,17 @@
         "faq": [
           [
             "Can it be done in one day?",
-            "Yes, as a full day starting early. Our driver day is 10 hours or 120 km; longer trips are agreed in advance."
+            "Yes, as a full day starting early. Our price for the Fayoum car covers the whole trip, there and back with the waiting, with no hour limit. The desert 4x4 is separate."
           ],
           [
             "Is it good for children?",
             "Yes, the trail is easy and kids love the fossils, but summer heat is strong."
           ]
         ],
-        "imageAlt": "Artistic illustration of Fayoum & Wadi El Hitan (Whale Valley) (temporary, until we photograph it ourselves)"
+        "imageAlt": "Flat-topped hills in the Fayoum desert",
+        "planRule": "Fayoum: one price for the whole trip, no hour limit"
       },
       "imageTall": false,
-      "imageAi": true,
       "card": "/media/place-fayoum-wadi-el-hitan-card.webp",
       "geo": [
         29.2706,
@@ -7012,14 +7013,15 @@
         "faq": [
           [
             "Est-ce faisable en une journée ?",
-            "Oui, en journée entière avec un départ tôt. Notre journée chauffeur est de 10 heures ou 120 km ; les trajets plus longs se conviennent à l'avance."
+            "Oui, en journée entière avec un départ tôt. Le prix de notre voiture pour le Fayoum couvre tout le trajet, aller, attente et retour, sans limite d'heures. Le 4x4 du désert est à part."
           ],
           [
             "Est-ce adapté aux enfants ?",
             "Oui, le sentier est facile et les enfants adorent les fossiles, mais la chaleur d'été est forte."
           ]
         ],
-        "imageAlt": "Illustration artistique de « Le Fayoum et Wadi El Hitan (vallée des Baleines) » (image provisoire, en attendant de le photographier nous-mêmes)"
+        "imageAlt": "Collines tabulaires dans le désert du Fayoum",
+        "planRule": "Fayoum : un seul prix pour tout le trajet, sans limite d'heures"
       },
       "de": {
         "name": "Fayum und Wadi al-Hitan (Tal der Wale)",
@@ -7043,14 +7045,15 @@
         "faq": [
           [
             "Ist das an einem Tag machbar?",
-            "Ja, als ganzer Tag mit frühem Start. Unser Fahrertag umfasst 10 Stunden oder 120 km; längere Fahrten werden vorher vereinbart."
+            "Ja, als ganzer Tag mit frühem Start. Der Preis für unser Auto nach Fayum gilt für die ganze Fahrt, hin, warten und zurück, ohne Stundenbegrenzung. Der Geländewagen für die Wüste kommt extra dazu."
           ],
           [
             "Ist es für Kinder geeignet?",
             "Ja, der Pfad ist leicht und Kinder lieben die Fossilien, aber im Sommer ist es sehr heiß."
           ]
         ],
-        "imageAlt": "Künstlerische Illustration: Fayum und Wadi al-Hitan (Tal der Wale) (vorläufiges Bild, bis wir es selbst fotografieren)"
+        "imageAlt": "Tafelberge in der Wüste von Fayum",
+        "planRule": "Fayum: ein Preis für die ganze Fahrt, ohne Stundenlimit"
       },
       "it": {
         "name": "Fayyum e Wadi El Hitan (Valle delle Balene)",
@@ -7074,16 +7077,150 @@
         "faq": [
           [
             "Si può fare in un giorno?",
-            "Sì, come giornata intera con partenza presto. La nostra giornata con autista è di 10 ore o 120 km; i viaggi più lunghi si concordano prima."
+            "Sì, come giornata intera con partenza presto. Il prezzo della nostra auto per il Fayyum copre tutto il viaggio, andata, attesa e ritorno, senza limite di ore. Il 4x4 nel deserto è a parte."
           ],
           [
             "È adatto ai bambini?",
             "Sì, il sentiero è facile e i bambini adorano i fossili, ma d'estate fa molto caldo."
           ]
         ],
-        "imageAlt": "Illustrazione artistica di «Fayyum e Wadi El Hitan (Valle delle Balene)» (immagine provvisoria, finché non lo fotograferemo noi)"
+        "imageAlt": "Colline dalla cima piatta nel deserto del Fayyum",
+        "planRule": "Fayyum: un solo prezzo per tutto il viaggio, senza limite di ore"
       },
-      "zone": "outside"
+      "zone": "outside",
+      "gallery": [
+        {
+          "src": "/media/fayoum/falls.webp",
+          "ar": "شلالات وادي الريان، من تصويرنا في آخر رحلة",
+          "en": "The Wadi El Rayan waterfalls, filmed on our last trip",
+          "fr": "Les cascades de Wadi El Rayan, filmées pendant notre dernier voyage",
+          "de": "Die Wasserfälle von Wadi el-Rayan, gefilmt auf unserer letzten Fahrt",
+          "it": "Le cascate di Wadi El Rayan, filmate nel nostro ultimo viaggio"
+        },
+        {
+          "src": "/media/fayoum/lake.webp",
+          "ar": "الميّه تحت الجبل والصحراء من كل ناحية",
+          "en": "Water below the ridge, desert on every side",
+          "fr": "L'eau sous la crête, le désert tout autour",
+          "de": "Wasser unter dem Felsrücken, Wüste ringsum",
+          "it": "L'acqua sotto la cresta, il deserto tutto intorno"
+        },
+        {
+          "src": "/media/fayoum/house.webp",
+          "ar": "بيت طين بأبراج حمام في الفيوم",
+          "en": "A mud-brick house with dovecotes in Fayoum",
+          "fr": "Une maison en brique crue avec des pigeonniers, au Fayoum",
+          "de": "Ein Lehmhaus mit Taubenschlägen in Fayum",
+          "it": "Una casa di mattoni crudi con piccionaie, nel Fayyum"
+        },
+        {
+          "src": "/media/fayoum/pots.webp",
+          "ar": "حلل وطواجن فخار ملونة",
+          "en": "Glazed pots and tagines",
+          "fr": "Pots et tajines émaillés",
+          "de": "Glasierte Töpfe und Tajines",
+          "it": "Pentole e tajine smaltate"
+        },
+        {
+          "src": "/media/fayoum/boat.webp",
+          "ar": "مركب صيد على شط البحيرة",
+          "en": "A fishing boat on the lake shore",
+          "fr": "Une barque de pêche au bord du lac",
+          "de": "Ein Fischerboot am Seeufer",
+          "it": "Una barca da pesca sulla riva del lago"
+        },
+        {
+          "src": "/media/fayoum/sunset.webp",
+          "ar": "آخر نور على الميّه",
+          "en": "The last light over the water",
+          "fr": "La dernière lumière sur l'eau",
+          "de": "Das letzte Licht über dem Wasser",
+          "it": "L'ultima luce sull'acqua"
+        }
+      ],
+      "dayMap": {
+        "article": "fayoum-day-trip-from-cairo",
+        "ar": {
+          "title": "خريطة اليوم من القاهرة",
+          "link": "البرنامج بالساعة والتذاكر والسعر في مقال رحلة الفيوم",
+          "names": [
+            "القاهرة",
+            "قرية تونس",
+            "وادي الحيتان",
+            "البحيرة المسحورة",
+            "جبل المدورة",
+            "شلالات وادي الريان",
+            "بحيرة قارون",
+            "عربيتنا",
+            "جيب 4×4",
+            "خريطة مرسومة لليوم كله، والبداية من القاهرة. المسافات تقريبية ومش للملاحة."
+          ]
+        },
+        "en": {
+          "title": "The day on a map, from Cairo",
+          "link": "Timetable, tickets and price in our Fayoum day trip article",
+          "names": [
+            "Cairo",
+            "Tunis village",
+            "Wadi Al-Hitan",
+            "The Magic Lake",
+            "Jabal Al-Mudawara",
+            "Wadi El Rayan waterfalls",
+            "Lake Qarun",
+            "Our car",
+            "Local 4x4",
+            "Illustrated map of the day, starting in Cairo. Not to scale and not for navigation."
+          ]
+        },
+        "fr": {
+          "title": "La journée sur une carte, depuis Le Caire",
+          "link": "Horaires, billets et prix dans notre article sur le Fayoum",
+          "names": [
+            "Le Caire",
+            "Village de Tunis",
+            "Wadi Al-Hitan",
+            "Le lac Magique",
+            "Jabal Al-Mudawara",
+            "Cascades de Wadi El Rayan",
+            "Lac Qaroun",
+            "Notre voiture",
+            "4x4 local",
+            "Carte illustrée de la journée, au départ du Caire. Elle n'est pas à l'échelle et ne sert pas à la navigation."
+          ]
+        },
+        "de": {
+          "title": "Der Tag auf der Karte, ab Kairo",
+          "link": "Zeitplan, Tickets und Preis in unserem Fayum-Artikel",
+          "names": [
+            "Kairo",
+            "Dorf Tunis",
+            "Wadi al-Hitan",
+            "Der Magische See",
+            "Jabal al-Mudawara",
+            "Wasserfälle Wadi el-Rayan",
+            "Qarun-See",
+            "Unser Auto",
+            "Geländewagen",
+            "Illustrierte Karte des Tages, Start in Kairo. Nicht maßstabsgetreu und nicht zur Navigation."
+          ]
+        },
+        "it": {
+          "title": "La giornata sulla mappa, dal Cairo",
+          "link": "Orari, biglietti e prezzo nel nostro articolo sul Fayyum",
+          "names": [
+            "Il Cairo",
+            "Villaggio di Tunis",
+            "Wadi Al-Hitan",
+            "Il lago Magico",
+            "Jabal Al-Mudawara",
+            "Cascate di Wadi El Rayan",
+            "Lago Qarun",
+            "La nostra auto",
+            "4x4 locale",
+            "Mappa illustrata della giornata, con partenza dal Cairo. Non è in scala e non serve per orientarsi."
+          ]
+        }
+      }
     },
     {
       "slug": "wadi-natrun-monasteries",

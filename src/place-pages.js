@@ -2,6 +2,7 @@
    Owner rule 2026-12-09: no ticket prices and no opening hours here; every page links to the official website instead. */
 "use strict";
 const { esc, ic, waLink } = require("./shared.js");
+const { fayoumMap } = require("./fayoum-map.js");
 
 const PP_LANGS = ["ar", "en", "fr", "de", "it"];
 const PP_UI = {
@@ -153,11 +154,11 @@ const PP_SCRIPT = '<script>(function(){var K="cv-myday";function g(){try{return 
   + 'if("serviceWorker" in navigator)window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})})();</script>';
 
 /* floating "my day" bar: count, the fixed-price rule, send on WhatsApp, open my day. Painted by PP_SCRIPT from localStorage. */
-function planBar(lang, c) {
+function planBar(lang, c, rule) {
   const U = PP_UI[lang], set = c.settings, brand = lang === "ar" ? set.brand_ar : set.brand_latin;
   const names = Object.fromEntries(c.placePages.places.map(p => [p.slug, p[lang].name]));
-  return '<div class="cv-plan" id="cvPlan" hidden data-n="' + esc(JSON.stringify(names)) + '" data-t="' + esc(U.planN) + '" data-r="' + esc(U.planRule) + '" data-m="' + esc(U.mdMsg.split("{B}").join(brand)) + '" data-w="' + esc("https://wa.me/" + String(set.whatsapp).replace(/\D/g, "") + "?text=") + '">'
-    + '<div class="cv-plan-tx"><b></b><small>' + esc(U.planRule) + '</small></div>'
+  return '<div class="cv-plan" id="cvPlan" hidden data-n="' + esc(JSON.stringify(names)) + '" data-t="' + esc(U.planN) + '" data-r="' + esc(rule || U.planRule) + '" data-m="' + esc(U.mdMsg.split("{B}").join(brand)) + '" data-w="' + esc("https://wa.me/" + String(set.whatsapp).replace(/\D/g, "") + "?text=") + '">'
+    + '<div class="cv-plan-tx"><b></b><small>' + esc(rule || U.planRule) + '</small></div>'
     + '<a class="cv-plan-wa" data-ga-plan="plan_bar" target="_blank" rel="noopener" href="#">' + ic("chat") + esc(U.planSend) + '</a>'
     + '<a class="cv-plan-open" href="/' + lang + '/guide/my-day/">' + esc(U.myday) + '</a></div>';
 }
@@ -213,14 +214,15 @@ function renderPlacePage(lang, c, p, h) {
     + T.intro.map(t => '<p>' + esc(t) + '</p>').join("")
     + (p.sites && p.sites.length ? '<h2>' + esc(U.sitesH + " (" + p.sites.length + ")") + '</h2><p class="pp-sites-sub">' + esc(U.sitesSub) + '</p><ol class="pp-sites">' + p.sites.map(x => '<li><b>' + esc(x[lang][0]) + '</b><span>' + esc(x[lang][1]) + '</span></li>').join("") + '</ol>' : '')
     + '<h2>' + esc(U.highlights) + '</h2><ul class="pp-list">' + T.highlights.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
+    + (p.dayMap ? '<h2>' + esc(p.dayMap[lang].title) + '</h2>' + fayoumMap(p.dayMap[lang].names) + '<p class="bl-link"><a href="/' + lang + '/blog/' + esc(p.dayMap.article) + '/">' + esc(p.dayMap[lang].link) + '</a></p>' : '')
     + (p.gallery && p.gallery.length ? '<h2>' + esc(U.galH) + '</h2><div class="pp-gal">' + p.gallery.map(g => '<a href="' + esc(g.src.replace(".webp", "-lg.webp")) + '" target="_blank" rel="noopener"><img src="' + esc(g.src) + '" alt="' + esc(g[lang]) + '" width="420" height="560" loading="lazy" decoding="async"><span>' + esc(g[lang]) + '</span></a>').join("") + '</div>' : '')
     + (p.videos && p.videos.length ? '<h2>' + esc(U.vidH) + '</h2><div class="pp-vids">' + p.videos.map(v => '<video controls controlsList="nodownload noplaybackrate" disablePictureInPicture playsinline muted preload="none" width="360" height="640" poster="/media/' + esc(v) + '-poster-sm.webp" src="/media/' + esc(v) + '.mp4"></video>').join("") + '</div>' : '')
     + '<h2>' + esc(U.tips) + '</h2><ul class="pp-list pp-tips">' + T.tips.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
-    + (rev ? '<p class="pp-rev">' + esc(U.reviewed) + ': <time datetime="' + rev + '">' + esc(new Date(rev + "T12:00:00Z").toLocaleDateString(U.locale, { month: "long", year: "numeric", timeZone: "UTC" })) + '</time></p>' : '')
+    + (rev ? '<p class="pp-rev">' + esc(U.reviewed) + (lang === "fr" ? "\u00a0: " : ": ") + '<time datetime="' + rev + '">' + esc(new Date(rev + "T12:00:00Z").toLocaleDateString(U.locale, { month: "long", year: "numeric", timeZone: "UTC" })) + '</time></p>' : '')
     + '<p class="pp-note">' + esc(p.official ? U.note : U.noteNoOfficial) + (p.official ? ' <a target="_blank" rel="noopener" href="' + esc(p.official) + '">' + esc(U.official) + '</a>' : '') + '</p>'
     + '<h2>' + esc(U.faq) + '</h2>' + T.faq.map(q => '<details class="pp-faq"><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>').join("")
     + '</article><aside class="pp-side"><div class="pp-cta"><h2>' + esc(U.ctaT.split("{p}").join(T.name)) + '</h2><p>' + esc(U.ctaP) + '</p><a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(wa) + '">' + ic("chat") + esc(U.ctaB) + '</a>' + (p.landing && c.landingPG ? '<a class="pp-landing" href="/' + lang + '/' + c.landingPG.slug + '/">' + esc(c.landingPG[lang].nav) + (ar ? ' ←' : ' →') + '</a>' : '') + '</div></aside></div></section>'
-    + (nearCards ? '<section class="sec pp-near"><div class="wrap"><h2>' + esc(U.near) + '</h2><div class="pp-cards">' + nearCards + '</div></div></section>' : '') + planBar(lang, c);
+    + (nearCards ? '<section class="sec pp-near"><div class="wrap"><h2>' + esc(U.near) + '</h2><div class="pp-cards">' + nearCards + '</div></div></section>' : '') + planBar(lang, c, T.planRule);
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide pp-page">' + otherLangs(h.header(path.slice(4))) + body + h.footer + h.waKit + '</div>' + h.analytics.body + PP_SCRIPT + '</body></html>';
 }
 
@@ -340,12 +342,12 @@ function topPlacesSection(lang, c) {
   const U = PP_UI[lang], all = c.placePages.places;
   /* owner 2026-12-10: every card has its own "+ add to my day" button (outside the link, so the card still opens the page) */
   const card = p => '<div class="pp-item" data-z="' + (p.zone || "") + '"><a class="pp-card' + (p.card ? ' has-img' : '') + '" data-g="' + p.type + '" href="' + ppUrl(lang, p.slug) + '">' + (p.card ? '<img src="' + esc(p.card) + '" alt="" width="400" height="300" loading="lazy" decoding="async">' : '') + '<small class="pp-type">' + esc(U.types[p.type] || "") + '</small><b>' + esc(p[lang].name) + '</b><small>' + esc(p[lang].area) + ' · ' + esc(p[lang].duration) + '</small></a>'
-    + '<button type="button" class="pp-add pp-add-sm" data-myday="' + esc(p.slug) + '" data-on="' + esc(U.added) + '" data-off="+ ' + esc(U.add) + '" aria-pressed="false" aria-label="' + esc(U.add + ": " + p[lang].name) + '"><span class="t">+ ' + esc(U.add) + '</span></button></div>';
+    + '<button type="button" class="pp-add pp-add-sm" data-myday="' + esc(p.slug) + '" data-on="' + esc(U.added) + '" data-off="+ ' + esc(U.add) + '" aria-pressed="false" aria-label="' + esc(U.add + (lang === "fr" ? "\u00a0: " : ": ") + p[lang].name) + '"><span class="t">+ ' + esc(U.add) + '</span></button></div>';
   const top = all.filter(p => p.top), more = all.filter(p => !p.top);
   /* owner 2026-12-10: the 20 must-sees first, then "more places you may like" grouped by kind (tabs); airports last */
   const groups = Object.keys(U.groups).filter(g => more.some(p => p.type === g)).sort((a, b) => (a === "airport") - (b === "airport"));
   const zones = Object.keys(U.zones).filter(z => all.some(p => p.zone === z));
-  const zoneSec = '<div class="wrap pp-zones" id="ppZones"><span>' + esc(U.zoneL) + ':</span><button type="button" class="on" data-z="">' + esc(U.all) + '</button>'
+  const zoneSec = '<div class="wrap pp-zones" id="ppZones"><span>' + esc(U.zoneL) + (lang === "fr" ? "\u00a0:" : ":") + '</span><button type="button" class="on" data-z="">' + esc(U.all) + '</button>'
     + zones.map(z => '<button type="button" data-z="' + z + '">' + esc(U.zones[z]) + ' <span>' + all.filter(p => p.zone === z).length + '</span></button>').join("") + '</div>';
   const moreSec = more.length ? '<section class="sec pp-top pp-more" id="more-places"><div class="wrap"><h2>' + esc(U.moreH) + '</h2><p class="sub">' + esc(U.moreSub) + '</p>'
     + '<div class="pp-tabs"><button type="button" class="on" data-g="">' + esc(U.all) + ' <span>' + more.length + '</span></button>'

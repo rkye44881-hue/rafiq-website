@@ -1,6 +1,135 @@
 {
   "reviews": [
     {
+      "video": "family-trip-egypt-guest-review",
+      "name": "",
+      "city": "",
+      "trip": null,
+      "quote": null,
+      "featured": true,
+      "page": "family-trip-egypt-ramadan",
+      "title": {
+        "ar": "عيلة ومعاها أطفال صغيرين: «روحوا معاه وانتو مغمّضين»",
+        "en": "A family with small children: “you can go with your eyes closed”",
+        "fr": "« Vous pouvez y aller les yeux fermés » : une famille raconte son séjour",
+        "de": "Familie mit kleinen Kindern: „Sie können ihm blind vertrauen“",
+        "it": "Una famiglia con bambini piccoli: «potete andarci a occhi chiusi»"
+      },
+      "desc": {
+        "ar": "عيلة من ضيوفنا صوّرت الفيديو ده من العربية مع رمضان، مؤسس الشركة. بيحكوا إنه لقى لهم فندق ممتاز لما حصلت مشكلة في فندقهم، وإنه راجل أمين وطيب وبياخد باله، وإن الرحلة مع الأطفال كانت مريحة. الكلام بالفرنساوي ومعاه ترجمة عربي وإنجليزي.",
+        "en": "A family of our guests filmed this in the car with Ramadan, the company's founder. They say he found them a great hotel when theirs went wrong, that he is honest, kind and thoughtful, and that the trip with small children went smoothly. In French, with Arabic and English text on screen.",
+        "fr": "Une famille de voyageurs a filmé cette vidéo en voiture avec Ramadan, le fondateur. Ils racontent qu'il leur a trouvé un super hôtel quand le leur a posé problème, qu'il est honnête, gentil et prévenant, et que le séjour avec de petits enfants s'est très bien passé. En français, avec textes arabe et anglais à l'écran.",
+        "de": "Eine Familie hat dieses Video im Auto mit Ramadan, dem Gründer, aufgenommen. Sie erzählen, dass er ihnen ein sehr gutes Hotel gefunden hat, als es mit ihrem Hotel Probleme gab, dass er ehrlich, freundlich und aufmerksam ist und dass die Reise mit kleinen Kindern gut lief. Auf Französisch, mit arabischem und englischem Text im Bild.",
+        "it": "Una famiglia di ospiti ha girato questo video in auto con Ramadan, il fondatore. Raccontano che ha trovato loro un ottimo hotel quando il loro ha dato problemi, che è onesto, gentile e premuroso, e che il viaggio con i bambini piccoli è andato benissimo. In francese, con testi in arabo e inglese sullo schermo."
+      },
+      "highlight": {
+        "ar": "راجل أمين جدًا، طيب جدًا، وبياخد باله.",
+        "en": "A really honest, really kind, very thoughtful man.",
+        "fr": "Un gars hyper honnête, hyper gentil, très prévenant.",
+        "de": "Ein sehr ehrlicher, sehr freundlicher und aufmerksamer Mann.",
+        "it": "Una persona onestissima, gentilissima, molto premurosa."
+      },
+      "wa": {
+        "ar": "مرحبًا {B}، شفت فيديو العيلة اللي سافرت معاكم وعايز أرتّب رحلتي في مصر.",
+        "en": "Hello {B}, I saw the family's video review and I'd like to plan my trip in Egypt.",
+        "fr": "Bonjour {B}, j'ai vu la vidéo de la famille et je souhaite organiser mon séjour en Égypte.",
+        "de": "Hallo {B}, ich habe das Video der Familie gesehen und möchte meine Reise in Ägypten planen.",
+        "it": "Ciao {B}, ho visto il video della famiglia e vorrei organizzare il mio viaggio in Egitto."
+      },
+      "seo": {
+        "ar": [
+          "رحلة مصر مع الأطفال: رأي عيلة من ضيوفنا | فيديو",
+          "فيديو حقيقي من العربية: عيلة ومعاها أطفال صغيرين بتحكي عن رحلتها في مصر مع رمضان. لقى لهم فندق وقت المشكلة، وبيقولوا روحوا معاه وانتو مغمّضين. النص كامل."
+        ],
+        "en": [
+          "Egypt with kids: a family's video review of their trip",
+          "Real guest video: a family with small children on their stay in Egypt with Ramadan. He fixed their hotel problem. “You can go with your eyes closed.” Full transcript."
+        ],
+        "fr": [
+          "Égypte en famille : l'avis vidéo de nos voyageurs",
+          "« Vous pouvez y aller les yeux fermés » : une famille avec de petits enfants raconte son séjour en Égypte avec Ramadan, qui a réglé leur problème d'hôtel."
+        ],
+        "de": [
+          "Ägypten mit Kindern: Video-Bewertung einer Familie",
+          "Echtes Gästevideo: Eine Familie mit kleinen Kindern über ihre Ägyptenreise mit Ramadan. Er löste ihr Hotelproblem. Mit vollständigem Transkript."
+        ],
+        "it": [
+          "Egitto con bambini: la recensione video di una famiglia",
+          "Video reale degli ospiti: una famiglia con bambini piccoli racconta il soggiorno in Egitto con Ramadan, che ha risolto il problema dell'hotel. Trascrizione completa."
+        ]
+      },
+      "date": "2026-12-24",
+      "duration": "PT40S",
+      "transcript": {
+        "ar": "شكرًا رمضان. بصراحة قضّينا إقامة تحفة. وكمان أنقذنا: كان عندنا مشكلة في الفندق ولقى لنا فندق ممتاز. بجد حد تثق فيه تمامًا، تروحوا معاه وانتو مغمّضين. هيظبط لكم رحلة على أصولها زي ما عمل معانا. وكنا عيلة ومعانا أطفال صغيرين، وكان ممتاز من الآخر. فروحوا وانتو مطمّنين. راجل أمين جدًا، طيب جدًا، وبياخد باله. هو ممتاز. شكرًا جزيلًا رمضان، ونشوفك قريب.",
+        "en": "Thank you Ramadan. Honestly, we had a great stay. He also saved us: we had hotel problems and he found us a great hotel. He is someone you can trust completely. You can go with your eyes closed. He will plan you a lovely little stay, just as he did for us. We were a family with small children, and he was the best of the best. So you can go with full confidence. He is a really honest, really kind, very thoughtful man. He is great. Thank you so much Ramadan. Thank you and see you soon.",
+        "fr": "Merci à Ramadan. Franchement, on a passé un super séjour. En plus, il nous a sauvé la mise : on a eu des problèmes d'hôtel, il nous a trouvé un super hôtel. Donc c'est vraiment un guide de toute confiance. Vous pouvez y aller les yeux fermés. Il va vous faire un petit séjour aux petits oignons, comme pour nous. En plus, on était en famille avec des petits enfants. Il a été top de chez top. Donc vous pouvez y aller en toute confiance. C'est un gars hyper honnête, hyper gentil, très prévenant. Il est super. Merci beaucoup Ramadan. Merci et à bientôt.",
+        "de": "Danke, Ramadan. Ehrlich, wir hatten einen tollen Aufenthalt. Er hat uns außerdem gerettet: Wir hatten Probleme mit dem Hotel, und er hat uns ein sehr gutes Hotel gefunden. Man kann ihm voll vertrauen. Sie können ihm blind vertrauen. Er plant Ihnen einen rundum gelungenen Aufenthalt, so wie für uns. Wir waren als Familie mit kleinen Kindern unterwegs, und er war absolut spitze. Sie können also ganz beruhigt buchen. Er ist sehr ehrlich, sehr freundlich und sehr aufmerksam. Er ist super. Vielen Dank, Ramadan. Danke und bis bald.",
+        "it": "Grazie Ramadan. Sinceramente, abbiamo passato un soggiorno bellissimo. Ci ha anche salvati: abbiamo avuto problemi con l'hotel e ce ne ha trovato uno ottimo. È una persona di cui fidarsi del tutto. Potete andarci a occhi chiusi. Vi organizzerà un soggiorno curato in ogni dettaglio, come ha fatto per noi. Eravamo in famiglia con bambini piccoli, ed è stato il massimo. Quindi potete andarci in tutta fiducia. È una persona onestissima, gentilissima, molto premurosa. È fantastico. Grazie mille Ramadan. Grazie e a presto."
+      }
+    },
+    {
+      "video": "cairo-private-driver-guest-review",
+      "name": "",
+      "city": "",
+      "trip": null,
+      "quote": null,
+      "featured": true,
+      "page": "private-driver-cairo-mohamed",
+      "title": {
+        "ar": "ضيوف بيتكلموا فرنساوي: محمد سواق ممتاز",
+        "en": "French-speaking guests on Mohamed, their driver in Cairo",
+        "fr": "« Un superbe conducteur » : nos voyageurs parlent de Mohamed",
+        "de": "Französischsprachige Gäste über Mohamed, ihren Fahrer in Kairo",
+        "it": "Ospiti di lingua francese parlano di Mohamed, il loro autista al Cairo"
+      },
+      "desc": {
+        "ar": "ضيوفنا صوّروا الفيديو ده من جوه العربية في القاهرة. بيقولوا إن محمد سواق ممتاز، حريص وصبور، وإن المشوار عجبهم وبينصحوا بيه. الكلام بالفرنساوي ومعاه ترجمة عربي وإنجليزي.",
+        "en": "Our guests filmed this from the car in Cairo. They call Mohamed a superb driver, very careful and very patient. They loved the ride and recommend him. In French, with Arabic and English text on screen.",
+        "fr": "Nos voyageurs ont filmé cette vidéo dans la voiture, au Caire. Pour eux, Mohamed est un superbe conducteur, très prudent et très patient. Ils ont adoré leur course et le recommandent. En français, avec textes arabe et anglais à l'écran.",
+        "de": "Unsere Gäste haben das Video in Kairo im Auto aufgenommen. Mohamed ist für sie ein hervorragender Fahrer, sehr vorsichtig und sehr geduldig. Die Fahrt hat ihnen gefallen und sie empfehlen ihn. Auf Französisch, mit arabischem und englischem Text im Bild.",
+        "it": "I nostri ospiti hanno girato il video in auto, al Cairo. Per loro Mohamed è un ottimo autista, molto prudente e molto paziente. Il viaggio è piaciuto e lo consigliano. In francese, con testi in arabo e inglese sullo schermo."
+      },
+      "highlight": {
+        "ar": "سواق ممتاز، حريص جدًا وصبور جدًا.",
+        "en": "A superb driver, very careful, very patient.",
+        "fr": "Un superbe conducteur, très prudent, très patient.",
+        "de": "Ein hervorragender Fahrer, sehr vorsichtig, sehr geduldig.",
+        "it": "Un ottimo autista, molto prudente, molto paziente."
+      },
+      "seo": {
+        "ar": [
+          "رأي ضيوفنا في محمد، سواق خاص في القاهرة | فيديو",
+          "فيديو حقيقي من جوه العربية: ضيوف بيتكلموا فرنساوي بيحكوا عن محمد، سواقهم الخاص في القاهرة. سواق حريص وصبور وبينصحوا بيه. مع الترجمة والنص كامل."
+        ],
+        "en": [
+          "Private driver in Cairo: guest video review of Mohamed",
+          "Real guest video from the car: Mohamed, their private driver in Cairo, is \"superb, very careful, very patient\". Watch it and read the full transcript."
+        ],
+        "fr": [
+          "Avis chauffeur privé au Caire : Mohamed, en vidéo",
+          "« Un superbe conducteur, très prudent, très patient » : l'avis vidéo de voyageurs francophones sur Mohamed, leur chauffeur privé au Caire. Texte complet."
+        ],
+        "de": [
+          "Privatfahrer in Kairo: Video-Bewertung zu Mohamed",
+          "Echtes Gästevideo aus dem Auto: Mohamed, Privatfahrer in Kairo, ist hervorragend, sehr vorsichtig und sehr geduldig. Mit vollständigem Transkript."
+        ],
+        "it": [
+          "Autista privato al Cairo: recensione video di Mohamed",
+          "Video reale degli ospiti in auto: Mohamed, autista privato al Cairo, è ottimo, molto prudente e molto paziente. Con la trascrizione completa."
+        ]
+      },
+      "date": "2026-12-23",
+      "duration": "PT31S",
+      "transcript": {
+        "ar": "إحنا النهارده مع محمد، سواق ممتاز، حريص جدًا وصبور جدًا. المشوار عجبنا جدًا. بنصحكم بيه بشدة. لو عاوزين تزوروا مصر، حاجة جميلة. شكرًا.",
+        "en": "Today we're with Mohamed, who is a superb driver, very careful, very patient. We loved our ride. I highly recommend him. If you want to visit Egypt, it's great. Thank you.",
+        "fr": "On est aujourd'hui avec Mohamed, qui est un superbe conducteur, très prudent, très patient. On a adoré notre course. Je vous le conseille vivement. Si vous voulez visiter l'Égypte, c'est top. Merci.",
+        "de": "Wir sind heute mit Mohamed unterwegs, einem hervorragenden Fahrer, sehr vorsichtig, sehr geduldig. Die Fahrt hat uns sehr gefallen. Ich empfehle ihn sehr. Wenn Sie Ägypten besuchen möchten, das ist super. Danke.",
+        "it": "Oggi siamo con Mohamed, un ottimo autista, molto prudente, molto paziente. Il viaggio ci è piaciuto moltissimo. Ve lo consiglio vivamente. Se volete visitare l'Egitto, è fantastico. Grazie."
+      }
+    },
+    {
       "video": "review-13",
       "name": "",
       "city": "Brasil",

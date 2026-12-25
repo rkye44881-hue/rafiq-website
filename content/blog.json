@@ -1,6 +1,1795 @@
 {
   "posts": [
     {
+      "slug": "fayoum-day-trip-from-cairo",
+      "draft": false,
+      "date": "2026-12-22",
+      "cover": "/media/blog/fayoum-day-trip-from-cairo.webp",
+      "cover_alt": {
+        "ar": "البحيرة والصحراء من فوق الجبل في الفيوم",
+        "en": "The lake and the desert seen from the ridge in Fayoum",
+        "fr": "Le lac et le désert vus depuis la crête, au Fayoum",
+        "de": "Der See und die Wüste vom Felsrücken aus, Fayum",
+        "it": "Il lago e il deserto visti dalla cresta, nel Fayyum"
+      },
+      "keywords": [
+        "fayoum day trip from cairo",
+        "wadi el hitan",
+        "tunis village fayoum",
+        "lake qarun",
+        "wadi el rayan waterfalls",
+        "magic lake fayoum",
+        "رحلة الفيوم من القاهرة",
+        "قرية تونس",
+        "وادي الحيتان",
+        "شلالات وادي الريان",
+        "البحيرة المسحورة"
+      ],
+      "title": {
+        "ar": "رحلة الفيوم من القاهرة في يوم واحد: عضم حيتان، وشلالات، وغروب على البحيرة",
+        "en": "Fayoum day trip from Cairo: whale bones, waterfalls and a lake at sunset",
+        "fr": "Le Fayoum en un jour depuis Le Caire : baleines fossiles, cascades et coucher de soleil",
+        "de": "Fayum als Tagesausflug ab Kairo: Walknochen, Wasserfälle und Sonnenuntergang am See",
+        "it": "Il Fayyum in un giorno dal Cairo: balene fossili, cascate e tramonto sul lago"
+      },
+      "excerpt": {
+        "ar": "قرية تونس ووادي الحيتان وشلالات وادي الريان والبحيرة المسحورة في يوم واحد من القاهرة: الترتيب الصح، وجدول بالساعة، والتذاكر، والسعر، وإيه اللي تسيبه لو عاوز يوم أقصر.",
+        "en": "Tunis village, Wadi Al-Hitan, the Wadi El Rayan waterfalls and the Magic Lake in one day from Cairo: the order that works, a timetable, tickets, cost and what to skip.",
+        "fr": "Le village de Tunis, Wadi Al-Hitan, les cascades de Wadi El Rayan et le lac Magique en un jour depuis Le Caire : ordre des étapes, horaires, billets, prix et ce qu'on peut supprimer.",
+        "de": "Dorf Tunis, Wadi al-Hitan, die Wasserfälle von Wadi el-Rayan und der Magische See an einem Tag ab Kairo: Reihenfolge, Zeitplan, Tickets, Preis und was Sie weglassen können.",
+        "it": "Il villaggio di Tunis, Wadi Al-Hitan, le cascate di Wadi El Rayan e il lago Magico in un giorno dal Cairo: ordine delle tappe, orari, biglietti, prezzo e che cosa togliere."
+      },
+      "seo_title": {
+        "ar": "رحلة الفيوم من القاهرة: البرنامج والسعر",
+        "en": "Fayoum Day Trip from Cairo: Route, Stops, Cost",
+        "fr": "Excursion au Fayoum depuis Le Caire : trajet et prix",
+        "de": "Fayum Tagesausflug ab Kairo: Route, Stopps, Preis",
+        "it": "Escursione al Fayyum dal Cairo: percorso e prezzo"
+      },
+      "body": {
+        "ar": [
+          [
+            "answer",
+            "أيوه، تقدر تشوف الفيوم في يوم واحد من القاهرة. عربيتنا توصلك قرية تونس وتستناك، وتركب من هناك جيب 4×4. ابدأ بوادي الحيتان، وفي الرجوع البحيرة المسحورة وجبل المدورة والشلالات، وتبقى في القرية على الغروب. اليوم ده حوالي 12 ساعة، ولو طوّلت عن كده سعر عربيتنا ما بيزيدش."
+          ],
+          [
+            "facts",
+            [
+              [
+                "من القاهرة",
+                "حوالي ساعتين ونص لقرية تونس"
+              ],
+              [
+                "الوقت",
+                "يوم كامل، وترجع في الوقت اللي يريحك"
+              ],
+              [
+                "جيب الصحراء",
+                "من 80 لـ 100 دولار للجيب، من 4 لـ 5 ساعات"
+              ],
+              [
+                "عربية بسواق من القاهرة",
+                "150 دولار للعربية: رايح وانتظار وراجع"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/ar-fayoum.mp4",
+            "/media/weekly/ar-fayoum-poster.webp",
+            "يوم الفيوم في 49 ثانية",
+            "تصويرنا من رحلتنا: قرية تونس، والصحراء، ووادي الحيتان، وبحيرة قارون.",
+            49,
+            "ar"
+          ],
+          [
+            "h2",
+            "خط السير، وليه الترتيب مهم"
+          ],
+          [
+            "p",
+            "الفيوم واحة جنوب غرب القاهرة، وأماكنها بعيدة عن بعض. قرية تونس فوق بحيرة قارون على طول، والشلالات أبعد ناحية الجنوب، ووادي الحيتان أبعد واحد فيهم جوه الصحراء."
+          ],
+          [
+            "map",
+            [
+              "القاهرة",
+              "قرية تونس",
+              "وادي الحيتان",
+              "البحيرة المسحورة",
+              "جبل المدورة",
+              "شلالات وادي الريان",
+              "بحيرة قارون",
+              "عربيتنا",
+              "جيب 4×4",
+              "خريطة مرسومة لليوم كله، والبداية من القاهرة. المسافات تقريبية ومش للملاحة."
+            ]
+          ],
+          [
+            "p",
+            "عشان كده بنبدأ من الآخر. عربيتنا بتاخدك من الفندق لقرية تونس وتستناك هناك. وسواق محلي بجيب 4×4 بيوديك لأبعد نقطة، وكل محطة بعدها بتبقى في سكة الرجوع."
+          ],
+          [
+            "h2",
+            "قرية تونس: الفخار فوق البحيرة"
+          ],
+          [
+            "p",
+            "شكل قرية تونس غير القاهرة خالص. بيوتها من الطين، وبعضها بقباب وأبراج حمام على السطح، وتقدر تلفها كلها على رجلك."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "بيت طين بأبراج حمام في الفيوم",
+            640,
+            800
+          ],
+          [
+            "p",
+            "والفخار هنا أحدث من اللي الناس فاكراه. في التمانينات جت خزّافة سويسرية اسمها إيفلين بوريه وعاشت في القرية، وشافت العيال بيلعبوا بالطين جنب البحيرة، ففتحت لهم مدرسة. التلامذة كبروا وفتحوا ورش بتاعتهم. وفي كذا ورشة بتخليك تقعد على الدولاب وتجرب بإيدك."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "حلل وطواجن فخار ملونة"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "كوبايات وأطباق فخار قدام محل"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "خلي شرا الفخار لآخر اليوم، عشان ما تلفش بيه في الصحراء جوه الجيب. واطلب ورق يتلف فيه."
+          ],
+          [
+            "h2",
+            "وادي الحيتان: ابدأ بيه"
+          ],
+          [
+            "p",
+            "بعد القرية الزرع بيخلص والرمل بيبدأ. من حوالي 40 مليون سنة الأرض دي كانت قاع بحر، والحيتان اللي ماتت فيه عضمها لسه في مكانه. واليونسكو سجلت الوادي سنة 2005."
+          ],
+          [
+            "p",
+            "أكبرهم اسمه باسيلوسورس، وأكبر هيكل اتلقى في الوادي طوله لحد 21 متر. العربيات بتقف عند المدخل، ومن هناك بتمشي في ممر رمل متعلّم وتعدي على حوالي 12 هيكل، سايبينهم في الهوا زي ما اتلقوا. وفي متحف صغير للحفريات."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "تلال الصحراء في الفيوم",
+            640,
+            800
+          ],
+          [
+            "p",
+            "آخر حتة من الطريق مدق صحراوي، والضل في الممر تقريباً مفيش. خد ميّه معاك. وسواق الجيب من أهل المكان وعارف السكة."
+          ],
+          [
+            "link",
+            "وادي الحيتان في الدليل: الحفريات والمتحف ونصايح",
+            "/ar/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "البحيرة المسحورة وجبل المدورة"
+          ],
+          [
+            "p",
+            "في سكة الرجوع من وادي الحيتان هتعدي على البحيرة المسحورة، بحيرة صغيرة حواليها كثبان رمل من كل ناحية. وهنا الناس بتجرب التزلج على الرمل. وقريب منها جبل المدورة، جبل لوحده وقمته مسطحة. اطلع منه حتة عشان المنظر، أو خليك تحت مع كوباية شاي."
+          ],
+          [
+            "p",
+            "في رحلتنا الأخيرة، الصورة اللي الكل وقف ياخدها كانت من فوق جبل صخري، وتحته شريط ميّه أزرق غامق والرمل من كل ناحية. اطلب من السواق عشر دقايق في مكان زي ده."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "الميّه تحت الجبل والصحراء من كل ناحية",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "وادي الريان: شلال في الصحراء"
+          ],
+          [
+            "p",
+            "وبعد جبل المدورة بكام كيلو الشلالات، وهتسمعها قبل ما تشوفها. بحيرتين صناعيتين في الصحراء، واحدة أعلى من التانية، وميّتهم جاية من صرف أراضي الفيوم الزراعية. اللي فوق بتصب في اللي تحت. النزلة كام متر بس، لكن دي أكبر شلالات في مصر."
+          ],
+          [
+            "img",
+            "/media/fayoum/falls.webp",
+            "شلالات وادي الريان، من تصويرنا في آخر رحلة",
+            640,
+            800
+          ],
+          [
+            "p",
+            "مكان الفرجة قريب من موقف العربيات. وبعد الضهر الشمس بتبقى على الميّه."
+          ],
+          [
+            "h2",
+            "الرجوع لبحيرة قارون على الغروب"
+          ],
+          [
+            "p",
+            "الجيب بيرجعك قرية تونس، وعربيتنا مستنياك هناك. القرية عالية فوق بحيرة قارون، فتقدر تتفرج على الغروب من كافيه، أو تنزل لحد الشط. البحيرة ميّتها مالحة، وواسعة وهادية، ومراكب الصيد واقفة على الرمل. لو عاوز لفة بمركب، اتفق على السعر قبل ما تركب."
+          ],
+          [
+            "p",
+            "في الشتا الشمس بتغيب حوالي الساعة 5. وإنت بترجع القرية قبلها بحوالي ساعة، فتلحق تتغدى وتلف على ورش الفخار. وفي سكة القاهرة نام إنت في العربية."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "مركب صيد على شط البحيرة"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "آخر نور على الميّه"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "جدول تقدر تمشي عليه"
+          ],
+          [
+            "times",
+            [
+              [
+                "7:30 ص",
+                "نستلمك من فندقك في القاهرة أو الجيزة"
+              ],
+              [
+                "10:00 ص",
+                "قرية تونس: فطار، وبعده تقابل الجيب"
+              ],
+              [
+                "10:45 ص",
+                "على الصحراء"
+              ],
+              [
+                "12:00 م",
+                "وادي الحيتان: ممر الحفريات والمتحف"
+              ],
+              [
+                "1:45 م",
+                "البحيرة المسحورة وجبل المدورة"
+              ],
+              [
+                "2:45 م",
+                "شلالات وادي الريان"
+              ],
+              [
+                "3:45 م",
+                "قرية تونس: غدا متأخر وورش الفخار"
+              ],
+              [
+                "4:45 م",
+                "الغروب على بحيرة قارون"
+              ],
+              [
+                "5:15 م",
+                "على القاهرة"
+              ],
+              [
+                "7:45 م",
+                "في فندقك"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "دي مواعيد الشتا، ووقت الطريق تقريبي. لو حبيت تقعد أكتر في أي مكان، اقعد، سعر عربيتنا زي ما هو. وسواق الجيب ممكن يغيّر الترتيب لو في مدق مقفول. ولو نفسك تبات تحت النجوم، خليها يومين بدل ما تزنقها في يوم."
+          ],
+          [
+            "h2",
+            "لو عاوز يوم أقصر"
+          ],
+          [
+            "list",
+            [
+              "أسهل حل: سيب وادي الحيتان. تشوف قرية تونس والشلالات وبحيرة قارون، وترجع بدري. وده أريح لو معاك أطفال صغيرين.",
+              "جاي عشان الحيتان: خلي وقت الجيب لوادي الحيتان، وارجع القاهرة من غير ما تستنى الغروب.",
+              "جاي عشان الفخار: خلي الصبح كله في قرية تونس، واتغدى هناك، واختم بالبحيرة."
+            ]
+          ],
+          [
+            "h2",
+            "التذاكر واليوم بيتكلف كام"
+          ],
+          [
+            "p",
+            "عربية الفيوم عندنا بـ 150 دولار للعربية كلها، مش للفرد. السعر ده للسفرية كلها بالسواق: من القاهرة لقرية تونس، والانتظار واللف هناك، والرجوع للقاهرة. ومش مربوط بعدد ساعات، رجعت بعد 10 ساعات أو 14 ساعة السعر واحد. بتدفع في آخر اليوم، والإلغاء مجاني لحد 24 ساعة قبلها."
+          ],
+          [
+            "p",
+            "جولة الجيب 4×4 بتبدأ من قرية تونس وبتاخد من 4 لـ 5 ساعات، وسعرها من 80 لـ 100 دولار للجيب كله، وبنتفق عليها قبل الرحلة. التذاكر والأكل والمركب والمشتريات مش داخلين في السعر. قول لنا إنتو كام واحد وعاوزين أنهي محطات، ونبعت لك سعر واحد شامل قبل ما تحجز. ولو عاوز مرشد سياحي مرخّص، قول لنا وقتها."
+          ],
+          [
+            "table",
+            [
+              "المكان",
+              "الأجنبي",
+              "المصري"
+            ],
+            [
+              [
+                "وادي الريان",
+                "10 دولار",
+                "25 جنيه"
+              ],
+              [
+                "وادي الحيتان",
+                "15 دولار",
+                "50 جنيه"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "الأسعار للفرد من قرار وزارة البيئة رقم 360 لسنة 2025، وساري من 15 ديسمبر 2025. والعربية بتدفع 20 جنيه في وادي الريان. وسعر الدولار بيتحسب بالجنيه بسعر اليوم. المصريين تحت 12 سنة مع ولي أمرهم، وفوق الستين، وذوي الهمم دخولهم ببلاش."
+          ],
+          [
+            "link",
+            "كل الأسعار",
+            "/ar/prices/"
+          ],
+          [
+            "h2",
+            "تروح إمتى وتاخد معاك إيه"
+          ],
+          [
+            "list",
+            [
+              "من أكتوبر لأبريل الجو مريح. في الصيف حرارة الصحراء دي بعد الضهر ممكن تعدي 45 درجة.",
+              "ميّه وكاب وكريم شمس. واشتري الميّه قبل ما تسيب القرية.",
+              "جزمة مقفولة عشان الرمل، وجاكيت في الشتا: الجو بيبرد أول ما الشمس تغيب.",
+              "كاش بالجنيه للورش والتذاكر.",
+              "نزّل الخريطة على موبايلك، الشبكة ضعيفة في الصحراء."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "الفيوم تبعد قد إيه عن القاهرة؟",
+                "حوالي ساعتين ونص بالعربية لقرية تونس، حسب مكان فندقك والزحمة. ووادي الحيتان حوالي 150 كم من القاهرة، يعني حوالي 3 ساعات لو رايحه على طول."
+              ],
+              [
+                "الـ 150 دولار ليها عدد ساعات؟",
+                "لأ. ده سعر السفرية كلها رايح وانتظار وراجع، حتى لو اليوم بقى 14 ساعة. جيب الصحراء بس هو اللي حسابه لوحده."
+              ],
+              [
+                "ينفع الفيوم والأهرامات في نفس اليوم؟",
+                "ينفع، بس هتجري في الاتنين. خلي للأهرامات صبح لوحدها."
+              ],
+              [
+                "لازم عربية دفع رباعي؟",
+                "لقرية تونس وبحيرة قارون لأ. لوادي الحيتان والبحيرة المسحورة آه. بنرتب لك جيب 4×4 مع سواق محلي عارف المدقات."
+              ],
+              [
+                "معايا 3 أيام في القاهرة، أروح الفيوم؟",
+                "التلات أيام خليهم للقاهرة والجيزة وسقارة. الفيوم حلوة في اليوم الرابع أو الخامس."
+              ],
+              [
+                "ينفع أعمل فخار بإيدي في قرية تونس؟",
+                "أيوه، في كذا ورشة بتخلي الزوار يجربوا. اسأل على السعر الأول."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "القاهرة محتاجة كام يوم؟",
+            "/ar/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "رتب يوم الفيوم معانا على واتساب"
+          ]
+        ],
+        "en": [
+          [
+            "answer",
+            "Yes, you can see Fayoum in one day from Cairo. Our car takes you to Tunis village and waits, and you change there to a local 4x4. Go to Wadi Al-Hitan first, see the Magic Lake, Jabal Al-Mudawara and the waterfalls on the way back, and be in the village for the sunset. That is about 12 hours, and our car costs the same if you stay longer."
+          ],
+          [
+            "facts",
+            [
+              [
+                "From Cairo",
+                "About 2.5 hours to Tunis village"
+              ],
+              [
+                "Time needed",
+                "A full day, back when it suits you"
+              ],
+              [
+                "Local 4x4",
+                "$80 to $100 per jeep, 4 to 5 hours"
+              ],
+              [
+                "Car with driver from Cairo",
+                "$150 per car: there, waiting and back"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/en-fayoum.mp4",
+            "/media/weekly/en-fayoum-poster.webp",
+            "Our Fayoum day in 49 seconds",
+            "Filmed on our own trip: Tunis village, the desert, Wadi Al-Hitan and Lake Qarun.",
+            49,
+            "en"
+          ],
+          [
+            "h2",
+            "The route, and why the order matters"
+          ],
+          [
+            "p",
+            "Fayoum is an oasis south-west of Cairo, and its sights are spread out. Tunis village sits above Lake Qarun. The waterfalls are further south, and Wadi Al-Hitan is furthest of all, deep in the desert."
+          ],
+          [
+            "map",
+            [
+              "Cairo",
+              "Tunis village",
+              "Wadi Al-Hitan",
+              "The Magic Lake",
+              "Jabal Al-Mudawara",
+              "Wadi El Rayan waterfalls",
+              "Lake Qarun",
+              "Our car",
+              "Local 4x4",
+              "Illustrated map of the day, starting in Cairo. Not to scale and not for navigation."
+            ]
+          ],
+          [
+            "p",
+            "So the day starts at the far end. Our car takes you from your hotel to Tunis village and waits there. A local driver with a 4x4 takes you to the furthest point, and every stop after that is on the way back."
+          ],
+          [
+            "h2",
+            "Tunis village: potters above the lake"
+          ],
+          [
+            "p",
+            "Tunis looks nothing like Cairo. The houses are mud-brick, some with domes and dovecotes on the roof, and you can walk from one end to the other."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "A mud-brick house with dovecotes in Fayoum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "The pottery is younger than people expect. A Swiss potter, Evelyne Porret, moved here in the 1980s and opened a school for the village children after watching them play with the wet clay by the lake. Her students grew up and opened workshops of their own. Several of them let you sit at the wheel and try."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "Glazed pots and tagines"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "Clay cups and bowls outside a shop"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "Leave the pottery shopping for the end of the day. You will not have to carry fragile pots across the desert in the 4x4. Ask for paper to wrap them."
+          ],
+          [
+            "h2",
+            "Wadi Al-Hitan: go here first"
+          ],
+          [
+            "p",
+            "After the village the fields stop and the sand begins. Wadi Al-Hitan means the valley of the whales. Around 40 million years ago this ground was the floor of a sea, and the animals that died in it are still lying here. UNESCO listed the valley in 2005."
+          ],
+          [
+            "p",
+            "The big one is Basilosaurus. The largest skeleton found in the valley is up to 21 metres long. Cars stop at the entrance. From there a marked sandy path takes you past about a dozen skeletons, left in the open where they were found. There is a small fossil museum too."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "Flat-topped hills in the Fayoum desert",
+            640,
+            800
+          ],
+          [
+            "p",
+            "The last part of the road is a desert track, and there is almost no shade on the path. Take water with you. The 4x4 driver is local and knows the way."
+          ],
+          [
+            "link",
+            "Wadi Al-Hitan in our guide: fossils, museum and tips",
+            "/en/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "The Magic Lake and Jabal Al-Mudawara"
+          ],
+          [
+            "p",
+            "On the way back from Wadi Al-Hitan you pass the Magic Lake, a small lake with dunes all around it. This is where people try sandboarding. Close by stands Jabal Al-Mudawara, a lone hill with a flat top. You can climb part of it for the view, or stay at the bottom with a glass of tea."
+          ],
+          [
+            "p",
+            "On our last trip the picture everyone took was from a rocky ridge, with a strip of dark blue water below and sand on every side. Ask the driver for ten minutes at a viewpoint like this."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "Water below the ridge, desert on every side",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "Wadi El Rayan: a waterfall in the desert"
+          ],
+          [
+            "p",
+            "The waterfalls are a few kilometres after Jabal Al-Mudawara, and you hear them before you see them. Two man-made lakes lie at different heights in the desert, fed by water drained from Fayoum's farms, and the upper one spills into the lower one. The drop is only a few metres, but these are the largest waterfalls in Egypt."
+          ],
+          [
+            "img",
+            "/media/fayoum/falls.webp",
+            "The Wadi El Rayan waterfalls, filmed on our last trip",
+            640,
+            800
+          ],
+          [
+            "p",
+            "The viewing area is a short walk from the car park. The sun is on the water in the afternoon."
+          ],
+          [
+            "h2",
+            "Back to Lake Qarun for the sunset"
+          ],
+          [
+            "p",
+            "The 4x4 drops you back in Tunis village, where our car is waiting. The village is on a rise above Lake Qarun, so you can watch the sun go down from a café terrace or drive to the shore. The lake is salty, wide and quiet, with fishing boats pulled up on the sand. If you want a short boat ride, settle the price before you step in."
+          ],
+          [
+            "p",
+            "In winter the sun goes down at about 5 pm. You are back about an hour before that, with time for a late lunch and the pottery workshops. Then you can sleep in the car on the way to Cairo."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "A fishing boat on the lake shore"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "The last light over the water"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "A timetable you can copy"
+          ],
+          [
+            "times",
+            [
+              [
+                "07:30",
+                "Pick-up at your hotel in Cairo or Giza"
+              ],
+              [
+                "10:00",
+                "Tunis village: breakfast, then you meet the 4x4"
+              ],
+              [
+                "10:45",
+                "Drive into the desert"
+              ],
+              [
+                "12:00",
+                "Wadi Al-Hitan: the fossil path and the museum"
+              ],
+              [
+                "13:45",
+                "The Magic Lake and Jabal Al-Mudawara"
+              ],
+              [
+                "14:45",
+                "The Wadi El Rayan waterfalls"
+              ],
+              [
+                "15:45",
+                "Tunis village: late lunch and the potters"
+              ],
+              [
+                "16:45",
+                "Sunset over Lake Qarun"
+              ],
+              [
+                "17:15",
+                "Drive to Cairo"
+              ],
+              [
+                "19:45",
+                "Back at your hotel"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "These are winter times and the driving is approximate. If you want longer at any stop, take it: the price of our car stays the same. The 4x4 driver may change the order when a track is closed. If you want to sleep under the stars, take two days instead of squeezing it in."
+          ],
+          [
+            "h2",
+            "If you want a shorter day"
+          ],
+          [
+            "list",
+            [
+              "The simplest cut: leave out Wadi Al-Hitan. You see Tunis village, the waterfalls and Lake Qarun and get back early. It is the better day with small children.",
+              "You came for the whales: spend the 4x4 time at Wadi Al-Hitan, and drive back to Cairo without waiting for the sunset.",
+              "You came for the pottery: spend the morning in Tunis, eat there, and finish at the lake."
+            ]
+          ],
+          [
+            "h2",
+            "Tickets and what the day costs"
+          ],
+          [
+            "p",
+            "Our Fayoum car is $150 per car, not per person. That is the price of the whole trip with a driver: Cairo to Tunis village, waiting and driving around there, and back to Cairo. There is no hour limit. Come back after 10 hours or after 14, and it is still $150. You pay at the end of the day, and you can cancel free of charge up to 24 hours before."
+          ],
+          [
+            "p",
+            "The local 4x4 tour starts in Tunis village, takes 4 to 5 hours and costs $80 to $100 per jeep, agreed before the trip. Tickets, meals, boat rides and shopping are not included. Tell us how many you are and which stops you want. We send you one total before you book. If you also want a licensed guide, ask us then."
+          ],
+          [
+            "table",
+            [
+              "Place",
+              "Foreign visitors",
+              "Egyptians"
+            ],
+            [
+              [
+                "Wadi El Rayan",
+                "$10",
+                "25 EGP"
+              ],
+              [
+                "Wadi Al-Hitan",
+                "$15",
+                "50 EGP"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Prices per person from the Environment Ministry's decree 360 of 2025, in force since 15 December 2025. A car pays 20 EGP at Wadi El Rayan. Dollar prices are collected in Egyptian pounds at the day's rate. We check them again before your trip."
+          ],
+          [
+            "link",
+            "All our prices",
+            "/en/prices/"
+          ],
+          [
+            "h2",
+            "When to go and what to bring"
+          ],
+          [
+            "list",
+            [
+              "October to April is comfortable. Summer afternoons in this desert can pass 45°C.",
+              "Water, a hat and sunscreen. Buy the water before you leave the village.",
+              "Closed shoes for the sand, and a jacket in winter: it gets cold as soon as the sun is down.",
+              "Some cash in Egyptian pounds for the potters and the tickets.",
+              "Download your map. The signal is weak in the desert."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "How far is Fayoum from Cairo?",
+                "About 2.5 hours by car to Tunis village, depending on your hotel and the traffic. Wadi Al-Hitan is about 150 km from Cairo, around three hours if you drive there directly."
+              ],
+              [
+                "Is there an hour limit on the $150 car?",
+                "No. It covers the whole trip, there and back with the waiting, even if the day takes 14 hours. Only the desert 4x4 is paid separately."
+              ],
+              [
+                "Can I see Fayoum and the Pyramids on the same day?",
+                "You can, but both suffer. Give the Pyramids their own morning."
+              ],
+              [
+                "Do I need a 4x4 for Fayoum?",
+                "Not for Tunis village and Lake Qarun. For Wadi Al-Hitan and the Magic Lake, yes. We arrange a local 4x4 with a driver who knows the tracks."
+              ],
+              [
+                "Is Fayoum worth it if I have three days in Cairo?",
+                "With three days, use them for Cairo, Giza and Saqqara. Fayoum is a good fourth or fifth day."
+              ],
+              [
+                "Can I try making pottery in Tunis village?",
+                "Yes. Several workshops let visitors try the wheel. Ask for the price first."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "How many days do you need in Cairo?",
+            "/en/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "Plan your Fayoum day on WhatsApp"
+          ]
+        ],
+        "fr": [
+          [
+            "answer",
+            "Oui, le Fayoum se visite en une journée depuis Le Caire. Notre voiture vous conduit au village de Tunis et vous attend, et vous prenez là un 4x4 local. Commencez par Wadi Al-Hitan, voyez au retour le lac Magique, le Jabal Al-Mudawara et les cascades, et soyez au village pour le coucher du soleil. Comptez environ 12 heures. Si vous restez plus longtemps, le prix de notre voiture ne change pas."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Depuis Le Caire",
+                "Environ 2 h 30 jusqu'au village de Tunis"
+              ],
+              [
+                "Durée",
+                "Une journée entière, retour quand vous voulez"
+              ],
+              [
+                "4x4 local",
+                "80 à 100 $ par 4x4, 4 à 5 heures"
+              ],
+              [
+                "Voiture avec chauffeur depuis Le Caire",
+                "150 $ par voiture : aller, attente et retour"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/en-fayoum.mp4",
+            "/media/weekly/en-fayoum-poster.webp",
+            "Notre journée au Fayoum en 49 secondes",
+            "Filmé pendant notre propre voyage (vidéo en anglais).",
+            49,
+            "en"
+          ],
+          [
+            "h2",
+            "Le trajet, et pourquoi l'ordre compte"
+          ],
+          [
+            "p",
+            "Le Fayoum est une oasis au sud-ouest du Caire, et ses sites sont dispersés. Le village de Tunis domine le lac Qaroun. Les cascades sont plus au sud, et Wadi Al-Hitan est le plus éloigné, loin dans le désert."
+          ],
+          [
+            "map",
+            [
+              "Le Caire",
+              "Village de Tunis",
+              "Wadi Al-Hitan",
+              "Le lac Magique",
+              "Jabal Al-Mudawara",
+              "Cascades de Wadi El Rayan",
+              "Lac Qaroun",
+              "Notre voiture",
+              "4x4 local",
+              "Carte illustrée de la journée, au départ du Caire. Elle n'est pas à l'échelle et ne sert pas à la navigation."
+            ]
+          ],
+          [
+            "p",
+            "La journée commence donc par le point le plus éloigné. Notre voiture vous conduit de votre hôtel au village de Tunis et vous y attend. Un chauffeur local vous emmène en 4x4 jusqu'au bout, et toutes les étapes suivantes sont sur le chemin du retour."
+          ],
+          [
+            "h2",
+            "Le village de Tunis : les potiers au-dessus du lac"
+          ],
+          [
+            "p",
+            "Tunis ne ressemble pas au Caire. Les maisons sont en brique crue, certaines avec des coupoles et des pigeonniers sur le toit, et tout se parcourt à pied."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "Une maison en brique crue avec des pigeonniers, au Fayoum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "La poterie y est plus récente qu'on ne le croit. Une potière suisse, Evelyne Porret, s'est installée ici dans les années 1980. Elle a ouvert une école pour les enfants du village après les avoir vus jouer avec l'argile au bord du lac. Ses élèves ont grandi et ouvert leurs propres ateliers. Plusieurs vous laissent essayer le tour."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "Pots et tajines émaillés"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "Tasses et bols en argile devant une boutique"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "Gardez l'achat de poteries pour la fin de la journée : vous n'aurez pas à transporter des pièces fragiles dans le désert. Demandez du papier pour les emballer."
+          ],
+          [
+            "h2",
+            "Wadi Al-Hitan : commencez par là"
+          ],
+          [
+            "p",
+            "Après le village, les champs s'arrêtent et le sable commence. Wadi Al-Hitan veut dire la vallée des baleines. Il y a environ 40 millions d'années, ce sol était le fond d'une mer, et les animaux qui y sont morts sont toujours là. L'UNESCO a inscrit la vallée en 2005."
+          ],
+          [
+            "p",
+            "Le plus grand s'appelle Basilosaurus. Le plus long squelette trouvé dans la vallée atteint 21 mètres. Les voitures s'arrêtent à l'entrée. De là, un sentier de sable balisé passe devant une douzaine de squelettes, laissés à l'air libre là où on les a trouvés. Il y a aussi un petit musée des fossiles."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "Collines tabulaires dans le désert du Fayoum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "La fin de la route est une piste, et il n'y a presque pas d'ombre sur le sentier. Prenez de l'eau. Le chauffeur du 4x4 est de la région et connaît le chemin."
+          ],
+          [
+            "link",
+            "Wadi Al-Hitan dans notre guide : fossiles, musée et conseils",
+            "/fr/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "Le lac Magique et le Jabal Al-Mudawara"
+          ],
+          [
+            "p",
+            "En revenant de Wadi Al-Hitan, vous passez par le lac Magique, un petit lac entouré de dunes. C'est ici qu'on essaie le sandboard. Tout près se dresse le Jabal Al-Mudawara, une colline isolée au sommet plat. On peut monter en partie pour la vue, ou rester en bas avec un verre de thé."
+          ],
+          [
+            "p",
+            "Lors de notre dernier voyage, la photo que tout le monde a prise l'a été depuis une crête rocheuse, avec une bande d'eau bleu foncé en dessous et du sable de tous les côtés. Demandez dix minutes au chauffeur dans un endroit comme celui-là."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "L'eau sous la crête, le désert tout autour",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "Wadi El Rayan : une cascade dans le désert"
+          ],
+          [
+            "p",
+            "Les cascades sont à quelques kilomètres du Jabal Al-Mudawara, et on les entend avant de les voir. Deux lacs artificiels se trouvent à des hauteurs différentes dans le désert, alimentés par l'eau de drainage des champs du Fayoum, et celui du haut se déverse dans celui du bas. La chute ne fait que quelques mètres, mais ce sont les plus grandes cascades d'Égypte."
+          ],
+          [
+            "img",
+            "/media/fayoum/falls.webp",
+            "Les cascades de Wadi El Rayan, filmées pendant notre dernier voyage",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Le point de vue est à quelques pas du parking. L'après-midi, le soleil éclaire l'eau."
+          ],
+          [
+            "h2",
+            "Retour au lac Qaroun pour le coucher du soleil"
+          ],
+          [
+            "p",
+            "Le 4x4 vous ramène au village de Tunis, où notre voiture attend. Le village est sur une hauteur au-dessus du lac Qaroun : vous pouvez regarder le coucher du soleil depuis une terrasse ou descendre jusqu'à la rive. Le lac est salé, large et calme, avec des barques de pêche tirées sur le sable. Pour un petit tour en barque, fixez le prix avant de monter."
+          ],
+          [
+            "p",
+            "En hiver, le soleil se couche vers 17 h. Vous revenez environ une heure avant, avec le temps de déjeuner tard et de voir les ateliers de poterie. Vous pouvez ensuite dormir dans la voiture jusqu'au Caire."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "Une barque de pêche au bord du lac"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "La dernière lumière sur l'eau"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Un horaire à copier"
+          ],
+          [
+            "times",
+            [
+              [
+                "7 h 30",
+                "Départ de votre hôtel au Caire ou à Gizeh"
+              ],
+              [
+                "10 h 00",
+                "Village de Tunis : petit déjeuner, puis le 4x4"
+              ],
+              [
+                "10 h 45",
+                "Route vers le désert"
+              ],
+              [
+                "12 h 00",
+                "Wadi Al-Hitan : le sentier des fossiles et le musée"
+              ],
+              [
+                "13 h 45",
+                "Lac Magique et Jabal Al-Mudawara"
+              ],
+              [
+                "14 h 45",
+                "Les cascades de Wadi El Rayan"
+              ],
+              [
+                "15 h 45",
+                "Village de Tunis : déjeuner tardif et potiers"
+              ],
+              [
+                "16 h 45",
+                "Coucher du soleil sur le lac Qaroun"
+              ],
+              [
+                "17 h 15",
+                "Route vers Le Caire"
+              ],
+              [
+                "19 h 45",
+                "De retour à votre hôtel"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Ce sont des horaires d'hiver et les temps de route sont approximatifs. Si un endroit vous plaît, restez-y plus longtemps : le prix de notre voiture ne change pas. Le chauffeur du 4x4 peut changer l'ordre si une piste est fermée. Pour dormir sous les étoiles, prévoyez deux jours."
+          ],
+          [
+            "h2",
+            "Si vous voulez une journée plus courte"
+          ],
+          [
+            "list",
+            [
+              "Le plus simple : supprimez Wadi Al-Hitan. Vous voyez le village de Tunis, les cascades et le lac Qaroun, et vous rentrez tôt. C'est mieux avec de jeunes enfants.",
+              "Vous venez pour les baleines : gardez le temps du 4x4 pour Wadi Al-Hitan, et rentrez au Caire sans attendre le coucher du soleil.",
+              "Vous venez pour la poterie : passez la matinée à Tunis, déjeunez sur place et finissez au lac."
+            ]
+          ],
+          [
+            "h2",
+            "Les billets et le prix de la journée"
+          ],
+          [
+            "p",
+            "Notre voiture pour le Fayoum coûte 150 $ par voiture, et non par personne. C'est le prix de tout le trajet avec chauffeur : du Caire au village de Tunis, l'attente et les déplacements sur place, puis le retour au Caire. Il n'y a pas de limite d'heures. Que vous rentriez après 10 heures ou après 14, c'est toujours 150 $. Vous payez à la fin de la journée, et l'annulation est gratuite jusqu'à 24 heures avant."
+          ],
+          [
+            "p",
+            "Le tour en 4x4 local part du village de Tunis, dure 4 à 5 heures et coûte 80 à 100 $ par véhicule, prix convenu avant le départ. Les billets, les repas, la barque et les achats ne sont pas compris. Dites-nous combien vous êtes et quelles étapes vous voulez. Nous vous envoyons un prix total avant la réservation. Si vous voulez aussi un guide agréé, demandez-le à ce moment-là."
+          ],
+          [
+            "table",
+            [
+              "Lieu",
+              "Visiteurs étrangers",
+              "Égyptiens"
+            ],
+            [
+              [
+                "Wadi El Rayan",
+                "10 $",
+                "25 EGP"
+              ],
+              [
+                "Wadi Al-Hitan",
+                "15 $",
+                "50 EGP"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Prix par personne selon le décret 360 de 2025 du ministère égyptien de l'Environnement, en vigueur depuis le 15 décembre 2025. Une voiture paie 20 EGP à Wadi El Rayan. Les prix en dollars sont encaissés en livres égyptiennes au taux du jour. Nous les vérifions avant votre départ."
+          ],
+          [
+            "link",
+            "Tous nos tarifs",
+            "/fr/prices/"
+          ],
+          [
+            "h2",
+            "Quand partir et quoi emporter"
+          ],
+          [
+            "list",
+            [
+              "D'octobre à avril, il fait bon. En été, l'après-midi dans ce désert peut dépasser 45 °C.",
+              "De l'eau, un chapeau et de la crème solaire. Achetez l'eau avant de quitter le village.",
+              "Des chaussures fermées pour le sable, et une veste en hiver : il fait froid dès que le soleil est couché.",
+              "Un peu d'argent liquide en livres égyptiennes pour les potiers et les billets.",
+              "Téléchargez votre carte. Le réseau est faible dans le désert."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "Quelle est la distance entre Le Caire et le Fayoum ?",
+                "Environ 2 h 30 de voiture jusqu'au village de Tunis, selon votre hôtel et la circulation. Wadi Al-Hitan est à environ 150 km du Caire, soit trois heures par la route directe."
+              ],
+              [
+                "Les 150 $ sont-ils limités à un nombre d'heures ?",
+                "Non. C'est le prix de tout le trajet, aller, attente et retour, même si la journée dure 14 heures. Seul le 4x4 du désert se paie à part."
+              ],
+              [
+                "Peut-on voir le Fayoum et les pyramides le même jour ?",
+                "C'est possible, mais vous courrez partout. Réservez une matinée aux pyramides."
+              ],
+              [
+                "Faut-il un 4x4 pour le Fayoum ?",
+                "Pas pour le village de Tunis ni pour le lac Qaroun. Pour Wadi Al-Hitan et le lac Magique, oui. Nous organisons un 4x4 local avec un chauffeur qui connaît les pistes."
+              ],
+              [
+                "Le Fayoum vaut-il le coup avec trois jours au Caire ?",
+                "Avec trois jours, restez sur Le Caire, Gizeh et Saqqarah. Le Fayoum convient bien à un quatrième ou cinquième jour."
+              ],
+              [
+                "Peut-on essayer la poterie à Tunis ?",
+                "Oui. Plusieurs ateliers laissent les visiteurs essayer le tour. Demandez d'abord le prix."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "Combien de jours faut-il au Caire ?",
+            "/fr/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "Organisez votre journée au Fayoum sur WhatsApp"
+          ]
+        ],
+        "de": [
+          [
+            "answer",
+            "Ja, Fayum geht an einem Tag ab Kairo. Unser Auto bringt Sie ins Dorf Tunis und wartet, und dort steigen Sie in einen örtlichen Geländewagen um. Zuerst kommt Wadi al-Hitan, auf dem Rückweg der Magische See, der Jabal al-Mudawara und die Wasserfälle, und zum Sonnenuntergang sind Sie wieder im Dorf. Das dauert etwa 12 Stunden. Bleiben Sie länger, kostet unser Auto trotzdem gleich viel."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Ab Kairo",
+                "Etwa 2,5 Stunden bis zum Dorf Tunis"
+              ],
+              [
+                "Zeitbedarf",
+                "Ein ganzer Tag, zurück, wann Sie möchten"
+              ],
+              [
+                "Geländewagen",
+                "80 bis 100 $ pro Wagen, 4 bis 5 Stunden"
+              ],
+              [
+                "Auto mit Fahrer ab Kairo",
+                "150 $ pro Auto: hin, warten, zurück"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/en-fayoum.mp4",
+            "/media/weekly/en-fayoum-poster.webp",
+            "Unser Tag in Fayum in 49 Sekunden",
+            "Gefilmt auf unserer eigenen Fahrt (Video auf Englisch).",
+            49,
+            "en"
+          ],
+          [
+            "h2",
+            "Die Route und warum die Reihenfolge zählt"
+          ],
+          [
+            "p",
+            "Fayum ist eine Oase südwestlich von Kairo, und die Orte liegen weit auseinander. Das Dorf Tunis liegt über dem Qarun-See. Die Wasserfälle sind weiter südlich, und Wadi al-Hitan ist am weitesten weg, tief in der Wüste."
+          ],
+          [
+            "map",
+            [
+              "Kairo",
+              "Dorf Tunis",
+              "Wadi al-Hitan",
+              "Der Magische See",
+              "Jabal al-Mudawara",
+              "Wasserfälle Wadi el-Rayan",
+              "Qarun-See",
+              "Unser Auto",
+              "Geländewagen",
+              "Illustrierte Karte des Tages, Start in Kairo. Nicht maßstabsgetreu und nicht zur Navigation."
+            ]
+          ],
+          [
+            "p",
+            "Deshalb fangen wir am entferntesten Punkt an. Unser Auto bringt Sie vom Hotel ins Dorf Tunis und wartet dort. Ein örtlicher Fahrer bringt Sie im Geländewagen bis ganz nach hinten, und alle weiteren Stopps liegen auf dem Rückweg."
+          ],
+          [
+            "h2",
+            "Dorf Tunis: Töpfer über dem See"
+          ],
+          [
+            "p",
+            "Tunis sieht ganz anders aus als Kairo. Die Häuser sind aus Lehmziegeln, manche mit Kuppeln und Taubenschlägen auf dem Dach, und Sie können alles zu Fuß ablaufen."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "Ein Lehmhaus mit Taubenschlägen in Fayum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Die Töpferei ist jünger, als viele denken. Die Schweizer Töpferin Evelyne Porret zog in den 1980er Jahren hierher. Sie sah die Kinder am See mit dem nassen Lehm spielen und eröffnete für sie eine Schule. Ihre Schüler wurden erwachsen und gründeten eigene Werkstätten. In einigen dürfen Sie selbst an die Drehscheibe."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "Glasierte Töpfe und Tajines"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "Tonbecher und Schalen vor einem Laden"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "Kaufen Sie Keramik erst am Ende des Tages. Dann müssen Sie nichts Zerbrechliches durch die Wüste fahren. Lassen Sie sich Papier zum Einwickeln geben."
+          ],
+          [
+            "h2",
+            "Wadi al-Hitan: Fangen Sie hier an"
+          ],
+          [
+            "p",
+            "Hinter dem Dorf hören die Felder auf und der Sand beginnt. Wadi al-Hitan heißt Tal der Wale. Vor rund 40 Millionen Jahren war dieser Boden der Grund eines Meeres, und die Tiere, die darin starben, liegen noch hier. Seit 2005 ist das Tal UNESCO-Welterbe."
+          ],
+          [
+            "p",
+            "Der große heißt Basilosaurus. Das längste Skelett im Tal misst bis zu 21 Meter. Autos halten am Eingang. Von dort führt ein markierter Sandweg an etwa einem Dutzend Skeletten vorbei, die offen an ihrem Fundort liegen. Es gibt auch ein kleines Fossilienmuseum."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "Tafelberge in der Wüste von Fayum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Das letzte Stück der Strecke ist eine Wüstenpiste, und auf dem Weg gibt es fast keinen Schatten. Nehmen Sie Wasser mit. Der Fahrer des Geländewagens ist von hier und kennt die Strecke."
+          ],
+          [
+            "link",
+            "Wadi al-Hitan in unserem Reiseführer: Fossilien, Museum, Tipps",
+            "/de/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "Der Magische See und Jabal al-Mudawara"
+          ],
+          [
+            "p",
+            "Auf dem Rückweg von Wadi al-Hitan kommen Sie am Magischen See vorbei, einem kleinen See mit Dünen ringsum. Hier probieren viele das Sandboarden. In der Nähe steht der Jabal al-Mudawara, ein einzelner Berg mit flachem Gipfel. Sie können ein Stück hinaufsteigen oder unten bei einem Glas Tee bleiben."
+          ],
+          [
+            "p",
+            "Auf unserer letzten Fahrt entstand das Foto, das alle machten, auf einem Felsrücken: unten ein Streifen dunkelblaues Wasser, ringsum Sand. Bitten Sie den Fahrer an so einer Stelle um zehn Minuten."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "Wasser unter dem Felsrücken, Wüste ringsum",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "Wadi el-Rayan: ein Wasserfall in der Wüste"
+          ],
+          [
+            "p",
+            "Ein paar Kilometer hinter dem Jabal al-Mudawara kommen die Wasserfälle, und man hört sie, bevor man sie sieht. Zwei künstliche Seen liegen in der Wüste auf verschiedener Höhe, gespeist vom Drainagewasser der Felder von Fayum, und der obere läuft in den unteren über. Das Wasser fällt nur wenige Meter tief, aber es sind die größten Wasserfälle Ägyptens."
+          ],
+          [
+            "img",
+            "/media/fayoum/falls.webp",
+            "Die Wasserfälle von Wadi el-Rayan, gefilmt auf unserer letzten Fahrt",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Vom Parkplatz ist es nur ein kurzer Weg. Nachmittags steht die Sonne auf dem Wasser."
+          ],
+          [
+            "h2",
+            "Zurück am Qarun-See zum Sonnenuntergang"
+          ],
+          [
+            "p",
+            "Der Geländewagen bringt Sie zurück ins Dorf Tunis, wo unser Auto wartet. Das Dorf liegt erhöht über dem Qarun-See. Sie können den Sonnenuntergang von einer Caféterrasse aus sehen oder ans Ufer fahren. Der See ist salzig, weit und ruhig, Fischerboote liegen auf dem Sand. Wenn Sie kurz Boot fahren möchten, klären Sie den Preis vor dem Einsteigen."
+          ],
+          [
+            "p",
+            "Im Winter geht die Sonne gegen 17 Uhr unter. Sie sind etwa eine Stunde vorher zurück und haben Zeit für ein spätes Mittagessen und die Töpferwerkstätten. Auf der Fahrt nach Kairo können Sie schlafen."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "Ein Fischerboot am Seeufer"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "Das letzte Licht über dem Wasser"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Ein Zeitplan zum Übernehmen"
+          ],
+          [
+            "times",
+            [
+              [
+                "7:30",
+                "Abholung am Hotel in Kairo oder Gizeh"
+              ],
+              [
+                "10:00",
+                "Dorf Tunis: Frühstück, dann der Geländewagen"
+              ],
+              [
+                "10:45",
+                "Fahrt in die Wüste"
+              ],
+              [
+                "12:00",
+                "Wadi al-Hitan: Fossilienweg und Museum"
+              ],
+              [
+                "13:45",
+                "Magischer See und Jabal al-Mudawara"
+              ],
+              [
+                "14:45",
+                "Die Wasserfälle von Wadi el-Rayan"
+              ],
+              [
+                "15:45",
+                "Dorf Tunis: spätes Mittagessen und Töpfer"
+              ],
+              [
+                "16:45",
+                "Sonnenuntergang über dem Qarun-See"
+              ],
+              [
+                "17:15",
+                "Fahrt nach Kairo"
+              ],
+              [
+                "19:45",
+                "Wieder am Hotel"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Das sind Winterzeiten, und die Fahrzeiten sind ungefähr. Wenn Sie irgendwo länger bleiben möchten, bleiben Sie: Der Preis unseres Autos ändert sich nicht. Der Fahrer des Geländewagens kann die Reihenfolge ändern, wenn eine Piste gesperrt ist. Wer unter den Sternen schlafen möchte, plant besser zwei Tage."
+          ],
+          [
+            "h2",
+            "Wenn Sie einen kürzeren Tag möchten"
+          ],
+          [
+            "list",
+            [
+              "Am einfachsten: Lassen Sie Wadi al-Hitan weg. Sie sehen das Dorf Tunis, die Wasserfälle und den Qarun-See und sind früh zurück. Mit kleinen Kindern ist das der bessere Tag.",
+              "Sie kommen wegen der Wale: Nutzen Sie die Zeit im Geländewagen für Wadi al-Hitan und fahren Sie nach Kairo zurück, ohne auf den Sonnenuntergang zu warten.",
+              "Sie kommen wegen der Keramik: Bleiben Sie den Vormittag in Tunis, essen Sie dort und enden Sie am See."
+            ]
+          ],
+          [
+            "h2",
+            "Tickets und was der Tag kostet"
+          ],
+          [
+            "p",
+            "Unser Auto nach Fayum kostet 150 $ pro Auto, nicht pro Person. Das ist der Preis für die ganze Fahrt mit Fahrer: von Kairo ins Dorf Tunis, Warten und Fahren vor Ort und zurück nach Kairo. Es gibt keine Stundenbegrenzung. Ob Sie nach 10 oder nach 14 Stunden zurück sind, es bleibt bei 150 $. Sie zahlen am Ende des Tages und können bis 24 Stunden vorher kostenlos stornieren."
+          ],
+          [
+            "p",
+            "Die Tour im örtlichen Geländewagen beginnt im Dorf Tunis, dauert 4 bis 5 Stunden und kostet 80 bis 100 $ pro Wagen, vorher vereinbart. Tickets, Essen, Bootsfahrt und Einkäufe sind nicht enthalten. Sagen Sie uns, wie viele Sie sind und welche Stopps Sie möchten. Sie bekommen vor der Buchung einen Gesamtpreis. Wenn Sie auch einen lizenzierten Guide möchten, fragen Sie gleich mit."
+          ],
+          [
+            "table",
+            [
+              "Ort",
+              "Ausländische Besucher",
+              "Ägypter"
+            ],
+            [
+              [
+                "Wadi el-Rayan",
+                "10 $",
+                "25 EGP"
+              ],
+              [
+                "Wadi al-Hitan",
+                "15 $",
+                "50 EGP"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Preise pro Person nach dem Erlass 360/2025 des ägyptischen Umweltministeriums, gültig seit 15. Dezember 2025. Ein Auto zahlt in Wadi el-Rayan 20 EGP. Dollarpreise werden zum Tageskurs in ägyptischen Pfund kassiert. Wir prüfen sie vor Ihrer Fahrt noch einmal."
+          ],
+          [
+            "link",
+            "Alle Preise",
+            "/de/prices/"
+          ],
+          [
+            "h2",
+            "Wann Sie fahren und was Sie mitnehmen"
+          ],
+          [
+            "list",
+            [
+              "Von Oktober bis April ist es angenehm. Im Sommer kann es in dieser Wüste nachmittags über 45 °C heiß werden.",
+              "Wasser, Kopfbedeckung und Sonnencreme. Kaufen Sie das Wasser, bevor Sie das Dorf verlassen.",
+              "Geschlossene Schuhe für den Sand und im Winter eine Jacke: Nach Sonnenuntergang wird es sofort kalt.",
+              "Etwas Bargeld in ägyptischen Pfund für die Töpfer und die Tickets.",
+              "Laden Sie Ihre Karte herunter. In der Wüste ist das Netz schwach."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "Wie weit ist Fayum von Kairo entfernt?",
+                "Etwa 2,5 Stunden mit dem Auto bis zum Dorf Tunis, je nach Hotel und Verkehr. Wadi al-Hitan liegt rund 150 km von Kairo entfernt, direkt etwa drei Stunden."
+              ],
+              [
+                "Gelten die 150 $ nur für eine bestimmte Stundenzahl?",
+                "Nein. Das ist der Preis für die ganze Fahrt, hin, warten und zurück, auch wenn der Tag 14 Stunden dauert. Nur der Geländewagen in der Wüste kostet extra."
+              ],
+              [
+                "Kann ich Fayum und die Pyramiden am selben Tag sehen?",
+                "Möglich ist es, aber beides kommt zu kurz. Geben Sie den Pyramiden einen eigenen Vormittag."
+              ],
+              [
+                "Brauche ich für Fayum einen Geländewagen?",
+                "Für das Dorf Tunis und den Qarun-See nicht. Für Wadi al-Hitan und den Magischen See ja. Wir organisieren einen örtlichen Geländewagen mit einem Fahrer, der die Pisten kennt."
+              ],
+              [
+                "Lohnt sich Fayum, wenn ich drei Tage in Kairo habe?",
+                "Drei Tage brauchen Sie für Kairo, Gizeh und Sakkara. Fayum passt gut an einen vierten oder fünften Tag."
+              ],
+              [
+                "Kann ich in Tunis selbst töpfern?",
+                "Ja. In mehreren Werkstätten dürfen Besucher an die Drehscheibe. Fragen Sie vorher nach dem Preis."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "Wie viele Tage braucht man in Kairo?",
+            "/de/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "Planen Sie Ihren Tag in Fayum per WhatsApp"
+          ]
+        ],
+        "it": [
+          [
+            "answer",
+            "Sì, il Fayyum si visita in un giorno dal Cairo. La nostra auto vi porta al villaggio di Tunis e vi aspetta, e lì salite su un 4x4 locale. Prima Wadi Al-Hitan, poi sulla via del ritorno il lago Magico, Jabal Al-Mudawara e le cascate, e di nuovo al villaggio per il tramonto. Servono circa 12 ore. Se restate di più, il prezzo della nostra auto non cambia."
+          ],
+          [
+            "facts",
+            [
+              [
+                "Dal Cairo",
+                "Circa 2 ore e mezza fino al villaggio di Tunis"
+              ],
+              [
+                "Tempo necessario",
+                "Una giornata intera, tornate quando volete"
+              ],
+              [
+                "4x4 locale",
+                "Da 80 a 100 $ per jeep, 4 o 5 ore"
+              ],
+              [
+                "Auto con autista dal Cairo",
+                "150 $ per auto: andata, attesa e ritorno"
+              ]
+            ]
+          ],
+          [
+            "clip",
+            "/media/weekly/en-fayoum.mp4",
+            "/media/weekly/en-fayoum-poster.webp",
+            "La nostra giornata nel Fayyum in 49 secondi",
+            "Girato durante il nostro viaggio (video in inglese).",
+            49,
+            "en"
+          ],
+          [
+            "h2",
+            "Il percorso, e perché l'ordine conta"
+          ],
+          [
+            "p",
+            "Il Fayyum è un'oasi a sud-ovest del Cairo, e i suoi luoghi sono lontani tra loro. Il villaggio di Tunis sta sopra il lago Qarun. Le cascate sono più a sud, e Wadi Al-Hitan è il più lontano, in mezzo al deserto."
+          ],
+          [
+            "map",
+            [
+              "Il Cairo",
+              "Villaggio di Tunis",
+              "Wadi Al-Hitan",
+              "Il lago Magico",
+              "Jabal Al-Mudawara",
+              "Cascate di Wadi El Rayan",
+              "Lago Qarun",
+              "La nostra auto",
+              "4x4 locale",
+              "Mappa illustrata della giornata, con partenza dal Cairo. Non è in scala e non serve per orientarsi."
+            ]
+          ],
+          [
+            "p",
+            "Per questo si comincia dal punto più lontano. La nostra auto vi porta dall'hotel al villaggio di Tunis e vi aspetta lì. Un autista locale vi porta in 4x4 fino in fondo, e tutte le tappe successive sono sulla via del ritorno."
+          ],
+          [
+            "h2",
+            "Il villaggio di Tunis: i vasai sopra il lago"
+          ],
+          [
+            "p",
+            "Tunis non somiglia affatto al Cairo. Le case sono di mattoni crudi, alcune con cupole e piccionaie sul tetto, e si gira tutto a piedi."
+          ],
+          [
+            "img",
+            "/media/fayoum/house.webp",
+            "Una casa di mattoni crudi con piccionaie, nel Fayyum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "La ceramica qui è più giovane di quanto si pensi. Una ceramista svizzera, Evelyne Porret, si trasferì nel villaggio negli anni Ottanta. Vide i bambini giocare con l'argilla vicino al lago e aprì una scuola per loro. I suoi allievi sono cresciuti e hanno aperto laboratori propri. In alcuni potete provare il tornio."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/pots.webp",
+                "Pentole e tajine smaltate"
+              ],
+              [
+                "/media/fayoum/mugs.webp",
+                "Tazze e ciotole d'argilla davanti a un negozio"
+              ]
+            ]
+          ],
+          [
+            "tip",
+            "Comprate la ceramica alla fine della giornata: non dovrete portare pezzi fragili nel deserto. Chiedete della carta per avvolgerli."
+          ],
+          [
+            "h2",
+            "Wadi Al-Hitan: iniziate da qui"
+          ],
+          [
+            "p",
+            "Dopo il villaggio finiscono i campi e comincia la sabbia. Wadi Al-Hitan significa valle delle balene. Circa 40 milioni di anni fa questo terreno era il fondo di un mare, e gli animali che vi morirono sono ancora qui. L'UNESCO ha iscritto la valle nel 2005."
+          ],
+          [
+            "p",
+            "Il più grande si chiama Basilosaurus. Lo scheletro più lungo trovato nella valle arriva a 21 metri. Le auto si fermano all'ingresso. Da lì un sentiero di sabbia segnato passa accanto a una dozzina di scheletri, lasciati all'aperto dove sono stati trovati. C'è anche un piccolo museo dei fossili."
+          ],
+          [
+            "img",
+            "/media/fayoum/whale.webp",
+            "Colline dalla cima piatta nel deserto del Fayyum",
+            640,
+            800
+          ],
+          [
+            "p",
+            "L'ultimo tratto è una pista nel deserto, e sul sentiero non c'è quasi ombra. Portate dell'acqua. L'autista del 4x4 è del posto e conosce la strada."
+          ],
+          [
+            "link",
+            "Wadi Al-Hitan nella nostra guida: fossili, museo e consigli",
+            "/it/guide/fayoum-wadi-el-hitan/"
+          ],
+          [
+            "h2",
+            "Il lago Magico e Jabal Al-Mudawara"
+          ],
+          [
+            "p",
+            "Tornando da Wadi Al-Hitan passate dal lago Magico, un piccolo lago circondato dalle dune. Qui si prova il sandboard. Lì vicino c'è Jabal Al-Mudawara, una collina isolata con la cima piatta. Potete salire un tratto per la vista, o restare in basso con un bicchiere di tè."
+          ],
+          [
+            "p",
+            "Nel nostro ultimo viaggio la foto che tutti hanno scattato era da una cresta rocciosa, con una striscia d'acqua blu scuro sotto e sabbia da ogni lato. Chiedete all'autista dieci minuti in un punto così."
+          ],
+          [
+            "img",
+            "/media/fayoum/lake.webp",
+            "L'acqua sotto la cresta, il deserto tutto intorno",
+            640,
+            800
+          ],
+          [
+            "h2",
+            "Wadi El Rayan: una cascata nel deserto"
+          ],
+          [
+            "p",
+            "Le cascate sono a pochi chilometri da Jabal Al-Mudawara, e si sentono prima di vederle. Due laghi artificiali si trovano a quote diverse nel deserto, alimentati dall'acqua di drenaggio dei campi del Fayyum, e quello in alto si versa in quello in basso. Il salto è di pochi metri, ma sono le cascate più grandi d'Egitto."
+          ],
+          [
+            "img",
+            "/media/fayoum/falls.webp",
+            "Le cascate di Wadi El Rayan, filmate nel nostro ultimo viaggio",
+            640,
+            800
+          ],
+          [
+            "p",
+            "Il punto panoramico è a pochi passi dal parcheggio. Il pomeriggio il sole illumina l'acqua."
+          ],
+          [
+            "h2",
+            "Ritorno al lago Qarun per il tramonto"
+          ],
+          [
+            "p",
+            "Il 4x4 vi riporta al villaggio di Tunis, dove aspetta la nostra auto. Il villaggio è in alto sopra il lago Qarun: potete guardare il tramonto dalla terrazza di un caffè o scendere fino alla riva. Il lago è salato, largo e tranquillo, con le barche da pesca tirate sulla sabbia. Per un giro breve in barca, fissate il prezzo prima di salire."
+          ],
+          [
+            "p",
+            "In inverno il sole tramonta verso le 17. Tornate circa un'ora prima, con il tempo per un pranzo tardi e per i laboratori di ceramica. Poi potete dormire in auto fino al Cairo."
+          ],
+          [
+            "duo",
+            [
+              [
+                "/media/fayoum/boat.webp",
+                "Una barca da pesca sulla riva del lago"
+              ],
+              [
+                "/media/fayoum/sunset.webp",
+                "L'ultima luce sull'acqua"
+              ]
+            ]
+          ],
+          [
+            "h2",
+            "Un orario da copiare"
+          ],
+          [
+            "times",
+            [
+              [
+                "7:30",
+                "Partenza dal vostro hotel al Cairo o a Giza"
+              ],
+              [
+                "10:00",
+                "Villaggio di Tunis: colazione, poi il 4x4"
+              ],
+              [
+                "10:45",
+                "In viaggio nel deserto"
+              ],
+              [
+                "12:00",
+                "Wadi Al-Hitan: il sentiero dei fossili e il museo"
+              ],
+              [
+                "13:45",
+                "Il lago Magico e Jabal Al-Mudawara"
+              ],
+              [
+                "14:45",
+                "Le cascate di Wadi El Rayan"
+              ],
+              [
+                "15:45",
+                "Villaggio di Tunis: pranzo tardi e vasai"
+              ],
+              [
+                "16:45",
+                "Tramonto sul lago Qarun"
+              ],
+              [
+                "17:15",
+                "In viaggio verso il Cairo"
+              ],
+              [
+                "19:45",
+                "Di nuovo in hotel"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Sono orari invernali e i tempi di guida sono approssimativi. Se un posto vi piace, restate di più: il prezzo della nostra auto non cambia. L'autista del 4x4 può cambiare l'ordine se una pista è chiusa. Per dormire sotto le stelle, prendetevi due giorni."
+          ],
+          [
+            "h2",
+            "Se volete una giornata più corta"
+          ],
+          [
+            "list",
+            [
+              "La scelta più semplice: togliete Wadi Al-Hitan. Vedete il villaggio di Tunis, le cascate e il lago Qarun e tornate presto. È meglio con bambini piccoli.",
+              "Venite per le balene: tenete il tempo del 4x4 per Wadi Al-Hitan e tornate al Cairo senza aspettare il tramonto.",
+              "Venite per la ceramica: passate la mattina a Tunis, pranzate lì e finite al lago."
+            ]
+          ],
+          [
+            "h2",
+            "I biglietti e quanto costa la giornata"
+          ],
+          [
+            "p",
+            "La nostra auto per il Fayyum costa 150 $ per auto, non a persona. È il prezzo di tutto il viaggio con autista: dal Cairo al villaggio di Tunis, l'attesa e gli spostamenti sul posto, e il ritorno al Cairo. Non c'è un limite di ore. Se tornate dopo 10 ore o dopo 14, sono sempre 150 $. Pagate a fine giornata e potete cancellare gratis fino a 24 ore prima."
+          ],
+          [
+            "p",
+            "Il giro in 4x4 locale parte dal villaggio di Tunis, dura 4 o 5 ore e costa da 80 a 100 $ per jeep, da concordare prima del viaggio. Biglietti, pasti, giro in barca e acquisti non sono compresi. Diteci in quanti siete e quali tappe volete. Vi mandiamo un prezzo totale prima della prenotazione. Se volete anche una guida abilitata, chiedetela in quel momento."
+          ],
+          [
+            "table",
+            [
+              "Luogo",
+              "Visitatori stranieri",
+              "Egiziani"
+            ],
+            [
+              [
+                "Wadi El Rayan",
+                "10 $",
+                "25 EGP"
+              ],
+              [
+                "Wadi Al-Hitan",
+                "15 $",
+                "50 EGP"
+              ]
+            ]
+          ],
+          [
+            "p",
+            "Prezzi a persona dal decreto 360 del 2025 del ministero egiziano dell'Ambiente, in vigore dal 15 dicembre 2025. Un'auto paga 20 EGP a Wadi El Rayan. I prezzi in dollari si pagano in sterline egiziane al cambio del giorno. Li ricontrolliamo prima del vostro viaggio."
+          ],
+          [
+            "link",
+            "Tutti i prezzi",
+            "/it/prices/"
+          ],
+          [
+            "h2",
+            "Quando andare e che cosa portare"
+          ],
+          [
+            "list",
+            [
+              "Da ottobre ad aprile si sta bene. D'estate, di pomeriggio, questo deserto può superare i 45 °C.",
+              "Acqua, cappello e crema solare. Comprate l'acqua prima di lasciare il villaggio.",
+              "Scarpe chiuse per la sabbia, e una giacca in inverno: appena cala il sole fa freddo.",
+              "Un po' di contanti in sterline egiziane per i vasai e i biglietti.",
+              "Scaricate la mappa. Nel deserto il segnale è debole."
+            ]
+          ],
+          [
+            "faq",
+            [
+              [
+                "Quanto dista il Fayyum dal Cairo?",
+                "Circa 2 ore e mezza di auto fino al villaggio di Tunis, secondo l'hotel e il traffico. Wadi Al-Hitan è a circa 150 km dal Cairo, circa tre ore per la strada diretta."
+              ],
+              [
+                "I 150 $ valgono solo per un certo numero di ore?",
+                "No. È il prezzo di tutto il viaggio, andata, attesa e ritorno, anche se la giornata dura 14 ore. Solo il 4x4 nel deserto si paga a parte."
+              ],
+              [
+                "Posso vedere il Fayyum e le piramidi nello stesso giorno?",
+                "Si può, ma correrete dappertutto. Date alle piramidi una mattina tutta loro."
+              ],
+              [
+                "Serve un 4x4 per il Fayyum?",
+                "Non per il villaggio di Tunis e il lago Qarun. Per Wadi Al-Hitan e il lago Magico sì. Organizziamo un 4x4 locale con un autista che conosce le piste."
+              ],
+              [
+                "Vale la pena se ho tre giorni al Cairo?",
+                "Con tre giorni restate su Cairo, Giza e Saqqara. Il Fayyum va bene come quarto o quinto giorno."
+              ],
+              [
+                "Posso provare a fare ceramica a Tunis?",
+                "Sì. Diversi laboratori fanno provare il tornio ai visitatori. Chiedete prima il prezzo."
+              ]
+            ]
+          ],
+          [
+            "link",
+            "Quanti giorni servono al Cairo?",
+            "/it/blog/how-many-days-in-cairo/"
+          ],
+          [
+            "cta",
+            "Organizzate la giornata nel Fayyum su WhatsApp"
+          ]
+        ]
+      }
+    },
+    {
       "slug": "tipping-in-egypt",
       "draft": false,
       "date": "2026-12-28",
@@ -1425,6 +3214,11 @@
             "ضيف المتحف القومي للحضارة المصرية، وفيه المومياوات الملكية، وسهرة على النيل. أو رحلة يوم لإسكندرية، حوالي 220 كم من القاهرة، يعني حوالي 3 ساعات في كل اتجاه. والفيوم ووادي الحيتان يوم كامل تاني."
           ],
           [
+            "link",
+            "رحلة الفيوم من القاهرة في يوم واحد: فخار، وعضم حيتان، وغروب على البحيرة",
+            "/ar/blog/fayoum-day-trip-from-cairo/"
+          ],
+          [
             "table",
             [
               "الأيام",
@@ -1567,6 +3361,11 @@
           [
             "p",
             "Add the National Museum of Egyptian Civilization, where the royal mummies are, and an evening on the Nile. Or take a day trip to Alexandria, about 220 km from Cairo, around three hours each way. Fayoum and Wadi El Hitan, the valley of the whales, is another full day."
+          ],
+          [
+            "link",
+            "Fayoum day trip from Cairo: potters, whale bones and a lake at sunset",
+            "/en/blog/fayoum-day-trip-from-cairo/"
           ],
           [
             "table",
@@ -1713,6 +3512,11 @@
             "Ajoutez le Musée national de la civilisation égyptienne, où sont les momies royales, et une soirée sur le Nil. Ou une excursion à Alexandrie, à environ 220 km, soit trois heures de route dans chaque sens. Le Fayoum et le Wadi El Hitan, la vallée des baleines, font une autre journée complète."
           ],
           [
+            "link",
+            "Le Fayoum en un jour depuis Le Caire : potiers, baleines fossiles et coucher de soleil",
+            "/fr/blog/fayoum-day-trip-from-cairo/"
+          ],
+          [
             "table",
             [
               "Jours",
@@ -1855,6 +3659,11 @@
           [
             "p",
             "Ergänzen Sie das Nationalmuseum der ägyptischen Zivilisation mit den Königsmumien und einen Abend am Nil. Oder machen Sie einen Tagesausflug nach Alexandria, etwa 220 km von Kairo, rund drei Stunden pro Richtung. Fayum und Wadi El Hitan, das Tal der Wale, füllen einen weiteren Tag."
+          ],
+          [
+            "link",
+            "Fayum als Tagesausflug ab Kairo: Töpfer, Walknochen und Sonnenuntergang am See",
+            "/de/blog/fayoum-day-trip-from-cairo/"
           ],
           [
             "table",
@@ -2001,6 +3810,11 @@
             "Aggiungete il Museo nazionale della civiltà egizia, dove si trovano le mummie reali, e una serata sul Nilo. Oppure una gita ad Alessandria, a circa 220 km dal Cairo, circa tre ore per tratta. Il Fayoum e Wadi El Hitan, la valle delle balene, sono un'altra giornata intera."
           ],
           [
+            "link",
+            "Il Fayyum in un giorno dal Cairo: vasai, ossa di balena e tramonto sul lago",
+            "/it/blog/fayoum-day-trip-from-cairo/"
+          ],
+          [
             "table",
             [
               "Giorni",
@@ -2059,7 +3873,8 @@
             "Organizza i tuoi giorni al Cairo con noi su WhatsApp"
           ]
         ]
-      }
+      },
+      "updated": "2026-12-22"
     },
     {
       "slug": "uber-in-cairo",

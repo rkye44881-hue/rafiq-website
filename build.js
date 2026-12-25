@@ -4,9 +4,10 @@
 const fs = require("fs");
 const path = require("path");
 const { renderLayover } = require("./src/layover.js");
+const { renderTripsHub, publishedTrips } = require("./src/trips.js");
 const { renderRamadan } = require("./src/ramadan.js");
 const { renderGulf } = require("./src/gulf.js");
-const { renderBook, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderReview, renderReviewRedirect, analytics, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
+const { renderBook, renderPage, renderGuide, renderEncyclopedia, renderGallery, renderDriverPage, renderLanding, renderReviews, renderReviewVideo, renderAbout, renderBlog, renderPost, blogPosts, renderPrices, renderTerms, renderReview, renderReviewRedirect, analytics, renderVideos, renderPlace, renderMyDay, renderGuideMap, LANGS } = require("./src/render.js");
 
 const { parseEncyclopedia, encTopics } = require("./src/encyclopedia.js");
 const ROOT = __dirname;
@@ -72,6 +73,10 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, content.landingFamilies.slug, "index.html"), renderGulf(lang, content, analytics(lang, content.settings)));
   fs.mkdirSync(path.join(OUT, lang, "reviews"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "reviews", "index.html"), renderReviews(lang, content));
+  for (const r of content.reviews.filter(x => x.page)) {   /* reviews with their own page */
+    fs.mkdirSync(path.join(OUT, lang, "reviews", r.page), { recursive: true });
+    fs.writeFileSync(path.join(OUT, lang, "reviews", r.page, "index.html"), renderReviewVideo(lang, content, r));
+  }
   fs.mkdirSync(path.join(OUT, lang, "about"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "about", "index.html"), renderAbout(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "blog"), { recursive: true });
@@ -82,6 +87,9 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(OUT, lang, "terms", "index.html"), renderTerms(lang, content));
   fs.mkdirSync(path.join(OUT, lang, "cairo-layover"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "cairo-layover", "index.html"), renderLayover(lang, content, analytics(lang, content.settings)));   /* layover / transit landing page */
+  /* "Today's Trip" cartoon series: one page with every trip */
+  fs.mkdirSync(path.join(OUT, lang, "trips"), { recursive: true });
+  fs.writeFileSync(path.join(OUT, lang, "trips", "index.html"), renderTripsHub(lang, content, analytics(lang, content.settings)));
   fs.mkdirSync(path.join(OUT, lang, "review"), { recursive: true });
   fs.writeFileSync(path.join(OUT, lang, "review", "index.html"), renderReview(lang, content));   /* QR target on the drivers' "rate your trip" cards */
   for (const post of blogPosts(content, lang)) {
@@ -160,6 +168,18 @@ fs.writeFileSync(path.join(OUT, "sitemap.xml"),
 { const pwa = require("./src/place-pages.js").pwaFiles(content); fs.writeFileSync(path.join(OUT, "manifest.webmanifest"), pwa.manifest); fs.writeFileSync(path.join(OUT, "sw.js"), pwa.sw); }
 { const ppLocs = content.placePages.places.concat([{ slug: "map" }]).map(p => LANGS.map(l => "  <url><loc>" + base + "/" + l + "/guide/" + p.slug + "/</loc><lastmod>" + TODAY + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + "/guide/" + p.slug + '/"/>').join("") + '<xhtml:link rel="alternate" hreflang="x-default" href="' + base + "/en/guide/" + p.slug + '/"/></url>').join("\n")).join("\n");
   fs.writeFileSync(path.join(OUT, "sitemap.xml"), fs.readFileSync(path.join(OUT, "sitemap.xml"), "utf8").replace("\n</urlset>", "\n" + ppLocs + "\n</urlset>")); }
+// review pages with a video: listed with the video sitemap tags
+{ const x = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"), sec = d => { const m = /PT(?:(\d+)M)?(?:(\d+)S)?/.exec(d || "") || []; return (+m[1] || 0) * 60 + (+m[2] || 0); };
+  const rvLocs = content.reviews.filter(r => r.page).map(r => LANGS.map(l => { const u = k => base + "/" + k + "/reviews/" + r.page + "/", v = base + "/media/reviews/" + r.video;
+    return "  <url><loc>" + u(l) + "</loc><lastmod>" + r.date + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + u(k) + '"/>').join("") + '<xhtml:link rel="alternate" hreflang="x-default" href="' + u("en") + '"/>'
+      + "<video:video><video:thumbnail_loc>" + v + "-poster.webp</video:thumbnail_loc><video:title>" + x(r.title[l]) + "</video:title><video:description>" + x(r.desc[l]) + "</video:description><video:content_loc>" + v + ".mp4</video:content_loc><video:duration>" + sec(r.duration) + "</video:duration><video:publication_date>" + r.date + "T12:00:00+02:00</video:publication_date></video:video></url>"; }).join("\n")).join("\n");
+  if (rvLocs) { const f = path.join(OUT, "sitemap.xml"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace('xmlns:xhtml="http://www.w3.org/1999/xhtml">', 'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">').replace("\n</urlset>", "\n" + rvLocs + "\n</urlset>")); } }
+// "Today's Trip": one page per language, listed with a video entry for each trip (each language has its own video file)
+{ const x = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"), TD = require("./content/trips.json"), tp = publishedTrips(content);
+  const tpLocs = LANGS.map(l => "  <url><loc>" + base + "/" + l + "/trips/</loc><lastmod>" + (tp.map(t => t.date).sort().pop() || TODAY) + "</lastmod>" + LANGS.map(k => '<xhtml:link rel="alternate" hreflang="' + k + '" href="' + base + "/" + k + '/trips/"/>').join("") + '<xhtml:link rel="alternate" hreflang="x-default" href="' + base + '/en/trips/"/>'
+    + tp.map(t => { const v = base + "/media/trips/" + t.slug + "-" + l; return "<video:video><video:thumbnail_loc>" + v + "-poster.webp</video:thumbnail_loc><video:title>" + x(t[l].place + " | " + TD.ui[l].name + " " + t.n) + "</video:title><video:description>" + x(t[l].seo_desc) + "</video:description><video:content_loc>" + v + ".mp4</video:content_loc><video:duration>" + t.seconds[l] + "</video:duration><video:publication_date>" + t.date + "T09:00:00+02:00</video:publication_date></video:video>"; }).join("") + "</url>").join("\n");
+  const f = path.join(OUT, "sitemap.xml"); let sm = fs.readFileSync(f, "utf8"); if (!/xmlns:video=/.test(sm)) sm = sm.replace('xmlns:xhtml="http://www.w3.org/1999/xhtml">', 'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">');
+  fs.writeFileSync(f, sm.replace("\n</urlset>", "\n" + tpLocs + "\n</urlset>")); }
 fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\nDisallow: /fleet/\nSitemap: " + base + "/sitemap.xml\n");
 
 // published articles go into the sitemap too (one entry per language that has the article)
@@ -210,6 +230,18 @@ if (content.settings.tidio_script && content.settings.tidio_enabled !== false) {
     let h = fs.readFileSync(f, "utf8"), o = h;
     h = h.replace(/<title>([^<]*)<\/title>/, (m, t) => { const u = unesc(t); return u.length > 65 && BRAND.test(u) ? "<title>" + reesc(u.replace(BRAND, "")) + "</title>" : m; });
     h = h.replace(/(<meta (?:name="description"|property="og:description") content=")([^"]*)(")/g, (m, a, d, b) => { const u = unesc(d); return u.length > 160 ? a + reesc(fitDesc(u)) + b : m; });
+    // Sharing preview (WhatsApp, Facebook, X): a page that has no picture of its own gets the site's main photo,
+    // and a page with no sharing tags at all gets its own title, description and address.
+    if (h.includes("</head>") && !/<meta name="robots" content="[^"]*noindex/.test(h)) {
+      const title = (h.match(/<title>([^<]*)<\/title>/) || [])[1], desc = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1], canon = (h.match(/<link rel="canonical" href="([^"]*)"/) || [])[1];
+      let add = "";
+      if (title && !h.includes('property="og:title"')) add += '<meta property="og:title" content="' + title + '">';
+      if (desc && !h.includes('property="og:description"')) add += '<meta property="og:description" content="' + desc + '">';
+      if (canon && !h.includes('property="og:url"')) add += '<meta property="og:url" content="' + canon + '">';
+      if (!h.includes('property="og:image"')) add += '<meta property="og:image" content="' + base + '/media/hero-jetour-black.webp">';
+      if (!h.includes('name="twitter:card"')) add += '<meta name="twitter:card" content="summary_large_image">';
+      if (add) h = h.replace("</head>", add + "</head>");
+    }
     if (h !== o) fs.writeFileSync(f, h);
   }
 }

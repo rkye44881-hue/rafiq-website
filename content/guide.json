@@ -5,7 +5,8 @@
         "ar": "القاهرة",
         "en": "Cairo",
         "fr": "Le Caire",
-        "de": "Kairo"
+        "de": "Kairo",
+        "it": "Il Cairo"
       },
       "groups": [
         {
@@ -14,7 +15,8 @@
             "ar": "المناطق",
             "en": "Areas",
             "fr": "Quartiers",
-            "de": "Stadtteile"
+            "de": "Stadtteile",
+            "it": "Quartieri"
           },
           "items": [
             {
@@ -23,25 +25,29 @@
                 "ar": "وسط البلد",
                 "en": "Downtown Cairo",
                 "fr": "Centre-ville",
-                "de": "Downtown Kairo"
+                "de": "Downtown Kairo",
+                "it": "Centro del Cairo"
               },
               "area": {
                 "ar": "وسط القاهرة",
                 "en": "Central Cairo",
                 "fr": "Centre du Caire",
-                "de": "Zentrum Kairo"
+                "de": "Zentrum Kairo",
+                "it": "Cairo centrale"
               },
               "how": {
                 "ar": "مترو محطة الأوبرا أو سعد زغلول.",
                 "en": "Metro: Opera or Saad Zaghloul.",
                 "fr": "Métro : Opéra ou Saad Zaghloul.",
-                "de": "U-Bahn: Opera oder Saad Zaghloul."
+                "de": "U-Bahn: Opera oder Saad Zaghloul.",
+                "it": "Metro: Opera o Saad Zaghloul."
               },
               "tip": {
                 "ar": "امشي بالنهار، والمحلات بتقفل بدري بعد العصر في أيام معينة.",
                 "en": "Walk by day; many shops close early.",
                 "fr": "Promenez-vous de jour ; beaucoup de boutiques ferment tôt.",
-                "de": "Am besten tagsüber; viele Läden schließen früh."
+                "de": "Am besten tagsüber; viele Läden schließen früh.",
+                "it": "Meglio a piedi di giorno; molti negozi chiudono presto."
               },
               "official": ""
             },
@@ -51,25 +57,29 @@
                 "ar": "القاهرة الإسلامية",
                 "en": "Islamic Cairo",
                 "fr": "Le Caire islamique",
-                "de": "Islamisches Kairo"
+                "de": "Islamisches Kairo",
+                "it": "Cairo islamico"
               },
               "area": {
                 "ar": "شرق القاهرة التاريخي",
                 "en": "Historic east Cairo",
                 "fr": "Est historique du Caire",
-                "de": "historischer Osten Kairos"
+                "de": "historischer Osten Kairos",
+                "it": "Cairo storico, zona est"
               },
               "how": {
                 "ar": "مترو محطة الأزهر أو الحسين.",
                 "en": "Metro: Al-Azhar or Al-Hussein.",
                 "fr": "Métro : Al-Azhar ou Al-Hussein.",
-                "de": "U-Bahn: Al-Azhar oder Al-Hussein."
+                "de": "U-Bahn: Al-Azhar oder Al-Hussein.",
+                "it": "Metro: Al-Azhar o Al-Hussein."
               },
               "tip": {
                 "ar": "ارتدي ملابس محتشمة، والأحسن تيجي بمرشد.",
                 "en": "Dress modestly; a guide helps a lot.",
                 "fr": "Tenue correcte ; un guide aide beaucoup.",
-                "de": "Angemessene Kleidung; ein Guide hilft sehr."
+                "de": "Angemessene Kleidung; ein Guide hilft sehr.",
+                "it": "Abbigliamento sobrio; una guida aiuta molto."
               },
               "official": ""
             },
@@ -79,25 +89,29 @@
                 "ar": "مصر القديمة (القبطية)",
                 "en": "Old Cairo (Coptic)",
                 "fr": "Vieux Caire (copte)",
-                "de": "Altkairo (koptisch)"
+                "de": "Altkairo (koptisch)",
+                "it": "Cairo Vecchio (copto)"
               },
               "area": {
                 "ar": "جنوب القاهرة",
                 "en": "South Cairo",
                 "fr": "Sud du Caire",
-                "de": "Süd-Kairo"
+                "de": "Süd-Kairo",
+                "it": "Cairo sud"
               },
               "how": {
                 "ar": "مترو مار جرجس.",
                 "en": "Metro: Mar Girgis.",
                 "fr": "Métro : Mar Girgis.",
-                "de": "U-Bahn: Mar Girgis."
+                "de": "U-Bahn: Mar Girgis.",
+                "it": "Metro: Mar Girgis."
               },
               "tip": {
                 "ar": "المنطقة صغيرة وتتمشي بسهولة.",
                 "en": "Small area, easy to walk.",
                 "fr": "Zone petite et facile à parcourir.",
-                "de": "Kleines Gebiet, gut zu Fuß."
+                "de": "Kleines Gebiet, gut zu Fuß.",
+                "it": "Zona piccola, si gira bene a piedi."
               },
               "official": ""
             },
@@ -107,25 +121,29 @@
                 "ar": "الزمالك",
                 "en": "Zamalek",
                 "fr": "Zamalek",
-                "de": "Zamalek"
+                "de": "Zamalek",
+                "it": "Zamalek"
               },
               "area": {
                 "ar": "جزيرة على النيل",
                 "en": "Nile island",
                 "fr": "Île sur le Nil",
-                "de": "Nil-Insel"
+                "de": "Nil-Insel",
+                "it": "Isola sul Nilo"
               },
               "how": {
                 "ar": "تاكسي أو أوبر.",
                 "en": "Taxi or ride-hailing.",
                 "fr": "Taxi ou VTC.",
-                "de": "Taxi oder Fahrdienst."
+                "de": "Taxi oder Fahrdienst.",
+                "it": "Taxi o app di trasporto."
               },
               "tip": {
                 "ar": "مكان هادي على النيل، ومليان كافيهات.",
                 "en": "Quiet, on the Nile, full of cafés.",
                 "fr": "Calme au bord du Nil, plein de cafés.",
-                "de": "Ruhig am Nil, voller Cafés."
+                "de": "Ruhig am Nil, voller Cafés.",
+                "it": "Tranquillo, sul Nilo, pieno di caffè."
               },
               "official": ""
             },
@@ -135,25 +153,29 @@
                 "ar": "مصر الجديدة",
                 "en": "Heliopolis",
                 "fr": "Héliopolis",
-                "de": "Heliopolis"
+                "de": "Heliopolis",
+                "it": "Heliopolis"
               },
               "area": {
                 "ar": "شرق القاهرة",
                 "en": "East Cairo",
                 "fr": "Est du Caire",
-                "de": "Ost-Kairo"
+                "de": "Ost-Kairo",
+                "it": "Cairo est"
               },
               "how": {
                 "ar": "تاكسي أو أوبر، أو ترام مصر الجديدة.",
                 "en": "Taxi, ride-hailing or the Heliopolis tram.",
                 "fr": "Taxi, VTC ou tramway d'Héliopolis.",
-                "de": "Taxi, Fahrdienst oder Heliopolis-Tram."
+                "de": "Taxi, Fahrdienst oder Heliopolis-Tram.",
+                "it": "Taxi, app di trasporto o il tram di Heliopolis."
               },
               "tip": {
                 "ar": "فيها قصور وشوارع واسعة وفيلات قديمة.",
                 "en": "Palaces, wide streets and old villas.",
                 "fr": "Palais, larges avenues et villas anciennes.",
-                "de": "Paläste, breite Straßen und alte Villen."
+                "de": "Paläste, breite Straßen und alte Villen.",
+                "it": "Palazzi, viali larghi e vecchie ville."
               },
               "official": ""
             }
@@ -165,7 +187,8 @@
             "ar": "المواقع الأثرية",
             "en": "Historic sites",
             "fr": "Sites historiques",
-            "de": "Historische Stätten"
+            "de": "Historische Stätten",
+            "it": "Siti storici"
           },
           "items": [
             {
@@ -174,25 +197,29 @@
                 "ar": "قلعة صلاح الدين",
                 "en": "Saladin Citadel",
                 "fr": "Citadelle de Saladin",
-                "de": "Saladin-Zitadelle"
+                "de": "Saladin-Zitadelle",
+                "it": "Cittadella di Saladino"
               },
               "area": {
                 "ar": "جنوب شرق القاهرة",
                 "en": "South-east Cairo",
                 "fr": "Sud-est du Caire",
-                "de": "Südosten Kairos"
+                "de": "Südosten Kairos",
+                "it": "Cairo sud-est"
               },
               "how": {
                 "ar": "تاكسي أو أوبر لحد الباب، والطريق مرتفع.",
                 "en": "Taxi or ride-hailing to the gate; it's uphill.",
                 "fr": "Taxi ou VTC jusqu'à l'entrée ; c'est en montée.",
-                "de": "Taxi oder Fahrdienst bis zum Tor; es geht bergauf."
+                "de": "Taxi oder Fahrdienst bis zum Tor; es geht bergauf.",
+                "it": "Taxi o app di trasporto fino all'ingresso; è in salita."
               },
               "tip": {
                 "ar": "الميعاد مهم، والمنظر من فوق يستاهل.",
                 "en": "Mind the opening hours; the view is worth it.",
                 "fr": "Vérifiez les horaires ; la vue vaut le détour.",
-                "de": "Auf Öffnungszeiten achten; die Aussicht lohnt sich."
+                "de": "Auf Öffnungszeiten achten; die Aussicht lohnt sich.",
+                "it": "Controlla gli orari di apertura; la vista merita."
               },
               "official": "https://www.google.com/maps/search/?api=1&query=Saladin+Citadel+Cairo"
             },
@@ -202,25 +229,29 @@
                 "ar": "باب زويلة",
                 "en": "Bab Zuweila",
                 "fr": "Bab Zuweila",
-                "de": "Bab Zuweila"
+                "de": "Bab Zuweila",
+                "it": "Bab Zuweila"
               },
               "area": {
                 "ar": "القاهرة الإسلامية",
                 "en": "Islamic Cairo",
                 "fr": "Le Caire islamique",
-                "de": "Islamisches Kairo"
+                "de": "Islamisches Kairo",
+                "it": "Cairo islamico"
               },
               "how": {
                 "ar": "مترو الأزهر، والمشي حوالي ١٠ دقايق.",
                 "en": "Metro Al-Azhar, then about 10 minutes' walk.",
                 "fr": "Métro Al-Azhar puis environ 10 minutes à pied.",
-                "de": "U-Bahn Al-Azhar, dann etwa 10 Minuten zu Fuß."
+                "de": "U-Bahn Al-Azhar, dann etwa 10 Minuten zu Fuß.",
+                "it": "Metro Al-Azhar, poi circa 10 minuti a piedi."
               },
               "tip": {
                 "ar": "ممكن تطلع فوق البوابة.",
                 "en": "You can climb to the top of the gate.",
                 "fr": "Vous pouvez monter sur la porte.",
-                "de": "Sie können auf das Tor steigen."
+                "de": "Sie können auf das Tor steigen.",
+                "it": "Si può salire in cima alla porta."
               },
               "official": ""
             },
@@ -230,25 +261,29 @@
                 "ar": "شارع المعز لدين الله",
                 "en": "Al-Muizz Street",
                 "fr": "Rue Al-Muizz",
-                "de": "Al-Muizz-Straße"
+                "de": "Al-Muizz-Straße",
+                "it": "Via Al-Muizz"
               },
               "area": {
                 "ar": "القاهرة الفاطمية",
                 "en": "Fatimid Cairo",
                 "fr": "Le Caire fatimide",
-                "de": "Fatimidisches Kairo"
+                "de": "Fatimidisches Kairo",
+                "it": "Cairo fatimide"
               },
               "how": {
                 "ar": "مترو الأزهر أو الحسين، وبعدين تمشي.",
                 "en": "Metro Al-Azhar or Al-Hussein, then walk.",
                 "fr": "Métro Al-Azhar ou Al-Hussein, puis à pied.",
-                "de": "U-Bahn Al-Azhar oder Al-Hussein, dann zu Fuß."
+                "de": "U-Bahn Al-Azhar oder Al-Hussein, dann zu Fuß.",
+                "it": "Metro Al-Azhar o Al-Hussein, poi a piedi."
               },
               "tip": {
                 "ar": "شارع أثري بعمارة فاطمية ومملوكية، والأحسن تمشيه مع مرشد.",
                 "en": "Historic street of Fatimid and Mamluk architecture; best with a guide.",
                 "fr": "Rue historique aux architectures fatimides et mamelouks ; mieux avec un guide.",
-                "de": "Historische Straße mit fatimidischer und mamlukischer Architektur; am besten mit Guide."
+                "de": "Historische Straße mit fatimidischer und mamlukischer Architektur; am besten mit Guide.",
+                "it": "Via storica con architettura fatimide e mamelucca; meglio con una guida."
               },
               "official": ""
             },
@@ -258,25 +293,29 @@
                 "ar": "خان الخليلي",
                 "en": "Khan el-Khalili",
                 "fr": "Khan el-Khalili",
-                "de": "Khan el-Khalili"
+                "de": "Khan el-Khalili",
+                "it": "Khan el-Khalili"
               },
               "area": {
                 "ar": "القاهرة الإسلامية",
                 "en": "Islamic Cairo",
                 "fr": "Le Caire islamique",
-                "de": "Islamisches Kairo"
+                "de": "Islamisches Kairo",
+                "it": "Cairo islamico"
               },
               "how": {
                 "ar": "مترو الحسين، وبعدين حوالي ١٥ دقيقة مشي.",
                 "en": "Metro Al-Hussein, then about 15 minutes' walk.",
                 "fr": "Métro Al-Hussein puis environ 15 minutes à pied.",
-                "de": "U-Bahn Al-Hussein, dann etwa 15 Minuten zu Fuß."
+                "de": "U-Bahn Al-Hussein, dann etwa 15 Minuten zu Fuß.",
+                "it": "Metro Al-Hussein, poi circa 15 minuti a piedi."
               },
               "tip": {
                 "ar": "ادفع بالجنيه، وخلي بالك من اللي بيعرض يوديك لمحل معين.",
                 "en": "Pay in pounds; be careful with anyone offering to take you to a specific shop.",
                 "fr": "Payez en livres ; méfiez-vous de ceux qui proposent de vous guider vers une boutique.",
-                "de": "In Pfund bezahlen; vorsicht bei Leuten, die Sie zu einem bestimmten Laden führen wollen."
+                "de": "In Pfund bezahlen; vorsicht bei Leuten, die Sie zu einem bestimmten Laden führen wollen.",
+                "it": "Paga in lire egiziane; attenzione a chi si offre di portarti in un negozio preciso."
               },
               "official": "https://www.google.com/maps/search/?api=1&query=Khan+el-Khalili+Cairo"
             }
@@ -288,7 +327,8 @@
             "ar": "المساجد",
             "en": "Mosques",
             "fr": "Mosquées",
-            "de": "Moscheen"
+            "de": "Moscheen",
+            "it": "Moschee"
           },
           "items": [
             {
@@ -297,25 +337,29 @@
                 "ar": "الجامع الأزهر",
                 "en": "Al-Azhar Mosque",
                 "fr": "Mosquée Al-Azhar",
-                "de": "Al-Azhar-Moschee"
+                "de": "Al-Azhar-Moschee",
+                "it": "Moschea di Al-Azhar"
               },
               "area": {
                 "ar": "القاهرة الإسلامية",
                 "en": "Islamic Cairo",
                 "fr": "Le Caire islamique",
-                "de": "Islamisches Kairo"
+                "de": "Islamisches Kairo",
+                "it": "Cairo islamico"
               },
               "how": {
                 "ar": "مترو الأزهر.",
                 "en": "Metro Al-Azhar.",
                 "fr": "Métro Al-Azhar.",
-                "de": "U-Bahn Al-Azhar."
+                "de": "U-Bahn Al-Azhar.",
+                "it": "Metro Al-Azhar."
               },
               "tip": {
                 "ar": "محتشمة، والنسا بغطا شعرها. وممنوع الدخول وقت الصلاة.",
                 "en": "Dress modestly; women cover their hair. No entry during prayer.",
                 "fr": "Tenue correcte ; les femmes se couvrent les cheveux. Pas d'accès pendant la prière.",
-                "de": "Angemessene Kleidung; Frauen bedecken das Haar. Kein Zutritt während des Gebets."
+                "de": "Angemessene Kleidung; Frauen bedecken das Haar. Kein Zutritt während des Gebets.",
+                "it": "Abbigliamento sobrio; le donne si coprono i capelli. Niente visite durante la preghiera."
               },
               "official": ""
             },
@@ -325,25 +369,29 @@
                 "ar": "مسجد ومدرسة السلطان حسن",
                 "en": "Sultan Hassan Mosque",
                 "fr": "Mosquée du sultan Hassan",
-                "de": "Sultan-Hassan-Moschee"
+                "de": "Sultan-Hassan-Moschee",
+                "it": "Moschea del Sultano Hassan"
               },
               "area": {
                 "ar": "القلعة",
                 "en": "Citadel area",
                 "fr": "Zone de la citadelle",
-                "de": "Zitadellen-Gebiet"
+                "de": "Zitadellen-Gebiet",
+                "it": "Zona della Cittadella"
               },
               "how": {
                 "ar": "تاكسي أو أوبر لحد القلعة.",
                 "en": "Taxi or ride-hailing to the Citadel.",
                 "fr": "Taxi ou VTC jusqu'à la Citadelle.",
-                "de": "Taxi oder Fahrdienst bis zur Zitadelle."
+                "de": "Taxi oder Fahrdienst bis zur Zitadelle.",
+                "it": "Taxi o app di trasporto fino alla Cittadella."
               },
               "tip": {
                 "ar": "عمارة مملوكية كبيرة وهادية، والأحسن تيجيه مع القلعة.",
                 "en": "A large, calm Mamluk monument; combine with the Citadel.",
                 "fr": "Grand monument mamelouk paisible ; à combiner avec la Citadelle.",
-                "de": "Großes, ruhiges Mamluken-Denkmal; mit der Zitadelle kombinieren."
+                "de": "Großes, ruhiges Mamluken-Denkmal; mit der Zitadelle kombinieren.",
+                "it": "Un grande monumento mamelucco, tranquillo; da abbinare alla Cittadella."
               },
               "official": ""
             },
@@ -353,25 +401,29 @@
                 "ar": "جامع ابن طولون",
                 "en": "Ibn Tulun Mosque",
                 "fr": "Mosquée Ibn Tulun",
-                "de": "Ibn-Tulun-Moschee"
+                "de": "Ibn-Tulun-Moschee",
+                "it": "Moschea di Ibn Tulun"
               },
               "area": {
                 "ar": "السيدة زينب / الدرب الأحمر",
                 "en": "Sayeda Zeinab / Darb al-Ahmar",
                 "fr": "Sayeda Zeinab / Darb al-Ahmar",
-                "de": "Sayeda Zeinab / Darb al-Ahmar"
+                "de": "Sayeda Zeinab / Darb al-Ahmar",
+                "it": "Sayeda Zeinab / Darb al-Ahmar"
               },
               "how": {
                 "ar": "تاكسي أو أوبر.",
                 "en": "Taxi or ride-hailing.",
                 "fr": "Taxi ou VTC.",
-                "de": "Taxi oder Fahrdienst."
+                "de": "Taxi oder Fahrdienst.",
+                "it": "Taxi o app di trasporto."
               },
               "tip": {
                 "ar": "من أقدم الجوامع في القاهرة، وفيه سلم خارجي مشهور.",
                 "en": "One of the oldest mosques in Cairo, with a famous outer staircase.",
                 "fr": "L'une des plus anciennes mosquées du Caire, avec un célèbre escalier extérieur.",
-                "de": "Eine der ältesten Moscheen Kairos, mit einer berühmten Außentreppe."
+                "de": "Eine der ältesten Moscheen Kairos, mit einer berühmten Außentreppe.",
+                "it": "Una delle moschee più antiche del Cairo, con una famosa scala esterna."
               },
               "official": ""
             },
@@ -381,25 +433,29 @@
                 "ar": "جامع الرفاعي",
                 "en": "Al-Rifai Mosque",
                 "fr": "Mosquée Al-Rifai",
-                "de": "Al-Rifai-Moschee"
+                "de": "Al-Rifai-Moschee",
+                "it": "Moschea di Al-Rifai"
               },
               "area": {
                 "ar": "القلعة",
                 "en": "Citadel area",
                 "fr": "Zone de la citadelle",
-                "de": "Zitadellen-Gebiet"
+                "de": "Zitadellen-Gebiet",
+                "it": "Zona della Cittadella"
               },
               "how": {
                 "ar": "جنب القلعة، تاكسي لحد الميدان.",
                 "en": "Next to the Citadel; taxi to the square.",
                 "fr": "À côté de la Citadelle ; taxi jusqu'à la place.",
-                "de": "Neben der Zitadelle; Taxi bis zum Platz."
+                "de": "Neben der Zitadelle; Taxi bis zum Platz.",
+                "it": "Accanto alla Cittadella; taxi fino alla piazza."
               },
               "tip": {
                 "ar": "فيه مقابر ملوك مصر الأخيرة.",
                 "en": "It holds the tombs of Egypt's last kings.",
                 "fr": "Il abrite les tombes des derniers rois d'Égypte.",
-                "de": "Hier liegen die Gräber der letzten ägyptischen Könige."
+                "de": "Hier liegen die Gräber der letzten ägyptischen Könige.",
+                "it": "Custodisce le tombe degli ultimi re d'Egitto."
               },
               "official": ""
             },
@@ -409,25 +465,29 @@
                 "ar": "جامع محمد علي (المرمر)",
                 "en": "Muhammad Ali Mosque (Alabaster)",
                 "fr": "Mosquée Mohammed Ali (albâtre)",
-                "de": "Mohammed-Ali-Moschee (Alabaster)"
+                "de": "Mohammed-Ali-Moschee (Alabaster)",
+                "it": "Moschea di Muhammad Ali (di alabastro)"
               },
               "area": {
                 "ar": "القلعة",
                 "en": "Citadel area",
                 "fr": "Zone de la citadelle",
-                "de": "Zitadellen-Gebiet"
+                "de": "Zitadellen-Gebiet",
+                "it": "Zona della Cittadella"
               },
               "how": {
                 "ar": "جوه القلعة، تاكسي أو أوبر لحد الباب.",
                 "en": "Inside the Citadel; taxi or ride-hailing to the gate.",
                 "fr": "Dans la Citadelle ; taxi ou VTC jusqu'à la porte.",
-                "de": "In der Zitadelle; Taxi oder Fahrdienst bis zum Tor."
+                "de": "In der Zitadelle; Taxi oder Fahrdienst bis zum Tor.",
+                "it": "Dentro la Cittadella; taxi o app di trasporto fino all'ingresso."
               },
               "tip": {
                 "ar": "جامع كبير من المرمر، والمنظر منه على القاهرة.",
                 "en": "A big alabaster mosque with views over Cairo.",
                 "fr": "Grande mosquée d'albâtre avec vue sur le Caire.",
-                "de": "Große Alabaster-Moschee mit Blick über Kairo."
+                "de": "Große Alabaster-Moschee mit Blick über Kairo.",
+                "it": "Una grande moschea di alabastro con vista sul Cairo."
               },
               "official": ""
             }
@@ -439,7 +499,8 @@
             "ar": "الكنائس والمعابد",
             "en": "Churches & temples",
             "fr": "Églises et temples",
-            "de": "Kirchen & Tempel"
+            "de": "Kirchen & Tempel",
+            "it": "Chiese e templi"
           },
           "items": [
             {
@@ -448,25 +509,29 @@
                 "ar": "الكنيسة المعلقة",
                 "en": "The Hanging Church",
                 "fr": "L'Église suspendue",
-                "de": "Die Hängende Kirche"
+                "de": "Die Hängende Kirche",
+                "it": "La Chiesa Sospesa"
               },
               "area": {
                 "ar": "مصر القديمة",
                 "en": "Old Cairo",
                 "fr": "Vieux Caire",
-                "de": "Altkairo"
+                "de": "Altkairo",
+                "it": "Cairo Vecchio"
               },
               "how": {
                 "ar": "مترو مار جرجس، والمشي حوالي ٥ دقايق.",
                 "en": "Metro Mar Girgis, then about 5 minutes' walk.",
                 "fr": "Métro Mar Girgis puis environ 5 minutes à pied.",
-                "de": "U-Bahn Mar Girgis, dann etwa 5 Minuten zu Fuß."
+                "de": "U-Bahn Mar Girgis, dann etwa 5 Minuten zu Fuß.",
+                "it": "Metro Mar Girgis, poi circa 5 minuti a piedi."
               },
               "tip": {
                 "ar": "سقفها خشب على شكل سفينة نوح، ولبسك محتشم.",
                 "en": "Its wooden roof is shaped like Noah's ark; dress modestly.",
                 "fr": "Son toit en bois évoque l'arche de Noé ; tenue correcte.",
-                "de": "Das Holzdach erinnert an Noahs Arche; angemessene Kleidung."
+                "de": "Das Holzdach erinnert an Noahs Arche; angemessene Kleidung.",
+                "it": "Il tetto di legno ha la forma dell'arca di Noè; abbigliamento sobrio."
               },
               "official": ""
             },
@@ -476,25 +541,29 @@
                 "ar": "كنيسة أبو سرجة",
                 "en": "Abu Serga Church",
                 "fr": "Église Abu Serga",
-                "de": "Abu-Sarga-Kirche"
+                "de": "Abu-Sarga-Kirche",
+                "it": "Chiesa di Abu Serga"
               },
               "area": {
                 "ar": "مصر القديمة",
                 "en": "Old Cairo",
                 "fr": "Vieux Caire",
-                "de": "Altkairo"
+                "de": "Altkairo",
+                "it": "Cairo Vecchio"
               },
               "how": {
                 "ar": "مترو مار جرجس، والمشي قريب.",
                 "en": "Metro Mar Girgis, a short walk.",
                 "fr": "Métro Mar Girgis, à pied.",
-                "de": "U-Bahn Mar Girgis, kurzer Fußweg."
+                "de": "U-Bahn Mar Girgis, kurzer Fußweg.",
+                "it": "Metro Mar Girgis, pochi passi a piedi."
               },
               "tip": {
                 "ar": "فيها مغارة بتقول الكنيسة إن العيلة المقدسة استخبت فيها.",
                 "en": "Has a crypt where the church says the Holy Family once sheltered.",
                 "fr": "Crypte où l'Église dit que la Sainte Famille s'est abritée.",
-                "de": "Hat eine Krypta, in der die Kirche die Heilige Familie verortet."
+                "de": "Hat eine Krypta, in der die Kirche die Heilige Familie verortet.",
+                "it": "Ha una cripta dove, secondo la chiesa, si rifugiò la Sacra Famiglia."
               },
               "official": ""
             },
@@ -504,25 +573,29 @@
                 "ar": "معبد بن عزرا",
                 "en": "Ben Ezra Synagogue",
                 "fr": "Synagogue Ben Ezra",
-                "de": "Ben-Ezra-Synagoge"
+                "de": "Ben-Ezra-Synagoge",
+                "it": "Sinagoga Ben Ezra"
               },
               "area": {
                 "ar": "مصر القديمة",
                 "en": "Old Cairo",
                 "fr": "Vieux Caire",
-                "de": "Altkairo"
+                "de": "Altkairo",
+                "it": "Cairo Vecchio"
               },
               "how": {
                 "ar": "مترو مار جرجس، والمشي حوالي ٥ دقايق.",
                 "en": "Metro Mar Girgis, about 5 minutes' walk.",
                 "fr": "Métro Mar Girgis, environ 5 minutes à pied.",
-                "de": "U-Bahn Mar Girgis, etwa 5 Minuten zu Fuß."
+                "de": "U-Bahn Mar Girgis, etwa 5 Minuten zu Fuß.",
+                "it": "Metro Mar Girgis, circa 5 minuti a piedi."
               },
               "tip": {
                 "ar": "من أقدم المعابد اليهودية في القاهرة.",
                 "en": "One of the oldest Jewish temples in Cairo.",
                 "fr": "L'un des plus anciens temples juifs du Caire.",
-                "de": "Einer der ältesten jüdischen Tempel Kairos."
+                "de": "Einer der ältesten jüdischen Tempel Kairos.",
+                "it": "Uno dei templi ebraici più antichi del Cairo."
               },
               "official": ""
             },
@@ -532,25 +605,29 @@
                 "ar": "كنيسة القديسة بربارة",
                 "en": "St. Barbara Church",
                 "fr": "Église Sainte-Barbe",
-                "de": "St.-Barbara-Kirche"
+                "de": "St.-Barbara-Kirche",
+                "it": "Chiesa di Santa Barbara"
               },
               "area": {
                 "ar": "مصر القديمة",
                 "en": "Old Cairo",
                 "fr": "Vieux Caire",
-                "de": "Altkairo"
+                "de": "Altkairo",
+                "it": "Cairo Vecchio"
               },
               "how": {
                 "ar": "مترو مار جرجس.",
                 "en": "Metro Mar Girgis.",
                 "fr": "Métro Mar Girgis.",
-                "de": "U-Bahn Mar Girgis."
+                "de": "U-Bahn Mar Girgis.",
+                "it": "Metro Mar Girgis."
               },
               "tip": {
                 "ar": "قريبة من الكنيسة المعلقة، والأحسن تزورها معاها.",
                 "en": "Close to the Hanging Church; visit them together.",
                 "fr": "Proche de l'Église suspendue ; visitez-les ensemble.",
-                "de": "Nahe der Hängenden Kirche; besuchen Sie beide zusammen."
+                "de": "Nahe der Hängenden Kirche; besuchen Sie beide zusammen.",
+                "it": "Vicina alla Chiesa Sospesa; si visitano insieme."
               },
               "official": ""
             }
@@ -562,7 +639,8 @@
             "ar": "المتاحف",
             "en": "Museums",
             "fr": "Musées",
-            "de": "Museen"
+            "de": "Museen",
+            "it": "Musei"
           },
           "items": [
             {
@@ -571,25 +649,29 @@
                 "ar": "المتحف المصري بالتحرير",
                 "en": "Egyptian Museum, Tahrir",
                 "fr": "Musée égyptien de Tahrir",
-                "de": "Ägyptisches Museum am Tahrir"
+                "de": "Ägyptisches Museum am Tahrir",
+                "it": "Museo Egizio, Tahrir"
               },
               "area": {
                 "ar": "وسط البلد",
                 "en": "Downtown",
                 "fr": "Centre-ville",
-                "de": "Downtown"
+                "de": "Downtown",
+                "it": "Centro"
               },
               "how": {
                 "ar": "مترو محطة سعد زغلول، والمشي حوالي ١٠ دقايق.",
                 "en": "Metro Saad Zaghloul, about 10 minutes' walk.",
                 "fr": "Métro Saad Zaghloul, environ 10 minutes à pied.",
-                "de": "U-Bahn Saad Zaghloul, etwa 10 Minuten zu Fuß."
+                "de": "U-Bahn Saad Zaghloul, etwa 10 Minuten zu Fuß.",
+                "it": "Metro Saad Zaghloul, circa 10 minuti a piedi."
               },
               "tip": {
                 "ar": "أغلب القطع اتنقلت للمتحف الكبير، فشوف الميعاد قبل ما تيجي.",
                 "en": "Many pieces moved to the Grand Museum; check hours before you come.",
                 "fr": "Beaucoup de pièces ont déménagé au Grand Musée ; vérifiez les horaires.",
-                "de": "Viele Stücke sind ins Große Museum umgezogen; Öffnungszeiten vorher prüfen."
+                "de": "Viele Stücke sind ins Große Museum umgezogen; Öffnungszeiten vorher prüfen.",
+                "it": "Molti pezzi sono stati trasferiti al Grande Museo; controlla gli orari prima di venire."
               },
               "official": ""
             },
@@ -599,25 +681,29 @@
                 "ar": "المتحف القبطي",
                 "en": "Coptic Museum",
                 "fr": "Musée copte",
-                "de": "Koptisches Museum"
+                "de": "Koptisches Museum",
+                "it": "Museo Copto"
               },
               "area": {
                 "ar": "مصر القديمة",
                 "en": "Old Cairo",
                 "fr": "Vieux Caire",
-                "de": "Altkairo"
+                "de": "Altkairo",
+                "it": "Cairo Vecchio"
               },
               "how": {
                 "ar": "مترو مار جرجس.",
                 "en": "Metro Mar Girgis.",
                 "fr": "Métro Mar Girgis.",
-                "de": "U-Bahn Mar Girgis."
+                "de": "U-Bahn Mar Girgis.",
+                "it": "Metro Mar Girgis."
               },
               "tip": {
                 "ar": "بيجمع تحف مسيحية من مصر، وقريب من الكنائس.",
                 "en": "Christian artefacts from Egypt, close to the churches.",
                 "fr": "Objets chrétiens d'Égypte, près des églises.",
-                "de": "Christliche Artefakte aus Ägypten, nahe den Kirchen."
+                "de": "Christliche Artefakte aus Ägypten, nahe den Kirchen.",
+                "it": "Reperti cristiani d'Egitto, vicino alle chiese."
               },
               "official": ""
             },
@@ -627,25 +713,29 @@
                 "ar": "متحف الفن الإسلامي",
                 "en": "Museum of Islamic Art",
                 "fr": "Musée d'art islamique",
-                "de": "Museum für islamische Kunst"
+                "de": "Museum für islamische Kunst",
+                "it": "Museo di Arte Islamica"
               },
               "area": {
                 "ar": "القاهرة الإسلامية",
                 "en": "Islamic Cairo",
                 "fr": "Le Caire islamique",
-                "de": "Islamisches Kairo"
+                "de": "Islamisches Kairo",
+                "it": "Cairo islamico"
               },
               "how": {
                 "ar": "مترو الأزهر، والمشي قريب.",
                 "en": "Metro Al-Azhar, a short walk.",
                 "fr": "Métro Al-Azhar, à pied.",
-                "de": "U-Bahn Al-Azhar, kurzer Fußweg."
+                "de": "U-Bahn Al-Azhar, kurzer Fußweg.",
+                "it": "Metro Al-Azhar, pochi passi a piedi."
               },
               "tip": {
                 "ar": "مجموعة كبيرة من الفن الإسلامي من مصر والعالم الإسلامي.",
                 "en": "A large collection of Islamic art from Egypt and the Islamic world.",
                 "fr": "Une grande collection d'art islamique d'Égypte et du monde islamique.",
-                "de": "Eine große Sammlung islamischer Kunst aus Ägypten und der islamischen Welt."
+                "de": "Eine große Sammlung islamischer Kunst aus Ägypten und der islamischen Welt.",
+                "it": "Una grande collezione di arte islamica dall'Egitto e dal mondo islamico."
               },
               "official": ""
             }
@@ -657,7 +747,8 @@
             "ar": "القصور",
             "en": "Palaces",
             "fr": "Palais",
-            "de": "Paläste"
+            "de": "Paläste",
+            "it": "Palazzi"
           },
           "items": [
             {
@@ -666,25 +757,29 @@
                 "ar": "قصر عابدين",
                 "en": "Abdeen Palace",
                 "fr": "Palais d'Abdine",
-                "de": "Abdin-Palast"
+                "de": "Abdin-Palast",
+                "it": "Palazzo Abdeen"
               },
               "area": {
                 "ar": "وسط البلد",
                 "en": "Downtown",
                 "fr": "Centre-ville",
-                "de": "Downtown"
+                "de": "Downtown",
+                "it": "Centro"
               },
               "how": {
                 "ar": "مترو سعد زغلول أو محمد نجيب، والمشي حوالي ١٠ دقايق.",
                 "en": "Metro Saad Zaghloul or Mohamed Naguib, about 10 minutes' walk.",
                 "fr": "Métro Saad Zaghloul ou Mohamed Naguib, environ 10 minutes à pied.",
-                "de": "U-Bahn Saad Zaghloul oder Mohamed Naguib, etwa 10 Minuten zu Fuß."
+                "de": "U-Bahn Saad Zaghloul oder Mohamed Naguib, etwa 10 Minuten zu Fuß.",
+                "it": "Metro Saad Zaghloul o Mohamed Naguib, circa 10 minuti a piedi."
               },
               "tip": {
                 "ar": "المتحف جزء صغير منه، والمواعيد بتتغير، فاتأكد قبل ما تيجي.",
                 "en": "Only part is a museum and hours change; confirm before you go.",
                 "fr": "Seule une partie est un musée et les horaires changent ; vérifiez.",
-                "de": "Nur ein Teil ist Museum und die Zeiten ändern sich; vorher prüfen."
+                "de": "Nur ein Teil ist Museum und die Zeiten ändern sich; vorher prüfen.",
+                "it": "Solo una parte è museo e gli orari cambiano; verifica prima di andare."
               },
               "official": ""
             },
@@ -694,25 +789,29 @@
                 "ar": "قصر محمد علي في المنيل",
                 "en": "Manial Palace",
                 "fr": "Palais de Mohammed Ali à Manial",
-                "de": "Manial-Palast"
+                "de": "Manial-Palast",
+                "it": "Palazzo Manial"
               },
               "area": {
                 "ar": "جزيرة الروضة",
                 "en": "Rawda Island",
                 "fr": "Île de Rawda",
-                "de": "Rawda-Insel"
+                "de": "Rawda-Insel",
+                "it": "Isola di Rawda"
               },
               "how": {
                 "ar": "تاكسي أو أوبر لجزيرة الروضة.",
                 "en": "Taxi or ride-hailing to Rawda Island.",
                 "fr": "Taxi ou VTC jusqu'à l'île de Rawda.",
-                "de": "Taxi oder Fahrdienst zur Rawda-Insel."
+                "de": "Taxi oder Fahrdienst zur Rawda-Insel.",
+                "it": "Taxi o app di trasporto fino all'isola di Rawda."
               },
               "tip": {
                 "ar": "ديكور عثماني مزخرف، وفيه حفلات أحيانا.",
                 "en": "Ottoman decor, and it sometimes hosts concerts.",
                 "fr": "Décor ottoman raffiné ; il accueille parfois des concerts.",
-                "de": "Osmanische Ausstattung; manchmal Konzerte."
+                "de": "Osmanische Ausstattung; manchmal Konzerte.",
+                "it": "Decorazioni ottomane, e a volte ospita concerti."
               },
               "official": ""
             },
@@ -722,25 +821,29 @@
                 "ar": "قصر البارون إمبان",
                 "en": "Baron Empain Palace",
                 "fr": "Palais du Baron Empain",
-                "de": "Baron-Empain-Palast"
+                "de": "Baron-Empain-Palast",
+                "it": "Palazzo del Barone Empain"
               },
               "area": {
                 "ar": "مصر الجديدة",
                 "en": "Heliopolis",
                 "fr": "Héliopolis",
-                "de": "Heliopolis"
+                "de": "Heliopolis",
+                "it": "Heliopolis"
               },
               "how": {
                 "ar": "ترام مصر الجديدة أو تاكسي.",
                 "en": "Heliopolis tram or taxi.",
                 "fr": "Tramway d'Héliopolis ou taxi.",
-                "de": "Heliopolis-Tram oder Taxi."
+                "de": "Heliopolis-Tram oder Taxi.",
+                "it": "Tram di Heliopolis o taxi."
               },
               "tip": {
                 "ar": "مبني غريب الشكل، وفيه سطح للمنظر.",
                 "en": "Unusual building with a roof viewpoint.",
                 "fr": "Bâtiment insolite avec une terrasse panoramique.",
-                "de": "Ungewöhnliches Gebäude mit Dachaussicht."
+                "de": "Ungewöhnliches Gebäude mit Dachaussicht.",
+                "it": "Edificio insolito con un belvedere sul tetto."
               },
               "official": ""
             }
@@ -752,7 +855,8 @@
             "ar": "الحدائق",
             "en": "Gardens",
             "fr": "Jardins",
-            "de": "Gärten"
+            "de": "Gärten",
+            "it": "Giardini"
           },
           "items": [
             {
@@ -761,25 +865,29 @@
                 "ar": "حديقة الأزهر",
                 "en": "Al-Azhar Park",
                 "fr": "Parc Al-Azhar",
-                "de": "Al-Azhar-Park"
+                "de": "Al-Azhar-Park",
+                "it": "Parco Al-Azhar"
               },
               "area": {
                 "ar": "القاهرة الإسلامية",
                 "en": "Islamic Cairo",
                 "fr": "Le Caire islamique",
-                "de": "Islamisches Kairo"
+                "de": "Islamisches Kairo",
+                "it": "Cairo islamico"
               },
               "how": {
                 "ar": "مترو الحسين، وبعدين تاكسي قصير.",
                 "en": "Metro Al-Hussein, then a short taxi.",
                 "fr": "Métro Al-Hussein puis un court taxi.",
-                "de": "U-Bahn Al-Hussein, dann kurzes Taxi."
+                "de": "U-Bahn Al-Hussein, dann kurzes Taxi.",
+                "it": "Metro Al-Hussein, poi un breve tragitto in taxi."
               },
               "tip": {
                 "ar": "المنظر على القاهرة التاريخية من فوق، والأحسن بالعصر.",
                 "en": "Views over historic Cairo; best in the afternoon.",
                 "fr": "Vue sur le Caire historique ; mieux l'après-midi.",
-                "de": "Blick über das historische Kairo; am besten am Nachmittag."
+                "de": "Blick über das historische Kairo; am besten am Nachmittag.",
+                "it": "Vista sul Cairo storico; meglio nel pomeriggio."
               },
               "official": ""
             },
@@ -789,25 +897,29 @@
                 "ar": "حديقة الأندلس",
                 "en": "Al-Andalus Garden",
                 "fr": "Jardin Al-Andalus",
-                "de": "Al-Andalus-Garten"
+                "de": "Al-Andalus-Garten",
+                "it": "Giardino Al-Andalus"
               },
               "area": {
                 "ar": "الزمالك",
                 "en": "Zamalek",
                 "fr": "Zamalek",
-                "de": "Zamalek"
+                "de": "Zamalek",
+                "it": "Zamalek"
               },
               "how": {
                 "ar": "تاكسي أو أوبر.",
                 "en": "Taxi or ride-hailing.",
                 "fr": "Taxi ou VTC.",
-                "de": "Taxi oder Fahrdienst."
+                "de": "Taxi oder Fahrdienst.",
+                "it": "Taxi o app di trasporto."
               },
               "tip": {
                 "ar": "مكان هادي بمنظر على النيل.",
                 "en": "Calm spot with Nile views.",
                 "fr": "Endroit calme avec vue sur le Nil.",
-                "de": "Ruhiger Ort mit Nilblick."
+                "de": "Ruhiger Ort mit Nilblick.",
+                "it": "Angolo tranquillo con vista sul Nilo."
               },
               "official": ""
             }
@@ -819,7 +931,8 @@
             "ar": "المولات",
             "en": "Malls",
             "fr": "Centres commerciaux",
-            "de": "Einkaufszentren"
+            "de": "Einkaufszentren",
+            "it": "Centri commerciali"
           },
           "items": [
             {
@@ -828,25 +941,29 @@
                 "ar": "سيتي ستارز",
                 "en": "City Stars",
                 "fr": "City Stars",
-                "de": "City Stars"
+                "de": "City Stars",
+                "it": "City Stars"
               },
               "area": {
                 "ar": "مدينة نصر",
                 "en": "Nasr City",
                 "fr": "Nasr City",
-                "de": "Nasr City"
+                "de": "Nasr City",
+                "it": "Nasr City"
               },
               "how": {
                 "ar": "مترو محطة سيتي ستارز أو تاكسي.",
                 "en": "Metro City Stars station or taxi.",
                 "fr": "Métro City Stars ou taxi.",
-                "de": "U-Bahn City Stars oder Taxi."
+                "de": "U-Bahn City Stars oder Taxi.",
+                "it": "Metro, stazione City Stars, o taxi."
               },
               "tip": {
                 "ar": "مول كبير فيه مطاعم وسينما.",
                 "en": "A big mall with restaurants and cinemas.",
                 "fr": "Grand centre avec restaurants et cinéma.",
-                "de": "Großes Einkaufszentrum mit Restaurants und Kino."
+                "de": "Großes Einkaufszentrum mit Restaurants und Kino.",
+                "it": "Un grande centro commerciale con ristoranti e cinema."
               },
               "official": ""
             },
@@ -856,25 +973,29 @@
                 "ar": "كايرو فستيفال سيتي",
                 "en": "Cairo Festival City",
                 "fr": "Cairo Festival City",
-                "de": "Cairo Festival City"
+                "de": "Cairo Festival City",
+                "it": "Cairo Festival City"
               },
               "area": {
                 "ar": "القاهرة الجديدة",
                 "en": "New Cairo",
                 "fr": "Le Caire nouveau",
-                "de": "Neu-Kairo"
+                "de": "Neu-Kairo",
+                "it": "Nuovo Cairo"
               },
               "how": {
                 "ar": "تاكسي أو أوبر.",
                 "en": "Taxi or ride-hailing.",
                 "fr": "Taxi ou VTC.",
-                "de": "Taxi oder Fahrdienst."
+                "de": "Taxi oder Fahrdienst.",
+                "it": "Taxi o app di trasporto."
               },
               "tip": {
                 "ar": "مول حديث فيه مطاعم كتير.",
                 "en": "A modern mall with lots of restaurants.",
                 "fr": "Centre moderne avec de nombreux restaurants.",
-                "de": "Modernes Einkaufszentrum mit vielen Restaurants."
+                "de": "Modernes Einkaufszentrum mit vielen Restaurants.",
+                "it": "Un centro commerciale moderno con tanti ristoranti."
               },
               "official": ""
             }
@@ -886,7 +1007,8 @@
             "ar": "الشوارع",
             "en": "Streets",
             "fr": "Rues",
-            "de": "Straßen"
+            "de": "Straßen",
+            "it": "Vie"
           },
           "items": [
             {
@@ -895,25 +1017,29 @@
                 "ar": "شارع طلعت حرب",
                 "en": "Talaat Harb Street",
                 "fr": "Rue Talaat Harb",
-                "de": "Talaat-Harb-Straße"
+                "de": "Talaat-Harb-Straße",
+                "it": "Via Talaat Harb"
               },
               "area": {
                 "ar": "وسط البلد",
                 "en": "Downtown",
                 "fr": "Centre-ville",
-                "de": "Downtown"
+                "de": "Downtown",
+                "it": "Centro"
               },
               "how": {
                 "ar": "مترو سعد زغلول أو الأوبرا، والمشي.",
                 "en": "Metro Saad Zaghloul or Opera, then walk.",
                 "fr": "Métro Saad Zaghloul ou Opéra, puis à pied.",
-                "de": "U-Bahn Saad Zaghloul oder Oper, dann zu Fuß."
+                "de": "U-Bahn Saad Zaghloul oder Oper, dann zu Fuß.",
+                "it": "Metro Saad Zaghloul o Opera, poi a piedi."
               },
               "tip": {
                 "ar": "شوارع وسط البلد فيها محلات وكافيهات قديمة.",
                 "en": "Downtown's streets have old shops and cafés.",
                 "fr": "Les rues du centre ont d'anciennes boutiques et cafés.",
-                "de": "Die Straßen von Downtown haben alte Läden und Cafés."
+                "de": "Die Straßen von Downtown haben alte Läden und Cafés.",
+                "it": "Nelle vie del centro ci sono vecchi negozi e caffè."
               },
               "official": ""
             },
@@ -923,25 +1049,29 @@
                 "ar": "سينما ديانا",
                 "en": "Diana Cinema",
                 "fr": "Cinéma Diana",
-                "de": "Kino Diana"
+                "de": "Kino Diana",
+                "it": "Cinema Diana"
               },
               "area": {
                 "ar": "وسط البلد - الأزبكية",
                 "en": "Downtown - Azbakeya",
                 "fr": "Centre-ville - Azbakeya",
-                "de": "Downtown - Azbakeya"
+                "de": "Downtown - Azbakeya",
+                "it": "Centro, Azbakeya"
               },
               "how": {
                 "ar": "مترو محمد نجيب أو الأوبرا، والمشي حوالي ١٠ دقايق.",
                 "en": "Metro Mohamed Naguib or Opera, about 10 minutes' walk.",
                 "fr": "Métro Mohamed Naguib ou Opéra, environ 10 minutes à pied.",
-                "de": "U-Bahn Mohamed Naguib oder Oper, etwa 10 Minuten zu Fuß."
+                "de": "U-Bahn Mohamed Naguib oder Oper, etwa 10 Minuten zu Fuß.",
+                "it": "Metro Mohamed Naguib o Opera, circa 10 minuti a piedi."
               },
               "tip": {
                 "ar": "سينما قديمة من زمن الفن الجميل، والمبنى أرت ديكو.",
                 "en": "An old cinema from Egypt's golden age, with an Art Deco façade.",
                 "fr": "Un ancien cinéma de l'âge d'or égyptien, façade Art déco.",
-                "de": "Ein altes Kino aus Ägyptens Goldener Ära, mit Art-déco-Fassade."
+                "de": "Ein altes Kino aus Ägyptens Goldener Ära, mit Art-déco-Fassade.",
+                "it": "Un vecchio cinema dell'epoca d'oro egiziana, con facciata Art Déco."
               },
               "official": ""
             }
@@ -953,7 +1083,8 @@
             "ar": "المناطق التاريخية",
             "en": "Historic areas",
             "fr": "Quartiers historiques",
-            "de": "Historische Viertel"
+            "de": "Historische Viertel",
+            "it": "Quartieri storici"
           },
           "items": [
             {
@@ -962,25 +1093,29 @@
                 "ar": "السيدة زينب",
                 "en": "Sayeda Zeinab",
                 "fr": "Sayeda Zeinab",
-                "de": "Sayeda Zeinab"
+                "de": "Sayeda Zeinab",
+                "it": "Sayeda Zeinab"
               },
               "area": {
                 "ar": "جنوب القاهرة الإسلامية",
                 "en": "South Islamic Cairo",
                 "fr": "Sud du Caire islamique",
-                "de": "Süden des islamischen Kairo"
+                "de": "Süden des islamischen Kairo",
+                "it": "Cairo islamico, zona sud"
               },
               "how": {
                 "ar": "مترو السادات أو السيدة زينب.",
                 "en": "Metro Sadat or Sayeda Zeinab.",
                 "fr": "Métro Sadat ou Sayeda Zeinab.",
-                "de": "U-Bahn Sadat oder Sayeda Zeinab."
+                "de": "U-Bahn Sadat oder Sayeda Zeinab.",
+                "it": "Metro Sadat o Sayeda Zeinab."
               },
               "tip": {
                 "ar": "حي شعبي ديني، والزيارة بتكون بأدب واحترام.",
                 "en": "A popular religious neighbourhood; visit respectfully.",
                 "fr": "Quartier populaire et religieux ; visitez avec respect.",
-                "de": "Beliebtes religiöses Viertel; mit Respekt besuchen."
+                "de": "Beliebtes religiöses Viertel; mit Respekt besuchen.",
+                "it": "Un quartiere popolare e religioso; visitalo con rispetto."
               },
               "official": ""
             }
@@ -993,7 +1128,8 @@
         "ar": "الجيزة",
         "en": "Giza",
         "fr": "Gizeh",
-        "de": "Gizeh"
+        "de": "Gizeh",
+        "it": "Giza"
       },
       "groups": [
         {
@@ -1002,7 +1138,8 @@
             "ar": "الأهرامات وأبو الهول",
             "en": "Pyramids & Sphinx",
             "fr": "Pyramides et Sphinx",
-            "de": "Pyramiden & Sphinx"
+            "de": "Pyramiden & Sphinx",
+            "it": "Piramidi e Sfinge"
           },
           "items": [
             {
@@ -1011,25 +1148,29 @@
                 "ar": "أهرامات الجيزة وأبو الهول",
                 "en": "Giza Pyramids & the Sphinx",
                 "fr": "Pyramides de Gizeh et Sphinx",
-                "de": "Pyramiden von Gizeh & Sphinx"
+                "de": "Pyramiden von Gizeh & Sphinx",
+                "it": "Piramidi di Giza e Sfinge"
               },
               "area": {
                 "ar": "هضبة الجيزة",
                 "en": "Giza Plateau",
                 "fr": "Plateau de Gizeh",
-                "de": "Gizeh-Plateau"
+                "de": "Gizeh-Plateau",
+                "it": "Altopiano di Giza"
               },
               "how": {
                 "ar": "تاكسي أو أوبر لحد البوابة. المسافة من القاهرة حوالي ساعة.",
                 "en": "Taxi or ride-hailing to the gate; about an hour from Cairo.",
                 "fr": "Taxi ou VTC jusqu'à l'entrée ; environ une heure du Caire.",
-                "de": "Taxi oder Fahrdienst bis zum Eingang; etwa eine Stunde von Kairo."
+                "de": "Taxi oder Fahrdienst bis zum Eingang; etwa eine Stunde von Kairo.",
+                "it": "Taxi o app di trasporto fino all'ingresso; circa un'ora dal Cairo."
               },
               "tip": {
                 "ar": "الأحسن تيجي بدري الصبح. وخد بالك من اللي بيعرض خيل أو جمل بفلوس بعد التصوير.",
                 "en": "Come early. Be careful with horse or camel offers that charge after photos.",
                 "fr": "Venez tôt. Méfiez-vous des chevaux ou chameaux qui facturent après les photos.",
-                "de": "Früh kommen. Vorsicht bei Pferden oder Kamelen, die nach Fotos Geld verlangen."
+                "de": "Früh kommen. Vorsicht bei Pferden oder Kamelen, die nach Fotos Geld verlangen.",
+                "it": "Vieni presto. Attenzione alle offerte di cavalli o cammelli che chiedono soldi dopo le foto."
               },
               "official": "https://mota.gov.eg",
               "map": "https://maps.app.goo.gl/bZ824D8taDXanmrw5?g_st=ic"
@@ -1040,25 +1181,29 @@
                 "ar": "سقارة وهرم زوسر",
                 "en": "Saqqara & Djoser's Step Pyramid",
                 "fr": "Saqqarah et pyramide à degrés",
-                "de": "Sakkara & Djoser-Stufenpyramide"
+                "de": "Sakkara & Djoser-Stufenpyramide",
+                "it": "Saqqara e la piramide a gradoni di Djoser"
               },
               "area": {
                 "ar": "جنوب الجيزة",
                 "en": "South of Giza",
                 "fr": "Sud de Gizeh",
-                "de": "Süden von Gizeh"
+                "de": "Süden von Gizeh",
+                "it": "A sud di Giza"
               },
               "how": {
                 "ar": "تاكسي أو أوبر، وممكن تضم سقارة مع الأهرامات.",
                 "en": "Taxi or ride-hailing; can be combined with the pyramids.",
                 "fr": "Taxi ou VTC ; combinable avec les pyramides.",
-                "de": "Taxi oder Fahrdienst; mit den Pyramiden kombinierbar."
+                "de": "Taxi oder Fahrdienst; mit den Pyramiden kombinierbar.",
+                "it": "Taxi o app di trasporto; si può abbinare alle piramidi."
               },
               "tip": {
                 "ar": "مكان هادي وأقدم من الأهرامات الكبيرة.",
                 "en": "A quieter site, older than the big pyramids.",
                 "fr": "Site plus calme, plus ancien que les grandes pyramides.",
-                "de": "Ruhigerer Ort, älter als die großen Pyramiden."
+                "de": "Ruhigerer Ort, älter als die großen Pyramiden.",
+                "it": "Un sito più tranquillo, più antico delle grandi piramidi."
               },
               "official": ""
             },
@@ -1068,25 +1213,29 @@
                 "ar": "دهشور: الهرم المنحني والأحمر",
                 "en": "Dahshur: Bent & Red Pyramids",
                 "fr": "Dahchour : pyramides rhomboïdale et rouge",
-                "de": "Dahschur: Knickpyramide & Rote Pyramide"
+                "de": "Dahschur: Knickpyramide & Rote Pyramide",
+                "it": "Dahshur: Piramide Romboidale e Piramide Rossa"
               },
               "area": {
                 "ar": "جنوب سقارة",
                 "en": "South of Saqqara",
                 "fr": "Au sud de Saqqarah",
-                "de": "Süd von Sakkara"
+                "de": "Süd von Sakkara",
+                "it": "A sud di Saqqara"
               },
               "how": {
                 "ar": "محتاج عربية أو سواق، والمسافة أطول.",
                 "en": "Needs a car or driver; further away.",
                 "fr": "Il faut une voiture ou un chauffeur ; plus loin.",
-                "de": "Auto oder Fahrer nötig; weiter entfernt."
+                "de": "Auto oder Fahrer nötig; weiter entfernt.",
+                "it": "Serve un'auto o un autista; è più lontano."
               },
               "tip": {
                 "ar": "من أقدم الأهرامات، وهادي.",
                 "en": "Among the oldest pyramids; very quiet.",
                 "fr": "Parmi les plus anciennes pyramides ; très calme.",
-                "de": "Zu den ältesten Pyramiden gehörend; sehr ruhig."
+                "de": "Zu den ältesten Pyramiden gehörend; sehr ruhig.",
+                "it": "Tra le piramidi più antiche; molto tranquillo."
               },
               "official": ""
             }
@@ -1098,7 +1247,8 @@
             "ar": "المتاحف",
             "en": "Museums",
             "fr": "Musées",
-            "de": "Museen"
+            "de": "Museen",
+            "it": "Musei"
           },
           "items": [
             {
@@ -1107,25 +1257,29 @@
                 "ar": "المتحف المصري الكبير",
                 "en": "Grand Egyptian Museum",
                 "fr": "Grand Musée égyptien",
-                "de": "Großes Ägyptisches Museum"
+                "de": "Großes Ägyptisches Museum",
+                "it": "Grande Museo Egizio"
               },
               "area": {
                 "ar": "هضبة الأهرامات",
                 "en": "Pyramids Plateau",
                 "fr": "Plateau des pyramides",
-                "de": "Pyramidenplateau"
+                "de": "Pyramidenplateau",
+                "it": "Altopiano delle Piramidi"
               },
               "how": {
                 "ar": "تاكسي أو أوبر، أو تجمع مع الأهرامات في نفس الرحلة.",
                 "en": "Taxi or ride-hailing; combine with the pyramids in one trip.",
                 "fr": "Taxi ou VTC ; à combiner avec les pyramides.",
-                "de": "Taxi oder Fahrdienst; mit den Pyramiden an einem Tag kombinierbar."
+                "de": "Taxi oder Fahrdienst; mit den Pyramiden an einem Tag kombinierbar.",
+                "it": "Taxi o app di trasporto; da abbinare alle piramidi nello stesso giro."
               },
               "tip": {
                 "ar": "الحجز أونلاين بس، واحجز الميعاد بدري في المواسم.",
                 "en": "Online booking only; book early in peak season.",
                 "fr": "Réservation en ligne uniquement ; réservez tôt en haute saison.",
-                "de": "Nur Online-Buchung; in der Hochsaison früh buchen."
+                "de": "Nur Online-Buchung; in der Hochsaison früh buchen.",
+                "it": "Solo prenotazione online; prenota presto in alta stagione."
               },
               "official": "https://gem.eg/"
             },
@@ -1135,25 +1289,29 @@
                 "ar": "مول مصر",
                 "en": "Mall of Egypt",
                 "fr": "Mall of Egypt",
-                "de": "Mall of Egypt"
+                "de": "Mall of Egypt",
+                "it": "Mall of Egypt"
               },
               "area": {
                 "ar": "٦ أكتوبر",
                 "en": "6th of October",
                 "fr": "6 Octobre",
-                "de": "6. Oktober"
+                "de": "6. Oktober",
+                "it": "6 Ottobre"
               },
               "how": {
                 "ar": "تاكسي أو أوبر.",
                 "en": "Taxi or ride-hailing.",
                 "fr": "Taxi ou VTC.",
-                "de": "Taxi oder Fahrdienst."
+                "de": "Taxi oder Fahrdienst.",
+                "it": "Taxi o app di trasporto."
               },
               "tip": {
                 "ar": "مول كبير فيه مطاعم وترفيه.",
                 "en": "A big mall with restaurants and entertainment.",
                 "fr": "Grand centre avec restaurants et loisirs.",
-                "de": "Großes Einkaufszentrum mit Restaurants und Unterhaltung."
+                "de": "Großes Einkaufszentrum mit Restaurants und Unterhaltung.",
+                "it": "Un grande centro commerciale con ristoranti e divertimenti."
               },
               "official": ""
             }
@@ -1165,7 +1323,8 @@
             "ar": "الحدائق",
             "en": "Gardens",
             "fr": "Jardins",
-            "de": "Gärten"
+            "de": "Gärten",
+            "it": "Giardini"
           },
           "items": [
             {
@@ -1174,25 +1333,29 @@
                 "ar": "حديقة الأورمان",
                 "en": "Orman Botanical Garden",
                 "fr": "Jardin botanique Orman",
-                "de": "Orman-Botanischer Garten"
+                "de": "Orman-Botanischer Garten",
+                "it": "Giardino botanico Orman"
               },
               "area": {
                 "ar": "الجيزة",
                 "en": "Giza",
                 "fr": "Gizeh",
-                "de": "Gizeh"
+                "de": "Gizeh",
+                "it": "Giza"
               },
               "how": {
                 "ar": "تاكسي أو أوبر، وبعدين مشي داخل الحديقة.",
                 "en": "Taxi or ride-hailing, then walk inside.",
                 "fr": "Taxi ou VTC, puis à pied dans le jardin.",
-                "de": "Taxi oder Fahrdienst, dann zu Fuß im Garten."
+                "de": "Taxi oder Fahrdienst, dann zu Fuß im Garten.",
+                "it": "Taxi o app di trasporto, poi a piedi all'interno."
               },
               "tip": {
                 "ar": "حديقة نباتية قديمة فيها بحيرة اللوتس.",
                 "en": "An old botanical garden with a lotus pond.",
                 "fr": "Un vieux jardin botanique avec un bassin de lotus.",
-                "de": "Ein alter botanischer Garten mit einem Lotusteich."
+                "de": "Ein alter botanischer Garten mit einem Lotusteich.",
+                "it": "Un vecchio giardino botanico con uno stagno di loti."
               },
               "official": ""
             }
@@ -1204,7 +1367,8 @@
             "ar": "المناطق",
             "en": "Areas",
             "fr": "Quartiers",
-            "de": "Stadtteile"
+            "de": "Stadtteile",
+            "it": "Quartieri"
           },
           "items": [
             {
@@ -1213,25 +1377,29 @@
                 "ar": "الجيزة",
                 "en": "Giza",
                 "fr": "Gizeh",
-                "de": "Gizeh"
+                "de": "Gizeh",
+                "it": "Giza"
               },
               "area": {
                 "ar": "الضفة الغربية للنيل",
                 "en": "West bank of the Nile",
                 "fr": "Rive ouest du Nil",
-                "de": "Westufer des Nils"
+                "de": "Westufer des Nils",
+                "it": "Riva ovest del Nilo"
               },
               "how": {
                 "ar": "تاكسي أو أوبر، والمسافة من القاهرة حوالي ٢٠ دقيقة لوسط الجيزة.",
                 "en": "Taxi or ride-hailing; about 20 minutes from downtown Cairo.",
                 "fr": "Taxi ou VTC ; environ 20 minutes du centre du Caire.",
-                "de": "Taxi oder Fahrdienst; etwa 20 Minuten von Downtown Kairo."
+                "de": "Taxi oder Fahrdienst; etwa 20 Minuten von Downtown Kairo.",
+                "it": "Taxi o app di trasporto; circa 20 minuti dal centro del Cairo."
               },
               "tip": {
                 "ar": "الجيزة فيها الأهرامات وأماكن كتير على النيل.",
                 "en": "Giza has the pyramids and many spots along the Nile.",
                 "fr": "Gizeh abrite les pyramides et de nombreux sites au bord du Nil.",
-                "de": "Gizeh hat die Pyramiden und viele Orte am Nil."
+                "de": "Gizeh hat die Pyramiden und viele Orte am Nil.",
+                "it": "A Giza ci sono le piramidi e tanti posti lungo il Nilo."
               },
               "official": ""
             }
@@ -1247,13 +1415,15 @@
         "ar": "الباسبور",
         "en": "Passport",
         "fr": "Passeport",
-        "de": "Reisepass"
+        "de": "Reisepass",
+        "it": "Passaporto"
       },
       "text": {
         "ar": "اعمل نسخة من الباسبور وخليه معاك. والأصلي سيبه في خزنة الفندق، والفندق عادةً بيعمل تسجيل الشرطة للزوار.",
         "en": "Carry a photocopy and keep the original in the hotel safe. Hotels usually handle police registration for visitors.",
         "fr": "Gardez une photocopie sur vous et l'original au coffre de l'hôtel. L'hôtel gère généralement l'enregistrement à la police.",
-        "de": "Eine Kopie bei sich tragen und das Original im Hotelsafe lassen. Das Hotel erledigt meist die Polizeimeldung."
+        "de": "Eine Kopie bei sich tragen und das Original im Hotelsafe lassen. Das Hotel erledigt meist die Polizeimeldung.",
+        "it": "Porta con te una fotocopia e lascia l'originale nella cassaforte dell'hotel. Di solito è l'hotel a registrare gli ospiti presso la polizia."
       }
     },
     {
@@ -1262,13 +1432,15 @@
         "ar": "الفلوس",
         "en": "Money",
         "fr": "Argent",
-        "de": "Geld"
+        "de": "Geld",
+        "it": "Soldi"
       },
       "text": {
         "ar": "متشيلش فلوس كتير. وصرف الدولار من البنوك أو الصرافات الرسمية المعتمدة، ومتتعاملش مع السوق السودا.",
         "en": "Don't carry much cash. Exchange dollars at banks or licensed exchange offices, and avoid the black market.",
         "fr": "Ne gardez pas beaucoup d'argent. Changez vos dollars en banque ou dans les bureaux agréés ; évitez le marché noir.",
-        "de": "Nicht viel Bargeld mitnehmen. Dollar bei Banken oder lizenzierten Wechselstuben tauschen; den Schwarzmarkt meiden."
+        "de": "Nicht viel Bargeld mitnehmen. Dollar bei Banken oder lizenzierten Wechselstuben tauschen; den Schwarzmarkt meiden.",
+        "it": "Non portare molti contanti. Cambia i dollari in banca o negli uffici di cambio autorizzati ed evita il mercato nero."
       }
     },
     {
@@ -1277,13 +1449,15 @@
         "ar": "النصب",
         "en": "Scams",
         "fr": "Arnaques",
-        "de": "Betrug"
+        "de": "Betrug",
+        "it": "Truffe"
       },
       "text": {
         "ar": "اعد الفكة قبل ما تمشي. وخد بالك من 'الهدية المجانية' والمرشد اللي مش معاه بطاقة رسمية.",
         "en": "Count your change. Watch for 'free gifts' and guides without official ID.",
         "fr": "Comptez votre monnaie. Méfiez-vous des 'cadeaux gratuits' et des guides sans badge officiel.",
-        "de": "Wechselgeld zählen. Vorsicht bei 'Gratisgeschenken' und Guides ohne Ausweis."
+        "de": "Wechselgeld zählen. Vorsicht bei 'Gratisgeschenken' und Guides ohne Ausweis.",
+        "it": "Conta il resto. Attenzione ai «regali gratis» e alle guide senza tesserino ufficiale."
       }
     },
     {
@@ -1292,13 +1466,15 @@
         "ar": "التذاكر",
         "en": "Tickets",
         "fr": "Billets",
-        "de": "Tickets"
+        "de": "Tickets",
+        "it": "Biglietti"
       },
       "text": {
         "ar": "التذاكر وتصاريح التصوير والأنشطة الرسمية من موقع وزارة السياحة والآثار، والمتحف من موقعه الرسمي. اشتري من المواقع الرسمية بس.",
         "en": "Buy tickets, filming permits and official activities from the Ministry of Tourism and Antiquities site, and the museum from its official site. Only buy from official sites.",
         "fr": "Achetez billets, autorisations de tournage et activités officielles sur le site du ministère du Tourisme et des Antiquités, et le musée sur son site officiel. Achetez uniquement sur les sites officiels.",
-        "de": "Tickets, Drehgenehmigungen und offizielle Aktivitäten über die Website des Ministeriums für Tourismus und Altertümer, das Museum über seine offizielle Seite. Nur auf offiziellen Seiten kaufen."
+        "de": "Tickets, Drehgenehmigungen und offizielle Aktivitäten über die Website des Ministeriums für Tourismus und Altertümer, das Museum über seine offizielle Seite. Nur auf offiziellen Seiten kaufen.",
+        "it": "Compra biglietti, permessi per le riprese e attività ufficiali sul sito del Ministero del Turismo e delle Antichità, e quelli del museo sul suo sito ufficiale. Compra solo dai siti ufficiali."
       }
     },
     {
@@ -1307,13 +1483,15 @@
         "ar": "اللبس والاحترام",
         "en": "Dress & respect",
         "fr": "Tenue et respect",
-        "de": "Kleidung & Respekt"
+        "de": "Kleidung & Respekt",
+        "it": "Abbigliamento e rispetto"
       },
       "text": {
         "ar": "في الأماكن الدينية البس محتشم، والنسا بيغطوا شعرهم. وصوّر باحترام، ومتصورش الناس من غير إذنها.",
         "en": "At religious sites dress modestly and women cover their hair. Photograph respectfully and ask before photographing people.",
         "fr": "Dans les lieux religieux, tenue correcte ; les femmes couvrent leurs cheveux. Photographiez avec respect.",
-        "de": "An religiösen Orten angemessen kleiden; Frauen bedecken das Haar. Respektvoll fotografieren."
+        "de": "An religiösen Orten angemessen kleiden; Frauen bedecken das Haar. Respektvoll fotografieren.",
+        "it": "Nei luoghi religiosi vesti in modo sobrio e le donne si coprono i capelli. Fotografa con rispetto e chiedi prima di fotografare le persone."
       }
     },
     {
@@ -1322,13 +1500,15 @@
         "ar": "الزحمة والتنقل",
         "en": "Traffic & getting around",
         "fr": "Circulation et déplacements",
-        "de": "Verkehr & Unterwegs"
+        "de": "Verkehr & Unterwegs",
+        "it": "Traffico e spostamenti"
       },
       "text": {
         "ar": "الزحمة في القاهرة كبيرة وقت الذروة. أوبر أو تاكسي بالتطبيق أأمن من الشارع، والمترو أسرع في الزحمة.",
         "en": "Traffic is heavy at peak times. Ride-hailing apps are safer than street taxis; the metro is faster in traffic.",
         "fr": "La circulation est dense aux heures de pointe. Les VTC sont plus sûrs que les taxis de rue ; le métro est plus rapide.",
-        "de": "Der Verkehr ist zur Stoßzeit dicht. Fahrdienst-Apps sind sicherer als Straßentaxis; die U-Bahn ist schneller."
+        "de": "Der Verkehr ist zur Stoßzeit dicht. Fahrdienst-Apps sind sicherer als Straßentaxis; die U-Bahn ist schneller.",
+        "it": "Nelle ore di punta il traffico è intenso. Le app di trasporto sono più sicure dei taxi presi per strada; con il traffico la metro è più veloce."
       }
     }
   ],

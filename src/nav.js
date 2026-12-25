@@ -23,3 +23,20 @@
   document.addEventListener("contextmenu", function (e) { if (e.target && e.target.closest && e.target.closest("video")) e.preventDefault(); });
   if (window.MutationObserver) new MutationObserver(all).observe(document.documentElement, { childList: true, subtree: true });
 })();
+
+/* floating glass header (design touch 12-20): adds .is-float once the page scrolls, for a stronger glass and shadow */
+(function () {
+  var h = document.getElementById("hdr"); if (!h) return;
+  var t = 0, f = function () { t = 0; h.classList.toggle("is-float", window.scrollY > 12); };
+  window.addEventListener("scroll", function () { if (!t) { t = 1; requestAnimationFrame(f); } }, { passive: true }); f();
+})();
+
+/* tap feedback on booking / WhatsApp buttons (design touch 12-20): a light sweep and a soft gold ring on each press */
+(function () {
+  var SEL = ".v2-btn,.v2-send,.v2-fbook,.cc-book,.btn-wa-h,.m-book,.loh-btn,.mm-wa,.hdr .btn";
+  document.addEventListener("pointerdown", function (e) {
+    var b = e.target && e.target.closest && e.target.closest(SEL); if (!b) return;
+    b.classList.remove("cv-tap"); void b.offsetWidth; b.classList.add("cv-tap");
+    setTimeout(function () { b.classList.remove("cv-tap"); }, 650);
+  }, { passive: true });
+})();

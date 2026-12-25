@@ -10,7 +10,25 @@
       "poster": "/media/weekly/ar-no-haggling-poster.webp",
       "seconds": 30,
       "visible": true,
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "tr": {
+        "en": {
+          "title": "A fixed price, no haggling and no commissions",
+          "description": "Skip the stress of Cairo traffic. A price agreed from the start, clean air-conditioned SUVs and a professional driver. The trip is yours alone, with no detours to bazaars."
+        },
+        "fr": {
+          "title": "Un prix fixe, sans marchandage ni commissions",
+          "description": "Épargnez-vous le stress de la circulation du Caire. Un prix convenu dès le départ, des SUV propres et climatisés et un chauffeur professionnel. Le trajet est le vôtre, sans détour par les bazars."
+        },
+        "de": {
+          "title": "Ein Festpreis, ohne Feilschen und ohne Provisionen",
+          "description": "Sparen Sie sich den Stress im Kairoer Verkehr. Ein Preis, der von Anfang an feststeht, saubere, klimatisierte SUVs und ein professioneller Fahrer. Die Fahrt gehört Ihnen, ohne Umwege über Basare."
+        },
+        "it": {
+          "title": "Un prezzo fisso, senza trattative né commissioni",
+          "description": "Risparmiati lo stress del traffico del Cairo. Un prezzo concordato dall'inizio, SUV puliti e climatizzati e un autista professionista. Il viaggio è solo tuo, senza giri per i bazar."
+        }
+      }
     },
     {
       "lang": "ar",
@@ -21,7 +39,25 @@
       "poster": "/media/weekly/ar-day-in-cairo-poster.webp",
       "seconds": 30,
       "visible": true,
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "tr": {
+        "en": {
+          "title": "Your day in Cairo with Cairo Voyage",
+          "description": "From the hotel to the Pyramids and the Grand Egyptian Museum, on to the Citadel and Sultan Hassan, then the Nile at sunset. A full day at a fixed price in an air-conditioned car with a private driver."
+        },
+        "fr": {
+          "title": "Votre journée au Caire avec Cairo Voyage",
+          "description": "De l'hôtel aux Pyramides et au Grand Musée égyptien, puis la Citadelle et le Sultan Hassan, jusqu'au Nil au coucher du soleil. Une journée complète à prix fixe, en voiture climatisée avec chauffeur privé."
+        },
+        "de": {
+          "title": "Ihr Tag in Kairo mit Cairo Voyage",
+          "description": "Vom Hotel zu den Pyramiden und ins Große Ägyptische Museum, weiter zur Zitadelle und zur Sultan-Hassan-Moschee, bis zum Nil bei Sonnenuntergang. Ein ganzer Tag zum Festpreis, im klimatisierten Auto mit Privatfahrer."
+        },
+        "it": {
+          "title": "La tua giornata al Cairo con Cairo Voyage",
+          "description": "Dall'hotel alle Piramidi e al Grande Museo Egizio, poi la Cittadella e il Sultano Hassan, fino al Nilo al tramonto. Una giornata intera a prezzo fisso, in un'auto climatizzata con autista privato."
+        }
+      }
     },
     {
       "lang": "en",
@@ -32,18 +68,54 @@
       "poster": "/media/weekly/en-3-reasons-poster.webp",
       "seconds": 30,
       "visible": true,
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "tr": {
+        "ar": {
+          "title": "٣ أسباب تخلي المسافرين يختاروا رحلة القاهرة",
+          "description": "سعر ثابت متفق عليه قبل ما تركب، سواق خاص ليك إنت بس من غير وقفات محلات ولا عمولات، وسيارات SUV حديثة بتكييف قوي."
+        },
+        "fr": {
+          "title": "3 raisons de voyager avec Cairo Voyage",
+          "description": "Un prix fixe convenu avant de monter, un chauffeur privé rien que pour vous, sans arrêts dans les boutiques ni commissions, et des SUV récents bien climatisés."
+        },
+        "de": {
+          "title": "3 Gründe, mit Cairo Voyage zu fahren",
+          "description": "Ein Festpreis, der vor der Fahrt vereinbart ist, ein Privatfahrer nur für Sie, ohne Ladenstopps und Provisionen, und moderne SUVs mit kräftiger Klimaanlage."
+        },
+        "it": {
+          "title": "3 motivi per viaggiare con Cairo Voyage",
+          "description": "Un prezzo fisso concordato prima di salire, un autista privato solo per te, senza soste nei negozi né commissioni, e SUV moderni con aria condizionata potente."
+        }
+      }
     },
     {
       "lang": "ar",
-      "start": "2026-12-22",
+      "start": "2026-12-21",
       "title": "القاهرة الإسلامية مع سواقك الخاص",
       "description": "خان الخليلي، وشارع المعز، ومسجد محمد علي، والسلطان حسن، والقلعة… لف القاهرة القديمة براحتك مع سواق خاص وسعر ثابت.",
       "video": "/media/weekly/ar-islamic-cairo.mp4",
       "poster": "/media/weekly/ar-islamic-cairo-poster.webp",
       "seconds": 30,
       "added": "2026-12-08",
-      "visible": true
+      "visible": true,
+      "tr": {
+        "en": {
+          "title": "Islamic Cairo with your private driver",
+          "description": "Khan el-Khalili, Al-Muizz Street, the Muhammad Ali Mosque, Sultan Hassan and the Citadel. See old Cairo at your own pace with a private driver and a fixed price."
+        },
+        "fr": {
+          "title": "Le Caire islamique avec votre chauffeur privé",
+          "description": "Khan el-Khalili, la rue Al-Muizz, la mosquée Mohamed Ali, le Sultan Hassan et la Citadelle. Visitez le vieux Caire à votre rythme, avec un chauffeur privé et un prix fixe."
+        },
+        "de": {
+          "title": "Das islamische Kairo mit Ihrem Privatfahrer",
+          "description": "Khan el-Khalili, die Al-Muizz-Straße, die Muhammad-Ali-Moschee, Sultan Hassan und die Zitadelle. Erleben Sie das alte Kairo in Ihrem Tempo, mit Privatfahrer und Festpreis."
+        },
+        "it": {
+          "title": "Il Cairo islamico con il tuo autista privato",
+          "description": "Khan el-Khalili, via Al-Muizz, la moschea di Muhammad Ali, il Sultano Hassan e la Cittadella. Visita il vecchio Cairo con i tuoi tempi, con un autista privato e un prezzo fisso."
+        }
+      }
     },
     {
       "lang": "ar",
@@ -54,7 +126,25 @@
       "poster": "/media/weekly/ar-nile-sunset-poster.webp",
       "seconds": 30,
       "added": "2026-12-08",
-      "visible": true
+      "visible": true,
+      "tr": {
+        "en": {
+          "title": "The Nile at sunset",
+          "description": "Cairo by the Nile is something else. Your private driver takes you to the Nile and the Cairo Tower whenever you like, in an air-conditioned car at a fixed price."
+        },
+        "fr": {
+          "title": "Le Nil au coucher du soleil",
+          "description": "Le Caire au bord du Nil, c'est autre chose. Votre chauffeur privé vous conduit au Nil et à la tour du Caire quand vous voulez, en voiture climatisée et à prix fixe."
+        },
+        "de": {
+          "title": "Der Nil bei Sonnenuntergang",
+          "description": "Kairo am Nil ist etwas Besonderes. Ihr Privatfahrer bringt Sie zum Nil und zum Kairoer Turm, wann Sie möchten, im klimatisierten Auto und zum Festpreis."
+        },
+        "it": {
+          "title": "Il Nilo al tramonto",
+          "description": "Il Cairo sul Nilo è un'altra cosa. Il tuo autista privato ti porta al Nilo e alla Torre del Cairo quando vuoi, in un'auto climatizzata e a prezzo fisso."
+        }
+      }
     },
     {
       "lang": "ar",
@@ -65,7 +155,25 @@
       "poster": "/media/weekly/ar-our-fleet-poster.webp",
       "seconds": 30,
       "added": "2026-12-08",
-      "visible": true
+      "visible": true,
+      "tr": {
+        "en": {
+          "title": "The Cairo Voyage fleet",
+          "description": "Modern air-conditioned SUVs: Jetour T2, Jetour and Geely Okavango, prepared and cleaned before every trip. Pick the car that suits your journey."
+        },
+        "fr": {
+          "title": "La flotte de Cairo Voyage",
+          "description": "Des SUV récents et climatisés : Jetour T2, Jetour et Geely Okavango, préparés et nettoyés avant chaque trajet. Choisissez la voiture qui convient à votre voyage."
+        },
+        "de": {
+          "title": "Die Flotte von Cairo Voyage",
+          "description": "Moderne, klimatisierte SUVs: Jetour T2, Jetour und Geely Okavango, vor jeder Fahrt vorbereitet und gereinigt. Wählen Sie das Auto, das zu Ihrer Reise passt."
+        },
+        "it": {
+          "title": "La flotta di Cairo Voyage",
+          "description": "SUV moderni e climatizzati: Jetour T2, Jetour e Geely Okavango, preparati e puliti prima di ogni viaggio. Scegli l'auto adatta al tuo viaggio."
+        }
+      }
     },
     {
       "lang": "ar",
@@ -76,29 +184,101 @@
       "poster": "/media/weekly/ar-your-driver-poster.webp",
       "seconds": 30,
       "added": "2026-12-08",
-      "visible": true
+      "visible": true,
+      "tr": {
+        "en": {
+          "title": "Your private driver in Cairo",
+          "description": "More than a driver: someone who knows Cairo well. A fixed price with no commissions. You relax and we drive."
+        },
+        "fr": {
+          "title": "Votre chauffeur privé au Caire",
+          "description": "Plus qu'un chauffeur : quelqu'un qui connaît bien Le Caire. Un prix fixe, sans commissions. Vous vous détendez, nous conduisons."
+        },
+        "de": {
+          "title": "Ihr Privatfahrer in Kairo",
+          "description": "Mehr als ein Fahrer: jemand, der Kairo gut kennt. Ein Festpreis ohne Provisionen. Sie lehnen sich zurück, wir fahren."
+        },
+        "it": {
+          "title": "Il tuo autista privato al Cairo",
+          "description": "Più di un autista: qualcuno che conosce bene il Cairo. Un prezzo fisso senza commissioni. Tu ti rilassi e noi guidiamo."
+        }
+      }
     },
     {
       "lang": "en",
-      "start": "2026-12-22",
+      "start": "2026-12-21",
       "title": "A day at Egypt's Grand Mosque",
       "description": "The road in, two minarets 140 metres tall, and a chandelier 22 metres wide. Full day with your own driver: 10 hours or 120 km, from $80 per car.",
       "video": "/media/weekly/en-grand-mosque.mp4",
       "poster": "/media/weekly/en-grand-mosque-poster.webp",
       "seconds": 28,
       "added": "2026-12-16",
-      "visible": true
+      "visible": true,
+      "tr": {
+        "fr": {
+          "title": "Une journée à la Grande Mosquée d'Égypte",
+          "description": "La route d'accès, deux minarets de 140 mètres de haut et un lustre de 22 mètres de large. Journée complète avec votre chauffeur : 10 heures ou 120 km, à partir de 80 $ par voiture."
+        },
+        "de": {
+          "title": "Ein Tag in der Großen Moschee Ägyptens",
+          "description": "Die Zufahrt, zwei 140 Meter hohe Minarette und ein 22 Meter breiter Kronleuchter. Ein ganzer Tag mit eigenem Fahrer: 10 Stunden oder 120 km, ab 80 $ pro Auto."
+        },
+        "it": {
+          "title": "Una giornata alla Grande Moschea d'Egitto",
+          "description": "La strada d'accesso, due minareti alti 140 metri e un lampadario largo 22 metri. Giornata intera con il tuo autista: 10 ore o 120 km, da 80 $ per auto."
+        }
+      },
+      "pair": "grand-mosque"
     },
     {
       "lang": "ar",
       "start": "2027-01-19",
       "title": "يوم في مسجد مصر الكبير",
-      "description": "الطريق للمسجد، ومئذنتين طول كل واحدة ١٤٠ مترًا، وثريا عرضها ٢٢ مترًا. يوم كامل مع سواقك الخاص: ١٠ ساعات أو ١٢٠ كم، من ٧٠ دولار للعربية.",
+      "description": "الطريق للمسجد، ومئذنتين طول كل واحدة ١٤٠ مترًا، وثريا عرضها ٢٢ مترًا. يوم كامل مع سواقك الخاص: ١٠ ساعات أو ١٢٠ كم، من ٨٠ دولار للعربية.",
       "video": "/media/weekly/ar-grand-mosque.mp4",
       "poster": "/media/weekly/ar-grand-mosque-poster.webp",
       "seconds": 28,
       "added": "2026-12-16",
-      "visible": true
+      "visible": true,
+      "pair": "grand-mosque"
+    },
+    {
+      "lang": "ar",
+      "start": "2026-12-22",
+      "title": "رحلة الفيوم في يوم واحد",
+      "description": "قرية تونس والفخار، والصحراء، ووادي الحيتان، وبحيرة قارون وقت الغروب. تصويرنا من رحلتنا، في 49 ثانية.",
+      "video": "/media/weekly/ar-fayoum.mp4",
+      "poster": "/media/weekly/ar-fayoum-poster.webp",
+      "seconds": 49,
+      "visible": true,
+      "added": "2026-12-22",
+      "article": "fayoum-day-trip-from-cairo"
+    },
+    {
+      "lang": "en",
+      "start": "2026-12-22",
+      "title": "Fayoum in one day from Cairo",
+      "description": "Tunis village and its potters, the desert, Wadi Al-Hitan and Lake Qarun at sunset. Filmed on our own trip.",
+      "video": "/media/weekly/en-fayoum.mp4",
+      "poster": "/media/weekly/en-fayoum-poster.webp",
+      "seconds": 49,
+      "visible": true,
+      "added": "2026-12-22",
+      "article": "fayoum-day-trip-from-cairo",
+      "tr": {
+        "fr": {
+          "title": "Le Fayoum en une journée depuis Le Caire",
+          "description": "Le village de Tunis et ses potiers, le désert, Wadi Al-Hitan et le lac Qaroun au coucher du soleil. Filmé pendant notre propre excursion."
+        },
+        "de": {
+          "title": "Fayum an einem Tag ab Kairo",
+          "description": "Das Dorf Tunis und seine Töpfer, die Wüste, Wadi al-Hitan und der Qarun-See bei Sonnenuntergang. Gefilmt auf unserer eigenen Fahrt."
+        },
+        "it": {
+          "title": "Il Fayyum in un giorno dal Cairo",
+          "description": "Il villaggio di Tunis e i suoi vasai, il deserto, Wadi Al-Hitan e il lago Qarun al tramonto. Girato durante il nostro viaggio."
+        }
+      }
     }
   ]
 }
