@@ -139,8 +139,21 @@ async function handle(body, env) {
     await kv.put("seen:" + m.id, "1", { expirationTtl: 3 * DAY });
     if (owners.includes(m.from)) {                          // the owner (or a second alert number) asks for the report
       if (!env.D360_API_KEY) continue;
+      const testing = await kv.get("test:" + m.from);
+      const answersAlert = m.reply && (await kv.get("ask:" + m.reply));
       if (/^\s*(تقرير|report)\s*$/i.test(m.text)) await send(env, m.from, await buildReport(kv));
-      else await ownerRelay(m, env);                        // his answer to an alert: Omar passes it to the guest
+      else if (/^\s*(تجربة|تجربه|test)\s*$/i.test(m.text)) {
+        // test mode: for 30 minutes this alert number is treated as a guest, so the owner can try Omar
+        await kv.put("test:" + m.from, "1", { expirationTtl: 1800 });
+        await kv.delete("chat:" + m.from); await kv.delete("pause:" + m.from);
+        await send(env, m.from, "🧪 وضع التجربة اشتغل لمدة نص ساعة.\nاكتب دلوقتي كأنك زبون (بأي لغة) وعمر هيرد عليك.\nعشان تخرج اكتب: خلاص");
+      } else if (testing && /^\s*(خلاص|خروج|stop)\s*$/i.test(m.text)) {
+        await kv.delete("test:" + m.from); await kv.delete("chat:" + m.from); await kv.delete("pause:" + m.from);
+        await send(env, m.from, "✅ خرجت من وضع التجربة.");
+      } else if (testing && !answersAlert) {
+        await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name });
+        latest[m.from] = { ...m, test: true };
+      } else await ownerRelay(m, env);                      // his answer to an alert: Omar passes it to the guest
       continue;
     }
     await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name });
@@ -155,7 +168,7 @@ async function handle(body, env) {
 async function maybeReply(m, env) {
   const kv = env.WA_KV;
   if (env.WA_ENABLED !== "1" || !env.D360_API_KEY || !env.ANTHROPIC_API_KEY) return;
-  if (isSilent(m.from, env)) return;
+  if (isSilent(m.from, env) && !m.test) return;
   await sleep(WAIT_MS);
   if ((await kv.get("last:" + m.from)) !== m.id) return;   // a newer message came; that run answers
   if (await kv.get("pause:" + m.from)) return;             // the owner is handling this chat
