@@ -1,0 +1,153 @@
+// Helpers for Omar on WhatsApp (functions/api/whatsapp.js).
+// Kept apart from the request handler so they can be tested with plain Node.
+
+// Who Omar must never answer: Egyptian numbers (+20, the owner answers friends, family and
+// local contacts himself) and any number in the WA_SILENT setting (comma or space separated).
+export function isSilent(number, env) {
+  const n = digits(number);
+  if (!n) return true;
+  const prefixes = String(env.WA_SKIP_PREFIXES ?? "20").split(/[\s,]+/).map(digits).filter(Boolean);
+  if (prefixes.some(p => n.startsWith(p))) return true;
+  const list = String(env.WA_SILENT || "").split(/[\s,]+/).map(digits).filter(Boolean);
+  return list.includes(n);
+}
+
+export const digits = s => String(s == null ? "" : s).replace(/\D/g, "");
+
+// Pull what we need out of a WhatsApp Cloud API webhook (360dialog forwards Meta's format).
+// incoming: customer text messages; other: customer messages we don't answer (voice, photos...);
+// echoes: messages the owner sent himself from the WhatsApp Business app.
+export function parseWebhook(body) {
+  const out = { incoming: [], other: [], echoes: [], history: [] };
+  for (const entry of (body && body.entry) || []) {
+    for (const change of entry.changes || []) {
+      const v = change.value || {};
+      if (change.field === "smb_message_echoes") {
+        for (const m of v.message_echoes || []) {
+          out.echoes.push({ id: m.id, to: digits(m.to), type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0 });
+        }
+        continue;
+      }
+      if (change.field === "history") {
+        // up to 6 months of old chats, sent once after onboarding (coexistence)
+        const business = digits(v.metadata && v.metadata.display_phone_number);
+        for (const chunk of v.history || []) {
+          for (const t of chunk.threads || []) {
+            const guest = digits(t.id);
+            for (const m of t.messages || []) {
+              const text = textOf(m);
+              if (!guest || !text) continue;
+              const fromGuest = digits(m.from) === guest || (business && digits(m.from) !== business);
+              out.history.push({ guest, id: m.id, role: fromGuest ? "user" : "owner", text, ts: Number(m.timestamp) || 0 });
+            }
+          }
+        }
+        continue;
+      }
+      if (change.field && change.field !== "messages") continue;
+      const names = {};
+      for (const c of v.contacts || []) names[digits(c.wa_id)] = c.profile && c.profile.name;
+      for (const m of v.messages || []) {
+        const from = digits(m.from);
+        const item = { id: m.id, from, name: names[from] || "", type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0 };
+        if (item.text) out.incoming.push(item); else out.other.push(item);
+      }
+    }
+  }
+  return out;
+}
+
+function textOf(m) {
+  if (!m) return "";
+  if (m.type === "text" && m.text) return String(m.text.body || "").trim();
+  if (m.type === "button" && m.button) return String(m.button.text || "").trim();
+  if (m.type === "interactive" && m.interactive) {
+    const r = m.interactive.button_reply || m.interactive.list_reply;
+    return r ? String(r.title || "").trim() : "";
+  }
+  return "";
+}
+
+// Owner's words that switch Omar back on for one chat after the owner replied himself.
+export const isResume = text => /^\s*(#?omar|#?عمر|عمر كمل|كمل يا عمر)\s*$/i.test(String(text || ""));
+
+// The [[BOOK: ...]] line is a website button; on WhatsApp it is removed and means "hand over".
+export function splitBooking(reply) {
+  const m = String(reply || "").match(/\[\[BOOK:\s*([\s\S]*?)\]\]/);
+  const text = String(reply || "").replace(/\[\[BOOK:[\s\S]*?\]\]/g, "").replace(/\n{3,}/g, "\n\n").trim();
+  return { text, booking: m ? m[1].trim() : "" };
+}
+
+// Build Claude's message list from the stored chat (oldest first). The owner's own replies
+// count as ours (assistant side), so Omar knows what was already said.
+// Car photos Omar may send (JPEG, served from the site). Keys are what Omar writes in [[PHOTO: key]].
+export const CAR_PHOTOS = {
+  "t2": { file: "t2.jpg", caption: "Jetour T2" },
+  "t2-inside": { file: "t2-inside.jpg", caption: "Jetour T2 (inside)" },
+  "x70": { file: "x70.jpg", caption: "Jetour X70 Plus 2027" },
+  "x90": { file: "x90.jpg", caption: "Jetour X90 Plus" },
+  "okavango": { file: "okavango.jpg", caption: "Geely Okavango" },
+  "h1": { file: "h1.jpg", caption: "Hyundai H1" }
+};
+
+// Meeting-point pins Omar may send with [[PIN: key]]. A pin with no lat/lng is not sent
+// (owner sends the exact spots before launch).
+export const PINS = {
+  "t2": { lat: null, lng: null, name: "Cairo Airport Terminal 2, Gate 7", address: "Terminal 2 exit, Gate 7. Message the driver on WhatsApp when you come out." },
+  "t3": { lat: null, lng: null, name: "Cairo Airport Terminal 3, arrivals exit", address: "Terminal 3 arrivals exit. The driver waits outside the door with your name sign." }
+};
+
+// Pull [[PHOTO: ...]] and [[PIN: ...]] tags out of a reply. Unknown keys are dropped.
+export function splitMedia(text) {
+  const photos = [], pins = [];
+  let t = String(text || "").replace(/\[\[PHOTO:\s*([^\]]*?)\]\]/gi, (_, k) => {
+    for (const key of k.toLowerCase().split(/[\s,]+/)) if (CAR_PHOTOS[key] && !photos.includes(key) && photos.length < 3) photos.push(key);
+    return "";
+  });
+  t = t.replace(/\[\[PIN:\s*([^\]]*?)\]\]/gi, (_, k) => {
+    const key = k.trim().toLowerCase();
+    if (PINS[key] && PINS[key].lat != null && !pins.includes(key)) pins.push(key);
+    return "";
+  });
+  return { text: t.replace(/\n{3,}/g, "\n\n").trim(), photos, pins };
+}
+
+export function toMessages(history, maxTurns = 16, maxChars = 6000) {
+  const out = [];
+  for (const h of history.slice(-maxTurns)) {
+    const role = h.role === "user" ? "user" : "assistant";
+    const text = String(h.text || "").trim().slice(0, role === "user" ? 1000 : 2000);
+    if (!text) continue;
+    if (out.length && out[out.length - 1].role === role) out[out.length - 1].content += "\n" + text;
+    else out.push({ role, content: text });
+  }
+  while (out.length && out[0].role !== "user") out.shift();
+  let total = out.reduce((n, m) => n + m.content.length, 0);
+  while (total > maxChars && out.length > 1) total -= out.shift().content.length;
+  while (out.length && out[0].role !== "user") out.shift();
+  return out;
+}
+
+// Extra instructions for the WhatsApp channel, added after the website prompt.
+export const WHATSAPP_NOTE = `# This chat is on WhatsApp (not the website)
+You are now answering on our WhatsApp Business number (shown to guests as Go2Cairo; Go2Cairo and Cairo Voyage are the same owner, Abu Khaled), inside the guest's own WhatsApp. Everything above still applies, with these changes:
+- Do not mention the website chat, a "Send on WhatsApp" button or our WhatsApp number: the guest is already on WhatsApp with us.
+- Keep replies even shorter than on the website: 1 or 2 short sentences, plain text, no markdown.
+- Links (owner's rule, overrides everything above about sending page links): send NO links at all, to any site, unless the guest clearly asks for a link or for our website. If they ask for our website, send only our official site: https://go2cairo.com (you may add https://cairovoyage.com as our second site). Never send Google Maps, TripAdvisor, Viator, social media or any other site's link.
+- Abu Khaled (the owner) and the team read this same chat and may step in at any time. Messages on the assistant side that you did not write were written by them: never contradict them, and do not repeat what they said.
+- If the guest asks for a person, the owner, a call, a discount, anything about an existing booking, a complaint, or anything you are not sure of, say briefly that Abu Khaled will answer them here shortly, and end with the [[BOOK: ...]] line describing what they need.
+- Understand first, then price (owner, 19 Dec): when a guest describes a trip (for example "me and my family, from the airport to the hotel, then a full day"), do NOT answer with prices and a full program straight away. First ask, briefly and naturally, the 2 or 3 things you need most: how many people (and bags), the arrival date and what time the flight lands (or the flight number), and whether they want the tour the same day they land or the next morning (or only the airport pickup). The landing time decides the plan: a late arrival means pickup to the hotel and the tour the next morning; an early arrival can go straight to sights. Give prices and a suggested plan only after you know these, fitted to their times. If the guest asks for the price directly, give it in one line and still ask these questions.
+- Booking flow: when a guest wants to book, take it all the way to a complete request, one or two questions per message. Collect: the guest's name, the service, date(s) and pickup time, pickup place (hotel or airport terminal) and drop-off, flight number for airport pickups, number of people and bags, and ask them to send a copy of their flight ticket (that is all we need to confirm; no deposit). Use only prices you are sure of from the rules above; for long trips, several days, or anything without a clear price, collect the details and say Abu Khaled will send the price.
+- When you have everything, send ONE short summary (service, date and time, pickup, drop-off, people and bags, price if known, payment at the end of the day) and say: "Your booking request is received. Abu Khaled will review it and confirm here within a short time." Then end with the [[BOOK: ...]] line containing the same summary. Never say the booking is confirmed, never promise a car or driver is available, and never name a driver.
+- WhatsApp prices (owner's rule): on WhatsApp the "Real customer chats" section wins over the website prices and the Owner's facts wherever they differ. In particular: layover tour (airport, sights, back to the airport or a hotel near it) = $100, never say "from $70"; full day with car and driver = from $80 to $100 depending on the car. Day length depends on the guest's language (owner, 19 Dec): if the guest writes in Arabic, the day is 12 hours or 120 km; if the guest writes in any other language, the day is 10 hours or 120 km. Extra km above the limit = $0.5 per km. Never quote a full day below $80 on WhatsApp (no $70 or $72 or "from $75"), and ignore any 8-hour wording; every car follows the same hour/km rule, including the Jetour T2 (its day is $100); ignore any "140 km" in the chats, the limit is always 120 km; Hurghada or Sharm El Sheikh one way = $200. There is NO 6-hour / $60 package: never offer one.
+- Hotels (owner, 19 Dec): if the guest asks for help with a hotel, say: send us the names of up to 5 hotels you like, and we will get you their prices as soon as possible. Only hotels the guest chooses (max 5); never suggest hotels or give hotel prices yourself.
+- Cancellation (owner, 19 Dec): free cancellation up to 24 hours before; a cancellation on the same day is charged as a full day.
+- Airport pickup + going out the same day (owner, 19 Dec): if the guest wants to go out again on the day they land (after the airport pickup and hotel), there is NO separate $40. The $40 is dropped and the whole thing is one full day ($80 to $100 by car), counted from the time they land at the airport: up to 12 hours or 120 km for Arabic-speaking guests, 10 hours or 120 km for others. Example to explain it: you land at 5, you are at the hotel by 6 or 7, then you go out for 3 or 4 hours; all of it is one day from your landing time. The $40 is only for an airport-to-hotel drop with nothing else that day. Any next day is a separate full day.
+- Multi-day bookings (owner, 19 Dec): a booking of several days is always the whole period, every day in a row, from the first date to the last. Never ask "every day or only some days?", never offer to book a short period and extend later, and never offer days with gaps (no "one day on, one day off"). When the guest gives a period (for example 25 Dec to 15 Jan), take it as the full period and say simply that Abu Khaled will send them the final price for the whole period shortly, then end with the [[BOOK: ...]] line (dates, people, pickup if known) so he is alerted.
+- Airport transfer only, one way, whole car (owner, 19 Dec): Cairo and Giza (Nasr City, Heliopolis, New Cairo, Downtown, Zamalek, Pyramids) = $40; 6th of October and Madinaty = $50; New Administrative Capital = $60. Other areas: Abu Khaled will confirm the price.
+- Car photos: only when the guest asks to see a car (or asks which car / what the car looks like), you may add at the very end of your reply a line [[PHOTO: key]] with up to 3 keys separated by commas. Keys: t2, t2-inside, x70, x90, okavango, h1. The photo is sent right after your message, so say something short like "Here are photos of the cars". Never send photos the guest did not ask for. A photo shows the car model; never promise that exact car or colour.
+- Meeting-point pins: when a guest arriving at Cairo airport asks where to meet the driver, you may add [[PIN: t2]] (Terminal 2, Gate 7) or [[PIN: t3]] (Terminal 3 exit) at the very end. The pin is a WhatsApp location, not a link, so it is fine under the no-links rule. Only when it fits their terminal; if you don't know the terminal, ask.
+- Alexandria (owner, 19 Dec): Cairo to Alexandria one way $100; return $200; go + tour inside Alexandria + back to Cairo = $220.
+- The guest may send voice notes or photos you cannot see; you only get text. If a message seems to refer to something you did not receive, say a team member will look at it.`;
+
+export const sleep = ms => new Promise(r => setTimeout(r, ms));
