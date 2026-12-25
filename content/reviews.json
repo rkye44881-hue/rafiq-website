@@ -1,6 +1,130 @@
 {
   "reviews": [
     {
+      "video": "cairo-driver-mohammed-guest-thank-you",
+      "name": "",
+      "city": "",
+      "trip": null,
+      "quote": null,
+      "featured": true,
+      "src": "en",
+      "page": "cairo-driver-mohammed-guest-thank-you",
+      "title": {
+        "ar": "ضيوف بيشكروا محمد: «سواق ممتاز، ودّانا كل مكان»",
+        "en": "“An amazing driver. Took us everywhere we wanted”",
+        "fr": "« Un chauffeur formidable, il nous a emmenés partout »",
+        "de": "„Ein toller Fahrer. Er hat uns überallhin gebracht“",
+        "it": "«Un autista fantastico. Ci ha portati ovunque»"
+      },
+      "desc": {
+        "ar": "اتنين من ضيوفنا صوّروا الفيديو ده مع محمد في القاهرة. بيقولوا إنه سواق ممتاز، ودّاهم كل مكان كانوا عاوزينه، وإن التجربة كانت جميلة وبينصحوا بالحجز. في أول الفيديو بيشكروا Go2Cairo، وده الاسم التاني لشركتنا. الكلام بالإنجليزي ومعاه كلام عربي على الشاشة.",
+        "en": "Two of our guests filmed this with Mohammed in Cairo. They call him an amazing driver who took them everywhere they wanted, say they had a great experience and tell others to book. They open with a shout-out to Go2Cairo, our company's other name. In English, with Arabic text on screen.",
+        "fr": "Deux de nos voyageurs ont filmé cette vidéo avec Mohammed, au Caire. Pour eux, c'est un chauffeur formidable qui les a emmenés partout où ils voulaient. Ils ont passé un très bon moment et conseillent de réserver. Au début, ils saluent Go2Cairo, l'autre nom de notre société. En anglais, avec texte arabe à l'écran.",
+        "de": "Zwei unserer Gäste haben dieses Video mit Mohammed in Kairo aufgenommen. Für sie ist er ein toller Fahrer, der sie überallhin gebracht hat. Sie hatten eine schöne Zeit und empfehlen die Buchung. Am Anfang grüßen sie Go2Cairo, den zweiten Namen unserer Firma. Auf Englisch, mit arabischem Text im Bild.",
+        "it": "Due nostri ospiti hanno girato questo video con Mohammed, al Cairo. Per loro è un autista fantastico che li ha portati ovunque volessero. Si sono trovati molto bene e consigliano di prenotare. All'inizio salutano Go2Cairo, l'altro nome della nostra società. In inglese, con testo arabo sullo schermo."
+      },
+      "highlight": {
+        "ar": "سواق ممتاز. ودّانا كل مكان عاوزينه، وكان الأحسن.",
+        "en": "An amazing driver. Took us everywhere we wanted, and he was just the best.",
+        "fr": "Un chauffeur formidable. Il nous a emmenés partout où nous voulions, c'était le meilleur.",
+        "de": "Ein toller Fahrer. Er hat uns überallhin gebracht, wohin wir wollten. Er war einfach der Beste.",
+        "it": "Un autista fantastico. Ci ha portati ovunque volessimo, è stato il migliore."
+      },
+      "seo": {
+        "ar": [
+          "ضيوف بيشكروا محمد، سواق خاص في القاهرة | فيديو",
+          "فيديو حقيقي من ضيوفنا في القاهرة: «سواق ممتاز، ودّانا كل مكان عاوزينه». شوف الفيديو واقرأ الكلام كامل بالعربي والإنجليزي."
+        ],
+        "en": [
+          "Cairo private driver review: “took us everywhere” (video)",
+          "Real guest video from Cairo: Mohammed is “an amazing driver” who “took us everywhere we wanted”. Watch it and read the full transcript."
+        ],
+        "fr": [
+          "Avis chauffeur privé au Caire : « il nous a emmenés partout »",
+          "Vidéo réelle de nos voyageurs au Caire : Mohammed, « un chauffeur formidable » qui les a emmenés partout où ils voulaient. Vidéo et texte complet."
+        ],
+        "de": [
+          "Privatfahrer in Kairo: Gäste-Video über Mohammed",
+          "Echtes Gäste-Video aus Kairo: Mohammed ist „ein toller Fahrer“, der sie überallhin gebracht hat. Video ansehen und das ganze Transkript lesen."
+        ],
+        "it": [
+          "Autista privato al Cairo: video recensione su Mohammed",
+          "Video reale dei nostri ospiti al Cairo: Mohammed è «un autista fantastico» che li ha portati ovunque volessero. Guarda il video e leggi il testo completo."
+        ]
+      },
+      "date": "2026-12-24",
+      "duration": "PT30S",
+      "transcript": {
+        "ar": "تحية كبيرة لـ Go2Cairo. تجربتنا معاه كانت جميلة جدًا، سواق ممتاز. ودّانا كل مكان عاوزينه، وكان الأحسن. شكرًا جدًا يا محمد. تجربتنا كانت جميلة. أنصح بيه أكيد. احجزوا أكيد. شكرًا جدًا. باي.",
+        "en": "Shout out to Go2Cairo for this. We had an amazing experience with him, an amazing driver. Took us everywhere we wanted, and he was just the best. Thank you so much, Mohammed. We had a great experience. I would definitely recommend. Definitely book. Thank you so much. Bye.",
+        "fr": "Un grand merci à Go2Cairo. On a passé un moment formidable avec lui, un chauffeur formidable. Il nous a emmenés partout où nous voulions, c'était le meilleur. Merci beaucoup, Mohammed. On a passé un très bon moment. Je le recommande sans hésiter. Réservez sans hésiter. Merci beaucoup. Au revoir.",
+        "de": "Ein großes Dankeschön an Go2Cairo. Wir hatten eine tolle Zeit mit ihm, ein toller Fahrer. Er hat uns überallhin gebracht, wohin wir wollten, und er war einfach der Beste. Vielen Dank, Mohammed. Es war eine schöne Zeit. Ich kann ihn auf jeden Fall empfehlen. Unbedingt buchen. Vielen Dank. Tschüss.",
+        "it": "Un grande grazie a Go2Cairo. Ci siamo trovati benissimo con lui, un autista fantastico. Ci ha portati ovunque volessimo, è stato il migliore. Grazie mille, Mohammed. Ci siamo trovati molto bene. Lo consiglio di sicuro. Prenotate di sicuro. Grazie mille. Ciao."
+      }
+    },
+    {
+      "video": "come-to-cairo-guest-video-review",
+      "name": "",
+      "city": "",
+      "trip": null,
+      "quote": null,
+      "featured": true,
+      "src": "en",
+      "page": "come-to-cairo-guest-video-review",
+      "title": {
+        "ar": "من جوه العربية: «تعالوا القاهرة وتعالوا لمحمد»",
+        "en": "From the back seat: “Come to Cairo, come see Mohamed”",
+        "fr": "Depuis la voiture : « Venez au Caire, venez voir Mohamed »",
+        "de": "Vom Rücksitz: „Kommt nach Kairo, kommt zu Mohamed“",
+        "it": "Dal sedile dietro: «Venite al Cairo, venite da Mohamed»"
+      },
+      "desc": {
+        "ar": "ضيوفنا صوّروا الفيديو ده من الكنبة اللي ورا في العربية. بيقولوا إن السواق كان ممتاز، وإنهم اتبسطوا بكل أيامهم في القاهرة، وبيقولوا للناس تعالوا. الكلام بالإنجليزي ومعاه كلام عربي على الشاشة.",
+        "en": "Our guests filmed this from the back seat of the car. They say they had a great driver, enjoyed all their stay in Cairo, and tell people to come. In English, with Arabic text on screen.",
+        "fr": "Nos voyageurs ont filmé cette vidéo depuis la banquette arrière. Ils disent qu'ils ont eu un très bon chauffeur, qu'ils ont aimé tout leur séjour au Caire, et invitent les autres à venir. En anglais, avec texte arabe à l'écran.",
+        "de": "Unsere Gäste haben dieses Video vom Rücksitz aus aufgenommen. Sie sagen, sie hatten einen tollen Fahrer, haben ihren ganzen Aufenthalt in Kairo genossen und laden andere ein zu kommen. Auf Englisch, mit arabischem Text im Bild.",
+        "it": "I nostri ospiti hanno girato questo video dal sedile posteriore. Dicono di aver avuto un ottimo autista, di essersi goduti tutto il soggiorno al Cairo e invitano gli altri a venire. In inglese, con testo arabo sullo schermo."
+      },
+      "highlight": {
+        "ar": "سواقنا كان ممتاز، واتبسطنا بكل أيامنا هنا في القاهرة.",
+        "en": "We had a great driver and we enjoyed all our stay here in Cairo.",
+        "fr": "Nous avons eu un très bon chauffeur et nous avons aimé tout notre séjour ici au Caire.",
+        "de": "Wir hatten einen tollen Fahrer und haben unseren ganzen Aufenthalt hier in Kairo genossen.",
+        "it": "Abbiamo avuto un ottimo autista e ci siamo goduti tutto il soggiorno qui al Cairo."
+      },
+      "seo": {
+        "ar": [
+          "«تعالوا القاهرة»: رأي ضيوفنا في سواقهم | فيديو",
+          "فيديو حقيقي من جوه العربية: ضيوفنا بيقولوا إن السواق كان ممتاز وإنهم اتبسطوا بكل أيامهم في القاهرة. شوف الفيديو واقرأ الكلام كامل."
+        ],
+        "en": [
+          "“Come to Cairo”: guest video review of our driver",
+          "Real guest video from the back seat: “We had a great driver and we enjoyed all our stay here in Cairo.” Watch it and read the full transcript."
+        ],
+        "fr": [
+          "« Venez au Caire » : l'avis vidéo de nos voyageurs",
+          "Vidéo réelle depuis la voiture : « un très bon chauffeur », et un séjour au Caire qu'ils ont aimé du début à la fin. Vidéo et texte complet."
+        ],
+        "de": [
+          "„Kommt nach Kairo“: Gäste-Video über unseren Fahrer",
+          "Echtes Gäste-Video vom Rücksitz: ein toller Fahrer und ein Aufenthalt in Kairo, den sie ganz genossen haben. Video und ganzes Transkript."
+        ],
+        "it": [
+          "«Venite al Cairo»: video recensione dei nostri ospiti",
+          "Video reale dal sedile posteriore: un ottimo autista e un soggiorno al Cairo che si sono goduti tutto. Guarda il video e leggi il testo completo."
+        ]
+      },
+      "date": "2026-12-24",
+      "duration": "PT23S",
+      "transcript": {
+        "ar": "تعالوا القاهرة، وتعالوا لمحمد، واقضوا إجازة جميلة. سواقنا كان ممتاز، واتبسطنا بكل أيامنا هنا في القاهرة. شكرًا. شكرًا جدًا. باي.",
+        "en": "Come to Cairo, come see Mohamed, and have a great vacation. We had a great driver and we enjoyed all our stay here in Cairo. Thank you. Thank you so much. Bye.",
+        "fr": "Venez au Caire, venez voir Mohamed, et passez de très bonnes vacances. Nous avons eu un très bon chauffeur et nous avons aimé tout notre séjour ici au Caire. Merci. Merci beaucoup. Au revoir.",
+        "de": "Kommt nach Kairo, kommt zu Mohamed und habt einen tollen Urlaub. Wir hatten einen tollen Fahrer und haben unseren ganzen Aufenthalt hier in Kairo genossen. Danke. Vielen Dank. Tschüss.",
+        "it": "Venite al Cairo, venite da Mohamed e fate una bella vacanza. Abbiamo avuto un ottimo autista e ci siamo goduti tutto il soggiorno qui al Cairo. Grazie. Grazie mille. Ciao."
+      }
+    },
+    {
       "video": "family-trip-egypt-guest-review",
       "name": "",
       "city": "",
