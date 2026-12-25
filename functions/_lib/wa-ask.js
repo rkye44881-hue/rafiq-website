@@ -2,22 +2,33 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { systemPrompt } from "./knowledge.js";
 import { guideExcerpts } from "./guide-search.js";
-import { cairoNow, asksWeather, cairoWeather } from "./live.js";
+import { cairoNow, asksWeather, cairoWeather, asksPounds, usdToEgp } from "./live.js";
 import { WHATSAPP_NOTE } from "./wa.js";
 
 // messages: [{role:"user"|"assistant", content:"text"}], last one from the guest. Returns the raw reply or "".
-export async function askOmar(env, messages, guestName, handed) {
+export async function askOmar(env, messages, guestName, handed, earlier) {
   const lastText = messages[messages.length - 1].content;
   const asked = messages.filter(x => x.role === "user").slice(-2).map(x => x.content).join("\n");
   const found = guideExcerpts(asked, "en");
   let live = "Cairo local date and time now: " + cairoNow() + ".";
   if (asksWeather(lastText)) { const w = await cairoWeather(); live += "\n" + (w || "Live weather is not available right now."); }
+  if (asksPounds(asked)) {
+    const rate = await usdToEgp();
+    live += rate
+      ? "\nToday's exchange rate: 1 US dollar = " + rate + " Egyptian pounds. The guest may pay in Egyptian pounds: confirm it and give the amount in pounds for the price in question (dollars x rate, rounded to the nearest 10 pounds), say it is at today's rate, and that the amount on the day is counted at that day's rate."
+      : "\nToday's exchange rate could not be read. The guest may pay in Egyptian pounds at the day's exchange rate: confirm that, and do not invent a rate or an amount.";
+  }
   if (guestName) live += "\nThe guest's WhatsApp name: " + String(guestName).slice(0, 60) + ".";
   // a request of this guest already went to the owner and he has not answered yet: keep helping meanwhile
   if (handed) live += "\nAlready passed to Abu Khaled for this guest, still waiting for his answer: " + String(handed).slice(0, 600) +
     "\nDo not pass the same thing again and do not keep repeating that he will answer. Keep helping the guest with everything else you can answer yourself (car photos, a suggested program, general questions). " +
     "Never give the price or confirmation he is waiting for. Add a [[BOOK: ...]] line only if the guest now gives new details for that request or needs something new from Abu Khaled.";
   const extra = [{ type: "text", text: "<live_info>\n" + live + "\n</live_info>" }];
+  // an old guest: what he and the owner wrote before Omar was connected
+  if (earlier) extra.push({ type: "text", text: "<earlier_chat>\n" + String(earlier).slice(0, 5200) + "\n</earlier_chat>\n" +
+    "The lines above are this guest's earlier WhatsApp chat with Abu Khaled himself, before you joined; the guest sees it as one continuous chat with you. " +
+    "Carry on from it: do not greet as if new, do not ask again for what was already given. Whatever Abu Khaled already agreed there (price, car, dates, times, hours, places) stands exactly as he wrote it, even where it differs from your usual prices and rules: never quote a different price for that same booking and never reopen it. " +
+    "If the guest asks to change that booking, wants to add something whose price was not agreed, or you are not sure what was agreed, do not decide: say Abu Khaled will confirm and add the [[BOOK: ...]] line with what the guest wants. A clearly new, separate request follows today's prices and rules as usual." });
   if (found) extra.push({ type: "text", text: "<guide_excerpts>\n" + found + "\n</guide_excerpts>" });
   messages[messages.length - 1] = { role: "user", content: [{ type: "text", text: lastText }, ...extra] };
 

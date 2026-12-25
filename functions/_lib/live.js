@@ -35,3 +35,17 @@ export async function cairoWeather() {
   if (!w) return "";
   return `Cairo weather now (live forecast, MET Norway): ${w.temp}°C, sky: ${w.sky.replace(/_/g, " ")}. Next 24 hours: low ${w.low}°C, high ${w.high}°C, expected rain ${w.rain} mm.`;
 }
+
+// Today's US dollar rate in Egyptian pounds (open.er-api.com, free, updated daily, cached 1 hour).
+// Used only when a guest asks about paying in pounds. Returns a number or 0.
+export const asksPounds = text => /(egp|e\.g\.p|pound|livre|pfund|sterlin|lire egiz|جنيه|جنية|بالمصري|مصرى|مصري|exchange rate|سعر الصرف|local currency|monnaie locale)/i.test(text);
+
+export async function usdToEgp() {
+  try {
+    const r = await fetch("https://open.er-api.com/v6/latest/USD", { headers: { accept: "application/json" }, cf: { cacheTtl: 3600, cacheEverything: true } });
+    if (!r.ok) return 0;
+    const j = await r.json();
+    const v = Number(j && j.rates && j.rates.EGP);
+    return v > 10 && v < 500 ? Math.round(v * 100) / 100 : 0;
+  } catch (e) { return 0; }
+}

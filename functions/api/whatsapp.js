@@ -31,7 +31,7 @@ import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS,
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
 const MEDIA_URL = "https://waba-v2.360dialog.io/media";
 const DAY = 86400;
-const KEEP = 40;           // messages kept per chat
+const KEEP = 100;          // messages kept per chat (also used to count today's replies to one guest)
 const WAIT_MS = 6000;      // wait a little so several quick messages get one answer
 
 const ok = () => new Response("ok", { status: 200 });
@@ -44,8 +44,21 @@ export async function onRequestPost({ request, env, waitUntil }) {
   let body;
   try { body = await request.json(); } catch { return ok(); }
   // 360dialog wants a fast 200; the work continues in the background
-  waitUntil(handle(body, env).catch(e => console.log("wa error", e && e.message)));
+  waitUntil(handle(body, env).catch(e => storeTrouble(env, e)));
   return ok();
+}
+
+// The free Cloudflare KV plan allows 1,000 writes a day. When it runs out every put fails and Omar
+// can't remember anything, so he stops. Tell the owner (at most once an hour per running copy).
+let limitTold = 0;
+async function storeTrouble(env, e) {
+  const msg = String((e && e.message) || e);
+  console.log("wa error", msg);
+  if (!/429|limit|quota/i.test(msg) || Date.now() - limitTold < 3600e3) return;
+  limitTold = Date.now();
+  try {
+    await notifyOwner(env, "⚠️ عمر وقف عن الرد دلوقتي: مكان حفظ المحادثات على كلاودفلير وصل للحد اليومي.\nالزباين اللي هيكتبوا محتاجين ردك من موبايل الشغل لحد ما الحد يرجع (الساعة 2 الفجر).");
+  } catch {}
 }
 
 // GET: health check without secrets. With the X-Omar-Secret header and ?export=history|leads,
@@ -113,7 +126,9 @@ async function handle(body, env) {
     let old = [];
     try { old = JSON.parse((await kv.get("hist:" + guest)) || "[]"); } catch {}
     const ids = new Set(old.map(x => x.id));
+    const before = old.length;
     for (const h of items) if (!ids.has(h.id)) old.push({ id: h.id, role: h.role, text: h.text.slice(0, 2000), ts: h.ts });
+    if (old.length === before) continue;                    // nothing new: no write
     old.sort((a, b) => a.ts - b.ts);
     await kv.put("hist:" + guest, JSON.stringify(old.slice(-400)), { expirationTtl: 180 * DAY });
   }
@@ -136,11 +151,13 @@ async function handle(body, env) {
   const latest = {};
   const owners = ownerNumbers(env);
   for (const m of incoming) {
-    if (await kv.get("seen:" + m.id)) continue;            // WhatsApp can deliver the same event twice
-    await kv.put("seen:" + m.id, "1", { expirationTtl: 3 * DAY });
     if (owners.includes(m.from)) {                          // the owner (or a second alert number) asks for the report
       if (!env.D360_API_KEY) continue;
       const testing = await kv.get("test:" + m.from);
+      if (!testing) {                                       // WhatsApp can deliver the same event twice
+        if (await kv.get("seen:" + m.id)) continue;
+        await kv.put("seen:" + m.id, "1", { expirationTtl: 3 * DAY });
+      }
       const answersAlert = m.reply && (await kv.get("ask:" + m.reply));
       if (/^\s*(تقرير|report)\s*$/i.test(m.text)) await send(env, m.from, await buildReport(kv));
       else if (/^\s*(تجربة|تجربه|test)\s*$/i.test(m.text)) {
@@ -152,56 +169,62 @@ async function handle(body, env) {
         await kv.delete("test:" + m.from); await kv.delete("chat:" + m.from); await kv.delete("pause:" + m.from); await kv.delete("handed:" + m.from); await kv.delete("alerted:" + m.from);
         await send(env, m.from, "✅ خرجت من وضع التجربة.");
       } else if (testing && !answersAlert) {
-        await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name });
-        latest[m.from] = { ...m, test: true };
+        if (await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name })) latest[m.from] = { ...m, test: true };
       } else await ownerRelay(m, env);                      // his answer to an alert: Omar passes it to the guest
       continue;
     }
-    await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name });
-    latest[m.from] = m;
+    // a message already in the chat history was delivered twice: skip it (no separate "seen" key, to save writes)
+    if (await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name })) latest[m.from] = m;
   }
-  for (const m of Object.values(latest)) {
-    await kv.put("last:" + m.from, m.id, { expirationTtl: DAY });
-    await maybeReply(m, env);
-  }
+  for (const m of Object.values(latest)) await maybeReply(m, env);
 }
 
 // "handover" pauses were written by an older version; a handover no longer silences Omar.
-async function paused(kv, num) {
+// A pause written by the owner's own reply holds its start time, so a shorter WA_PAUSE_HOURS set later
+// also ends pauses that began under the old, longer setting.
+async function paused(kv, num, env) {
   const p = await kv.get("pause:" + num);
-  return !!p && p !== "handover";
+  if (!p || p === "handover") return false;
+  const since = Number(p);
+  if (since > 1e12 && env) return Date.now() - since < (Number(env.WA_PAUSE_HOURS) || 12) * 3600e3;
+  return true;
 }
 
 async function maybeReply(m, env) {
-  const kv = env.WA_KV;
+  const kv = env.WA_KV, started = Date.now();
   if (env.WA_ENABLED !== "1" || !env.D360_API_KEY || !env.ANTHROPIC_API_KEY) return;
   if (isSilent(m.from, env) && !m.test) return;
   await sleep(WAIT_MS);
-  if ((await kv.get("last:" + m.from)) !== m.id) return;   // a newer message came; that run answers
-  if (await paused(kv, m.from)) return;                    // the owner is handling this chat
-
   const history = await getHistory(kv, m.from);
+  if (lastUserId(history) !== m.id) return;                // a newer message came; that run answers
+  if (await paused(kv, m.from, env)) return;                    // the owner is handling this chat
+
   const messages = toMessages(history);
   if (!messages.length || messages[messages.length - 1].role !== "user") return;
-  if (!(await underCaps(env, m))) return;
+  if (!(await underCaps(env, m, history))) return;
 
   const handed = await kv.get("handed:" + m.from);
-  const reply = await askOmar(env, messages, m.name, handed);
+  const reply = await askOmar(env, messages, m.name, handed, await earlierChat(kv, m.from, history));
   if (!reply) return;
   const split = splitBooking(reply);
   const booking = split.booking;
   const { text, photos, pins } = splitMedia(split.text);
   if (!text) return;
   // last check: the owner may have answered while Claude was thinking
-  if (await paused(kv, m.from)) return;
-  if ((await kv.get("last:" + m.from)) !== m.id) return;
+  if (await paused(kv, m.from, env)) return;
+  if (lastUserId(await getHistory(kv, m.from)) !== m.id) return;
 
   const sent = await send(env, m.from, text);
   if (!sent) return;
   if (!photos.length && /photo|صور/i.test(text)) await noteError(env, "reply mentions photos but has no PHOTO tag: " + reply.slice(-200));
   const base = siteBase(env);
   const extras = [];
-  for (const k of photos) if (await sendPhoto(env, m.from, base, CAR_PHOTOS[k])) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]");
+  for (const k of photos) {
+    // the work after a webhook may run about 30 seconds in all; photos that don't fit are left out and noted
+    if (Date.now() - started > 25000) { await noteError(env, "no time left for photo " + k); break; }
+    await sleep(1200);                                      // WhatsApp limits how fast one number may be written to
+    if (await sendPhoto(env, m.from, base, CAR_PHOTOS[k], started)) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]");
+  }
   for (const k of pins) { const p = PINS[k]; if (await sendMedia(env, m.from, { type: "location", location: { latitude: p.lat, longitude: p.lng, name: p.name, address: p.address } })) extras.push("[sent location: " + p.name + "]"); }
   await addHistory(kv, m.from, { role: "omar", text: [text, ...extras].join("\n"), ts: Math.floor(Date.now() / 1000) });
   if (booking) {
@@ -216,6 +239,19 @@ async function maybeReply(m, env) {
   }
 }
 
+// What this guest and the owner wrote before Omar was connected (from the history sync), so Omar
+// keeps to what was already agreed instead of starting a new deal. Last 30 lines, at most 5,000 characters.
+async function earlierChat(kv, num, history) {
+  let old = [];
+  try { old = JSON.parse((await kv.get("hist:" + num)) || "[]"); } catch {}
+  const first = history.length ? (history[0].ts || 0) : Infinity;
+  const day = ts => new Date(ts * 1000 + 2 * 3600e3).toISOString().slice(0, 10);
+  let lines = old.filter(h => h.text && h.ts < first).slice(-30)
+    .map(h => day(h.ts) + " " + (h.role === "user" ? "Guest" : "Abu Khaled") + ": " + h.text.slice(0, 500));
+  while (lines.length && lines.join("\n").length > 5000) lines.shift();
+  return lines.join("\n");
+}
+
 // Daily ceilings so nobody can burn the API credit: one for all guests together, one per guest.
 // Counted before each Claude call. KV counters are not exact under load; close enough for a ceiling.
 const cairoDay = () => new Date(Date.now() + 2 * 3600e3).toISOString().slice(0, 10);
@@ -224,7 +260,7 @@ async function bump(kv, key) {
   await kv.put(key, String(n), { expirationTtl: 2 * DAY });
   return n;
 }
-async function underCaps(env, m) {
+async function underCaps(env, m, history) {
   const kv = env.WA_KV, day = cairoDay();
   const maxDay = Number(env.WA_MAX_PER_DAY) || 300, maxGuest = Number(env.WA_MAX_PER_GUEST) || 40;
   if ((Number(await kv.get("cnt:day:" + day)) || 0) >= maxDay) {
@@ -234,7 +270,10 @@ async function underCaps(env, m) {
     }
     return false;
   }
-  if (m && (Number(await kv.get("cnt:g:" + day + ":" + m.from)) || 0) >= maxGuest) {
+  // replies to this guest today are counted from the chat history itself (no counter key, to save writes)
+  const dayStart = Math.floor(Date.parse(day + "T00:00:00+02:00") / 1000);
+  const toGuest = (history || []).filter(h => h.role === "omar" && (h.ts || 0) >= dayStart).length;
+  if (m && toGuest >= maxGuest) {
     if (!(await kv.get("pause:" + m.from))) {
       await kv.put("pause:" + m.from, "cap", { expirationTtl: DAY });
       await notifyOwner(env, "⚠️ الزبون ده كتب كتير أوي النهارده وعمر وقف معاه (" + maxGuest + " رد).\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nلو زبون جد رد عليه من موبايل الشغل.", m.from, m.name);
@@ -242,7 +281,6 @@ async function underCaps(env, m) {
     return false;
   }
   await bump(kv, "cnt:day:" + day);
-  if (m) await bump(kv, "cnt:g:" + day + ":" + m.from);
   return true;
 }
 
@@ -343,8 +381,8 @@ async function buildReport(kv) {
   let guests = 0;
   cursor = undefined;
   do {
-    const page = await kv.list({ prefix: "last:", cursor });
-    guests += page.keys.length;
+    const page = await kv.list({ prefix: "chat:", cursor });   // each chat key carries the time of its last message
+    guests += page.keys.filter(k => k.metadata && k.metadata.t * 1000 >= since).length;
     cursor = page.list_complete ? null : page.cursor;
   } while (cursor);
   const used = Number(await kv.get("cnt:day:" + cairoDay())) || 0;
@@ -375,7 +413,7 @@ function siteBase(env) {
 
 // A car photo: uploaded once to WhatsApp (the id is kept in KV for 25 days) and sent by id, so WhatsApp
 // never has to download it from our site; if the upload fails, falls back to the public link.
-async function sendPhoto(env, to, base, photo) {
+async function sendPhoto(env, to, base, photo, started) {
   const kv = env.WA_KV, key = "media:" + photo.file;
   let id = kv ? await kv.get(key) : null;
   if (!id) {
@@ -395,9 +433,15 @@ async function sendPhoto(env, to, base, photo) {
       if (kv) await kv.put(key, id, { expirationTtl: 25 * DAY });
     } catch (e) { await noteError(env, "photo upload " + photo.file + ": " + (e && e.message)); }
   }
-  if (id && await sendMedia(env, to, { type: "image", image: { id, caption: photo.caption } })) return true;
-  if (id && kv) await kv.delete(key);                        // a stale id: forget it and try the link
-  return sendMedia(env, to, { type: "image", image: { link: base + "/media/wa/" + photo.file, caption: photo.caption } });
+  const byLink = { type: "image", image: { link: base + "/media/wa/" + photo.file, caption: photo.caption } };
+  for (let tries = 0; ; tries++) {
+    const st = await sendMedia(env, to, id ? { type: "image", image: { id, caption: photo.caption } } : byLink, true);
+    if (st === 200) return true;
+    if (st === 429 && tries < 2 && Date.now() - (started || Date.now()) < 22000) { await sleep(3000 * (tries + 1)); continue; }   // too fast for this number: wait and try again
+    if (st === 429 || !id) return false;
+    if (kv) await kv.delete(key);                            // a stale id: forget it and try the link once
+    id = null;
+  }
 }
 
 // Last problems, kept one day in KV (key err:<time>) so they can be read without live logs.
@@ -406,14 +450,14 @@ async function noteError(env, text) {
   try { if (env.WA_KV) await env.WA_KV.put("err:" + Date.now(), String(text).slice(0, 500), { expirationTtl: DAY }); } catch {}
 }
 
-async function sendMedia(env, to, payload) {
+async function sendMedia(env, to, payload, wantStatus) {
   const r = await fetch(SEND_URL, {
     method: "POST",
     headers: { "D360-API-KEY": env.D360_API_KEY, "content-type": "application/json" },
     body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", to, ...payload })
   });
   if (!r.ok) await noteError(env, "media send " + r.status + " " + (await r.text()).slice(0, 300));
-  return r.ok;
+  return wantStatus ? (r.ok ? 200 : r.status) : r.ok;
 }
 
 async function getHistory(kv, num) {
@@ -422,8 +466,14 @@ async function getHistory(kv, num) {
 
 async function addHistory(kv, num, item) {
   const h = await getHistory(kv, num);
-  if (item.id && h.some(x => x.id === item.id)) return;
+  if (item.id && h.some(x => x.id === item.id)) return false;
   h.push(item);
   h.sort((a, b) => (a.ts || 0) - (b.ts || 0));
-  await kv.put("chat:" + num, JSON.stringify(h.slice(-KEEP)), { expirationTtl: 30 * DAY });
+  await kv.put("chat:" + num, JSON.stringify(h.slice(-KEEP)), { expirationTtl: 30 * DAY, metadata: { t: Math.floor(Date.now() / 1000) } });
+  return true;
+}
+
+function lastUserId(history) {
+  for (let i = history.length - 1; i >= 0; i--) if (history[i].role === "user") return history[i].id || "";
+  return "";
 }
