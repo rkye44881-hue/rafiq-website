@@ -29,7 +29,7 @@
 // Without WA_KV Omar never answers (he could not see the owner's replies).
 import { askOmar, followUp, relayOwner, claudeError } from "../_lib/wa-ask.js";
 import { newCardKey } from "../_lib/card.js";
-import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
+import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
 const MEDIA_URL = "https://waba-v2.360dialog.io/media";
@@ -308,6 +308,17 @@ async function maybeReply(m, env, origin) {
   let reply = await askOmar(env, messages, m.name, handed, earlier);
   if (!reply && Date.now() - started < 9000) { await sleep(1500); reply = await askOmar(env, messages, m.name, handed, earlier); }   // one quick second try
   if (!reply) { await noteError(env, "no answer for guest ..." + String(m.from).slice(-4) + ": " + claudeError()); return; }   // rescue() tries again in a minute or two
+  const trip = splitTrip(reply);
+  if (trip) {
+    // a guest on a running trip: Omar stays silent and the owner is alerted at once (owner, 25 Dec)
+    if (await paused(kv, m.from, env)) return;
+    await kv.put("retry:" + m.from, "1", { expirationTtl: 3600 });   // rescue() must not ask again for this message
+    if (await kv.get("alerted:trip:" + m.from)) return;              // one alert per guest every 3 minutes
+    await kv.put("alerted:trip:" + m.from, "1", { expirationTtl: 180 });
+    await notifyOwner(env, "🚨 زبون في رحلة شغالة بيكلمك دلوقتي (عمر ما ردش عليه)\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nعايز إيه: " + trip.slice(0, 300) +
+      "\nرسالته: " + String(m.text || "").slice(0, 300) + "\nhttps://wa.me/" + m.from + "\n\nعمر ساكت معاه. رد عليه انت من رقم الشغل.", m.from, m.name);
+    return;
+  }
   const split = splitBooking(reply);
   const booking = split.booking;
   const { text, photos, pins } = splitMedia(split.text);
