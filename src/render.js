@@ -233,6 +233,7 @@ function menuDrawer(lang, c, pre) {
   const mmIcons = ["route", "car", "plane", "user", "list", "chat"];
   /* the menu drawer: liquid-glass background with slowly moving colour, a tile for every special page drawn in that page's own look */
   const MT = {
+    tp: { h: "/trips/", ar: ["رحلة النهارده", "مكان في 20 ثانية بالكرتون"], en: ["Today's Trip", "One place in 20 seconds"], fr: ["Le voyage du jour", "Un lieu en 20 secondes"], de: ["Ausflug des Tages", "Ein Ort in 20 Sekunden"], it: ["Il viaggio di oggi", "Un luogo in 20 secondi"] },
     lo: { h: "/cairo-layover/", ar: ["ترانزيت في القاهرة", "الأهرامات قبل طيارتك"], en: ["Cairo layover", "Pyramids before your flight"], fr: ["Escale au Caire", "Les Pyramides avant le vol"], de: ["Zwischenstopp Kairo", "Pyramiden vor dem Abflug"], it: ["Scalo al Cairo", "Piramidi prima del volo"] },
     rm: { h: "/ramadan-private-driver-cairo/", ar: ["رمضان في القاهرة", "من الفطار للسحور"], en: ["Ramadan in Cairo", "Iftar to suhoor"], fr: ["Ramadan au Caire", "De l'iftar au sohour"], de: ["Ramadan in Kairo", "Vom Iftar bis Suhur"], it: ["Ramadan al Cairo", "Dall'iftar al suhur"] },
     gf: { h: "/family-private-driver-cairo/", ar: ["العائلات الخليجية", "حيّاكم في القاهرة"], en: ["Gulf families", "One car for the family"], fr: ["Familles du Golfe", "Une voiture pour tous"], de: ["Familien vom Golf", "Ein Auto für alle"], it: ["Famiglie del Golfo", "Un'auto per tutti"] },
@@ -247,6 +248,7 @@ function menuDrawer(lang, c, pre) {
     gd: { h: "/guide/", ar: ["دليل الأماكن", "القاهرة ومصر"], en: ["Places guide", "Cairo and Egypt"], fr: ["Guide des lieux", "Le Caire et l'Égypte"], de: ["Ortsführer", "Kairo und Ägypten"], it: ["Guida ai luoghi", "Il Cairo e l'Egitto"] }
   };
   const MT_ART = {
+    tp: '<svg class="mt-trip" viewBox="0 0 120 70"><circle cx="100" cy="14" r="8" fill="#F1D48A"/><path d="M8 62L44 10l36 52z" fill="#C2674A"/><path d="M44 10l36 52H58z" fill="#A9553A"/><g fill="#3A1C12"><circle cx="38" cy="38" r="2"/><circle cx="46" cy="38" r="2"/></g><path d="M38 44q4 4 8 0" fill="none" stroke="#3A1C12" stroke-width="1.6" stroke-linecap="round"/><path d="M0 62h120" stroke="#DCCBB2" stroke-width="3" stroke-dasharray="7 6"/><g transform="translate(84 50)"><path d="M-17,6 v-6 q0,-4 5,-4 l4,-1 q3,-6 9,-6 h6 q5,0 8,6 l4,1 q3,1 3,4 v6z" fill="#fff" stroke="#103F49" stroke-width="1.5"/><circle cx="-9" cy="7" r="3.6" fill="#24343A"/><circle cx="11" cy="7" r="3.6" fill="#24343A"/></g></svg>',
     lo: '<span class="mt-stars"></span><span class="mt-plane">✈</span>',
     rm: '<svg class="mt-moon" viewBox="0 0 40 40"><path d="M22 4a14 14 0 1 0 12 20A16 16 0 1 1 22 4z" fill="#E8C56A"/></svg><svg class="mt-fan" viewBox="0 0 20 52"><path d="M10 0v10" stroke="#E8C56A" stroke-width="1.2"/><path d="M6 12h8l3 6v16l-3 6H6l-3-6V18z" fill="#F0A93B" stroke="#E8C56A" stroke-width="1.4"/><circle cx="10" cy="26" r="4" fill="#FFF3CF" opacity=".8"/><path d="M7 40h6l-3 7z" fill="#E8C56A"/></svg>',
     gf: '<svg class="mt-palm" viewBox="0 0 40 60"><path d="M20 60c1-16 0-30 2-40" stroke="#5B3A22" stroke-width="3" fill="none"/><g class="fr" fill="#2F6B4F"><path d="M22 20c-6-4-14-4-20 2 6-2 12-2 20-2z"/><path d="M22 20c6-5 14-6 18-2-6-1-12 0-18 2z"/><path d="M22 20c-2-8-10-12-16-10 6 2 11 5 16 10z"/><path d="M22 20c2-8 9-13 15-12-6 3-11 7-15 12z"/></g></svg><span class="mt-sadu"></span>',
@@ -260,7 +262,7 @@ function menuDrawer(lang, c, pre) {
     hg: '<span class="mt-cart">☥ ✦ ☥</span>',
     gd: '<svg class="mt-comp" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"/><g class="nd"><path d="M20 6l4 14h-8z" fill="#FF8A65"/><path d="M20 34l-4-14h8z" fill="#fff"/></g></svg>'
   };
-  const MT_ORDER = ["lo", "rm", "gf", "of", "nc", "pg", "pr", "vd", "rv", "ga", "hg", "gd"];
+  const MT_ORDER = ["tp", "lo", "rm", "gf", "of", "nc", "pg", "pr", "vd", "rv", "ga", "hg", "gd"];
   const MT_H = { ar: "صفحات مميزة", en: "Featured pages", fr: "Pages à découvrir", de: "Besondere Seiten", it: "Pagine speciali" }[lang];
   const tiles = '<p class="mm-more-h"><span>✦</span>' + esc(MT_H) + '<span>✦</span></p><div class="mt-grid">' + MT_ORDER.map((k, i) => '<a class="mt mt-' + k + '" href="/' + lang + MT[k].h + '" style="--d:' + i + '"><span class="mt-art" aria-hidden="true">' + MT_ART[k] + '</span><span class="mt-tx"><b>' + esc(MT[k][lang][0]) + '</b><small>' + esc(MT[k][lang][1]) + '</small></span></a>').join("") + '</div>' + menuBlog(lang, c);
   const navM = '<div class="nav-m"><span class="mm-glass" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></span>'
