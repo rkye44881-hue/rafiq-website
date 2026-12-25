@@ -120,10 +120,17 @@ async function handle(body, env) {
   const { incoming, other, echoes, history } = parseWebhook(body);
 
   // 0) old chats from the onboarding history sync: kept for training Omar and as context
-  // One key per webhook (not one per guest): a sync sends hundreds of chats and the free plan has few writes.
-  if (history.length) {
-    const batch = history.map(h => ({ guest: h.guest, id: h.id, role: h.role, text: h.text.slice(0, 2000), ts: h.ts }));
-    await kv.put("hist:b:" + Date.now() + ":" + Math.random().toString(36).slice(2, 8), JSON.stringify(batch), { expirationTtl: 180 * DAY });
+  const byGuest = {};
+  for (const h of history) (byGuest[h.guest] = byGuest[h.guest] || []).push(h);
+  for (const [guest, items] of Object.entries(byGuest)) {
+    let old = [];
+    try { old = JSON.parse((await kv.get("hist:" + guest)) || "[]"); } catch {}
+    const ids = new Set(old.map(x => x.id));
+    const before = old.length;
+    for (const h of items) if (!ids.has(h.id)) old.push({ id: h.id, role: h.role, text: h.text.slice(0, 2000), ts: h.ts });
+    if (old.length === before) continue;                    // nothing new: no write
+    old.sort((a, b) => a.ts - b.ts);
+    await kv.put("hist:" + guest, JSON.stringify(old.slice(-400)), { expirationTtl: 180 * DAY });
   }
 
   // 1) the owner wrote from his phone: remember it and keep Omar quiet in that chat
@@ -192,7 +199,7 @@ async function maybeReply(m, env) {
   if (!(await underCaps(env, m, history))) return;
 
   const handed = await kv.get("handed:" + m.from);
-  const reply = await askOmar(env, messages, m.name, handed);
+  const reply = await askOmar(env, messages, m.name, handed, await earlierChat(kv, m.from, history));
   if (!reply) return;
   const split = splitBooking(reply);
   const booking = split.booking;
@@ -220,6 +227,19 @@ async function maybeReply(m, env) {
     await notifyOwner(env, "🔔 زبون محتاجك (من عمر)\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
   }
+}
+
+// What this guest and the owner wrote before Omar was connected (from the history sync), so Omar
+// keeps to what was already agreed instead of starting a new deal. Last 30 lines, at most 5,000 characters.
+async function earlierChat(kv, num, history) {
+  let old = [];
+  try { old = JSON.parse((await kv.get("hist:" + num)) || "[]"); } catch {}
+  const first = history.length ? (history[0].ts || 0) : Infinity;
+  const day = ts => new Date(ts * 1000 + 2 * 3600e3).toISOString().slice(0, 10);
+  let lines = old.filter(h => h.text && h.ts < first).slice(-30)
+    .map(h => day(h.ts) + " " + (h.role === "user" ? "Guest" : "Abu Khaled") + ": " + h.text.slice(0, 500));
+  while (lines.length && lines.join("\n").length > 5000) lines.shift();
+  return lines.join("\n");
 }
 
 // Daily ceilings so nobody can burn the API credit: one for all guests together, one per guest.
