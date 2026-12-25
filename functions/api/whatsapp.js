@@ -25,7 +25,7 @@
 //                      used for alerts when the owner has not written to the business number in the last 24 h
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
-import { askOmar, relayOwner } from "../_lib/wa-ask.js";
+import { askOmar, followUp, relayOwner } from "../_lib/wa-ask.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
@@ -177,6 +177,56 @@ async function handle(body, env) {
     if (await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name })) latest[m.from] = m;
   }
   for (const m of Object.values(latest)) await maybeReply(m, env);
+  await followUps(env).catch(e => console.log("wa follow-up error", e && e.message));
+}
+
+// One polite follow-up to a guest who got Omar's answer and then went quiet (owner, 25 Dec).
+// There is no timer on Pages, so this runs after incoming webhooks, at most once every 10 minutes.
+// Rules: only once per silence, WA_FOLLOWUP_HOURS (default 3) after Omar's last message, only while WhatsApp
+// still allows a free message (under 23 hours since the guest last wrote), only 9:00 to 21:59 Cairo time,
+// never when the owner wrote last, the chat is paused, or the request is already with the owner.
+let sweptAt = 0;
+async function followUps(env) {
+  const kv = env.WA_KV;
+  if (env.WA_ENABLED !== "1" || env.WA_FOLLOWUP === "0" || !env.D360_API_KEY || !env.ANTHROPIC_API_KEY) return;
+  if (Date.now() - sweptAt < 600e3) return;
+  sweptAt = Date.now();
+  const hour = new Date(Date.now() + 2 * 3600e3).getUTCHours();
+  if (hour < 9 || hour > 21) return;
+  if (await kv.get("sweep")) return;                        // another running copy did it in the last 10 minutes
+  await kv.put("sweep", "1", { expirationTtl: 600 });
+  const now = Math.floor(Date.now() / 1000), wait = (Number(env.WA_FOLLOWUP_HOURS) || 3) * 3600;
+  const due = [];
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: "chat:", cursor });
+    for (const k of page.keys) {
+      const d = k.metadata;
+      if (d && d.r === "omar" && !d.f && d.u && now - d.t >= wait && now - d.u < 23 * 3600) due.push(k.name.slice(5));
+    }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  const owners = ownerNumbers(env);
+  let done = 0;
+  for (const num of due) {
+    if (done >= 2) break;                                   // a few per sweep; the rest go on the next one
+    if (owners.includes(num) || isSilent(num, env)) continue;
+    if (await paused(kv, num, env) || await kv.get("handed:" + num)) continue;
+    const history = await getHistory(kv, num);
+    const last = history[history.length - 1];
+    if (!last || last.role !== "omar" || last.fu) continue;
+    const name = (history.filter(x => x.role === "user" && x.name).pop() || {}).name;
+    if (!(await underCaps(env, { from: num, name }, history))) return;
+    const text = splitMedia(splitBooking(await followUp(env, toMessages(history), name)).text).text;
+    done++;
+    if (!text || /^\s*SKIP\b/i.test(text)) {               // nothing to follow up: remember, so it is not asked again
+      last.fu = 1;
+      await kv.put("chat:" + num, JSON.stringify(history), { expirationTtl: 30 * DAY, metadata: { t: now, r: "omar", u: now, f: 1 } });
+      continue;
+    }
+    if ((await getHistory(kv, num)).length !== history.length) continue;   // the guest or the owner wrote meanwhile
+    if (await send(env, num, text)) await addHistory(kv, num, { role: "omar", text, ts: Math.floor(Date.now() / 1000), fu: 1 });
+  }
 }
 
 // "handover" pauses were written by an older version; a handover no longer silences Omar.
@@ -469,7 +519,11 @@ async function addHistory(kv, num, item) {
   if (item.id && h.some(x => x.id === item.id)) return false;
   h.push(item);
   h.sort((a, b) => (a.ts || 0) - (b.ts || 0));
-  await kv.put("chat:" + num, JSON.stringify(h.slice(-KEEP)), { expirationTtl: 30 * DAY, metadata: { t: Math.floor(Date.now() / 1000) } });
+  // metadata: time of this write, who wrote last, the guest's last message time, and whether a follow-up
+  // already went out since then. The follow-up sweep reads these from the key list without opening chats.
+  const lastUser = h.reduce((n, x) => x.role === "user" ? Math.max(n, x.ts || 0) : n, 0);
+  const meta = { t: Math.floor(Date.now() / 1000), r: h[h.length - 1].role, u: lastUser, f: h.some(x => x.fu && (x.ts || 0) >= lastUser) ? 1 : 0 };
+  await kv.put("chat:" + num, JSON.stringify(h.slice(-KEEP)), { expirationTtl: 30 * DAY, metadata: meta });
   return true;
 }
 
