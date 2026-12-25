@@ -49,7 +49,7 @@ export function parseWebhook(body) {
       for (const c of v.contacts || []) names[digits(c.wa_id)] = c.profile && c.profile.name;
       for (const m of v.messages || []) {
         const from = digits(m.from);
-        const item = { id: m.id, from, name: names[from] || "", type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0 };
+        const item = { id: m.id, from, name: names[from] || "", type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0, reply: (m.context && m.context.id) || "" };
         if (item.text) out.incoming.push(item); else out.other.push(item);
       }
     }
@@ -148,6 +148,7 @@ You are now answering on our WhatsApp Business number (shown to guests as Go2Cai
 - Car photos: only when the guest asks to see a car (or asks which car / what the car looks like), you may add at the very end of your reply a line [[PHOTO: key]] with up to 3 keys separated by commas. Keys: t2, t2-inside, x70, x90, okavango, h1. The photo is sent right after your message, so say something short like "Here are photos of the cars". Never send photos the guest did not ask for. A photo shows the car model; never promise that exact car or colour.
 - Meeting-point pins: when a guest arriving at Cairo airport asks where to meet the driver, you may add [[PIN: t2]] (Terminal 2, Gate 7) or [[PIN: t3]] (Terminal 3 exit) at the very end. The pin is a WhatsApp location, not a link, so it is fine under the no-links rule. Only when it fits their terminal; if you don't know the terminal, ask.
 - Alexandria (owner, 19 Dec): Cairo to Alexandria one way $100; return $200; go + tour inside Alexandria + back to Cairo = $220.
+- Language of the [[BOOK: ...]] line (owner, 25 Dec): on WhatsApp the text inside [[BOOK: ...]] is never shown to the guest; it goes only to Abu Khaled and his family as an alert, and they do not read English. Always write it in simple, everyday Egyptian Arabic (short lines: what the guest wants, dates and times, places, people and bags, price said, and what the guest is waiting for). Keep names, flight numbers and hotel names in Latin letters. Your message to the guest stays in the guest's language.
 - The guest may send voice notes or photos you cannot see; you only get text. If a message seems to refer to something you did not receive, say a team member will look at it.`;
 
 export const sleep = ms => new Promise(r => setTimeout(r, ms));
