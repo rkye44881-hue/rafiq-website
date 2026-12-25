@@ -2,7 +2,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { systemPrompt } from "./knowledge.js";
 import { guideExcerpts } from "./guide-search.js";
-import { cairoNow, asksWeather, cairoWeather } from "./live.js";
+import { cairoNow, asksWeather, cairoWeather, asksPounds, usdToEgp } from "./live.js";
 import { WHATSAPP_NOTE } from "./wa.js";
 
 // messages: [{role:"user"|"assistant", content:"text"}], last one from the guest. Returns the raw reply or "".
@@ -12,6 +12,12 @@ export async function askOmar(env, messages, guestName, handed, earlier) {
   const found = guideExcerpts(asked, "en");
   let live = "Cairo local date and time now: " + cairoNow() + ".";
   if (asksWeather(lastText)) { const w = await cairoWeather(); live += "\n" + (w || "Live weather is not available right now."); }
+  if (asksPounds(asked)) {
+    const rate = await usdToEgp();
+    live += rate
+      ? "\nToday's exchange rate: 1 US dollar = " + rate + " Egyptian pounds. The guest may pay in Egyptian pounds: confirm it and give the amount in pounds for the price in question (dollars x rate, rounded to the nearest 10 pounds), say it is at today's rate, and that the amount on the day is counted at that day's rate."
+      : "\nToday's exchange rate could not be read. The guest may pay in Egyptian pounds at the day's exchange rate: confirm that, and do not invent a rate or an amount.";
+  }
   if (guestName) live += "\nThe guest's WhatsApp name: " + String(guestName).slice(0, 60) + ".";
   // a request of this guest already went to the owner and he has not answered yet: keep helping meanwhile
   if (handed) live += "\nAlready passed to Abu Khaled for this guest, still waiting for his answer: " + String(handed).slice(0, 600) +

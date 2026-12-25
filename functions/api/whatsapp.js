@@ -180,19 +180,24 @@ async function handle(body, env) {
 }
 
 // "handover" pauses were written by an older version; a handover no longer silences Omar.
-async function paused(kv, num) {
+// A pause written by the owner's own reply holds its start time, so a shorter WA_PAUSE_HOURS set later
+// also ends pauses that began under the old, longer setting.
+async function paused(kv, num, env) {
   const p = await kv.get("pause:" + num);
-  return !!p && p !== "handover";
+  if (!p || p === "handover") return false;
+  const since = Number(p);
+  if (since > 1e12 && env) return Date.now() - since < (Number(env.WA_PAUSE_HOURS) || 12) * 3600e3;
+  return true;
 }
 
 async function maybeReply(m, env) {
-  const kv = env.WA_KV;
+  const kv = env.WA_KV, started = Date.now();
   if (env.WA_ENABLED !== "1" || !env.D360_API_KEY || !env.ANTHROPIC_API_KEY) return;
   if (isSilent(m.from, env) && !m.test) return;
   await sleep(WAIT_MS);
   const history = await getHistory(kv, m.from);
   if (lastUserId(history) !== m.id) return;                // a newer message came; that run answers
-  if (await paused(kv, m.from)) return;                    // the owner is handling this chat
+  if (await paused(kv, m.from, env)) return;                    // the owner is handling this chat
 
   const messages = toMessages(history);
   if (!messages.length || messages[messages.length - 1].role !== "user") return;
@@ -206,7 +211,7 @@ async function maybeReply(m, env) {
   const { text, photos, pins } = splitMedia(split.text);
   if (!text) return;
   // last check: the owner may have answered while Claude was thinking
-  if (await paused(kv, m.from)) return;
+  if (await paused(kv, m.from, env)) return;
   if (lastUserId(await getHistory(kv, m.from)) !== m.id) return;
 
   const sent = await send(env, m.from, text);
@@ -214,7 +219,12 @@ async function maybeReply(m, env) {
   if (!photos.length && /photo|صور/i.test(text)) await noteError(env, "reply mentions photos but has no PHOTO tag: " + reply.slice(-200));
   const base = siteBase(env);
   const extras = [];
-  for (const k of photos) if (await sendPhoto(env, m.from, base, CAR_PHOTOS[k])) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]");
+  for (const k of photos) {
+    // the work after a webhook may run about 30 seconds in all; photos that don't fit are left out and noted
+    if (Date.now() - started > 25000) { await noteError(env, "no time left for photo " + k); break; }
+    await sleep(1200);                                      // WhatsApp limits how fast one number may be written to
+    if (await sendPhoto(env, m.from, base, CAR_PHOTOS[k], started)) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]");
+  }
   for (const k of pins) { const p = PINS[k]; if (await sendMedia(env, m.from, { type: "location", location: { latitude: p.lat, longitude: p.lng, name: p.name, address: p.address } })) extras.push("[sent location: " + p.name + "]"); }
   await addHistory(kv, m.from, { role: "omar", text: [text, ...extras].join("\n"), ts: Math.floor(Date.now() / 1000) });
   if (booking) {
@@ -403,7 +413,7 @@ function siteBase(env) {
 
 // A car photo: uploaded once to WhatsApp (the id is kept in KV for 25 days) and sent by id, so WhatsApp
 // never has to download it from our site; if the upload fails, falls back to the public link.
-async function sendPhoto(env, to, base, photo) {
+async function sendPhoto(env, to, base, photo, started) {
   const kv = env.WA_KV, key = "media:" + photo.file;
   let id = kv ? await kv.get(key) : null;
   if (!id) {
@@ -423,9 +433,15 @@ async function sendPhoto(env, to, base, photo) {
       if (kv) await kv.put(key, id, { expirationTtl: 25 * DAY });
     } catch (e) { await noteError(env, "photo upload " + photo.file + ": " + (e && e.message)); }
   }
-  if (id && await sendMedia(env, to, { type: "image", image: { id, caption: photo.caption } })) return true;
-  if (id && kv) await kv.delete(key);                        // a stale id: forget it and try the link
-  return sendMedia(env, to, { type: "image", image: { link: base + "/media/wa/" + photo.file, caption: photo.caption } });
+  const byLink = { type: "image", image: { link: base + "/media/wa/" + photo.file, caption: photo.caption } };
+  for (let tries = 0; ; tries++) {
+    const st = await sendMedia(env, to, id ? { type: "image", image: { id, caption: photo.caption } } : byLink, true);
+    if (st === 200) return true;
+    if (st === 429 && tries < 2 && Date.now() - (started || Date.now()) < 22000) { await sleep(3000 * (tries + 1)); continue; }   // too fast for this number: wait and try again
+    if (st === 429 || !id) return false;
+    if (kv) await kv.delete(key);                            // a stale id: forget it and try the link once
+    id = null;
+  }
 }
 
 // Last problems, kept one day in KV (key err:<time>) so they can be read without live logs.
@@ -434,14 +450,14 @@ async function noteError(env, text) {
   try { if (env.WA_KV) await env.WA_KV.put("err:" + Date.now(), String(text).slice(0, 500), { expirationTtl: DAY }); } catch {}
 }
 
-async function sendMedia(env, to, payload) {
+async function sendMedia(env, to, payload, wantStatus) {
   const r = await fetch(SEND_URL, {
     method: "POST",
     headers: { "D360-API-KEY": env.D360_API_KEY, "content-type": "application/json" },
     body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", to, ...payload })
   });
   if (!r.ok) await noteError(env, "media send " + r.status + " " + (await r.text()).slice(0, 300));
-  return r.ok;
+  return wantStatus ? (r.ok ? 200 : r.status) : r.ok;
 }
 
 async function getHistory(kv, num) {
