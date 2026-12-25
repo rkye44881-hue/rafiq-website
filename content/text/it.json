@@ -200,12 +200,12 @@
     },
     {
       "question": "Offrite trasporti fuori dal Cairo?",
-      "answer": "Il nostro servizio principale copre la Grande Cairo. Puoi chiederci viaggi verso altre città: verificheremo la fattibilità e ti invieremo un preventivo separato.",
+      "answer": "Sì. Lavoriamo ogni giorno al Cairo, a Giza, ad Alessandria e sulla Costa Nord, e ti portiamo porta a porta in qualsiasi città dell'Egitto, come Hurghada, Sharm El Sheikh, Ain Sokhna o Luxor, a un prezzo fisso concordato prima del viaggio.",
       "group": "book"
     },
     {
       "question": "Offrite il ritiro all'aeroporto del Cairo?",
-      "answer": "Sì, offriamo il ritiro privato dall'aeroporto del Cairo al tuo hotel e il trasferimento dall'hotel all'aeroporto.",
+      "answer": "Sì. Ti aspettiamo all'aeroporto del Cairo, in tutti i terminal, e all'aeroporto Sphinx, e ti portiamo al tuo hotel. Facciamo anche il trasferimento dall'hotel all'aeroporto. I prezzi partono da 40 $ per auto. Veniamo anche agli aeroporti di Borg El Arab e di El Alamein.",
       "group": "air"
     },
     {
@@ -220,12 +220,12 @@
     },
     {
       "question": "Offrite l'accoglienza VIP dentro l'aeroporto?",
-      "answer": "Sì, si può richiedere un servizio VIP di accoglienza e assistenza in aeroporto, con un costo a parte indicato alla prenotazione.",
+      "answer": "Sì. Il nostro team ti accoglie dentro l'aeroporto del Cairo e ti aiuta con visto, controllo passaporti e bagagli fino all'auto. Il servizio costa 30 $ a persona, costo del visto non incluso.",
       "group": "air"
     },
     {
       "question": "Quali auto avete?",
-      "answer": "La flotta comprende SUV (Jetour T2, Jetour X70 Plus a 7 posti, Jetour X90 Plus a 7 posti e Geely Okavango a 7 posti) e un van Hyundai H1 per gruppi fino a 7 persone. Consigliamo l'auto giusta in base a passeggeri, bagagli e disponibilità.",
+      "answer": "La flotta comprende SUV (Jetour T2, Jetour X70 Plus, Jetour X90 Plus e Geely Okavango, ciascuno fino a 4 passeggeri con i bagagli) e un van Hyundai H1 per gruppi fino a 7 persone. Consigliamo l'auto giusta in base a passeggeri, bagagli e disponibilità.",
       "group": "cars"
     },
     {
@@ -255,7 +255,7 @@
     },
     {
       "question": "Il prezzo include autista e carburante?",
-      "answer": "Il nostro servizio è un'auto privata con autista. Il preventivo indica cosa è incluso, compreso il carburante ed eventuali costi o servizi extra.",
+      "answer": "Sì. Il prezzo è per tutta l'auto e include autista, carburante e tasse. Biglietti d'ingresso e pasti sono a tuo carico.",
       "group": "pay"
     },
     {
@@ -271,7 +271,7 @@
   ],
   "footer": "Autista privato e tour privati in Egitto.",
   "seo": {
-    "title": "Cairo Voyage | Autista privato al Cairo e Costa Nord",
+    "title": "Autista privato e transfer aeroporto al Cairo | Cairo Voyage",
     "description": "Autista privato al Cairo, Giza, Alessandria e sulla Costa Nord. Transfer aeroportuali, autista a giornata e tour privati. Prezzo fisso, prenota su WhatsApp."
   }
 }

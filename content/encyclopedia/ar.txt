@@ -1,6 +1,6 @@
 SUB|تاريخ • آثار • متاحف • أحياء • عمارة • ثقافة • طعام • أسواق • طبيعة • ترفيه
 FRONT|موسوعة القاهرة والجيزة السياحية
-FRONT|CAIRO &amp; GIZA – THE COMPREHENSIVE TOURISM ENCYCLOPEDIA
+FRONT|CAIRO & GIZA – THE COMPREHENSIVE TOURISM ENCYCLOPEDIA
 FRONT|تاريخ • آثار • متاحف • أحياء • عمارة • ثقافة • طبيعة • أسواق • طعام • ترفيه
 FRONT|مرجع موسوعي موسع للاستخدام السياحي والتعريفي وتخطيط الرحلات
 FRONT|مقدمة ومنهج إعداد الموسوعة

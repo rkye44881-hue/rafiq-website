@@ -6,6 +6,10 @@ service cloud.firestore {
     function signedIn() { return request.auth != null; }
     // An admin is any account with a document in the "admins" collection (added by hand in the console)
     function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
+    // A driver is an account the admin added from the control panel (it has a document in "drivers").
+    // An account somebody created by themselves has none, so it can read and write nothing.
+    function isDriver() { return signedIn() && exists(/databases/$(database)/documents/drivers/$(request.auth.uid)); }
+    function myCar() { return get(/databases/$(database)/documents/drivers/$(request.auth.uid)).data.carId; }
     function onlyChanges(fields) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(fields); }
 
     match /admins/{uid} {
@@ -23,17 +27,17 @@ service cloud.firestore {
 
     // A driver may only write the odometer reading of the car given to them
     match /cars/{id} {
-      allow read: if signedIn();
+      allow read: if isAdmin() || (isDriver() && myCar() == id);
       allow write: if isAdmin();
-      allow update: if signedIn()
-        && get(/databases/$(database)/documents/drivers/$(request.auth.uid)).data.carId == id
+      allow update: if isDriver()
+        && myCar() == id
         && onlyChanges(['odometer', 'odometerAt', 'odometerBy']);
     }
 
     // One document per shift: odometer at the start, start and end time
     match /shifts/{id} {
       allow read: if isAdmin() || (signedIn() && resource.data.driverId == request.auth.uid);
-      allow create: if signedIn() && request.resource.data.driverId == request.auth.uid;
+      allow create: if isDriver() && request.resource.data.driverId == request.auth.uid;
       allow update: if isAdmin() || (signedIn() && resource.data.driverId == request.auth.uid && onlyChanges(['endAt', 'endKm']));
       allow delete: if isAdmin();
     }
@@ -41,7 +45,7 @@ service cloud.firestore {
     // Kilometres per driver per day, named <driverId>_<date>
     match /kmDaily/{id} {
       allow read: if isAdmin();
-      allow create, update: if signedIn() && id.matches(request.auth.uid + '_.*')
+      allow create, update: if isDriver() && id.matches(request.auth.uid + '_.*')
         && request.resource.data.driverId == request.auth.uid;
       allow delete: if isAdmin();
     }
@@ -63,20 +67,20 @@ service cloud.firestore {
     // Expenses sent by drivers (fuel, toll, …); the receipt photo is in expensePhotos under the same id
     match /expenses/{id} {
       allow read: if isAdmin() || (signedIn() && resource.data.driverId == request.auth.uid);
-      allow create: if signedIn() && request.resource.data.driverId == request.auth.uid;
+      allow create: if isDriver() && request.resource.data.driverId == request.auth.uid;
       allow update, delete: if isAdmin();
     }
 
     match /expensePhotos/{id} {
       allow read: if isAdmin() || (signedIn() && resource.data.driverId == request.auth.uid);
-      allow create: if signedIn() && request.resource.data.driverId == request.auth.uid;
+      allow create: if isDriver() && request.resource.data.driverId == request.auth.uid;
       allow update, delete: if isAdmin();
     }
 
     // Route history: one document per driver per day, named <driverId>_<date>
     match /tracks/{id} {
       allow read: if isAdmin();
-      allow create, update: if signedIn() && id.matches(request.auth.uid + '_.*')
+      allow create, update: if isDriver() && id.matches(request.auth.uid + '_.*')
         && request.resource.data.driverId == request.auth.uid;
       allow delete: if isAdmin();
     }

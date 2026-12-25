@@ -788,11 +788,11 @@
         "it": "Geely Okavango e Jetour X90 Plus al Grande Museo Egizio"
       },
       "desc": {
-        "ar": "جيلي أوكافانجو السوداء، وجيتور X90 Plus قدام المتحف المصري الكبير من قدام ومن ورا. عربيات 7 ركاب للعيلات والمجموعات مع سواق خاص.",
-        "en": "Our black Geely Okavango, and our Jetour X90 Plus in front of the Grand Egyptian Museum, seen from the front and the back. 7-seat cars for families and groups with a private driver.",
-        "fr": "Notre Geely Okavango noire et notre Jetour X90 Plus devant le Grand Musée égyptien, de face et de dos. Des voitures 7 places pour familles et groupes avec chauffeur privé.",
-        "de": "Unser schwarzer Geely Okavango und unser Jetour X90 Plus vor dem Großen Ägyptischen Museum, von vorne und hinten. 7-Sitzer für Familien und Gruppen mit Privatfahrer.",
-        "it": "La nostra Geely Okavango nera e la nostra Jetour X90 Plus davanti al Grande Museo Egizio, davanti e dietro. Auto a 7 posti per famiglie e gruppi con autista privato."
+        "ar": "جيلي أوكافانجو السوداء، وجيتور X90 Plus قدام المتحف المصري الكبير من قدام ومن ورا. عربيات مريحة لحد 4 ركاب مع شنطهم، مع سواق خاص.",
+        "en": "Our black Geely Okavango, and our Jetour X90 Plus in front of the Grand Egyptian Museum, seen from the front and the back. Comfortable cars for up to 4 passengers and their bags, with a private driver.",
+        "fr": "Notre Geely Okavango noire et notre Jetour X90 Plus devant le Grand Musée égyptien, de face et de dos. Des voitures confortables jusqu'à 4 passagers avec bagages, avec chauffeur privé.",
+        "de": "Unser schwarzer Geely Okavango und unser Jetour X90 Plus vor dem Großen Ägyptischen Museum, von vorne und hinten. Bequeme Autos für bis zu 4 Personen mit Gepäck, mit Privatfahrer.",
+        "it": "La nostra Geely Okavango nera e la nostra Jetour X90 Plus davanti al Grande Museo Egizio, davanti e dietro. Auto comode fino a 4 passeggeri con i bagagli, con autista privato."
       }
     },
     {
@@ -1481,6 +1481,54 @@
         "de": "Jetour X90 Plus, Heckansicht",
         "it": "Jetour X90 Plus, vista posteriore"
       }
+    },
+    {
+      "slug": "jetour-x90-plus-2026-front-side",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور X90 Plus موديل 2026 من عربياتنا، زاوية أمامية",
+        "en": "Our Jetour X90 Plus, 2026 model, front three-quarter view",
+        "fr": "Notre Jetour X90 Plus, modèle 2026, vue avant trois quarts",
+        "de": "Unser Jetour X90 Plus, Modell 2026, Frontansicht schräg",
+        "it": "La nostra Jetour X90 Plus, modello 2026, vista anteriore tre quarti"
+      },
+      "full": "/media/library/jetour-x90-plus-2026-front-side-full.webp"
+    },
+    {
+      "slug": "jetour-x90-plus-2026-green-side",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور X90 Plus موديل 2026 بلونها الأخضر الغامق وقت المغرب في القاهرة",
+        "en": "Jetour X90 Plus 2026 in dark green at dusk in Cairo",
+        "fr": "Jetour X90 Plus 2026 vert foncé au crépuscule au Caire",
+        "de": "Jetour X90 Plus 2026 in Dunkelgrün in der Abenddämmerung in Kairo",
+        "it": "Jetour X90 Plus 2026 verde scuro al tramonto al Cairo"
+      },
+      "full": "/media/library/jetour-x90-plus-2026-green-side-full.webp"
+    },
+    {
+      "slug": "jetour-x90-plus-2026-front",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور X90 Plus موديل 2026 من الأمام",
+        "en": "Jetour X90 Plus 2026, front view",
+        "fr": "Jetour X90 Plus 2026, vue de face",
+        "de": "Jetour X90 Plus 2026, Frontansicht",
+        "it": "Jetour X90 Plus 2026, vista frontale"
+      },
+      "full": "/media/library/jetour-x90-plus-2026-front-full.webp"
+    },
+    {
+      "slug": "jetour-x90-plus-2026-rear",
+      "category": "cars",
+      "caption": {
+        "ar": "جيتور X90 Plus موديل 2026 من الخلف",
+        "en": "Jetour X90 Plus 2026, rear three-quarter view",
+        "fr": "Jetour X90 Plus 2026, vue arrière trois quarts",
+        "de": "Jetour X90 Plus 2026, Heckansicht schräg",
+        "it": "Jetour X90 Plus 2026, vista posteriore tre quarti"
+      },
+      "full": "/media/library/jetour-x90-plus-2026-rear-full.webp"
     },
     {
       "slug": "place-hanging-church",

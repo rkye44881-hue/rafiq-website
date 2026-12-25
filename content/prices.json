@@ -19,7 +19,7 @@
       ],
       [
         "Jetour X70 Plus",
-        "70$"
+        "80$"
       ],
       [
         "Jetour X90 Plus",
@@ -59,13 +59,13 @@
     "notes": [
       "الساعة الزيادة والكيلومتر الزيادة: بالاتفاق المسبق.",
       "الشيخ زايد وأكتوبر: زيادة 10$ على المطار والسواق باليوم.",
-      "المطار: مطار القاهرة (CAI) ومطار السفنكس (SPX) يشملهم السعر. باقي المطارات: اطلب السعر.",
+      "المطار: مطار القاهرة (CAI) ومطار سفنكس (SPX) يشملهم السعر. باقي المطارات: اطلب السعر.",
       "الأسعار لكل القاهرة."
     ],
     "cta": "احجز على واتساب",
     "offer_link": "شوف العروض",
-    "seo_title": "أسعار سواق خاص وتوصيل المطار | رحلة القاهرة",
-    "seo_desc": "أسعار واضحة للسواق الخاص بالساعات ولتوصيل المطار في القاهرة، شاملة السائق والبنزين والضريبة."
+    "seo_title": "أسعار السائق الخاص وتوصيل مطار القاهرة (من 40$)",
+    "seo_desc": "أسعار ثابتة للعربية كلها في القاهرة: توصيل المطار من 40$، ويوم كامل مع سائق خاص من 80$. شاملة السائق والبنزين والضريبة، ومن غير مقدم."
   },
   "en": {
     "title": "Private driver and airport transfer prices",
@@ -87,7 +87,7 @@
       ],
       [
         "Jetour X70 Plus",
-        "$70"
+        "$80"
       ],
       [
         "Jetour X90 Plus",
@@ -132,8 +132,8 @@
     ],
     "cta": "Book on WhatsApp",
     "offer_link": "See the offers",
-    "seo_title": "Private driver and airport transfer prices | Cairo Voyage",
-    "seo_desc": "Clear prices for a private driver by the hour and for Cairo airport transfers, driver, fuel and taxes included."
+    "seo_title": "Cairo Private Driver & Airport Transfer Prices (from $40)",
+    "seo_desc": "Fixed prices per car in Cairo: airport transfer from $40, full day with a private driver from $80. Driver, fuel and taxes included. No deposit."
   },
   "fr": {
     "title": "Tarifs chauffeur privé et transfert aéroport",
@@ -155,7 +155,7 @@
       ],
       [
         "Jetour X70 Plus",
-        "70 $"
+        "80 $"
       ],
       [
         "Jetour X90 Plus",
@@ -200,8 +200,8 @@
     ],
     "cta": "Réserver sur WhatsApp",
     "offer_link": "Voir les offres",
-    "seo_title": "Tarifs chauffeur privé et transfert aéroport | Cairo Voyage",
-    "seo_desc": "Tarifs clairs pour un chauffeur privé à l'heure et pour les transferts aéroport au Caire, chauffeur, carburant et taxes inclus."
+    "seo_title": "Tarifs chauffeur privé et transfert aéroport au Caire (dès 40 $)",
+    "seo_desc": "Prix fixes par voiture au Caire : transfert aéroport dès 40 $, journée avec chauffeur privé dès 80 $. Chauffeur, carburant et taxes inclus. Sans acompte."
   },
   "de": {
     "title": "Preise Privatfahrer und Flughafentransfer",
@@ -223,7 +223,7 @@
       ],
       [
         "Jetour X70 Plus",
-        "70 $"
+        "80 $"
       ],
       [
         "Jetour X90 Plus",
@@ -268,8 +268,8 @@
     ],
     "cta": "Per WhatsApp buchen",
     "offer_link": "Angebote ansehen",
-    "seo_title": "Preise Privatfahrer und Flughafentransfer | Cairo Voyage",
-    "seo_desc": "Klare Preise für Privatfahrer stundenweise und für Flughafentransfers in Kairo, inklusive Fahrer, Kraftstoff und Steuern."
+    "seo_title": "Preise: Privatfahrer & Flughafentransfer in Kairo (ab 40 $)",
+    "seo_desc": "Festpreise pro Auto in Kairo: Flughafentransfer ab 40 $, ganzer Tag mit Privatfahrer ab 80 $. Fahrer, Kraftstoff und Steuern inklusive. Keine Anzahlung."
   },
   "it": {
     "title": "Prezzi autista privato e transfer aeroporto",
@@ -291,7 +291,7 @@
       ],
       [
         "Jetour X70 Plus",
-        "70 $"
+        "80 $"
       ],
       [
         "Jetour X90 Plus",
@@ -336,8 +336,8 @@
     ],
     "cta": "Prenota su WhatsApp",
     "offer_link": "Vedi le offerte",
-    "seo_title": "Prezzi autista privato e transfer aeroporto | Cairo Voyage",
-    "seo_desc": "Prezzi chiari per autista privato a ore e per transfer aeroporto al Cairo, autista, carburante e tasse inclusi."
+    "seo_title": "Prezzi autista privato e transfer aeroporto al Cairo (da 40 $)",
+    "seo_desc": "Prezzi fissi per auto al Cairo: transfer aeroporto da 40 $, giornata intera con autista privato da 80 $. Autista, carburante e tasse inclusi. Senza acconto."
   },
   "intercity": [
     {

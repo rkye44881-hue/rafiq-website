@@ -1,13 +1,13 @@
 {
   "ar": {
     "seo_title": "ترانزيت في القاهرة: جولة خاصة من المطار للأهرامات والمتحف الكبير | رحلة القاهرة",
-    "seo_desc": "عندك ترانزيت في القاهرة من 6 ساعات أو أكثر؟ سائق خاص ينتظرك في صالة الوصول، يأخذك للأهرامات أو المتحف المصري الكبير أو خان الخليلي، ويعيدك للمطار في موعدك. حقائبك معك في السيارة، والدفع آخر اليوم. يبدأ من 70$ للسيارة.",
+    "seo_desc": "عندك ترانزيت في القاهرة من 6 ساعات أو أكثر؟ سائق خاص ينتظرك في صالة الوصول، يأخذك للأهرامات أو المتحف المصري الكبير أو خان الخليلي، ويعيدك للمطار في موعدك. حقائبك معك في السيارة، والدفع آخر اليوم. يبدأ من 80$ للسيارة.",
     "kicker": "ترانزيت في القاهرة",
     "h1a": "عندك ترانزيت في القاهرة؟",
     "h1b": "حوّل ساعات الانتظار لأجمل يوم في رحلتك",
     "sub": "سائق خاص ينتظرك في صالة الوصول، يأخذك للأهرامات أو المتحف الكبير أو خان الخليلي، ويعيدك للمطار قبل طائرتك بوقت كافٍ.",
     "cta": "أرسل مواعيد رحلتك على واتساب",
-    "from": "يبدأ من 70$ للسيارة · حتى 10 ساعات",
+    "from": "يبدأ من 80$ للسيارة · حتى 10 ساعات",
     "board": [
       "الوجهة",
       "الموعد",
@@ -137,7 +137,7 @@
       ]
     ],
     "priceT": "السعر واضح من البداية",
-    "priceB": "من 70$ للسيارة كلها، وليس للفرد",
+    "priceB": "من 80$ للسيارة كلها، وليس للفرد",
     "priceS": "حتى 10 ساعات، شامل السائق والبنزين والمياه. تذاكر المزارات والطعام على حسابك. الساعات الإضافية بالاتفاق.",
     "visaT": "قبل أن تهبط الطائرة",
     "visa": [
@@ -195,14 +195,14 @@
     "vidName": "يوم ترانزيت في القاهرة مع رحلة القاهرة"
   },
   "en": {
-    "seo_title": "Cairo Layover Tour: Private Driver from Cairo Airport to the Pyramids & GEM | Cairo Voyage",
-    "seo_desc": "Layover in Cairo of 6 hours or more? A private driver meets you at arrivals, takes you to the Pyramids, the Grand Egyptian Museum or Khan el-Khalili, and gets you back to the airport on time. Luggage stays in the car, pay at the end of the day. From $70 per car.",
+    "seo_title": "Cairo Layover Tour: Airport to the Pyramids & GEM by Private Car | Cairo Voyage",
+    "seo_desc": "Layover in Cairo of 6 hours or more? A private driver meets you at arrivals, takes you to the Pyramids, the Grand Egyptian Museum or Khan el-Khalili, and gets you back to the airport on time. Luggage stays in the car, pay at the end of the day. From $80 per car.",
     "kicker": "Cairo layover",
     "h1a": "Layover in Cairo?",
     "h1b": "Turn the wait into the best day of your trip",
     "sub": "A private driver meets you at arrivals, takes you to the Pyramids, the Grand Egyptian Museum or Khan el-Khalili, and brings you back to the airport with time to spare.",
     "cta": "Send your flight times on WhatsApp",
-    "from": "From $70 per car · up to 10 hours",
+    "from": "From $80 per car · up to 10 hours",
     "board": [
       "Destination",
       "Time",
@@ -332,7 +332,7 @@
       ]
     ],
     "priceT": "Clear price from the start",
-    "priceB": "From $70 for the whole car, not per person",
+    "priceB": "From $80 for the whole car, not per person",
     "priceS": "Up to 10 hours, with driver, fuel and water. Entry tickets and meals are paid by you. Extra hours by agreement.",
     "visaT": "Before you land",
     "visa": [
@@ -390,14 +390,14 @@
     "vidName": "A Cairo layover day with Cairo Voyage"
   },
   "fr": {
-    "seo_title": "Escale au Caire : visite privée depuis l'aéroport aux Pyramides et au GEM | Cairo Voyage",
-    "seo_desc": "Une escale au Caire de 6 heures ou plus ? Un chauffeur privé vous attend à l'arrivée, vous emmène aux Pyramides, au Grand Musée égyptien ou à Khan el-Khalili, et vous ramène à l'aéroport à l'heure. Bagages dans la voiture, paiement en fin de journée. Dès 70 $ par voiture.",
+    "seo_title": "Escale au Caire : de l'aéroport aux Pyramides et au GEM en privé | Cairo Voyage",
+    "seo_desc": "Une escale au Caire de 6 heures ou plus ? Un chauffeur privé vous attend à l'arrivée, vous emmène aux Pyramides, au Grand Musée égyptien ou à Khan el-Khalili, et vous ramène à l'aéroport à l'heure. Bagages dans la voiture, paiement en fin de journée. Dès 80 $ par voiture.",
     "kicker": "Escale au Caire",
     "h1a": "Une escale au Caire ?",
     "h1b": "Faites de l'attente la plus belle journée du voyage",
     "sub": "Un chauffeur privé vous attend à l'arrivée, vous emmène aux Pyramides, au Grand Musée égyptien ou à Khan el-Khalili, et vous ramène à l'aéroport avec de la marge.",
     "cta": "Envoyez vos horaires sur WhatsApp",
-    "from": "Dès 70 $ par voiture · jusqu'à 10 heures",
+    "from": "Dès 80 $ par voiture · jusqu'à 10 heures",
     "board": [
       "Destination",
       "Heure",
@@ -527,7 +527,7 @@
       ]
     ],
     "priceT": "Un prix clair dès le départ",
-    "priceB": "Dès 70 $ pour toute la voiture, pas par personne",
+    "priceB": "Dès 80 $ pour toute la voiture, pas par personne",
     "priceS": "Jusqu'à 10 heures, chauffeur, carburant et eau compris. Billets et repas à votre charge. Heures supplémentaires sur accord.",
     "visaT": "Avant d'atterrir",
     "visa": [
@@ -585,14 +585,14 @@
     "vidName": "Une journée d'escale au Caire avec Cairo Voyage"
   },
   "de": {
-    "seo_title": "Zwischenstopp in Kairo: Privatfahrer vom Flughafen zu den Pyramiden & GEM | Cairo Voyage",
-    "seo_desc": "Zwischenstopp in Kairo von 6 Stunden oder mehr? Ein Privatfahrer holt Sie in der Ankunftshalle ab, fährt Sie zu den Pyramiden, ins Große Ägyptische Museum oder zum Khan el-Khalili und bringt Sie pünktlich zurück. Gepäck bleibt im Auto, Bezahlung am Ende des Tages. Ab 70 $ pro Auto.",
+    "seo_title": "Zwischenstopp in Kairo: Privatfahrer zu den Pyramiden & GEM | Cairo Voyage",
+    "seo_desc": "Zwischenstopp in Kairo von 6 Stunden oder mehr? Ein Privatfahrer holt Sie in der Ankunftshalle ab, fährt Sie zu den Pyramiden, ins Große Ägyptische Museum oder zum Khan el-Khalili und bringt Sie pünktlich zurück. Gepäck bleibt im Auto, Bezahlung am Ende des Tages. Ab 80 $ pro Auto.",
     "kicker": "Zwischenstopp in Kairo",
     "h1a": "Zwischenstopp in Kairo?",
     "h1b": "Machen Sie die Wartezeit zum schönsten Tag der Reise",
     "sub": "Ein Privatfahrer erwartet Sie in der Ankunftshalle, fährt Sie zu den Pyramiden, ins Große Ägyptische Museum oder zum Khan el-Khalili und bringt Sie mit genug Zeit zurück zum Flughafen.",
     "cta": "Flugzeiten per WhatsApp senden",
-    "from": "Ab 70 $ pro Auto · bis zu 10 Stunden",
+    "from": "Ab 80 $ pro Auto · bis zu 10 Stunden",
     "board": [
       "Ziel",
       "Zeit",
@@ -722,7 +722,7 @@
       ]
     ],
     "priceT": "Klarer Preis von Anfang an",
-    "priceB": "Ab 70 $ für das ganze Auto, nicht pro Person",
+    "priceB": "Ab 80 $ für das ganze Auto, nicht pro Person",
     "priceS": "Bis zu 10 Stunden, inklusive Fahrer, Kraftstoff und Wasser. Eintritt und Essen zahlen Sie selbst. Extrastunden nach Absprache.",
     "visaT": "Vor der Landung",
     "visa": [
@@ -780,14 +780,14 @@
     "vidName": "Ein Zwischenstopp-Tag in Kairo mit Cairo Voyage"
   },
   "it": {
-    "seo_title": "Scalo al Cairo: tour privato dall'aeroporto alle Piramidi e al GEM | Cairo Voyage",
-    "seo_desc": "Uno scalo al Cairo di 6 ore o più? Un autista privato ti aspetta agli arrivi, ti porta alle Piramidi, al Grande Museo Egizio o al Khan el-Khalili e ti riporta in aeroporto in orario. Bagagli in auto, paghi a fine giornata. Da 70 $ ad auto.",
+    "seo_title": "Scalo al Cairo: tour privato dall'aeroporto a Piramidi e GEM | Cairo Voyage",
+    "seo_desc": "Uno scalo al Cairo di 6 ore o più? Un autista privato ti aspetta agli arrivi, ti porta alle Piramidi, al Grande Museo Egizio o al Khan el-Khalili e ti riporta in aeroporto in orario. Bagagli in auto, paghi a fine giornata. Da 80 $ ad auto.",
     "kicker": "Scalo al Cairo",
     "h1a": "Uno scalo al Cairo?",
     "h1b": "Trasforma l'attesa nel giorno più bello del viaggio",
     "sub": "Un autista privato ti aspetta agli arrivi, ti porta alle Piramidi, al Grande Museo Egizio o al Khan el-Khalili e ti riporta in aeroporto con tutto il tempo necessario.",
     "cta": "Invia gli orari dei voli su WhatsApp",
-    "from": "Da 70 $ ad auto · fino a 10 ore",
+    "from": "Da 80 $ ad auto · fino a 10 ore",
     "board": [
       "Destinazione",
       "Orario",
@@ -917,7 +917,7 @@
       ]
     ],
     "priceT": "Prezzo chiaro fin dall'inizio",
-    "priceB": "Da 70 $ per tutta l'auto, non a persona",
+    "priceB": "Da 80 $ per tutta l'auto, non a persona",
     "priceS": "Fino a 10 ore, con autista, carburante e acqua. Biglietti e pasti a tuo carico. Ore extra su accordo.",
     "visaT": "Prima di atterrare",
     "visa": [

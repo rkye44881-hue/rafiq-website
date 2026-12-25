@@ -7,7 +7,7 @@ const { esc, waLink } = require("./shared.js");
 const { founderCard } = require("./founder-card.js");
 const T = require("./layover-text.json");
 const LANGS = ["ar", "en", "fr", "de", "it"];
-const P = [[540, 66], [462, 116], [392, 246], [362, 156], [300, 214], [156, 150], [80, 272]];
+const P = [[540, 66], [462, 116], [414, 258], [362, 156], [300, 214], [156, 150], [80, 272]];
 const PLANE = '<path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/>';
 const SKYLINE = require("./skyline.js").skyline("nile");
 
@@ -17,7 +17,7 @@ function tpick(id, hour, ar) {
   const two = n => ("0" + n).slice(-2);
   const hs = Array.from({ length: 24 }, (_, h) => '<option value="' + two(h) + '"' + (h === hour ? ' selected' : '') + '>' + dg(two(h)) + '</option>').join("");
   const ms = Array.from({ length: 12 }, (_, k) => '<option value="' + two(k * 5) + '"' + (k === 0 ? ' selected' : '') + '>' + dg(two(k * 5)) + '</option>').join("");
-  return '<span class="lo-tp" dir="ltr"><select class="lo-th" aria-label="hour">' + hs + '</select><b>:</b><select class="lo-tm2" aria-label="minutes">' + ms + '</select><input type="hidden" id="' + id + '" value="' + two(hour) + ':00"></span>';
+  return '<span class="lo-tp" dir="ltr"><select class="lo-th" aria-label="' + (ar ? "الساعة" : "hour") + '">' + hs + '</select><b>:</b><select class="lo-tm2" aria-label="' + (ar ? "الدقائق" : "minutes") + '">' + ms + '</select><input type="hidden" id="' + id + '" value="' + two(hour) + ':00"></span>';
 }
 
 function renderLayover(lang, c, analytics) {
@@ -31,7 +31,7 @@ function renderLayover(lang, c, analytics) {
   const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: L.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
   const svcLd = { "@context": "https://schema.org", "@type": "Service", name: L.seo_title.split("|")[0].trim(), description: L.seo_desc, serviceType: "Cairo layover private driver tour", areaServed: { "@type": "City", name: "Cairo" },
     provider: { "@type": "LocalBusiness", name: set.brand_latin, url: base + "/", telephone: "+" + String(set.whatsapp).replace(/\D/g, "") },
-    offers: { "@type": "Offer", price: "70", priceCurrency: "USD", url, description: L.from } };
+    offers: { "@type": "Offer", price: "80", priceCurrency: "USD", url, description: L.from } };
   const vl = ar ? "ar" : "en", vsrc = "/media/layover/layover-reel-" + vl + ".mp4", vpost = "/media/layover/layover-reel-" + vl + "-poster.webp";
   const vidLd = { "@context": "https://schema.org", "@type": "VideoObject", name: L.vidName, description: L.vidS, thumbnailUrl: [base + vpost], uploadDate: "2026-12-13", duration: "PT29S", contentUrl: base + vsrc, inLanguage: vl };
   const ld = o => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, "\\u003c") + '</script>';
@@ -46,7 +46,7 @@ function renderLayover(lang, c, analytics) {
   const hero = '<section class="lo-hero"><div class="lo-clouds" aria-hidden="true"><i></i><i></i><i></i></div>'
     + '<svg class="lo-flight" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true"><path id="loRoute" d="M-40 360C220 300 360 120 640 150S1040 60 1260 20" fill="none"/><g class="lo-jet"><g transform="translate(-14 -14) scale(1.2)"><g transform="rotate(90 12 12)">' + PLANE + '</g></g><animateMotion dur="14s" repeatCount="indefinite" rotate="auto"><mpath href="#loRoute"/></animateMotion></g></svg>'
     + '<div class="lo-wrap lo-hero-in"><div class="lo-copy rv"><p class="lo-kick"><span class="dot"></span>' + esc(L.kicker) + '</p><h1>' + esc(L.h1a) + '<span>' + esc(L.h1b) + '</span></h1><p class="lo-sub">' + esc(L.sub) + '</p>'
-    + '<div class="lo-ctas"><a class="lo-btn amber" href="#lo-plan">' + esc(L.planT) + arrow + '</a><a class="lo-btn glass" target="_blank" rel="noopener" href="' + waGen + '">' + esc(L.cta) + '</a></div><p class="lo-from"><b>$70</b> · ' + esc(L.from.replace(/^[^·]*·\s*/, "")) + '</p></div>'
+    + '<div class="lo-ctas"><a class="lo-btn amber" href="#lo-plan">' + esc(L.planT) + arrow + '</a><a class="lo-btn glass" target="_blank" rel="noopener" href="' + waGen + '">' + esc(L.cta) + '</a></div><p class="lo-from"><b>' + (lang === "en" ? "$80" : lang === "ar" ? "80$" : "80 $") + '</b> · ' + esc(L.from.replace(/^[^·]*·\s*/, "")) + '</p></div>'
     + '<div class="lo-board glass rv d1" role="table" aria-label="' + esc(L.kicker) + '"><div class="lo-board-top"><span>CAI ✈ DEPARTURES</span><span class="lo-clock" id="loClock">--:--</span></div><div class="lo-board-h" role="row">' + L.board.map(b => '<span role="columnheader">' + esc(b) + '</span>').join("") + '</div>'
     + L.boardRows.map((r, i) => '<div class="lo-row' + (i === L.boardRows.length - 1 ? " last" : "") + '" role="row"><span class="fl" role="cell" data-t="' + esc(r[0]) + '">' + esc(r[0]) + '</span><span class="fl tm" role="cell" data-t="' + r[1] + '">' + r[1] + '</span><span class="st" role="cell">' + esc(r[2]) + '</span></div>').join("") + '</div></div>'
     + SKYLINE + '</section>';

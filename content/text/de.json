@@ -200,12 +200,12 @@
     },
     {
       "question": "Fahren Sie auch außerhalb von Kairo?",
-      "answer": "Unser Kernangebot ist der Großraum Kairo. Fragen Sie gern nach Fahrten in andere Städte; wir prüfen die Machbarkeit und senden ein separates Angebot.",
+      "answer": "Ja. Wir sind jeden Tag in Kairo, Gizeh, Alexandria und an der Nordküste unterwegs und fahren Sie von Tür zu Tür in jede Stadt Ägyptens, etwa nach Hurghada, Scharm El-Scheich, Ain Sokhna oder Luxor, zu einem Festpreis, den wir vor der Fahrt vereinbaren.",
       "group": "book"
     },
     {
       "question": "Holen Sie mich am Flughafen Kairo ab?",
-      "answer": "Ja, wir bieten private Abholung vom Flughafen Kairo zu Ihrem Hotel sowie Fahrten vom Hotel zum Flughafen.",
+      "answer": "Ja. Wir holen Sie am Flughafen Kairo an jedem Terminal und am Flughafen Sphinx ab und bringen Sie zu Ihrem Hotel. Auch die Fahrt vom Hotel zum Flughafen übernehmen wir. Die Preise beginnen bei 40 $ pro Auto. Wir holen Sie außerdem an den Flughäfen Borg El Arab und El Alamein ab.",
       "group": "air"
     },
     {
@@ -220,12 +220,12 @@
     },
     {
       "question": "Bieten Sie einen VIP-Empfang im Flughafen an?",
-      "answer": "Ja, ein VIP-Empfang mit Begleitung im Flughafen kann gebucht werden. Er kostet extra; der Preis wird bei der Buchung genannt.",
+      "answer": "Ja. Unser Team empfängt Sie im Flughafen Kairo und hilft bei Visum, Passkontrolle und Gepäck bis zum Auto. Der Service kostet 30 $ pro Person, die Visagebühr ist nicht inbegriffen.",
       "group": "air"
     },
     {
       "question": "Welche Autos haben Sie?",
-      "answer": "Unsere Flotte umfasst SUVs (Jetour T2, Jetour X70 Plus mit 7 Sitzen, Jetour X90 Plus mit 7 Sitzen und Geely Okavango mit 7 Sitzen) sowie einen Hyundai-H1-Van für Gruppen bis 7 Personen. Wir empfehlen das passende Auto je nach Personen, Gepäck und Verfügbarkeit.",
+      "answer": "Unsere Flotte umfasst SUVs (Jetour T2, Jetour X70 Plus, Jetour X90 Plus und Geely Okavango, jeweils für bis zu 4 Personen mit Gepäck) sowie einen Hyundai-H1-Van für Gruppen bis 7 Personen. Wir empfehlen das passende Auto je nach Personen, Gepäck und Verfügbarkeit.",
       "group": "cars"
     },
     {
@@ -255,7 +255,7 @@
     },
     {
       "question": "Sind Fahrer und Kraftstoff im Preis enthalten?",
-      "answer": "Unser Service ist ein Privatauto mit Fahrer. Das Angebot zeigt genau, was enthalten ist, auch Kraftstoff und eventuelle Zusatzgebühren.",
+      "answer": "Ja. Der Preis gilt für das ganze Auto und enthält Fahrer, Kraftstoff und Steuern. Eintrittskarten und Mahlzeiten zahlen Sie selbst.",
       "group": "pay"
     },
     {
@@ -271,7 +271,7 @@
   ],
   "footer": "Privatfahrer und private Touren in Ägypten.",
   "seo": {
-    "title": "Cairo Voyage | Privatfahrer in Kairo und Alexandria",
+    "title": "Privatfahrer & Flughafentransfer in Kairo | Cairo Voyage",
     "description": "Privatfahrer in Kairo, Gizeh, Alexandria und an der Nordküste: Flughafentransfer, Tagesfahrer und private Touren. Festpreis, Buchung per WhatsApp."
   }
 }
