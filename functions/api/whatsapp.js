@@ -26,6 +26,7 @@
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
 import { askOmar, followUp, relayOwner } from "../_lib/wa-ask.js";
+import { newCardKey } from "../_lib/card.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
@@ -288,7 +289,10 @@ async function maybeReply(m, env, origin) {
     if (await kv.get(akey)) return;
     await kv.put(akey, "1", { expirationTtl: 600 });
     await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking }), { expirationTtl: 60 * DAY });
-    await notifyOwner(env, (/^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from +
+    // the owner's booking card: a private page behind a long random key, linked from the alert
+    let cardLink = "";
+    try { const ck = newCardKey(); await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
+    await notifyOwner(env, (/^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from + cardLink +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
   }
 }
