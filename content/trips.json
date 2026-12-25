@@ -315,6 +315,150 @@
           }
         ]
       }
+    },
+    {
+      "slug": "step-pyramid",
+      "n": 2,
+      "date": "2026-12-25",
+      "guide": "saqqara",
+      "art": "step",
+      "seconds": {
+        "ar": 20,
+        "en": 22,
+        "fr": 20,
+        "de": 22,
+        "it": 21
+      },
+      "ar": {
+        "place": "هرم زوسر المدرج",
+        "where": "سقارة، جنوب الجيزة",
+        "seo_desc": "هرم زوسر المدرج في 20 ثانية: أول هرم اتبنى في مصر من حوالي 4700 سنة، 6 درجات بارتفاع 62 متر، وتحته أنفاق طولها حوالي 6 كيلو.",
+        "intro": "هرم زوسر في سقارة هو أول هرم اتبنى في مصر، من حوالي 4700 سنة، ويُنسب تصميمه للمهندس إمحوتب. ومنه بدأت فكرة الأهرامات اللي شفناها في دهشور.",
+        "items": [
+          {
+            "h": "أول هرم في مصر",
+            "num": "4700",
+            "unit": "سنة",
+            "cap": "عمره تقريباً"
+          },
+          {
+            "h": "6 درجات فوق بعض",
+            "num": "62",
+            "unit": "م",
+            "cap": "ارتفاع الهرم"
+          },
+          {
+            "h": "أنفاق تحت الهرم",
+            "num": "6",
+            "unit": "كم",
+            "cap": "طولها تقريباً"
+          }
+        ]
+      },
+      "en": {
+        "place": "The Step Pyramid of Djoser",
+        "where": "Saqqara, south of Giza",
+        "seo_desc": "The Step Pyramid of Djoser in 20 seconds: the first pyramid built in Egypt, about 4,700 years ago, six steps rising 62 m, with nearly 6 km of tunnels underneath.",
+        "intro": "The Step Pyramid at Saqqara was the first pyramid built in Egypt, about 4,700 years ago, and its design is credited to Imhotep. The pyramids we saw at Dahshur grew out of this idea.",
+        "items": [
+          {
+            "h": "Egypt's first pyramid",
+            "num": "4700",
+            "unit": "years",
+            "cap": "old, roughly"
+          },
+          {
+            "h": "Six steps, one on another",
+            "num": "62",
+            "unit": "m",
+            "cap": "high"
+          },
+          {
+            "h": "Tunnels under the pyramid",
+            "num": "6",
+            "unit": "km",
+            "cap": "long, nearly"
+          }
+        ]
+      },
+      "fr": {
+        "place": "La pyramide à degrés de Djéser",
+        "where": "Saqqarah, au sud de Gizeh",
+        "seo_desc": "La pyramide à degrés de Djéser en 20 secondes : la première pyramide d'Égypte, vieille d'environ 4 700 ans, six degrés sur 62 m de haut, et près de 6 km de galeries dessous.",
+        "intro": "La pyramide à degrés de Saqqarah est la première pyramide construite en Égypte, il y a environ 4 700 ans. On attribue sa conception à Imhotep. Les pyramides vues à Dahchour viennent de cette idée.",
+        "items": [
+          {
+            "h": "La première pyramide d'Égypte",
+            "num": "4700",
+            "unit": "ans",
+            "cap": "environ"
+          },
+          {
+            "h": "Six degrés superposés",
+            "num": "62",
+            "unit": "m",
+            "cap": "de haut"
+          },
+          {
+            "h": "Des galeries dessous",
+            "num": "6",
+            "unit": "km",
+            "cap": "de long, presque"
+          }
+        ]
+      },
+      "de": {
+        "place": "Die Stufenpyramide des Djoser",
+        "where": "Sakkara, südlich von Gizeh",
+        "seo_desc": "Die Stufenpyramide des Djoser in 20 Sekunden: die erste Pyramide Ägyptens, rund 4.700 Jahre alt, sechs Stufen und 62 m hoch, darunter fast 6 km Gänge.",
+        "intro": "Die Stufenpyramide in Sakkara war die erste Pyramide Ägyptens, gebaut vor rund 4.700 Jahren. Der Entwurf wird Imhotep zugeschrieben. Aus dieser Idee entstanden die Pyramiden, die wir in Dahschur gesehen haben.",
+        "items": [
+          {
+            "h": "Ägyptens erste Pyramide",
+            "num": "4700",
+            "unit": "Jahre",
+            "cap": "alt, ungefähr"
+          },
+          {
+            "h": "Sechs Stufen übereinander",
+            "num": "62",
+            "unit": "m",
+            "cap": "hoch"
+          },
+          {
+            "h": "Gänge unter der Pyramide",
+            "num": "6",
+            "unit": "km",
+            "cap": "lang, fast"
+          }
+        ]
+      },
+      "it": {
+        "place": "La piramide a gradoni di Djoser",
+        "where": "Saqqara, a sud di Giza",
+        "seo_desc": "La piramide a gradoni di Djoser in 20 secondi: la prima piramide d'Egitto, circa 4.700 anni fa, sei gradoni per 62 m di altezza e quasi 6 km di gallerie sotto.",
+        "intro": "La piramide a gradoni di Saqqara è la prima piramide costruita in Egitto, circa 4.700 anni fa. Il progetto è attribuito a Imhotep. Da questa idea nacquero le piramidi viste a Dahshur.",
+        "items": [
+          {
+            "h": "La prima piramide d'Egitto",
+            "num": "4700",
+            "unit": "anni",
+            "cap": "circa"
+          },
+          {
+            "h": "Sei gradoni sovrapposti",
+            "num": "62",
+            "unit": "m",
+            "cap": "di altezza"
+          },
+          {
+            "h": "Gallerie sotto la piramide",
+            "num": "6",
+            "unit": "km",
+            "cap": "di lunghezza, quasi"
+          }
+        ]
+      }
     }
   ]
 }
