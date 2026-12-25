@@ -12,7 +12,8 @@
 //   WA_SKIP_PREFIXES   optional, default "20" (no replies to Egyptian numbers; owner's rule)
 //   WA_PAUSE_HOURS     optional, default 12: Omar stays quiet in a chat this long after the owner writes in it
 //   WA_MODEL           optional, default CLAUDE_MODEL, then claude-opus-5-5
-//   WA_OWNER           optional, the owner's OTHER WhatsApp number (digits, e.g. 2010...). He gets an alert
+//   WA_OWNER           optional, the owner's OTHER WhatsApp number (digits, e.g. 2010...); several numbers
+//                      may be given, separated by commas. Each gets an alert
 //                      for every booking request, and a report when he writes «تقرير» to the business number
 //   WA_OWNER_TEMPLATE  optional, name of an approved utility template (Arabic, one body variable {{1}}),
 //                      used for alerts when the owner has not written to the business number in the last 24 h
@@ -98,12 +99,12 @@ async function handle(body, env) {
 
   // 3) text from a guest
   const latest = {};
-  const owner = digits(env.WA_OWNER || "");
+  const owners = ownerNumbers(env);
   for (const m of incoming) {
     if (await kv.get("seen:" + m.id)) continue;            // WhatsApp can deliver the same event twice
     await kv.put("seen:" + m.id, "1", { expirationTtl: 3 * DAY });
-    if (owner && m.from === owner) {                        // the owner asks for his report
-      if (/تقرير|report/i.test(m.text) && env.D360_API_KEY) await send(env, owner, await buildReport(kv));
+    if (owners.includes(m.from)) {                          // the owner (or a second alert number) asks for the report
+      if (/تقرير|report/i.test(m.text) && env.D360_API_KEY) await send(env, m.from, await buildReport(kv));
       continue;
     }
     await addHistory(kv, m.from, { role: "user", text: m.text, ts: m.ts, id: m.id, name: m.name });
@@ -154,9 +155,21 @@ async function maybeReply(m, env) {
 
 // Alert / report to the owner's other WhatsApp number. Plain text works only if he wrote to the
 // business number in the last 24 h (WhatsApp rule); otherwise an approved template is needed.
+function ownerNumbers(env) {
+  return [...new Set(String(env.WA_OWNER || "").split(/[,;\n]+/).map(digits)
+    .map(n => /^01\d{9}$/.test(n) ? "2" + n : n)             // Egyptian local form 01x... -> 201x...
+    .filter(Boolean))];
+}
+
+// WA_OWNER may hold several numbers separated by commas; each one gets the alert.
 async function notifyOwner(env, text) {
-  const owner = digits(env.WA_OWNER || "");
-  if (!owner || !env.D360_API_KEY) return false;
+  if (!env.D360_API_KEY) return false;
+  let any = false;
+  for (const to of ownerNumbers(env)) if (await notifyOne(env, to, text)) any = true;
+  return any;
+}
+
+async function notifyOne(env, owner, text) {
   if (await send(env, owner, text)) return true;
   if (!env.WA_OWNER_TEMPLATE) return false;
   const param = text.replace(/\s*\n+\s*/g, " | ").slice(0, 1000);
