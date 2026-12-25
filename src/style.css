@@ -2882,3 +2882,12 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
   .rev-wall .rev-card figcaption{padding:6px 0 4px}
   .rev-no{min-width:34px;height:34px;font-size:.85rem}
 }
+/* ended offers: a clear "ended" label, the old price struck through and a line saying it no longer applies */
+.of-gone{display:none;margin:0;font-weight:700;color:#9A4C26}
+.of-card.is-ended{filter:none;opacity:1}
+.of-card.is-ended .of-pic img{filter:grayscale(1);opacity:.55}
+.of-card.is-ended .of-badge{background:#6B6B6B;box-shadow:none}
+.of-card.is-ended .of-ended{background:#9A4C26;font-size:1.05rem;font-weight:800;padding:8px 16px}
+.of-card.is-ended .of-gone{display:block}
+.of-card.is-ended .of-price b{text-decoration:line-through;text-decoration-thickness:3px;color:#6B6B6B}
+.of-card.is-ended :is(h2,ul,.of-date){opacity:.7}
