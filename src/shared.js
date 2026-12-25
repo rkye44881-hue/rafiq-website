@@ -121,7 +121,17 @@ const rMark = () => '<svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
 /* gold seal "since 2017 · Cairo" (luxury touch 12-20; company opened August 2017 per the Google profile) */
 const SEAL = { ar: ["منذ ٢٠١٧", "القاهرة"], en: ["Since 2017", "Cairo"], fr: ["Depuis 2017", "Le Caire"], de: ["Seit 2017", "Kairo"], it: ["Dal 2017", "Il Cairo"] };
 const seal = lang => { const S = SEAL[lang] || SEAL.en; return '<span class="cv-seal">' + rMark() + '<span><b>' + S[0] + '</b><small>' + S[1] + '</small></span></span>'; };
-const Shared = {seal, rMark, esc, md, arDigits, waLink, prettyPhone, IC, ic, scene, carSvg, skyline};
+/* neighbourhood names that have a usual form in French, German and Italian (the rest are proper names and stay as they are) */
+const AREA_TR = {
+  "Downtown": ["Centre-ville", "Stadtzentrum", "Centro"], "Old Cairo": ["Vieux-Caire", "Alt-Kairo", "Cairo Vecchio"], "New Cairo": ["Nouveau Caire", "Neu-Kairo", "Nuovo Cairo"],
+  "Citadel": ["Citadelle", "Zitadelle", "Cittadella"], "Pyramids Plateau": ["Plateau des Pyramides", "Pyramidenplateau", "Altopiano delle Piramidi"], "Nile Corniche": ["Corniche du Nil", "Nil-Corniche", "Corniche del Nilo"],
+  "New Administrative Capital": ["Nouvelle capitale administrative", "Neue Verwaltungshauptstadt", "Nuova capitale amministrativa"], "Northern Cemetery": ["Cimetière nord", "Nördlicher Friedhof", "Cimitero nord"],
+  "Mamluk Cemetery": ["Cimetière mamelouk", "Mamlukenfriedhof", "Cimitero mamelucco"], "Fifth Settlement": ["Cinquième Quartier", "Fünfte Siedlung", "Quinto Insediamento"], "Roda Island": ["Île de Roda", "Insel Roda", "Isola di Roda"],
+  "6th of October": ["6 Octobre", "6. Oktober", "6 Ottobre"], "Al-Muizz Street": ["Rue Al-Muizz", "Al-Muizz-Straße", "Via Al-Muizz"], "Giza": ["Gizeh", "Gizeh", "Giza"], "Heliopolis": ["Héliopolis", "Heliopolis", "Heliopolis"],
+  "Saqqara": ["Saqqarah", "Sakkara", "Saqqara"], "Dahshur": ["Dahchour", "Dahschur", "Dahshur"], "Abusir": ["Abousir", "Abusir", "Abusir"]
+};
+const areaIn = (lang, en) => { const i = ["fr", "de", "it"].indexOf(lang); return i > -1 && AREA_TR[en] ? AREA_TR[en][i] : en; };
+const Shared = {areaIn, seal, rMark, esc, md, arDigits, waLink, prettyPhone, IC, ic, scene, carSvg, skyline};
 if (typeof module !== "undefined" && module.exports) module.exports = Shared; else root.Shared = Shared;
 })(typeof window !== "undefined" ? window : this);
 
