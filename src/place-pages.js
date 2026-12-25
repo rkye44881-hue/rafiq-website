@@ -1,7 +1,7 @@
 /* Guide phase 1: one page per top place (all five site languages), a "My day" planner page, and the PWA files.
    Owner rule 2026-12-09: no ticket prices and no opening hours here; every page links to the official website instead. */
 "use strict";
-const { esc, ic, waLink } = require("./shared.js");
+const { esc, ic, waLink, areaIn } = require("./shared.js");
 const { fayoumMap } = require("./fayoum-map.js");
 
 const PP_LANGS = ["ar", "en", "fr", "de", "it"];
@@ -261,7 +261,7 @@ function extraPlaces(lang, c) {
   Object.keys(c.places || {}).forEach(cat => (c.places[cat] || []).forEach(p => {
     if (!p.visible || !Array.isArray(p.geo) || p.geo.length !== 2 || pages.has(p.name_en) || arN.has(norm(p.name_ar))) return;
     const t = cat === "sites" ? (p.type === "jewish" ? "coptic" : (p.type || "landmark")) : (CAT_TYPE[cat] || "landmark");
-    out.push({ s: "x-" + p.name_en.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), cat, t, n: lang === "ar" ? p.name_ar : p.name_en, en: p.name_en, a: lang === "ar" ? p.area_ar : p.area_en, g: p.geo });
+    out.push({ s: "x-" + p.name_en.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""), cat, t, n: lang === "ar" ? p.name_ar : (p["name_" + lang] || p.name_en), en: p.name_en, a: lang === "ar" ? p.area_ar : areaIn(lang, p.area_en), g: p.geo });
   }));
   return out;
 }

@@ -76,6 +76,9 @@
     {
       "name_ar": "متحف محمد محمود خليل وحرمه",
       "name_en": "Mohamed Mahmoud Khalil Museum",
+      "name_fr": "Musée Mohamed Mahmoud Khalil",
+      "name_de": "Mohamed-Mahmoud-Khalil-Museum",
+      "name_it": "Museo Mohamed Mahmoud Khalil",
       "area_ar": "الدقي",
       "area_en": "Dokki",
       "governorate": "giza",
@@ -89,6 +92,9 @@
     {
       "name_ar": "متحف الفن المصري الحديث",
       "name_en": "Museum of Egyptian Modern Art",
+      "name_fr": "Musée d'art moderne égyptien",
+      "name_de": "Museum für moderne ägyptische Kunst",
+      "name_it": "Museo d'arte moderna egiziana",
       "area_ar": "الزمالك (الأوبرا)",
       "area_en": "Zamalek (Opera)",
       "governorate": "cairo",
@@ -102,6 +108,9 @@
     {
       "name_ar": "متحف جاير أندرسون (بيت الكريتلية)",
       "name_en": "Gayer-Anderson Museum",
+      "name_fr": "Musée Gayer-Anderson",
+      "name_de": "Gayer-Anderson-Museum",
+      "name_it": "Museo Gayer-Anderson",
       "area_ar": "السيدة زينب",
       "area_en": "Sayeda Zeinab",
       "governorate": "cairo",
@@ -115,6 +124,9 @@
     {
       "name_ar": "متحف المركبات الملكية",
       "name_en": "Royal Carriages Museum",
+      "name_fr": "Musée des Carrosses royaux",
+      "name_de": "Museum der königlichen Kutschen",
+      "name_it": "Museo delle Carrozze Reali",
       "area_ar": "بولاق",
       "area_en": "Bulaq",
       "governorate": "cairo",
@@ -128,6 +140,9 @@
     {
       "name_ar": "المتحف الحربي القومي بالقلعة",
       "name_en": "National Military Museum, Citadel",
+      "name_fr": "Musée militaire national, Citadelle",
+      "name_de": "Nationales Militärmuseum, Zitadelle",
+      "name_it": "Museo militare nazionale, Cittadella",
       "area_ar": "القلعة",
       "area_en": "Citadel",
       "governorate": "cairo",
@@ -141,6 +156,9 @@
     {
       "name_ar": "متحف إيمحتب بسقارة",
       "name_en": "Imhotep Museum, Saqqara",
+      "name_fr": "Musée Imhotep, Saqqarah",
+      "name_de": "Imhotep-Museum, Sakkara",
+      "name_it": "Museo Imhotep, Saqqara",
       "area_ar": "سقارة",
       "area_en": "Saqqara",
       "governorate": "giza",
@@ -154,6 +172,9 @@
     {
       "name_ar": "متحف أم كلثوم",
       "name_en": "Umm Kulthum Museum",
+      "name_fr": "Musée Oum Kalthoum",
+      "name_de": "Umm-Kulthum-Museum",
+      "name_it": "Museo Umm Kulthum",
       "area_ar": "الروضة",
       "area_en": "Roda Island",
       "governorate": "cairo",
@@ -167,6 +188,9 @@
     {
       "name_ar": "متحف السكة الحديد",
       "name_en": "Egyptian Railway Museum",
+      "name_fr": "Musée des chemins de fer égyptiens",
+      "name_de": "Ägyptisches Eisenbahnmuseum",
+      "name_it": "Museo ferroviario egiziano",
       "area_ar": "رمسيس",
       "area_en": "Ramses",
       "governorate": "cairo",
@@ -180,6 +204,9 @@
     {
       "name_ar": "متحف الخزف الإسلامي",
       "name_en": "Museum of Islamic Ceramics",
+      "name_fr": "Musée de la céramique islamique",
+      "name_de": "Museum für islamische Keramik",
+      "name_it": "Museo della ceramica islamica",
       "area_ar": "الزمالك",
       "area_en": "Zamalek",
       "governorate": "cairo",
@@ -193,6 +220,9 @@
     {
       "name_ar": "متحف النسيج المصري",
       "name_en": "Egyptian Textile Museum",
+      "name_fr": "Musée égyptien du textile",
+      "name_de": "Ägyptisches Textilmuseum",
+      "name_it": "Museo egizio del tessuto",
       "area_ar": "شارع المعز",
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
@@ -206,6 +236,9 @@
     {
       "name_ar": "متحف طه حسين (رامتان)",
       "name_en": "Taha Hussein Museum",
+      "name_fr": "Musée Taha Hussein",
+      "name_de": "Taha-Hussein-Museum",
+      "name_it": "Museo Taha Hussein",
       "area_ar": "الهرم",
       "area_en": "Haram",
       "governorate": "giza",
@@ -219,6 +252,9 @@
     {
       "name_ar": "متحف أحمد شوقي (كرمة ابن هانئ)",
       "name_en": "Ahmed Shawky Museum",
+      "name_fr": "Musée Ahmed Chawqi",
+      "name_de": "Ahmed-Schauki-Museum",
+      "name_it": "Museo Ahmed Shawky",
       "area_ar": "الجيزة",
       "area_en": "Giza",
       "governorate": "giza",
@@ -232,6 +268,9 @@
     {
       "name_ar": "متحف محمود مختار",
       "name_en": "Mahmoud Mokhtar Museum",
+      "name_fr": "Musée Mahmoud Mokhtar",
+      "name_de": "Mahmoud-Mokhtar-Museum",
+      "name_it": "Museo Mahmoud Mokhtar",
       "area_ar": "الجزيرة (الزمالك)",
       "area_en": "Gezira (Zamalek)",
       "governorate": "cairo",
@@ -245,6 +284,9 @@
     {
       "name_ar": "المتحف الزراعي المصري",
       "name_en": "Agricultural Museum",
+      "name_fr": "Musée de l’Agriculture",
+      "name_de": "Landwirtschaftsmuseum",
+      "name_it": "Museo dell'Agricoltura",
       "area_ar": "الدقي",
       "area_en": "Dokki",
       "governorate": "giza",
@@ -258,6 +300,9 @@
     {
       "name_ar": "متحف محمد ناجي",
       "name_en": "Mohamed Nagy Museum",
+      "name_fr": "Musée Mohamed Nagy",
+      "name_de": "Mohamed-Nagy-Museum",
+      "name_it": "Museo Mohamed Nagy",
       "area_ar": "الهرم",
       "area_en": "Haram",
       "governorate": "giza",
@@ -271,6 +316,9 @@
     {
       "name_ar": "متحف البريد",
       "name_en": "Postal Museum",
+      "name_fr": "Musée de la Poste",
+      "name_de": "Postmuseum",
+      "name_it": "Museo postale",
       "area_ar": "العتبة",
       "area_en": "Attaba",
       "governorate": "cairo",
@@ -284,6 +332,9 @@
     {
       "name_ar": "متحف الطفل بمصر الجديدة",
       "name_en": "Children's Museum, Heliopolis",
+      "name_fr": "Musée des enfants, Héliopolis",
+      "name_de": "Kindermuseum, Heliopolis",
+      "name_it": "Museo dei bambini, Heliopolis",
       "area_ar": "مصر الجديدة",
       "area_en": "Heliopolis",
       "governorate": "cairo",
@@ -297,6 +348,9 @@
     {
       "name_ar": "المتحف الجيولوجي المصري",
       "name_en": "Egyptian Geological Museum",
+      "name_fr": "Musée géologique égyptien",
+      "name_de": "Ägyptisches Geologisches Museum",
+      "name_it": "Museo geologico egiziano",
       "area_ar": "أثر النبي، مصر القديمة",
       "area_en": "Athar El Nabi, Old Cairo",
       "governorate": "cairo",
@@ -310,6 +364,9 @@
     {
       "name_ar": "المتحف القومي للشرطة",
       "name_en": "Police Museum, Citadel",
+      "name_fr": "Musée de la Police, Citadelle",
+      "name_de": "Polizeimuseum, Zitadelle",
+      "name_it": "Museo della Polizia, Cittadella",
       "area_ar": "القلعة",
       "area_en": "Citadel",
       "governorate": "cairo",
@@ -323,6 +380,9 @@
     {
       "name_ar": "قصر عائشة فهمي (مجمع الفنون)",
       "name_en": "Aisha Fahmy Palace",
+      "name_fr": "Palais Aïcha Fahmy",
+      "name_de": "Aisha-Fahmy-Palast",
+      "name_it": "Palazzo Aisha Fahmy",
       "area_ar": "الزمالك",
       "area_en": "Zamalek",
       "governorate": "cairo",
@@ -336,6 +396,9 @@
     {
       "name_ar": "بانوراما حرب أكتوبر",
       "name_en": "October War Panorama",
+      "name_fr": "Panorama de la guerre d'Octobre",
+      "name_de": "Panorama des Oktoberkriegs",
+      "name_it": "Panorama della guerra d'Ottobre",
       "area_ar": "مدينة نصر",
       "area_en": "Nasr City",
       "governorate": "cairo",
@@ -361,6 +424,9 @@
     {
       "name_ar": "سقارة وهرم زوسر المدرج",
       "name_en": "Saqqara & the Step Pyramid of Djoser",
+      "name_fr": "Saqqarah et la pyramide à degrés de Djéser",
+      "name_de": "Sakkara und die Stufenpyramide des Djoser",
+      "name_it": "Saqqara e la piramide a gradoni di Djoser",
       "area_ar": "سقارة",
       "area_en": "Saqqara",
       "governorate": "giza",
@@ -370,6 +436,9 @@
     {
       "name_ar": "السيرابيوم بسقارة",
       "name_en": "Serapeum of Saqqara",
+      "name_fr": "Sérapéum de Saqqarah",
+      "name_de": "Serapeum von Sakkara",
+      "name_it": "Serapeo di Saqqara",
       "area_ar": "سقارة",
       "area_en": "Saqqara",
       "governorate": "giza",
@@ -401,6 +470,9 @@
     {
       "name_ar": "أهرامات أبوصير",
       "name_en": "Abusir Pyramids",
+      "name_fr": "Pyramides d'Abousir",
+      "name_de": "Pyramiden von Abusir",
+      "name_it": "Piramidi di Abusir",
       "area_ar": "أبوصير",
       "area_en": "Abusir",
       "governorate": "giza",
@@ -414,6 +486,9 @@
     {
       "name_ar": "مسلة سنوسرت الأول",
       "name_en": "Obelisk of Senusret I",
+      "name_fr": "Obélisque de Sésostris Ier",
+      "name_de": "Obelisk von Sesostris I.",
+      "name_it": "Obelisco di Sesostri I",
       "area_ar": "المطرية",
       "area_en": "Matariya",
       "governorate": "cairo",
@@ -454,6 +529,9 @@
     {
       "name_ar": "باب الفتوح وباب النصر",
       "name_en": "Bab al-Futuh & Bab al-Nasr",
+      "name_fr": "Bab al-Futuh et Bab al-Nasr",
+      "name_de": "Bab al-Futuh und Bab an-Nasr",
+      "name_it": "Bab al-Futuh e Bab al-Nasr",
       "area_ar": "الجمالية",
       "area_en": "Gamaleya",
       "governorate": "cairo",
@@ -467,6 +545,9 @@
     {
       "name_ar": "بيت السحيمي",
       "name_en": "Bayt al-Suhaymi",
+      "name_fr": "Bayt al-Suhaymi",
+      "name_de": "Bayt as-Suhaymi",
+      "name_it": "Bayt al-Suhaymi",
       "area_ar": "الدرب الأصفر",
       "area_en": "Darb al-Asfar",
       "governorate": "cairo",
@@ -480,6 +561,9 @@
     {
       "name_ar": "قصر الأمير بشتاك",
       "name_en": "Bashtak Palace",
+      "name_fr": "Palais Bachtak",
+      "name_de": "Baschtak-Palast",
+      "name_it": "Palazzo Bashtak",
       "area_ar": "شارع المعز",
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
@@ -493,6 +577,9 @@
     {
       "name_ar": "قصر الأمير طاز",
       "name_en": "Amir Taz Palace",
+      "name_fr": "Palais de l'émir Taz",
+      "name_de": "Palast des Emirs Taz",
+      "name_it": "Palazzo dell'emiro Taz",
       "area_ar": "الخليفة",
       "area_en": "Khalifa",
       "governorate": "cairo",
@@ -506,6 +593,9 @@
     {
       "name_ar": "وكالة الغوري",
       "name_en": "Wikala of al-Ghuri",
+      "name_fr": "Wikala d'al-Ghouri",
+      "name_de": "Wikala von al-Ghuri",
+      "name_it": "Wikala di al-Ghuri",
       "area_ar": "الغورية",
       "area_en": "Ghouriya",
       "governorate": "cairo",
@@ -519,6 +609,9 @@
     {
       "name_ar": "مقياس النيل بالروضة",
       "name_en": "Nilometer of Roda",
+      "name_fr": "Nilomètre de Roda",
+      "name_de": "Nilometer von Roda",
+      "name_it": "Nilometro di Roda",
       "area_ar": "الروضة",
       "area_en": "Roda Island",
       "governorate": "cairo",
@@ -532,6 +625,9 @@
     {
       "name_ar": "سور مجرى العيون",
       "name_en": "Fatimid–Mamluk Aqueduct",
+      "name_fr": "Aqueduc fatimide et mamelouk",
+      "name_de": "Fatimidisch-mamlukisches Aquädukt",
+      "name_it": "Acquedotto fatimide e mamelucco",
       "area_ar": "مصر القديمة",
       "area_en": "Old Cairo",
       "governorate": "cairo",
@@ -554,6 +650,9 @@
     {
       "name_ar": "كنيسة أبي سرجة",
       "name_en": "Church of St. Sergius & Bacchus",
+      "name_fr": "Église Saints-Serge-et-Bacchus",
+      "name_de": "Kirche St. Sergius und Bacchus",
+      "name_it": "Chiesa dei Santi Sergio e Bacco",
       "area_ar": "مصر القديمة",
       "area_en": "Old Cairo",
       "governorate": "cairo",
@@ -567,6 +666,9 @@
     {
       "name_ar": "كنيسة القديسة بربارة",
       "name_en": "Church of St. Barbara",
+      "name_fr": "Église Sainte-Barbara",
+      "name_de": "Kirche der heiligen Barbara",
+      "name_it": "Chiesa di Santa Barbara",
       "area_ar": "مصر القديمة",
       "area_en": "Old Cairo",
       "governorate": "cairo",
@@ -580,6 +682,9 @@
     {
       "name_ar": "دير مارجرجس",
       "name_en": "Convent of St. George",
+      "name_fr": "Couvent Saint-Georges",
+      "name_de": "Kloster des heiligen Georg",
+      "name_it": "Convento di San Giorgio",
       "area_ar": "مصر القديمة",
       "area_en": "Old Cairo",
       "governorate": "cairo",
@@ -593,6 +698,9 @@
     {
       "name_ar": "كنيسة أبي سيفين",
       "name_en": "Church of Abu Sefein",
+      "name_fr": "Église d'Abou Seifein",
+      "name_de": "Abu-Sefein-Kirche",
+      "name_it": "Chiesa di Abu Sefein",
       "area_ar": "مصر القديمة",
       "area_en": "Old Cairo",
       "governorate": "cairo",
@@ -606,6 +714,9 @@
     {
       "name_ar": "حصن بابليون",
       "name_en": "Babylon Fortress",
+      "name_fr": "Forteresse de Babylone",
+      "name_de": "Festung Babylon",
+      "name_it": "Fortezza di Babilonia",
       "area_ar": "مصر القديمة",
       "area_en": "Old Cairo",
       "governorate": "cairo",
@@ -619,6 +730,9 @@
     {
       "name_ar": "شجرة مريم",
       "name_en": "Virgin Mary's Tree",
+      "name_fr": "Arbre de la Vierge Marie",
+      "name_de": "Baum der Jungfrau Maria",
+      "name_it": "Albero della Vergine Maria",
       "area_ar": "المطرية",
       "area_en": "Matariya",
       "governorate": "cairo",
@@ -632,6 +746,9 @@
     {
       "name_ar": "كنيسة العذراء بالمعادي",
       "name_en": "Church of the Virgin Mary, Maadi",
+      "name_fr": "Église de la Vierge Marie, Maadi",
+      "name_de": "Kirche der Jungfrau Maria, Maadi",
+      "name_it": "Chiesa della Vergine Maria, Maadi",
       "area_ar": "المعادي",
       "area_en": "Maadi",
       "governorate": "cairo",
@@ -654,6 +771,9 @@
     {
       "name_ar": "معبد شعار هشامايم",
       "name_en": "Sha'ar Hashamayim Synagogue",
+      "name_fr": "Synagogue Sha'ar Hashamayim",
+      "name_de": "Sha'ar-Hashamayim-Synagoge",
+      "name_it": "Sinagoga Sha'ar Hashamayim",
       "area_ar": "وسط البلد",
       "area_en": "Downtown",
       "governorate": "cairo",
@@ -667,6 +787,9 @@
     {
       "name_ar": "مدرسة وخانقاه السلطان برقوق",
       "name_en": "Madrasa of Sultan Barquq",
+      "name_fr": "Madrasa du sultan Barquq",
+      "name_de": "Madrasa des Sultans Barquq",
+      "name_it": "Madrasa del sultano Barquq",
       "area_ar": "شارع المعز",
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
@@ -680,6 +803,9 @@
     {
       "name_ar": "خانقاه فرج بن برقوق",
       "name_en": "Khanqah of Faraj ibn Barquq",
+      "name_fr": "Khanqah de Faraj ibn Barquq",
+      "name_de": "Chanqah des Faradsch ibn Barquq",
+      "name_it": "Khanqah di Faraj ibn Barquq",
       "area_ar": "قرافة المماليك",
       "area_en": "Northern Cemetery",
       "governorate": "cairo",
@@ -693,6 +819,9 @@
     {
       "name_ar": "قبة ومدرسة الصالح نجم الدين أيوب",
       "name_en": "Mausoleum of al-Salih Ayyub",
+      "name_fr": "Mausolée d'al-Salih Ayyoub",
+      "name_de": "Mausoleum von as-Salih Ayyub",
+      "name_it": "Mausoleo di al-Salih Ayyub",
       "area_ar": "شارع المعز",
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
@@ -706,6 +835,9 @@
     {
       "name_ar": "سبيل وكتاب عبد الرحمن كتخدا",
       "name_en": "Sabil-Kuttab of Abd al-Rahman Katkhuda",
+      "name_fr": "Sabil-kuttab d'Abd al-Rahman Katkhuda",
+      "name_de": "Sabil-Kuttab von Abd ar-Rahman Katkhuda",
+      "name_it": "Sabil-kuttab di Abd al-Rahman Katkhuda",
       "area_ar": "شارع المعز",
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
@@ -719,6 +851,9 @@
     {
       "name_ar": "مسجد ومدرسة الأشرف برسباي",
       "name_en": "Madrasa of Sultan Barsbay",
+      "name_fr": "Madrasa du sultan Barsbay",
+      "name_de": "Madrasa des Sultans Barsbay",
+      "name_it": "Madrasa del sultano Barsbay",
       "area_ar": "شارع المعز",
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
@@ -732,6 +867,9 @@
     {
       "name_ar": "وكالة بازرعة",
       "name_en": "Wikala of Bazara'a",
+      "name_fr": "Wikala de Bazara'a",
+      "name_de": "Wikala von Bazara'a",
+      "name_it": "Wikala di Bazara'a",
       "area_ar": "الجمالية",
       "area_en": "Gamaleya",
       "governorate": "cairo",
@@ -745,6 +883,9 @@
     {
       "name_ar": "بيت السناري",
       "name_en": "Bayt al-Sinnari",
+      "name_fr": "Bayt al-Sinnari",
+      "name_de": "Bayt as-Sinnari",
+      "name_it": "Bayt al-Sinnari",
       "area_ar": "السيدة زينب",
       "area_en": "Sayeda Zeinab",
       "governorate": "cairo",
@@ -758,6 +899,9 @@
     {
       "name_ar": "الكاتدرائية المرقسية بالعباسية",
       "name_en": "St. Mark's Coptic Orthodox Cathedral",
+      "name_fr": "Cathédrale copte orthodoxe Saint-Marc",
+      "name_de": "Koptisch-orthodoxe Markuskathedrale",
+      "name_it": "Cattedrale copta ortodossa di San Marco",
       "area_ar": "العباسية",
       "area_en": "Abbasiya",
       "governorate": "cairo",
@@ -782,6 +926,9 @@
     {
       "name_ar": "جامع أحمد بن طولون",
       "name_en": "Mosque of Ibn Tulun",
+      "name_fr": "Mosquée d'Ibn Touloun",
+      "name_de": "Ibn-Tulun-Moschee",
+      "name_it": "Moschea di Ibn Tulun",
       "area_ar": "السيدة زينب",
       "area_en": "Sayeda Zeinab",
       "governorate": "cairo",
@@ -800,6 +947,9 @@
     {
       "name_ar": "مسجد الإمام الحسين",
       "name_en": "Al-Hussein Mosque",
+      "name_fr": "Mosquée Al-Hussein",
+      "name_de": "Al-Hussein-Moschee",
+      "name_it": "Moschea di Al-Hussein",
       "area_ar": "الحسين",
       "area_en": "Al-Hussein",
       "governorate": "cairo",
@@ -813,6 +963,9 @@
     {
       "name_ar": "مسجد ومدرسة السلطان حسن",
       "name_en": "Mosque-Madrasa of Sultan Hassan",
+      "name_fr": "Mosquée-madrasa du sultan Hassan",
+      "name_de": "Sultan-Hassan-Moschee und -Madrasa",
+      "name_it": "Moschea-madrasa del sultano Hassan",
       "area_ar": "القلعة",
       "area_en": "Citadel",
       "governorate": "cairo",
@@ -822,6 +975,9 @@
     {
       "name_ar": "مسجد الرفاعي",
       "name_en": "Al-Rifa'i Mosque",
+      "name_fr": "Mosquée Al-Rifa'i",
+      "name_de": "Ar-Rifai-Moschee",
+      "name_it": "Moschea di Al-Rifa'i",
       "area_ar": "القلعة",
       "area_en": "Citadel",
       "governorate": "cairo",
@@ -831,6 +987,9 @@
     {
       "name_ar": "مسجد محمد علي (المرمر)",
       "name_en": "Mosque of Muhammad Ali (Alabaster Mosque)",
+      "name_fr": "Mosquée Mohamed Ali (mosquée d'albâtre)",
+      "name_de": "Muhammad-Ali-Moschee (Alabastermoschee)",
+      "name_it": "Moschea di Muhammad Ali (moschea di alabastro)",
       "area_ar": "القلعة",
       "area_en": "Citadel",
       "governorate": "cairo",
@@ -840,6 +999,9 @@
     {
       "name_ar": "جامع الناصر محمد بن قلاوون",
       "name_en": "Mosque of al-Nasir Muhammad",
+      "name_fr": "Mosquée d'al-Nasir Muhammad",
+      "name_de": "Moschee von an-Nasir Muhammad",
+      "name_it": "Moschea di al-Nasir Muhammad",
       "area_ar": "القلعة",
       "area_en": "Citadel",
       "governorate": "cairo",
@@ -853,6 +1015,9 @@
     {
       "name_ar": "مسجد سليمان باشا الخادم",
       "name_en": "Mosque of Sulayman Pasha",
+      "name_fr": "Mosquée de Soliman Pacha",
+      "name_de": "Sulayman-Pascha-Moschee",
+      "name_it": "Moschea di Sulayman Pascià",
       "area_ar": "القلعة",
       "area_en": "Citadel",
       "governorate": "cairo",
@@ -866,6 +1031,9 @@
     {
       "name_ar": "مجموعة السلطان قلاوون",
       "name_en": "Qalawun Complex",
+      "name_fr": "Complexe de Qalawun",
+      "name_de": "Qalawun-Komplex",
+      "name_it": "Complesso di Qalawun",
       "area_ar": "شارع المعز",
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
@@ -879,6 +1047,9 @@
     {
       "name_ar": "جامع الحاكم بأمر الله",
       "name_en": "Mosque of al-Hakim",
+      "name_fr": "Mosquée d'al-Hakim",
+      "name_de": "Al-Hakim-Moschee",
+      "name_it": "Moschea di al-Hakim",
       "area_ar": "شارع المعز",
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
@@ -892,6 +1063,9 @@
     {
       "name_ar": "جامع الأقمر",
       "name_en": "Al-Aqmar Mosque",
+      "name_fr": "Mosquée Al-Aqmar",
+      "name_de": "Al-Aqmar-Moschee",
+      "name_it": "Moschea di Al-Aqmar",
       "area_ar": "شارع المعز",
       "area_en": "Al-Muizz Street",
       "governorate": "cairo",
@@ -906,6 +1080,9 @@
     {
       "name_ar": "مجموعة السلطان الغوري",
       "name_en": "Al-Ghuri Complex",
+      "name_fr": "Complexe d'al-Ghouri",
+      "name_de": "Al-Ghuri-Komplex",
+      "name_it": "Complesso di al-Ghuri",
       "area_ar": "الغورية",
       "area_en": "Ghouriya",
       "governorate": "cairo",
@@ -919,6 +1096,9 @@
     {
       "name_ar": "جامع المؤيد شيخ",
       "name_en": "Mosque of al-Mu'ayyad",
+      "name_fr": "Mosquée d'al-Mu'ayyad",
+      "name_de": "Al-Mu'ayyad-Moschee",
+      "name_it": "Moschea di al-Mu'ayyad",
       "area_ar": "باب زويلة",
       "area_en": "Bab Zuweila",
       "governorate": "cairo",
@@ -932,6 +1112,9 @@
     {
       "name_ar": "جامع الصالح طلائع",
       "name_en": "Mosque of al-Salih Tala'i",
+      "name_fr": "Mosquée d'al-Salih Tala'i",
+      "name_de": "Moschee von as-Salih Tala'i",
+      "name_it": "Moschea di al-Salih Tala'i",
       "area_ar": "باب زويلة",
       "area_en": "Bab Zuweila",
       "governorate": "cairo",
@@ -945,6 +1128,9 @@
     {
       "name_ar": "الجامع الأزرق (آق سنقر)",
       "name_en": "Blue Mosque (Aqsunqur)",
+      "name_fr": "Mosquée bleue (Aqsunqur)",
+      "name_de": "Blaue Moschee (Aqsunqur)",
+      "name_it": "Moschea Blu (Aqsunqur)",
       "area_ar": "الدرب الأحمر",
       "area_en": "Darb al-Ahmar",
       "governorate": "cairo",
@@ -958,6 +1144,9 @@
     {
       "name_ar": "مسجد محمد بك أبو الدهب",
       "name_en": "Mosque of Muhammad Bey Abu al-Dhahab",
+      "name_fr": "Mosquée de Mohamed Bey Abou al-Dahab",
+      "name_de": "Moschee von Muhammad Bey Abu adh-Dhahab",
+      "name_it": "Moschea di Muhammad Bey Abu al-Dhahab",
       "area_ar": "الأزهر",
       "area_en": "Al-Azhar",
       "governorate": "cairo",
@@ -971,6 +1160,9 @@
     {
       "name_ar": "مسجد السيدة زينب",
       "name_en": "Sayeda Zeinab Mosque",
+      "name_fr": "Mosquée Sayeda Zeinab",
+      "name_de": "Sayyida-Zainab-Moschee",
+      "name_it": "Moschea di Sayeda Zeinab",
       "area_ar": "السيدة زينب",
       "area_en": "Sayeda Zeinab",
       "governorate": "cairo",
@@ -984,6 +1176,9 @@
     {
       "name_ar": "مسجد السيدة نفيسة",
       "name_en": "Sayeda Nafisa Mosque",
+      "name_fr": "Mosquée Sayeda Nafisa",
+      "name_de": "Sayyida-Nafisa-Moschee",
+      "name_it": "Moschea di Sayeda Nafisa",
       "area_ar": "الخليفة",
       "area_en": "Khalifa",
       "governorate": "cairo",
@@ -997,6 +1192,9 @@
     {
       "name_ar": "قبة ومسجد الإمام الشافعي",
       "name_en": "Imam al-Shafi'i Mausoleum",
+      "name_fr": "Mausolée de l'imam al-Chafi'i",
+      "name_de": "Mausoleum des Imams asch-Schafi'i",
+      "name_it": "Mausoleo dell'imam al-Shafi'i",
       "area_ar": "الإمام الشافعي",
       "area_en": "Imam al-Shafi'i",
       "governorate": "cairo",
@@ -1010,6 +1208,9 @@
     {
       "name_ar": "جامع الظاهر بيبرس",
       "name_en": "Mosque of al-Zahir Baybars",
+      "name_fr": "Mosquée d'al-Zahir Baybars",
+      "name_de": "Moschee von az-Zahir Baibars",
+      "name_it": "Moschea di al-Zahir Baybars",
       "area_ar": "الظاهر",
       "area_en": "Al-Zaher",
       "governorate": "cairo",
@@ -1023,6 +1224,9 @@
     {
       "name_ar": "مجموعة السلطان قايتباي",
       "name_en": "Complex of Sultan Qaitbay",
+      "name_fr": "Complexe du sultan Qaitbay",
+      "name_de": "Komplex des Sultans Qaitbay",
+      "name_it": "Complesso del sultano Qaitbay",
       "area_ar": "قرافة المماليك",
       "area_en": "Mamluk Cemetery",
       "governorate": "cairo",
@@ -1036,6 +1240,9 @@
     {
       "name_ar": "مسجد ألطنبغا المارداني",
       "name_en": "Mosque of Amir al-Maridani",
+      "name_fr": "Mosquée de l'émir al-Maridani",
+      "name_de": "Moschee des Emirs al-Maridani",
+      "name_it": "Moschea dell'emiro al-Maridani",
       "area_ar": "الدرب الأحمر",
       "area_en": "Darb al-Ahmar",
       "governorate": "cairo",
@@ -1049,6 +1256,9 @@
     {
       "name_ar": "مسجد قجماس الإسحاقي",
       "name_en": "Mosque of Qijmas al-Ishaqi",
+      "name_fr": "Mosquée de Qijmas al-Ishaqi",
+      "name_de": "Moschee von Qidschmas al-Ishaqi",
+      "name_it": "Moschea di Qijmas al-Ishaqi",
       "area_ar": "الدرب الأحمر",
       "area_en": "Darb al-Ahmar",
       "governorate": "cairo",
@@ -1062,6 +1272,9 @@
     {
       "name_ar": "مسجد سنان باشا",
       "name_en": "Mosque of Sinan Pasha",
+      "name_fr": "Mosquée de Sinan Pacha",
+      "name_de": "Sinan-Pascha-Moschee",
+      "name_it": "Moschea di Sinan Pascià",
       "area_ar": "بولاق",
       "area_en": "Bulaq",
       "governorate": "cairo",
@@ -1075,6 +1288,9 @@
     {
       "name_ar": "مسجد المحمودية (محمود باشا)",
       "name_en": "Mosque of Mahmud Pasha",
+      "name_fr": "Mosquée de Mahmoud Pacha",
+      "name_de": "Mahmud-Pascha-Moschee",
+      "name_it": "Moschea di Mahmud Pascià",
       "area_ar": "القلعة",
       "area_en": "Citadel",
       "governorate": "cairo",
@@ -1088,6 +1304,9 @@
     {
       "name_ar": "مسجد الفتح",
       "name_en": "Al-Fath Mosque",
+      "name_fr": "Mosquée Al-Fath",
+      "name_de": "Al-Fath-Moschee",
+      "name_it": "Moschea di Al-Fath",
       "area_ar": "رمسيس",
       "area_en": "Ramses",
       "governorate": "cairo",
@@ -1103,6 +1322,9 @@
     {
       "name_ar": "كنيسة البازيليك",
       "name_en": "Basilica of Our Lady of Heliopolis",
+      "name_fr": "Basilique Notre-Dame d'Héliopolis",
+      "name_de": "Basilika Unserer Lieben Frau von Heliopolis",
+      "name_it": "Basilica di Nostra Signora di Heliopolis",
       "area_ar": "مصر الجديدة",
       "area_en": "Heliopolis",
       "governorate": "cairo",
@@ -1116,6 +1338,9 @@
     {
       "name_ar": "كنيسة القديس يوسف",
       "name_en": "St. Joseph's Church",
+      "name_fr": "Église Saint-Joseph",
+      "name_de": "St.-Josefs-Kirche",
+      "name_it": "Chiesa di San Giuseppe",
       "area_ar": "وسط البلد",
       "area_en": "Downtown",
       "governorate": "cairo",
@@ -1129,6 +1354,9 @@
     {
       "name_ar": "كاتدرائية جميع القديسين",
       "name_en": "All Saints' Cathedral",
+      "name_fr": "Cathédrale de Tous-les-Saints",
+      "name_de": "Allerheiligen-Kathedrale",
+      "name_it": "Cattedrale di Tutti i Santi",
       "area_ar": "الزمالك",
       "area_en": "Zamalek",
       "governorate": "cairo",
@@ -1142,6 +1370,9 @@
     {
       "name_ar": "ميدان التحرير",
       "name_en": "Tahrir Square",
+      "name_fr": "Place Tahrir",
+      "name_de": "Tahrir-Platz",
+      "name_it": "Piazza Tahrir",
       "area_ar": "وسط البلد",
       "area_en": "Downtown",
       "governorate": "cairo",
@@ -1155,6 +1386,9 @@
     {
       "name_ar": "كوبري قصر النيل",
       "name_en": "Qasr al-Nil Bridge",
+      "name_fr": "Pont Qasr al-Nil",
+      "name_de": "Qasr-an-Nil-Brücke",
+      "name_it": "Ponte Qasr al-Nil",
       "area_ar": "وسط البلد",
       "area_en": "Downtown",
       "governorate": "cairo",
@@ -1168,6 +1402,9 @@
     {
       "name_ar": "ميدان طلعت حرب",
       "name_en": "Talaat Harb Square",
+      "name_fr": "Place Talaat Harb",
+      "name_de": "Talaat-Harb-Platz",
+      "name_it": "Piazza Talaat Harb",
       "area_ar": "وسط البلد",
       "area_en": "Downtown",
       "governorate": "cairo",
@@ -1181,6 +1418,9 @@
     {
       "name_ar": "النصب التذكاري للجندي المجهول",
       "name_en": "Unknown Soldier Memorial",
+      "name_fr": "Mémorial du Soldat inconnu",
+      "name_de": "Denkmal des unbekannten Soldaten",
+      "name_it": "Monumento al Milite Ignoto",
       "area_ar": "مدينة نصر",
       "area_en": "Nasr City",
       "governorate": "cairo",
@@ -1194,6 +1434,9 @@
     {
       "name_ar": "جامعة القاهرة",
       "name_en": "Cairo University",
+      "name_fr": "Université du Caire",
+      "name_de": "Universität Kairo",
+      "name_it": "Università del Cairo",
       "area_ar": "الجيزة",
       "area_en": "Giza",
       "governorate": "giza",
@@ -1207,6 +1450,9 @@
     {
       "name_ar": "دار الكتب والوثائق القومية",
       "name_en": "Egyptian National Library (Dar al-Kutub)",
+      "name_fr": "Bibliothèque nationale d'Égypte (Dar al-Kutub)",
+      "name_de": "Ägyptische Nationalbibliothek (Dar al-Kutub)",
+      "name_it": "Biblioteca nazionale egiziana (Dar al-Kutub)",
       "area_ar": "كورنيش بولاق",
       "area_en": "Corniche, Bulaq",
       "governorate": "cairo",
@@ -1220,6 +1466,9 @@
     {
       "name_ar": "محطة مصر (رمسيس)",
       "name_en": "Ramses Station",
+      "name_fr": "Gare Ramsès",
+      "name_de": "Ramses-Bahnhof",
+      "name_it": "Stazione Ramses",
       "area_ar": "رمسيس",
       "area_en": "Ramses",
       "governorate": "cairo",
@@ -1233,6 +1482,9 @@
     {
       "name_ar": "البرج الأيقوني",
       "name_en": "Iconic Tower",
+      "name_fr": "Iconic Tower",
+      "name_de": "Iconic Tower",
+      "name_it": "Iconic Tower",
       "area_ar": "العاصمة الإدارية الجديدة",
       "area_en": "New Administrative Capital",
       "governorate": "cairo",
@@ -1246,6 +1498,9 @@
     {
       "name_ar": "كورنيش المقطم",
       "name_en": "Mokattam Corniche viewpoint",
+      "name_fr": "Belvédère de la corniche du Mokattam",
+      "name_de": "Aussichtspunkt an der Mokattam-Corniche",
+      "name_it": "Belvedere della Corniche del Mokattam",
       "area_ar": "المقطم",
       "area_en": "Mokattam",
       "governorate": "cairo",
@@ -1461,6 +1716,9 @@
     {
       "name_ar": "حديقة الأورمان",
       "name_en": "Orman Botanical Garden",
+      "name_fr": "Jardin botanique Orman",
+      "name_de": "Botanischer Garten Orman",
+      "name_it": "Giardino botanico Orman",
       "area_ar": "الجيزة",
       "area_en": "Giza",
       "governorate": "giza",
@@ -1474,6 +1732,9 @@
     {
       "name_ar": "الحديقة اليابانية",
       "name_en": "Japanese Garden",
+      "name_fr": "Jardin japonais",
+      "name_de": "Japanischer Garten",
+      "name_it": "Giardino giapponese",
       "area_ar": "حلوان",
       "area_en": "Helwan",
       "governorate": "cairo",
@@ -1487,6 +1748,9 @@
     {
       "name_ar": "حديقة الأسماك",
       "name_en": "Fish Garden",
+      "name_fr": "Jardin des Poissons",
+      "name_de": "Fischgarten",
+      "name_it": "Giardino dei Pesci",
       "area_ar": "الزمالك",
       "area_en": "Zamalek",
       "governorate": "cairo",
@@ -1500,6 +1764,9 @@
     {
       "name_ar": "حديقة الميريلاند",
       "name_en": "Merryland Park",
+      "name_fr": "Parc Merryland",
+      "name_de": "Merryland-Park",
+      "name_it": "Parco Merryland",
       "area_ar": "مصر الجديدة",
       "area_en": "Heliopolis",
       "governorate": "cairo",
@@ -1513,6 +1780,9 @@
     {
       "name_ar": "الحديقة الدولية",
       "name_en": "International Garden",
+      "name_fr": "Jardin international",
+      "name_de": "Internationaler Garten",
+      "name_it": "Giardino internazionale",
       "area_ar": "مدينة نصر",
       "area_en": "Nasr City",
       "governorate": "cairo",
@@ -1526,6 +1796,9 @@
     {
       "name_ar": "فاميلي بارك",
       "name_en": "Family Park",
+      "name_fr": "Family Park",
+      "name_de": "Family Park",
+      "name_it": "Family Park",
       "area_ar": "الرحاب",
       "area_en": "Rehab",
       "governorate": "cairo",
@@ -1539,6 +1812,9 @@
     {
       "name_ar": "دريم بارك",
       "name_en": "Dream Park",
+      "name_fr": "Dream Park",
+      "name_de": "Dream Park",
+      "name_it": "Dream Park",
       "area_ar": "6 أكتوبر",
       "area_en": "6th of October",
       "governorate": "giza",
@@ -1552,6 +1828,9 @@
     {
       "name_ar": "برج القاهرة",
       "name_en": "Cairo Tower",
+      "name_fr": "Tour du Caire",
+      "name_de": "Kairoer Turm",
+      "name_it": "Torre del Cairo",
       "area_ar": "الزمالك",
       "area_en": "Zamalek",
       "governorate": "cairo",
@@ -1561,6 +1840,9 @@
     {
       "name_ar": "دار الأوبرا المصرية",
       "name_en": "Cairo Opera House",
+      "name_fr": "Opéra du Caire",
+      "name_de": "Opernhaus Kairo",
+      "name_it": "Teatro dell'Opera del Cairo",
       "area_ar": "الزمالك",
       "area_en": "Zamalek",
       "governorate": "cairo",
@@ -1574,6 +1856,9 @@
     {
       "name_ar": "ممشى أهل مصر",
       "name_en": "Ahl Masr Nile Walkway",
+      "name_fr": "Promenade Ahl Masr sur le Nil",
+      "name_de": "Nilpromenade Ahl Masr",
+      "name_it": "Passeggiata Ahl Masr sul Nilo",
       "area_ar": "كورنيش النيل",
       "area_en": "Nile Corniche",
       "governorate": "cairo",
@@ -1588,6 +1873,9 @@
     {
       "name_ar": "رحلة فلوكة في النيل",
       "name_en": "Felucca ride on the Nile",
+      "name_fr": "Balade en felouque sur le Nil",
+      "name_de": "Felukenfahrt auf dem Nil",
+      "name_it": "Giro in feluca sul Nilo",
       "area_ar": "جاردن سيتي / المعادي",
       "area_en": "Garden City / Maadi",
       "governorate": "cairo",
@@ -1597,6 +1885,9 @@
     {
       "name_ar": "عشاء في مركب على النيل",
       "name_en": "Dinner cruise on the Nile",
+      "name_fr": "Dîner-croisière sur le Nil",
+      "name_de": "Dinner-Kreuzfahrt auf dem Nil",
+      "name_it": "Crociera con cena sul Nilo",
       "area_ar": "كورنيش النيل",
       "area_en": "Nile Corniche",
       "governorate": "cairo",
@@ -1606,6 +1897,9 @@
     {
       "name_ar": "القاهرة الخديوية",
       "name_en": "Khedivial Downtown Cairo",
+      "name_fr": "Le centre-ville khédivial du Caire",
+      "name_de": "Khediviales Stadtzentrum von Kairo",
+      "name_it": "Il centro khediviale del Cairo",
       "area_ar": "وسط البلد",
       "area_en": "Downtown",
       "governorate": "cairo",
@@ -1615,6 +1909,9 @@
     {
       "name_ar": "محمية وادي دجلة",
       "name_en": "Wadi Degla Protected Area",
+      "name_fr": "Réserve naturelle de Wadi Degla",
+      "name_de": "Naturschutzgebiet Wadi Degla",
+      "name_it": "Area protetta di Wadi Degla",
       "area_ar": "المعادي",
       "area_en": "Maadi",
       "governorate": "cairo",
@@ -1628,6 +1925,9 @@
     {
       "name_ar": "حديقة الأندلس",
       "name_en": "Andalusian Garden",
+      "name_fr": "Jardin andalou",
+      "name_de": "Andalusischer Garten",
+      "name_it": "Giardino andaluso",
       "area_ar": "الجزيرة، جنب كوبري قصر النيل",
       "area_en": "Gezira, by Qasr al-Nil Bridge",
       "governorate": "cairo",
@@ -1666,6 +1966,9 @@
     {
       "name_ar": "شارع الخيامية",
       "name_en": "Street of the Tentmakers",
+      "name_fr": "Rue des Fabricants de tentes (Khayamiya)",
+      "name_de": "Straße der Zeltmacher (Khayamiya)",
+      "name_it": "Via dei Fabbricanti di tende (Khayamiya)",
       "area_ar": "الدرب الأحمر",
       "area_en": "Darb al-Ahmar",
       "governorate": "cairo",
@@ -1679,6 +1982,9 @@
     {
       "name_ar": "سوق الفسطاط",
       "name_en": "Souq El Fustat",
+      "name_fr": "Souk El Fustat",
+      "name_de": "Souq El Fustat",
+      "name_it": "Souq El Fustat",
       "area_ar": "مصر القديمة",
       "area_en": "Old Cairo",
       "governorate": "cairo",
@@ -1692,6 +1998,9 @@
     {
       "name_ar": "وكالة البلح",
       "name_en": "Wekalet El Balah",
+      "name_fr": "Wekalet El Balah",
+      "name_de": "Wekalet El Balah",
+      "name_it": "Wekalet El Balah",
       "area_ar": "بولاق",
       "area_en": "Bulaq",
       "governorate": "cairo",
@@ -1705,6 +2014,9 @@
     {
       "name_ar": "مركز رمسيس ويصا واصف للفنون",
       "name_en": "Wissa Wassef Art Centre",
+      "name_fr": "Centre d'art Wissa Wassef",
+      "name_de": "Wissa-Wassef-Kunstzentrum",
+      "name_it": "Centro d'arte Wissa Wassef",
       "area_ar": "الحرانية",
       "area_en": "Harraniya",
       "governorate": "giza",
@@ -1718,6 +2030,9 @@
     {
       "name_ar": "سوق العتبة",
       "name_en": "Al-Ataba Market",
+      "name_fr": "Marché d'Al-Ataba",
+      "name_de": "Al-Ataba-Markt",
+      "name_it": "Mercato di Al-Ataba",
       "area_ar": "العتبة",
       "area_en": "Attaba",
       "governorate": "cairo",
@@ -1731,6 +2046,9 @@
     {
       "name_ar": "سور الأزبكية",
       "name_en": "Azbakeya Book Market",
+      "name_fr": "Marché aux livres d'Azbakeya",
+      "name_de": "Büchermarkt von Azbakeya",
+      "name_it": "Mercato dei libri di Azbakeya",
       "area_ar": "العتبة",
       "area_en": "Attaba",
       "governorate": "cairo",
@@ -1744,6 +2062,9 @@
     {
       "name_ar": "شارع الموسكي",
       "name_en": "Al-Muski Street",
+      "name_fr": "Rue Al-Muski",
+      "name_de": "Al-Muski-Straße",
+      "name_it": "Via Al-Muski",
       "area_ar": "الأزهر",
       "area_en": "Al-Azhar",
       "governorate": "cairo",
