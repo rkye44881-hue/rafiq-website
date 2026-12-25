@@ -12,7 +12,8 @@
 //   WA_SILENT          optional numbers Omar must never answer, e.g. "971501234567, 447700900123"
 //   WA_SITE            optional, base URL for car photos (default https://cairovoyage.com)
 //   WA_SKIP_PREFIXES   optional, default "20" (no replies to Egyptian numbers; owner's rule)
-//   WA_PAUSE_MINUTES   optional, default 15 (owner, 25 Dec): Omar stays quiet in a chat this long after the owner writes in it
+//   WA_PAUSE_MINUTES   optional, default 15 (owner, 25 Dec): Omar stays quiet in a chat this long after the owner writes in it;
+//   WA_PAUSE_MINUTES_AR optional, default 30: the same for Arabic-speaking guests
 //                      (the old WA_PAUSE_HOURS is no longer read)
 //   WA_MODEL           optional, default CLAUDE_MODEL, then claude-opus-5-5
 //   WA_MAX_PER_DAY     optional, default 300: Omar's answers per day (Cairo date) for all guests together;
@@ -147,7 +148,10 @@ async function handle(body, env, origin) {
     if (!e.to) continue;
     if (isResume(e.text)) { await kv.delete("pause:" + e.to); continue; }
     if (e.text) await addHistory(kv, e.to, { role: "owner", text: e.text, ts: e.ts, id: e.id });
-    await kv.put("pause:" + e.to, String(Date.now()), { expirationTtl: Math.max(60, pauseMinutes(env) * 60) });
+    // Arabic-speaking guests get the longer pause (owner, 25 Dec): judged from the guest's own last messages
+    const theirs = (await getHistory(kv, e.to)).filter(x => x.role === "user" && !/^\[[^\]]* message\]$/.test(x.text || "")).slice(-3).map(x => x.text).join(" ");
+    const ar = /[\u0600-\u06FF]/.test(theirs || e.text || "");
+    await kv.put("pause:" + e.to, Date.now() + (ar ? ":ar" : ""), { expirationTtl: Math.max(60, pauseMinutes(env, ar) * 60) });
   }
 
   // 2) voice notes, photos, locations...: Omar can't read them, the owner answers
@@ -228,7 +232,8 @@ async function rescue(env, origin) {
   }
 }
 
-const pauseMinutes = env => Math.round(Number(env && env.WA_PAUSE_MINUTES) || 15);
+// Owner, 25 Dec: after his own reply Omar stays quiet 15 minutes with foreign guests, 30 with Arabic-speaking ones.
+const pauseMinutes = (env, arabic) => Math.round(Number(env && (arabic ? env.WA_PAUSE_MINUTES_AR : env.WA_PAUSE_MINUTES)) || (arabic ? 30 : 15));
 
 let sweptAt = 0;
 async function followUps(env) {
@@ -280,8 +285,8 @@ async function followUps(env) {
 async function paused(kv, num, env) {
   const p = await kv.get("pause:" + num);
   if (!p || p === "handover") return false;
-  const since = Number(p);
-  if (since > 1e12 && env) return Date.now() - since < pauseMinutes(env) * 60e3;
+  const since = parseInt(p, 10);
+  if (since > 1e12 && env) return Date.now() - since < pauseMinutes(env, /:ar$/.test(p)) * 60e3;
   return true;
 }
 
