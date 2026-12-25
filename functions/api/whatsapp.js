@@ -27,7 +27,7 @@
 //                      used for alerts when the owner has not written to the business number in the last 24 h
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
-import { askOmar, followUp, relayOwner, claudeError } from "../_lib/wa-ask.js";
+import { readPhoto, askOmar, followUp, relayOwner, claudeError } from "../_lib/wa-ask.js";
 import { newCardKey } from "../_lib/card.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
@@ -155,7 +155,11 @@ async function handle(body, env, origin) {
   }
 
   // 2) voice notes, photos, locations...: Omar can't read them, the owner answers
+  // A photo or a PDF from a guest Omar answers is read first (a flight ticket confirms the booking, owner 26 Dec);
+  // what was read goes into the chat as a line and Omar answers it like a text message.
   for (const m of other) {
+    const seen = m.media && await seenPhoto(m, env) ? await readGuestPhoto(m, env) : "";
+    if (seen) { m.text = seen; incoming.push(m); continue; }
     await addHistory(kv, m.from, { role: "user", text: `[${m.type || "media"} message]`, ts: m.ts, id: m.id });
   }
 
@@ -581,6 +585,43 @@ async function sendPhoto(env, to, base, photo, started) {
 }
 
 // Last problems, kept one day in KV (key err:<time>) so they can be read without live logs.
+// Is this a picture Omar should open? Only for chats he answers, not twice, and at most 4 an hour per guest.
+async function seenPhoto(m, env) {
+  const kv = env.WA_KV;
+  if (env.WA_ENABLED !== "1" || !env.D360_API_KEY || !env.ANTHROPIC_API_KEY) return false;
+  if (ownerNumbers(env).includes(m.from) ? !(await kv.get("test:" + m.from)) : isSilent(m.from, env)) return false;
+  if (!/^(image\/(jpeg|png|webp|gif)|application\/pdf)$/.test(m.media.mime)) return false;
+  if ((await getHistory(kv, m.from)).some(h => h.id === m.id)) return false;          // delivered twice
+  if (await paused(kv, m.from, env)) return false;                                   // the owner is in this chat and sees it himself
+  const n = Number(await kv.get("img:" + m.from)) || 0;
+  if (n >= 4) return false;
+  await kv.put("img:" + m.from, String(n + 1), { expirationTtl: 3600 });
+  return true;
+}
+
+// Download the guest's picture from 360dialog and have it read. Returns the chat line, or "" when it failed.
+async function readGuestPhoto(m, env) {
+  try {
+    const head = { "D360-API-KEY": env.D360_API_KEY };
+    const meta = await fetch("https://waba-v2.360dialog.io/" + encodeURIComponent(m.media.id), { headers: head });
+    if (!meta.ok) { await noteError(env, "photo: no media url, status " + meta.status); return ""; }
+    const info = await meta.json();
+    if (Number(info.file_size) > 4.5e6) { await noteError(env, "photo: too large " + info.file_size); return ""; }
+    const u = new URL(String(info.url || "").replace(/\\/g, ""));
+    const file = await fetch("https://waba-v2.360dialog.io" + u.pathname + u.search, { headers: head });
+    if (!file.ok) { await noteError(env, "photo: download failed, status " + file.status); return ""; }
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    if (!bytes.length || bytes.length > 4.5e6) { await noteError(env, "photo: bad size " + bytes.length); return ""; }
+    let bin = ""; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    const seen = await readPhoto(env, btoa(bin), m.media.mime);
+    if (!seen) { await noteError(env, "photo: not read for guest ..." + String(m.from).slice(-4) + ": " + claudeError()); return ""; }
+    return "[the guest sent a " + (m.media.mime === "application/pdf" ? "file" : "photo") + ": " + seen + "]" + (m.media.caption ? "\n" + m.media.caption : "");
+  } catch (e) {
+    await noteError(env, "photo: " + String((e && e.message) || e).slice(0, 160));
+    return "";
+  }
+}
+
 async function noteError(env, text) {
   console.log("wa note", text);
   try { if (env.WA_KV) await env.WA_KV.put("err:" + Date.now(), String(text).slice(0, 500), { expirationTtl: DAY }); } catch {}
