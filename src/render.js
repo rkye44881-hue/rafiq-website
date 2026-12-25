@@ -1015,11 +1015,17 @@ const FEAT_UI = {
   de: { k2: "Video-Bewertung", k: "Neueste Video-Bewertung", said: "Im französischen Original", more: "Ganzes Transkript lesen", tx: "Vollständiges Transkript", txo: "Original auf Französisch", cta: "Fahrer per WhatsApp buchen", all: "Alle Bewertungen", driver: "Privatfahrer in Kairo: so geht es", prices: "Preise", msg: "Hallo {B}, ich habe das Video über Mohamed gesehen und möchte einen Privatfahrer in Kairo buchen." },
   it: { k2: "Recensione video", k: "Ultima recensione video", said: "Nel francese originale", more: "Leggi la trascrizione completa", tx: "Trascrizione completa", txo: "Originale in francese", cta: "Prenota il tuo autista su WhatsApp", all: "Tutte le recensioni", driver: "Autista privato al Cairo: come funziona", prices: "Prezzi", msg: "Ciao {B}, ho visto il video su Mohamed e vorrei prenotare un autista privato al Cairo." }
 };
+/* the language the guests speak in the video: French unless the review says src:"en" */
+const SRC_UI = { en: {
+  ar: { said: "كلام الضيف بالإنجليزي", txo: "النص الأصلي بالإنجليزي" }, en: { said: "", txo: "" },
+  fr: { said: "En anglais dans la vidéo", txo: "Original en anglais" }, de: { said: "Im englischen Original", txo: "Original auf Englisch" }, it: { said: "Nell'inglese originale", txo: "Originale in inglese" } } };
+const srcUi = (lang, r) => { const s = r.src || "fr"; return Object.assign({ src: s }, (SRC_UI[s] && SRC_UI[s][lang]) || { said: FEAT_UI[lang].said, txo: FEAT_UI[lang].txo }); };
 function featuredReview(lang, r, wa, own, n) {
+  const S = srcUi(lang, r);
   const U = FEAT_UI[lang], pick = o => (o && (o[lang] || o.en)) || "", H = own ? "h1" : "h2", src = "/media/reviews/" + r.video;
   return '<article class="rv-feat' + (own ? ' rv-own' : '') + (n % 2 ? ' rv-alt' : '') + '"><div class="rv-frame"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="' + esc(src) + '.mp4" poster="' + esc(src) + '-poster.webp" width="720" height="1280" controls playsinline preload="none" aria-label="' + esc(pick(r.title)) + '"></video></div>'
     + '<div class="rv-tx"><p class="rv-k">' + esc(n ? U.k2 : U.k) + '</p><' + H + ' class="rv-t">' + esc(pick(r.title)) + '</' + H + '>'
-    + '<blockquote class="rv-q"><p>' + esc(pick(r.highlight)) + '</p>' + (U.said ? '<footer>' + esc(U.said) + ': <span lang="fr" dir="ltr">' + esc(r.highlight.fr) + '</span></footer>' : '') + '</blockquote>'
+    + '<blockquote class="rv-q"><p>' + esc(pick(r.highlight)) + '</p>' + (S.said ? '<footer>' + esc(S.said) + ': <span lang="' + S.src + '" dir="ltr">' + esc(r.highlight[S.src]) + '</span></footer>' : '') + '</blockquote>'
     + '<p class="rv-d">' + esc(pick(r.desc)) + '</p>'
     + '<div class="rv-act"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(pick(r.wa) || U.msg) + '">' + ic("chat") + esc(U.cta) + '</a>'
     + (own ? '' : '<a class="rv-more" href="/' + lang + '/reviews/' + esc(r.page) + '/">' + esc(U.more) + '</a>') + '</div></div></article>';
@@ -1030,7 +1036,7 @@ function renderReviewVideo(lang, c, r) {
   const base = (set.site_url || "").replace(/\/$/, ""), pg = "reviews/" + r.page + "/", url = base + "/" + lang + "/" + pg, src = base + "/media/reviews/" + r.video;
   const wa = text => waLink(set.whatsapp, text.split("{B}").join(brand)), seo = r.seo[lang], tx = r.transcript[lang];
   const ld = [
-    { "@context": "https://schema.org", "@type": "VideoObject", "@id": url + "#video", name: r.title[lang], description: r.desc[lang], thumbnailUrl: [src + "-poster.webp"], contentUrl: src + ".mp4", url, uploadDate: isoDate(r.date), duration: r.duration, inLanguage: "fr", transcript: r.transcript.fr, publisher: { "@type": "Organization", name: set.brand_latin, url: base + "/" } },
+    { "@context": "https://schema.org", "@type": "VideoObject", "@id": url + "#video", name: r.title[lang], description: r.desc[lang], thumbnailUrl: [src + "-poster.webp"], contentUrl: src + ".mp4", url, uploadDate: isoDate(r.date), duration: r.duration, inLanguage: r.src || "fr", transcript: r.transcript[r.src || "fr"], publisher: { "@type": "Organization", name: set.brand_latin, url: base + "/" } },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [[brand, base + "/" + lang + "/"], [R.title, base + "/" + lang + "/reviews/"], [r.title[lang], url]].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[0], item: x[1] })) }
   ];
   const head = '<!doctype html><html lang="' + HTML_LANG[lang] + '" dir="' + (ar ? "rtl" : "ltr") + '" data-site="' + (ar ? "ar" : "lt") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
@@ -1043,7 +1049,7 @@ function renderReviewVideo(lang, c, r) {
   const links = [["reviews/", U.all], ["private-driver-cairo/", U.driver], ["prices/", U.prices]].map(x => '<a href="/' + lang + '/' + x[0] + '">' + esc(x[1]) + '</a>').join("");
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + siteHeader(lang, c, pg)
     + '<section class="sec rv-sec"><div class="wrap"><nav class="rv-bc"><a href="/' + lang + '/">' + esc(brand) + '</a> <span aria-hidden="true">/</span> <a href="/' + lang + '/reviews/">' + esc(R.title) + '</a></nav>' + featuredReview(lang, r, wa, true)
-    + '<div class="rv-full"><h2>' + esc(U.tx) + '</h2><p>' + esc(tx) + '</p>' + (U.txo ? '<h3>' + esc(U.txo) + '</h3><p lang="fr" dir="ltr">' + esc(r.transcript.fr) + '</p>' : '') + '</div><nav class="rv-links">' + links + '</nav></div></section>'
+    + '<div class="rv-full"><h2>' + esc(U.tx) + '</h2><p>' + esc(tx) + '</p>' + (srcUi(lang, r).txo ? '<h3>' + esc(srcUi(lang, r).txo) + '</h3><p lang="' + (r.src || "fr") + '" dir="ltr">' + esc(r.transcript[r.src || "fr"]) + '</p>' : '') + '</div><nav class="rv-links">' + links + '</nav></div></section>'
     + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';
 }
