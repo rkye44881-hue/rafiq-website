@@ -27,7 +27,7 @@ export async function relayOwner(env, messages, says, guestName) {
     "Abu Khaled (the owner) has just told you privately, in Arabic, what to tell this guest" + (guestName ? " (WhatsApp name: " + String(guestName).slice(0, 60) + ")" : "") + ". " +
     "Write the next WhatsApp message to the guest now, in the language the guest has been writing in (English if unknown). " +
     "Say exactly what he decided, politely and briefly, in your usual voice. Do not add prices, promises, times or facts he did not give, " +
-    "do not mention that you were instructed, and do not add any [[...]] line. If he only tells you to answer the guest yourself, answer the guest's last question from what you know. " +
+    "and do not mention that you were instructed. After the message, on a new last line, add [[AR: the same message in simple everyday Egyptian Arabic]] so he can check what was sent; add no other [[...]] line. If he only tells you to answer the guest yourself, answer the guest's last question from what you know. " +
     "Cairo local date and time now: " + cairoNow() + ".";
   const last = messages[messages.length - 1];
   if (last && last.role === "user") last.content += "\n\n" + note; else messages.push({ role: "user", content: note });

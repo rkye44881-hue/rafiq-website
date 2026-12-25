@@ -14,6 +14,9 @@
 //   WA_SKIP_PREFIXES   optional, default "20" (no replies to Egyptian numbers; owner's rule)
 //   WA_PAUSE_HOURS     optional, default 12: Omar stays quiet in a chat this long after the owner writes in it
 //   WA_MODEL           optional, default CLAUDE_MODEL, then claude-opus-5-5
+//   WA_MAX_PER_DAY     optional, default 300: Omar's answers per day (Cairo date) for all guests together;
+//                      past it he stays quiet until tomorrow and the owner is told once (protects the API credit)
+//   WA_MAX_PER_GUEST   optional, default 40: Omar's answers to one guest per day; past it the chat is handed over
 //   WA_OWNER           optional, the owner's OTHER WhatsApp number (digits, e.g. 2010...); several numbers
 //                      may be given, separated by commas. Each gets an alert
 //                      for every booking request, and a report when he writes «تقرير» to the business number.
@@ -160,6 +163,7 @@ async function maybeReply(m, env) {
   const history = await getHistory(kv, m.from);
   const messages = toMessages(history);
   if (!messages.length || messages[messages.length - 1].role !== "user") return;
+  if (!(await underCaps(env, m))) return;
 
   const reply = await askOmar(env, messages, m.name);
   if (!reply) return;
@@ -185,6 +189,36 @@ async function maybeReply(m, env) {
     await notifyOwner(env, "🔔 زبون محتاجك (من عمر)\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from +
       "\n\n↩️ للرد عليه من هنا: اعمل «رد» على الرسالة دي واكتب كلامك بالعربي، وعمر يبعتهوله بلغته.", m.from, m.name);
   }
+}
+
+// Daily ceilings so nobody can burn the API credit: one for all guests together, one per guest.
+// Counted before each Claude call. KV counters are not exact under load; close enough for a ceiling.
+const cairoDay = () => new Date(Date.now() + 2 * 3600e3).toISOString().slice(0, 10);
+async function bump(kv, key) {
+  const n = (Number(await kv.get(key)) || 0) + 1;
+  await kv.put(key, String(n), { expirationTtl: 2 * DAY });
+  return n;
+}
+async function underCaps(env, m) {
+  const kv = env.WA_KV, day = cairoDay();
+  const maxDay = Number(env.WA_MAX_PER_DAY) || 300, maxGuest = Number(env.WA_MAX_PER_GUEST) || 40;
+  if ((Number(await kv.get("cnt:day:" + day)) || 0) >= maxDay) {
+    if (!(await kv.get("cnt:told:" + day))) {
+      await kv.put("cnt:told:" + day, "1", { expirationTtl: 2 * DAY });
+      await notifyOwner(env, "⚠️ عمر وصل للحد الأقصى النهارده (" + maxDay + " رد) ووقف لحد بكرة عشان يحافظ على الرصيد.\nالزباين اللي هيكتبوا دلوقتي محتاجين ردك من موبايل الشغل.");
+    }
+    return false;
+  }
+  if (m && (Number(await kv.get("cnt:g:" + day + ":" + m.from)) || 0) >= maxGuest) {
+    if (!(await kv.get("pause:" + m.from))) {
+      await kv.put("pause:" + m.from, "cap", { expirationTtl: DAY });
+      await notifyOwner(env, "⚠️ الزبون ده كتب كتير أوي النهارده وعمر وقف معاه (" + maxGuest + " رد).\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nلو زبون جد رد عليه من موبايل الشغل.", m.from, m.name);
+    }
+    return false;
+  }
+  await bump(kv, "cnt:day:" + day);
+  if (m) await bump(kv, "cnt:g:" + day + ":" + m.from);
+  return true;
 }
 
 // Alert / report to the owner's other WhatsApp number. Plain text works only if he wrote to the
@@ -229,9 +263,11 @@ async function ownerRelay(m, env) {
     return;
   }
   if (!env.ANTHROPIC_API_KEY) return;
+  if (!(await underCaps(env, null))) { await send(env, m.from, "⚠️ عمر واقف النهارده (وصل للحد الأقصى). رد على الزبون من موبايل الشغل."); return; }
   const messages = toMessages(await getHistory(kv, target.guest));
   const reply = await relayOwner(env, messages, says, target.name);
-  const text = splitMedia(splitBooking(reply).text).text;
+  const ar = (String(reply || "").match(/\[\[AR:\s*([\s\S]*?)\]\]/) || [])[1] || "";
+  const text = splitMedia(splitBooking(String(reply || "").replace(/\[\[AR:[\s\S]*?\]\]/g, "")).text).text;
   if (!text) { await send(env, m.from, "⚠️ معرفتش أجهز الرد، جرب تاني أو رد عليه من موبايل الشغل."); return; }
   if (!(await send(env, target.guest, text))) {
     await send(env, m.from, "⚠️ الرسالة مااتبعتتش للزبون +" + target.guest + ". غالبًا عدى أكتر من 24 ساعة على آخر رسالة منه. رد عليه من موبايل الشغل.");
@@ -239,7 +275,7 @@ async function ownerRelay(m, env) {
   }
   await addHistory(kv, target.guest, { role: "omar", text, ts: Math.floor(Date.now() / 1000) });
   await kv.delete("pause:" + target.guest);                 // answered: Omar may carry on with this guest
-  const done = "✅ اتبعت للزبون " + (target.name || "") + " +" + target.guest + ":\n\n" + text;
+  const done = "✅ اتبعت للزبون " + (target.name || "") + " +" + target.guest + ":\n\n" + text + (ar ? "\n\nيعني بالعربي:\n" + ar.trim() : "");
   for (const o of ownerNumbers(env)) await send(env, o, o === m.from ? done : "ℹ️ الرقم التاني رد على الزبون ده.\n" + done);
 }
 
@@ -279,9 +315,10 @@ async function buildReport(kv) {
     guests += page.keys.length;
     cursor = page.list_complete ? null : page.cursor;
   } while (cursor);
-  const lines = ["📋 تقرير عمر (آخر 24 ساعة)", "زباين كلموا: " + guests, "طلبات حجز جاهزة: " + leads.length];
+  const used = Number(await kv.get("cnt:day:" + cairoDay())) || 0;
+  const lines = ["📋 تقرير عمر (آخر 24 ساعة)", "زباين كلموا: " + guests, "ردود عمر النهارده: " + used, "طلبات مستنياك: " + leads.length];
   leads.forEach((l, i) => lines.push("", (i + 1) + ") " + (l.name || "-") + " +" + l.from, l.request));
-  if (!leads.length) lines.push("", "مفيش طلبات حجز جديدة.");
+  if (!leads.length) lines.push("", "مفيش طلبات جديدة.");
   return lines.join("\n");
 }
 
