@@ -104,7 +104,7 @@ async function callClaude(env, messages) {
       system: [
         // 1-hour cache: guests answer minutes apart, so the 5-minute cache was cold on most replies and the
         // whole prompt was paid in full every time. Both blocks are the same for every guest.
-        { type: "text", text: systemPrompt(today), cache_control: { type: "ephemeral", ttl: "1h" } },
+        { type: "text", text: systemPrompt(today, env.WA_SLIM === "1"), cache_control: { type: "ephemeral", ttl: "1h" } },
         { type: "text", text: WHATSAPP_NOTE, cache_control: { type: "ephemeral", ttl: "1h" } }
       ],
       messages

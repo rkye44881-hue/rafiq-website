@@ -29,7 +29,12 @@ export async function onRequestPost({ request, env }) {
   const messages = toMessages(history);
   if (!messages.length || messages[messages.length - 1].role !== "user") return json({ error: "last message must be the guest's" }, 400);
 
-  const reply = await askOmar(env, messages, String(body.name || "").slice(0, 60));
+  // cost trial: the same question on another model or with the shorter training file
+  const MODELS = ["claude-opus-5-5", "claude-sonnet-5-6", "claude-haiku-5-5"];
+  const trial = { ...env };
+  if (MODELS.includes(body.model)) trial.WA_MODEL = body.model;
+  if (body.slim) trial.WA_SLIM = "1";
+  const reply = await askOmar(trial, messages, String(body.name || "").slice(0, 60));
   if (!reply) return json({ text: "", photos: [], pins: [], booking: "", note: "Omar stayed quiet (error or refusal)", error: claudeError() });
   const split = splitBooking(reply);
   const { text, photos, pins } = splitMedia(split.text);
