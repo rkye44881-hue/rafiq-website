@@ -29,7 +29,7 @@
 // Without WA_KV Omar never answers (he could not see the owner's replies).
 import { readPhoto, askOmar, followUp, relayOwner, claudeError } from "../_lib/wa-ask.js";
 import { newCardKey } from "../_lib/card.js";
-import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
+import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, isUserId, who, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
 const MEDIA_URL = "https://waba-v2.360dialog.io/media";
@@ -49,8 +49,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const origin = new URL(request.url).origin;
   if (body && body.more) {                                  // Omar calling himself to send the rest of the car photos
     const more = body.more, keys = (Array.isArray(more.photos) ? more.photos : []).filter(k => CAR_PHOTOS[k]).slice(0, 6);
-    if (!secret || !digits(more.to) || !keys.length || !(more.depth <= 4)) return new Response("forbidden", { status: 403 });
-    waitUntil(sendPhotos(env, digits(more.to), keys, origin, Number(more.depth) || 1, Date.now()).catch(e => storeTrouble(env, e)));
+    if (!secret || !who(more.to) || !keys.length || !(more.depth <= 4)) return new Response("forbidden", { status: 403 });
+    waitUntil(sendPhotos(env, who(more.to), keys, origin, Number(more.depth) || 1, Date.now()).catch(e => storeTrouble(env, e)));
     return ok();
   }
   // 360dialog wants a fast 200; the work continues in the background
@@ -319,8 +319,8 @@ async function maybeReply(m, env, origin) {
     await kv.put("retry:" + m.from, "1", { expirationTtl: 3600 });   // rescue() must not ask again for this message
     if (await kv.get("alerted:trip:" + m.from)) return;              // one alert per guest every 3 minutes
     await kv.put("alerted:trip:" + m.from, "1", { expirationTtl: 180 });
-    await notifyOwner(env, "🚨 زبون في رحلة شغالة بيكلمك دلوقتي (عمر ما ردش عليه)\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nعايز إيه: " + trip.slice(0, 300) +
-      "\nرسالته: " + String(m.text || "").slice(0, 300) + "\nhttps://wa.me/" + m.from + "\n\nعمر ساكت معاه. رد عليه انت من رقم الشغل.", m.from, m.name);
+    await notifyOwner(env, "🚨 زبون في رحلة شغالة بيكلمك دلوقتي (عمر ما ردش عليه)\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nعايز إيه: " + trip.slice(0, 300) +
+      "\nرسالته: " + String(m.text || "").slice(0, 300) + chatLink(m) + "\n\nعمر ساكت معاه. رد عليه انت من رقم الشغل.", m.from, m.name);
     return;
   }
   const split = splitBooking(reply);
@@ -352,7 +352,7 @@ async function maybeReply(m, env, origin) {
     // the owner's booking card: a private page behind a long random key, linked from the alert
     let cardLink = "";
     try { const ck = newCardKey(); await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
-    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from + cardLink +
+    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + chatLink(m) + cardLink +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
   }
 }
@@ -394,7 +394,7 @@ async function underCaps(env, m, history) {
   if (m && toGuest >= maxGuest) {
     if (!(await kv.get("pause:" + m.from))) {
       await kv.put("pause:" + m.from, "cap", { expirationTtl: DAY });
-      await notifyOwner(env, "⚠️ الزبون ده كتب كتير أوي النهارده وعمر وقف معاه (" + maxGuest + " رد).\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nلو زبون جد رد عليه من موبايل الشغل.", m.from, m.name);
+      await notifyOwner(env, "⚠️ الزبون ده كتب كتير أوي النهارده وعمر وقف معاه (" + maxGuest + " رد).\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nلو زبون جد رد عليه من موبايل الشغل.", m.from, m.name);
     }
     return false;
   }
@@ -514,7 +514,7 @@ async function send(env, to, text) {
   const r = await fetch(SEND_URL, {
     method: "POST",
     headers: { "D360-API-KEY": env.D360_API_KEY, "content-type": "application/json" },
-    body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", to, type: "text", text: { body: text.slice(0, 4000) } })
+    body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", ...(isUserId(to) ? { recipient: to } : { to }), type: "text", text: { body: text.slice(0, 4000) } })
   });
   if (!r.ok) { console.log("wa send error", r.status, (await r.text()).slice(0, 300)); return false; }
   return sentId(r);
@@ -623,6 +623,10 @@ async function readGuestPhoto(m, env) {
   }
 }
 
+// How a guest is named in an alert: the phone number, or the WhatsApp username when no number came.
+const numberLine = m => isUserId(m.from) ? "الرقم: مش ظاهر، الزبون داخل باسم مستخدم" + (m.username ? " @" + m.username : "") + " (دور عليه بالاسم ده في واتساب الشغل)" : "الرقم: +" + m.from;
+const chatLink = m => isUserId(m.from) ? "" : "\nhttps://wa.me/" + m.from;
+
 async function noteError(env, text) {
   console.log("wa note", text);
   try { if (env.WA_KV) await env.WA_KV.put("err:" + Date.now(), String(text).slice(0, 500), { expirationTtl: DAY }); } catch {}
@@ -632,7 +636,7 @@ async function sendMedia(env, to, payload, wantStatus) {
   const r = await fetch(SEND_URL, {
     method: "POST",
     headers: { "D360-API-KEY": env.D360_API_KEY, "content-type": "application/json" },
-    body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", to, ...payload })
+    body: JSON.stringify({ messaging_product: "whatsapp", recipient_type: "individual", ...(isUserId(to) ? { recipient: to } : { to }), ...payload })
   });
   if (!r.ok) await noteError(env, "media send " + r.status + " " + (await r.text()).slice(0, 300));
   return wantStatus ? (r.ok ? 200 : r.status) : r.ok;

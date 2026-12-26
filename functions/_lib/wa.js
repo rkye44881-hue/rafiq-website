@@ -4,15 +4,29 @@
 // Who Omar must never answer: Egyptian numbers (+20, the owner answers friends, family and
 // local contacts himself) and any number in the WA_SILENT setting (comma or space separated).
 export function isSilent(number, env) {
-  const n = digits(number);
+  const n = who(number);
   if (!n) return true;
   const prefixes = String(env.WA_SKIP_PREFIXES ?? "20").split(/[\s,]+/).map(digits).filter(Boolean);
+  // no number, only a user id: its first two letters are the country, so Egypt (20) stays silent too
+  if (isUserId(n)) return prefixes.includes("20") && n.startsWith("EG.");
   if (prefixes.some(p => n.startsWith(p))) return true;
   const list = String(env.WA_SILENT || "").split(/[\s,]+/).map(digits).filter(Boolean);
   return list.includes(n);
 }
 
 export const digits = s => String(s == null ? "" : s).replace(/\D/g, "");
+
+// WhatsApp usernames (2026): a guest who shows a username instead of a phone number reaches us without a
+// number. Meta then gives a business-scoped user id such as "EG.13491208655302741918" (country, dot, id).
+export const isUserId = s => /^[A-Z]{2}\.(ENT\.)?[A-Za-z0-9]{1,128}$/.test(String(s == null ? "" : s));
+// The id we know a guest by: the phone number in digits, or the user id when no number came.
+export const who = (phone, ...ids) => {
+  if (isUserId(phone)) return String(phone);
+  const n = digits(phone);
+  if (n) return n;
+  for (const id of ids) if (isUserId(id)) return String(id);
+  return "";
+};
 
 // Pull what we need out of a WhatsApp Cloud API webhook (360dialog forwards Meta's format).
 // incoming: customer text messages; other: customer messages we don't answer (voice, photos...);
@@ -24,7 +38,7 @@ export function parseWebhook(body) {
       const v = change.value || {};
       if (change.field === "smb_message_echoes") {
         for (const m of v.message_echoes || []) {
-          out.echoes.push({ id: m.id, to: digits(m.to), type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0 });
+          out.echoes.push({ id: m.id, to: who(m.to, m.to_user_id, m.recipient_user_id), type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0 });
         }
         continue;
       }
@@ -46,10 +60,11 @@ export function parseWebhook(body) {
       }
       if (change.field && change.field !== "messages") continue;
       const names = {};
-      for (const c of v.contacts || []) names[digits(c.wa_id)] = c.profile && c.profile.name;
+      const users = {};
+      for (const c of v.contacts || []) { const id = who(c.wa_id, c.user_id); names[id] = c.profile && c.profile.name; users[id] = (c.profile && c.profile.username) || ""; }
       for (const m of v.messages || []) {
-        const from = digits(m.from);
-        const item = { id: m.id, from, name: names[from] || "", type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0, reply: (m.context && m.context.id) || "" };
+        const from = who(m.from, m.from_user_id, m.user_id, v.contacts && v.contacts.length === 1 && v.contacts[0].user_id);
+        const item = { id: m.id, from, name: names[from] || "", type: m.type, text: textOf(m), ts: Number(m.timestamp) || 0, reply: (m.context && m.context.id) || "", username: String(users[from] || "").slice(0, 60) };
         // a photo or a PDF (a flight ticket, most of the time): kept so Omar can read it
         const file = (m.type === "image" && m.image) || (m.type === "document" && m.document) || null;
         if (file && file.id) item.media = { id: String(file.id), mime: String(file.mime_type || "").split(";")[0].trim(), caption: String(file.caption || "").trim().slice(0, 500) };
