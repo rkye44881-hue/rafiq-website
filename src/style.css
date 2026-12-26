@@ -2889,5 +2889,5 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .of-card.is-ended .of-badge{background:#6B6B6B;box-shadow:none}
 .of-card.is-ended .of-ended{background:#9A4C26;font-size:1.05rem;font-weight:800;padding:8px 16px}
 .of-card.is-ended .of-gone{display:block}
-.of-card.is-ended .of-price b{text-decoration:line-through;text-decoration-thickness:3px;color:#6B6B6B}
+.of-card.is-ended .of-price{display:none}
 .of-card.is-ended :is(h2,ul,.of-date){opacity:.7}
