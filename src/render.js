@@ -730,12 +730,14 @@ const HERO_PRICE = { ar: "من 80$ · 10 ساعات أو 120 كم · السعر 
   const dayName = d => new Date(d + "T12:00:00Z").toLocaleDateString(OU.locale, { day: "numeric", month: "long", timeZone: "UTC" });
   const offerCard = (o, i) => {
     const t = o["title_" + lang], pts = String(o["points_" + lang] || "").split("\n").map(x => x.trim()).filter(Boolean);
+    /* an ended offer keeps its card but shows no price and no booking button: old prices must not look bookable */
+    const gone = o.end < today;
     return '<article class="of-card" data-start="' + esc(o.start) + '" data-end="' + esc(o.end) + '">'
       + '<div class="of-pic">' + (o.image ? '<img src="' + esc(o.image) + '" alt="' + esc(t) + '"' + (i ? ' loading="lazy"' : '') + '>' : '') + (o.discount ? '<span class="of-badge">' + (ar ? OU.off + " " + num(o.discount) + "٪" : "-" + o.discount + "%") + '</span>' : '') + '<span class="of-ended">' + esc(OU.ended) + '</span></div>'
       + '<div class="of-body"><p class="of-when"><span class="of-left" data-left="' + esc(OU.left) + '" data-last="' + esc(OU.last) + '"></span><span class="of-date" data-now="' + esc(OU.ends.replace("{d}", dayName(o.end))) + '" data-ended="' + esc(OU.endedOn.replace("{d}", dayName(o.end))) + '">' + esc((o.end < today ? OU.endedOn : OU.ends).replace("{d}", dayName(o.end))) + '</span></p>'
-      + '<h2>' + esc(t) + '</h2><div class="of-price"><b>' + price(o.price) + '</b>' + (o.old_price ? '<s>' + price(o.old_price) + '</s>' : '') + '</div>' + '<p class="of-gone">' + esc(OU.gone) + '</p>'
+      + '<h2>' + esc(t) + '</h2>' + (gone ? '' : '<div class="of-price"><b>' + price(o.price) + '</b>' + (o.old_price ? '<s>' + price(o.old_price) + '</s>' : '') + '</div>') + '<p class="of-gone">' + esc(OU.gone) + '</p>'
       + '<ul>' + pts.map(x => '<li>' + ic("check") + esc(x) + '</li>').join("") + '</ul>'
-      + '<a class="btn of-book" target="_blank" rel="noopener" href="' + wa(OU.msg.replace("{t}", t)) + '">' + ic("chat") + esc(OU.book) + '</a></div></article>';
+      + (gone ? '' : '<a class="btn of-book" target="_blank" rel="noopener" href="' + wa(OU.msg.replace("{t}", t)) + '">' + ic("chat") + esc(OU.book) + '</a>') + '</div></article>';
   };
   const offersPage = () => {
     const now = offers.filter(o => o.start <= today && o.end >= today), past = offers.filter(o => o.end < today), soon = offers.filter(o => o.start > today);
