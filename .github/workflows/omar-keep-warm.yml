@@ -1,0 +1,15 @@
+# Keeps Omar's prompt cache alive (owner, 27 Dec 2026). The cache lasts one hour; without this the first
+# guest after a quiet hour costs about 50 cents instead of 3. The site itself refreshes at most once
+# every 50 minutes, so calling it often is harmless and makes up for GitHub's late timers.
+name: Omar keep warm
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: curl -fsS -m 60 "https://cairovoyage.com/api/whatsapp?warm=1"

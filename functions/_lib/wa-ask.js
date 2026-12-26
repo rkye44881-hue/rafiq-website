@@ -91,7 +91,16 @@ export const claudeError = () => lastError;
 let lastUsage = null;
 export const claudeUsage = () => lastUsage;   // token counts of the last answer (cache check on previews)
 
-async function callClaude(env, messages) {
+// Keep-alive (owner, 27 Dec): the prompt cache lives one hour at most. A request with max_tokens 0 answers
+// nothing, costs only a cache read (about 1.3 cents) and restarts the hour, so the next guest is not the
+// one who pays for writing the whole prompt again. Returns the token counts, or the error text.
+export async function keepWarm(env) {
+  lastUsage = null;
+  await callClaude(env, [{ role: "user", content: "warmup" }], 0);
+  return lastUsage ? { usage: lastUsage } : { error: lastError };
+}
+
+async function callClaude(env, messages, maxTokens = 1500) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: 18e3 });   // the caller retries; a hidden retry here could outlive the request
   lastError = "";
   const model = env.WA_MODEL || env.CLAUDE_MODEL || "claude-opus-5-5";
@@ -100,7 +109,7 @@ async function callClaude(env, messages) {
   let reply = "";
   try {
     const res = await client.beta.messages.create({
-      model, max_tokens: 1500, output_config: { effort: "low" }, ...fallback,
+      model, max_tokens: maxTokens, output_config: { effort: "low" }, ...fallback,
       system: [
         // 1-hour cache: guests answer minutes apart, so the 5-minute cache was cold on most replies and the
         // whole prompt was paid in full every time. Both blocks are the same for every guest.

@@ -27,7 +27,7 @@
 //                      used for alerts when the owner has not written to the business number in the last 24 h
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
-import { readPhoto, askOmar, followUp, relayOwner, claudeError } from "../_lib/wa-ask.js";
+import { readPhoto, askOmar, followUp, relayOwner, claudeError, keepWarm } from "../_lib/wa-ask.js";
 import { newCardKey } from "../_lib/card.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, isUserId, who, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
@@ -77,6 +77,17 @@ export async function onRequestGet({ request, env }) {
   const head = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
   const url = new URL(request.url);
   if (url.searchParams.get("setup") === "1") return setupWebhook(env, head);
+  // ?warm=1 : called by a timer every few minutes. Open to anyone on purpose (no secret to store in the
+  // timer): it does at most one cheap cache-refresh every 50 minutes, whoever calls it.
+  if (url.searchParams.get("warm") === "1") {
+    if (env.WA_ENABLED !== "1" || !env.ANTHROPIC_API_KEY || !env.WA_KV) return new Response(JSON.stringify({ warm: "off" }), { headers: head });
+    if (await env.WA_KV.get("warm:last")) return new Response(JSON.stringify({ warm: "fresh" }), { headers: head });
+    await env.WA_KV.put("warm:last", String(Date.now()), { expirationTtl: 50 * 60 });
+    const r = await keepWarm(env);
+    if (r.error) await noteError(env, "keep-warm: " + r.error);
+    const u = r.usage || {};
+    return new Response(JSON.stringify({ warm: r.error ? "failed" : "done", read: u.cache_read_input_tokens, written: u.cache_creation_input_tokens }), { headers: head });
+  }
   const what = url.searchParams.get("export");
   const secret = await webhookSecret(env);
   if (!what) return new Response(JSON.stringify({
