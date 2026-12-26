@@ -36,7 +36,8 @@ export function driverText(card) {
 export function cardPage(card) {
   const p = parseRequest(card.request);
   const when = new Date(card.ts || Date.now()).toLocaleString("ar-EG", { timeZone: "Africa/Cairo", day: "numeric", month: "long", hour: "numeric", minute: "2-digit" });
-  const num = String(card.from || "").replace(/\D/g, "");
+  const hidden = /^[A-Z]{2}\./.test(String(card.from || ""));   // a username guest: no phone number came
+  const num = hidden ? "" : String(card.from || "").replace(/\D/g, "");
   const rows = p.rows.map(r => `<div class="row"><span class="ic">${icon(r.label)}</span><div><small>${esc(r.label)}</small><b dir="auto">${esc(r.value)}</b></div></div>`).join("");
   const notes = p.notes.length ? `<div class="notes"><small>ملاحظات</small>${p.notes.map(n => `<p dir="auto">${esc(n)}</p>`).join("")}</div>` : "";
   return `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
@@ -64,11 +65,11 @@ a.btn,button.btn{display:block;width:100%;text-align:center;padding:14px;border-
 footer{padding:14px 18px 26px;color:#5b6b70;font-size:13px;text-align:center}
 </style></head><body><div class="card">
 <header><div class="brand">Go2Cairo · Cairo Voyage · كارت حجز من عمر</div>
-<h1 dir="auto">${esc(card.name || "ضيف")}</h1><div class="num">+${esc(num)}</div>
+<h1 dir="auto">${esc(card.name || "ضيف")}</h1><div class="num">${hidden ? "الرقم مش ظاهر (اسم مستخدم)" : "+" + esc(num)}</div>
 <span class="pill ${p.confirmed ? "ok" : "wait"}">${p.confirmed ? "✅ حجز مؤكد" : "⏳ طلب مستني ردك"}</span></header>
 <main>${rows || ""}${notes}
 <div class="btns">
-<a class="btn wa" href="https://wa.me/${esc(num)}">افتح شات الزبون على الواتساب</a>
+<a class="btn wa" href="https://wa.me/${esc(num)}"${hidden ? " hidden" : ""}>افتح شات الزبون على الواتساب</a>
 <button class="btn copy" id="cd" type="button">نسخ للسواق (من غير رقم الزبون)</button>
 <button class="btn copy2" id="cn" type="button">نسخ رقم الزبون</button>
 </div></main>
