@@ -88,6 +88,8 @@ export async function readPhoto(env, base64, mime) {
 // Why the last call gave no text (empty when it worked), so the caller can record it.
 let lastError = "";
 export const claudeError = () => lastError;
+let lastUsage = null;
+export const claudeUsage = () => lastUsage;   // token counts of the last answer (cache check on previews)
 
 async function callClaude(env, messages) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: 18e3 });   // the caller retries; a hidden retry here could outlive the request
@@ -100,11 +102,14 @@ async function callClaude(env, messages) {
     const res = await client.beta.messages.create({
       model, max_tokens: 1500, output_config: { effort: "low" }, ...fallback,
       system: [
-        { type: "text", text: systemPrompt(today), cache_control: { type: "ephemeral" } },
-        { type: "text", text: WHATSAPP_NOTE }
+        // 1-hour cache: guests answer minutes apart, so the 5-minute cache was cold on most replies and the
+        // whole prompt was paid in full every time. Both blocks are the same for every guest.
+        { type: "text", text: systemPrompt(today), cache_control: { type: "ephemeral", ttl: "1h" } },
+        { type: "text", text: WHATSAPP_NOTE, cache_control: { type: "ephemeral", ttl: "1h" } }
       ],
       messages
     });
+    lastUsage = res.usage || null;
     if (res.stop_reason === "refusal") { lastError = "refusal"; return ""; }
     reply = res.content.filter(b => b.type === "text").map(b => b.text).join("").trim();
   } catch (e) {

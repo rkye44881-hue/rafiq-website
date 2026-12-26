@@ -311,7 +311,15 @@ async function maybeReply(m, env, origin) {
   const earlier = await earlierChat(kv, m.from, history);
   let reply = await askOmar(env, messages, m.name, handed, earlier);
   if (!reply && Date.now() - started < 9000) { await sleep(1500); reply = await askOmar(env, messages, m.name, handed, earlier); }   // one quick second try
-  if (!reply) { await noteError(env, "no answer for guest ..." + String(m.from).slice(-4) + ": " + claudeError()); return; }   // rescue() tries again in a minute or two
+  if (!reply) {
+    await noteError(env, "no answer for guest ..." + String(m.from).slice(-4) + ": " + claudeError());
+    // the Claude account itself refuses (monthly limit, no credit, bad key): Omar is down for everyone, tell the owner
+    if (/usage limits|credit balance|^40[13] /i.test(claudeError()) && !(await kv.get("alerted:claude"))) {
+      await kv.put("alerted:claude", "1", { expirationTtl: 6 * 3600 });
+      await notifyOwner(env, "⚠️ عمر واقف دلوقتي ومش بيرد على أي زبون: حساب Claude رافض (الحد الشهري أو الرصيد خلص).\nرد على الزباين من موبايل الشغل، وابعت لـ Claude على المشروع عشان يشوف الحساب.");
+    }
+    return;
+  }   // rescue() tries again in a minute or two
   const trip = splitTrip(reply);
   if (trip) {
     // a guest on a running trip: Omar stays silent and the owner is alerted at once (owner, 25 Dec)
