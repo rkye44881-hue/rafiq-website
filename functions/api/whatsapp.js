@@ -344,14 +344,15 @@ async function maybeReply(m, env, origin) {
     // answering what he can (photos, program) and is told the request is already with the owner.
     await kv.put("handed:" + m.from, booking.slice(0, 600), { expirationTtl: DAY });
     // at most one alert per guest every 10 minutes; a confirmed booking has its own limit so it is never swallowed
-    const akey = (/^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
+    const urgent = /^\s*طوارئ/.test(booking);                // an emergency is never held back by the alert limit
+    const akey = (urgent ? "alerted:sos:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
     if (await kv.get(akey)) return;
-    await kv.put(akey, "1", { expirationTtl: 600 });
+    await kv.put(akey, "1", { expirationTtl: urgent ? 60 : 600 });
     await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking }), { expirationTtl: 60 * DAY });
     // the owner's booking card: a private page behind a long random key, linked from the alert
     let cardLink = "";
     try { const ck = newCardKey(); await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
-    await notifyOwner(env, (/^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from + cardLink +
+    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\nالرقم: +" + m.from + "\nالطلب: " + booking + "\nhttps://wa.me/" + m.from + cardLink +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
   }
 }
