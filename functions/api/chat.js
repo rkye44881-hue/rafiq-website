@@ -95,7 +95,7 @@ export async function onRequestPost({ request, env }) {
       max_tokens: 4000,
       output_config: { effort: "low" },
       ...fallback,
-      system: [{ type: "text", text: systemPrompt(today), cache_control: { type: "ephemeral" } }],
+      system: [{ type: "text", text: systemPrompt(today), cache_control: { type: "ephemeral", ttl: "1h" } }],
       messages
     });
     if (res.stop_reason === "refusal") return json({ reply: "", error: "refusal" }, 200);

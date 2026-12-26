@@ -3,7 +3,7 @@
 // or the production pages.dev address. Nothing is sent to WhatsApp and nothing is stored.
 // POST { history: [{ role: "user"|"omar", text }], name?: string }
 //  -> { text, photos: [{url, caption}], pins: [{name, address, lat, lng}], booking }
-import { askOmar } from "../_lib/wa-ask.js";
+import { askOmar, claudeUsage, claudeError } from "../_lib/wa-ask.js";
 import { splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages } from "../_lib/wa.js";
 
 const PREVIEW = /^[a-z0-9-]+\.rafiq-website\.pages\.dev$/;
@@ -30,7 +30,7 @@ export async function onRequestPost({ request, env }) {
   if (!messages.length || messages[messages.length - 1].role !== "user") return json({ error: "last message must be the guest's" }, 400);
 
   const reply = await askOmar(env, messages, String(body.name || "").slice(0, 60));
-  if (!reply) return json({ text: "", photos: [], pins: [], booking: "", note: "Omar stayed quiet (error or refusal)" });
+  if (!reply) return json({ text: "", photos: [], pins: [], booking: "", note: "Omar stayed quiet (error or refusal)", error: claudeError() });
   const split = splitBooking(reply);
   const { text, photos, pins } = splitMedia(split.text);
   const base = new URL(request.url).origin;
@@ -38,7 +38,8 @@ export async function onRequestPost({ request, env }) {
     text,
     booking: split.booking,
     photos: photos.map(k => ({ url: base + "/media/wa/" + CAR_PHOTOS[k].file, caption: CAR_PHOTOS[k].caption })),
-    pins: pins.map(k => PINS[k])
+    pins: pins.map(k => PINS[k]),
+    usage: (u => u && { fresh: u.input_tokens, cacheWrite: u.cache_creation_input_tokens, cacheRead: u.cache_read_input_tokens, out: u.output_tokens })(claudeUsage())
   });
 }
 
