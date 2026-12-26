@@ -3,7 +3,7 @@
 // or the production pages.dev address. Nothing is sent to WhatsApp and nothing is stored.
 // POST { history: [{ role: "user"|"omar", text }], name?: string }
 //  -> { text, photos: [{url, caption}], pins: [{name, address, lat, lng}], booking }
-import { askOmar, claudeUsage, claudeError } from "../_lib/wa-ask.js";
+import { askOmar, claudeUsage, claudeError, keepWarm } from "../_lib/wa-ask.js";
 import { splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages } from "../_lib/wa.js";
 
 const PREVIEW = /^[a-z0-9-]+\.rafiq-website\.pages\.dev$/;
@@ -24,6 +24,7 @@ export async function onRequestPost({ request, env }) {
   if (!env.ANTHROPIC_API_KEY) return json({ error: "no API key on this preview" }, 503);
   let body;
   try { body = await request.json(); } catch { return json({ error: "bad request" }, 400); }
+  if (body.warm) return json(await keepWarm(env));           // check the keep-alive request itself
   const history = (Array.isArray(body.history) ? body.history : []).slice(-30)
     .map(h => ({ role: h.role === "user" ? "user" : "omar", text: String(h.text || "").slice(0, 1500) }));
   const messages = toMessages(history);
