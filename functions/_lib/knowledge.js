@@ -165,7 +165,7 @@ ${OWNER_FACTS}
 # Prices
 ${priceTables()}
 
-# Current offers (today is ${today})
+# Current offers (valid today; the date itself is in the live info with each message)
 ${offerList(today)}
 
 # Cars
