@@ -188,7 +188,12 @@ async function handle(body, env, origin) {
       const answersAlert = m.reply && (await kv.get("ask:" + m.reply));
       // phones add invisible direction marks, a full stop or «ال» around the word: compare the bare word
       const word = ownerWord(m.text);
-      if (/^(ال)?(تقرير|تقارير)$|^report$/.test(word)) await send(env, m.from, (await buildReport(kv)) + (await listLink(env)));
+      // «تقرير» alone, or with a period and nothing else: "تقرير آخر 36 ساعة", "تقرير امبارح", "تقرير 25 ديسمبر"
+      const period = ownerWindow(m.text);
+      const bare = word.replace(/\d+|[\/\-.]/g, " ").split(/\s+/).filter(Boolean);
+      const PERIOD_WORDS = /^(ال)?(تقرير|تقارير)$|^report$|^(عن|في|بتاع|يوم|اخر|آخر|أخر|ساعة|ساعه|ساعات|ايام|أيام|يومين|اسبوع|أسبوع|اسبوعين|أسبوعين|شهر|امبارح|إمبارح|امس|أمس|اول|أول|النهارده|النهاردة|اليوم|تاريخ|بتاريخ|كامل|كله)$/;
+      const isReport = /^(ال)?(تقرير|تقارير)(?=\s|$)|^report(?=\s|$)/.test(word) && bare.every(x => PERIOD_WORDS.test(x) || x in MONTHS);
+      if (isReport) await send(env, m.from, (await buildReport(kv, period)) + (await listLink(env)));
       else if (/^(ال)?(مؤكدين|موكدين|مؤكد|حجوزات|حجز|كروت)( (ال)?(مؤكدة|مؤكده|مؤكدين))?$/.test(word)) await send(env, m.from, (await listLink(env)).trim());
       else if (/^(تجربة|تجربه|test)$/.test(word)) {
         // test mode: for 30 minutes this alert number is treated as a guest, so the owner can try Omar
@@ -395,7 +400,7 @@ async function earlierChat(kv, num, history) {
 
 // Daily ceilings so nobody can burn the API credit: one for all guests together, one per guest.
 // Counted before each Claude call. KV counters are not exact under load; close enough for a ceiling.
-const cairoDay = () => new Date(Date.now() + 2 * 3600e3).toISOString().slice(0, 10);
+const cairoDay = (ms = Date.now()) => new Date(ms + 2 * 3600e3).toISOString().slice(0, 10);
 async function bump(kv, key) {
   const n = (Number(await kv.get(key)) || 0) + 1;
   await kv.put(key, String(n), { expirationTtl: 2 * DAY });
@@ -470,7 +475,7 @@ async function ownerRelay(m, env) {
     try { last = JSON.parse((await kv.get("asklast")) || "null"); } catch {}
     // not an answer for a guest: it is a question to Omar himself ("what happened today?"), so answer it
     if (!quick && !num && says.trim() && env.ANTHROPIC_API_KEY && (await underCaps(env, null))) {
-      const answer = await ownerAsk(env, says.trim().slice(0, 1000), await buildDay(kv, last));
+      const answer = await ownerAsk(env, says.trim().slice(0, 1000), await buildDay(kv, last, ownerWindow(says)));
       if (answer) { await send(env, m.from, answer + (await listLink(env))); return; }
     }
     await send(env, m.from, (last ? "آخر زبون مستني رد: " + (last.name || "") + " +" + last.guest + "\n" : "") +
@@ -511,31 +516,94 @@ async function notifyOne(env, owner, text) {
   return sentId(r);
 }
 
-// Last 24 h: how many guests wrote, and every booking request with name and number.
-async function buildReport(kv) {
-  const since = Date.now() - DAY * 1000;
+// The period the owner asks about, read from his own words: "آخر 36 ساعة", "آخر أسبوع", "امبارح", "25 ديسمبر", "25/12".
+// Times are Cairo. Nothing recognised = the last 24 hours. Chats are kept 30 days, so that is the furthest back.
+const MONTHS = { يناير: 1, فبراير: 2, مارس: 3, ابريل: 4, أبريل: 4, مايو: 5, يونيو: 6, يونيه: 6, يوليو: 7, يوليه: 7, اغسطس: 8, أغسطس: 8, سبتمبر: 9, اكتوبر: 10, أكتوبر: 10, نوفمبر: 11, ديسمبر: 12 };
+export function ownerWindow(text, nowMs = Date.now()) {
+  const t = String(text || "").normalize("NFKC").replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff\u0640\u064b-\u0652]/g, "");
+  const now = Math.floor(nowMs / 1000), today = cairoDay(nowMs);
+  const dayStart = d => Math.floor(Date.parse(d + "T00:00:00+02:00") / 1000);
+  const back = (secs, label) => ({ since: now - Math.min(secs, 30 * DAY), until: now, label, given: true });
+  const oneDay = (d, label) => { const a = dayStart(d); return { since: a, until: Math.min(a + DAY, now), label, given: true }; };
+  let m;
+  if ((m = t.match(/(\d{1,3})\s*(ساعة|ساعه|ساعات)/))) return back(Number(m[1]) * 3600, "آخر " + m[1] + " ساعة");
+  if ((m = t.match(/(\d{1,2})\s*(يوم|ايام|أيام)/))) return back(Number(m[1]) * DAY, "آخر " + m[1] + (Number(m[1]) >= 3 && Number(m[1]) <= 10 ? " أيام" : " يوم"));
+  if (/[اأ]سبوعين/.test(t)) return back(14 * DAY, "آخر أسبوعين");
+  if (/[اأ]سبوع/.test(t)) return back(7 * DAY, "آخر أسبوع");
+  if (/شهر/.test(t) && !Object.keys(MONTHS).some(k => t.includes(k))) return back(30 * DAY, "آخر شهر");
+  if (/يومين/.test(t)) return back(2 * DAY, "آخر يومين");
+  if (/[اأ]ول [اإ]مبارح|[اأ]ول [اأ]مس/.test(t)) return oneDay(cairoDay(nowMs - 2 * DAY * 1000), "أول امبارح");
+  if (/[اإ]مبارح|[اأ]مس(?=\s|$)/.test(t)) return oneDay(cairoDay(nowMs - DAY * 1000), "امبارح");
+  if (/النهارد[هة]|اليوم(?=\s|$)/.test(t)) return { since: dayStart(today), until: now, label: "النهارده", given: true };
+  const year = Number(today.slice(0, 4)), pad = n => String(n).padStart(2, "0");
+  let day = 0, mon = 0;
+  if ((m = t.match(/(\d{1,2})\s*[\/\-.]\s*(\d{1,2})/))) { day = Number(m[1]); mon = Number(m[2]); }
+  else { const name = Object.keys(MONTHS).find(k => t.includes(k)); if (name && (m = t.match(/(\d{1,2})/))) { day = Number(m[1]); mon = MONTHS[name]; } }
+  if (day >= 1 && day <= 31 && mon >= 1 && mon <= 12) {
+    let d = year + "-" + pad(mon) + "-" + pad(day);
+    if (dayStart(d) > now) d = (year - 1) + "-" + pad(mon) + "-" + pad(day);   // "28 ديسمبر" asked in January is last year's
+    return oneDay(d, "يوم " + day + "/" + mon);
+  }
+  return { since: now - DAY, until: now, label: "آخر 24 ساعة", given: false };
+}
+
+// The chats that have a guest message inside the period, newest first, each cut down to that period.
+async function chatsIn(kv, w) {
+  const keys = [];
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: "chat:", cursor });   // each chat key carries the time of its last message
+    for (const k of page.keys) if (k.metadata && k.metadata.t >= w.since) keys.push(k);
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  keys.sort((a, b) => b.metadata.t - a.metadata.t);
+  const out = [];
+  for (const k of keys.slice(0, 200)) {
+    const num = k.name.slice(5), all = await getHistory(kv, num);
+    const h = all.filter(x => (x.ts || 0) >= w.since && (x.ts || 0) <= w.until);
+    if (h.some(x => x.role === "user")) out.push({ num, name: (all.find(x => x.name) || {}).name || "", h });
+  }
+  return out;
+}
+
+// How many guests wrote in the period, and every booking request in it with name and number.
+async function buildReport(kv, w, chats) {
+  w = w || ownerWindow("");
   const leads = [];
   let cursor;
   do {
     const page = await kv.list({ prefix: "lead:", cursor });
     for (const k of page.keys) {
-      if (Number(k.name.split(":")[1]) < since) continue;
+      const at = Number(k.name.split(":")[1]) / 1000;
+      if (at < w.since || at > w.until) continue;
       try { leads.push(JSON.parse(await kv.get(k.name))); } catch {}
     }
     cursor = page.list_complete ? null : page.cursor;
   } while (cursor);
-  let guests = 0;
-  cursor = undefined;
-  do {
-    const page = await kv.list({ prefix: "chat:", cursor });   // each chat key carries the time of its last message
-    guests += page.keys.filter(k => k.metadata && k.metadata.t * 1000 >= since).length;
-    cursor = page.list_complete ? null : page.cursor;
-  } while (cursor);
-  const used = Number(await kv.get("cnt:day:" + cairoDay())) || 0;
-  const lines = ["📋 تقرير عمر (آخر 24 ساعة)", "زباين كلموا: " + guests, "ردود عمر النهارده: " + used, "طلبات مستنياك: " + leads.length];
+  const guests = (chats || await chatsIn(kv, w)).length;
+  const confirmed = leads.filter(l => /^\s*حجز مؤكد/.test(l.request || "")).length;
+  const lines = ["📋 تقرير عمر (" + w.label + ")", "زباين كلموا: " + guests, "حجوزات مؤكدة: " + confirmed, "طلبات وصلتك من عمر: " + leads.length];
+  if (!w.given || w.label === "النهارده") lines.splice(2, 0, "ردود عمر النهارده: " + (Number(await kv.get("cnt:day:" + cairoDay())) || 0));
   leads.forEach((l, i) => lines.push("", (i + 1) + ") " + (l.name || "-") + " +" + l.from, l.request));
-  if (!leads.length) lines.push("", "مفيش طلبات جديدة.");
+  if (!leads.length) lines.push("", "مفيش طلبات في المدة دي.");
   return lines.join("\n");
+}
+
+// What the owner's question is answered from: the report, who is waiting, and the chats of the period he asked about.
+async function buildDay(kv, last, w) {
+  w = w || ownerWindow("");
+  const chats = await chatsIn(kv, w);
+  const clock = ts => new Date((ts || 0) * 1000).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+  const out = ["Time now in Cairo: " + clock(Date.now() / 1000), "Period the owner asked about: " + w.label + " (" + clock(w.since) + " to " + clock(w.until) + ")", "", await buildReport(kv, w, chats)];
+  if (last && last.guest) out.push("", "Last guest waiting for the owner's answer: " + (last.name || "") + " +" + last.guest);
+  // a longer period has more chats: show more of them, each a little shorter, inside the same size limit
+  const many = chats.length > 20, show = chats.slice(0, many ? 45 : 20);
+  out.push("", "Chats in this period (" + chats.length + " guests" + (chats.length > show.length ? ", the newest " + show.length + " shown" : "") + "; guest = the customer, Omar = the assistant, owner = Abu Khaled answering by hand):");
+  for (const c of show) {
+    out.push("", "## " + c.name + " " + (isUserId(c.num) ? "(username, no number)" : "+" + c.num));
+    for (const x of c.h.slice(many ? -5 : -8)) out.push(clock(x.ts) + " " + (x.role === "user" ? "guest" : x.role === "owner" ? "owner (from the business phone)" : "Omar") + ": " + String(x.text || "").replace(/\s+/g, " ").slice(0, many ? 160 : 220));
+  }
+  return out.join("\n").slice(0, 40000);
 }
 
 // A fresh private link to the page of confirmed bookings (names, numbers, requests). It works for a week.
@@ -551,30 +619,6 @@ async function listLink(env) {
 function ownerWord(text) {
   return String(text || "").normalize("NFKC").replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff\u0640\u064b-\u0652]/g, "")
     .replace(/[.،,!?؟:;«»"'()\-]/g, " ").trim().toLowerCase();
-}
-
-// What the owner's question is answered from: the report, who is waiting, and the last day's chats (newest first).
-async function buildDay(kv, last) {
-  const since = Math.floor(Date.now() / 1000) - DAY;
-  const keys = [];
-  let cursor;
-  do {
-    const page = await kv.list({ prefix: "chat:", cursor });
-    for (const k of page.keys) if (k.metadata && k.metadata.t >= since) keys.push(k);
-    cursor = page.list_complete ? null : page.cursor;
-  } while (cursor);
-  keys.sort((a, b) => b.metadata.t - a.metadata.t);
-  const clock = ts => new Date((ts || 0) * 1000).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
-  const out = ["Time now in Cairo: " + clock(Date.now() / 1000), "", await buildReport(kv)];
-  if (last && last.guest) out.push("", "Last guest waiting for the owner's answer: " + (last.name || "") + " +" + last.guest);
-  out.push("", "Chats of the last 24 hours (" + keys.length + " guests; guest = the customer, Omar = the assistant, owner = Abu Khaled answering by hand):");
-  for (const k of keys.slice(0, 20)) {
-    const num = k.name.slice(5), h = await getHistory(kv, num);
-    const name = (h.find(x => x.name) || {}).name || "";
-    out.push("", "## " + name + " " + (isUserId(num) ? "(username, no number)" : "+" + num));
-    for (const x of h.slice(-8)) out.push(clock(x.ts) + " " + (x.role === "user" ? "guest" : x.role === "owner" ? "owner (from the business phone)" : "Omar") + ": " + String(x.text || "").replace(/\s+/g, " ").slice(0, 220));
-  }
-  return out.join("\n").slice(0, 24000);
 }
 
 async function send(env, to, text) {
