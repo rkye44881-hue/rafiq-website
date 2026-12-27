@@ -188,7 +188,8 @@ async function handle(body, env, origin) {
       const answersAlert = m.reply && (await kv.get("ask:" + m.reply));
       // phones add invisible direction marks, a full stop or «ال» around the word: compare the bare word
       const word = ownerWord(m.text);
-      if (/^(ال)?(تقرير|تقارير)$|^report$/.test(word)) await send(env, m.from, await buildReport(kv));
+      if (/^(ال)?(تقرير|تقارير)$|^report$/.test(word)) await send(env, m.from, (await buildReport(kv)) + (await listLink(env)));
+      else if (/^(ال)?(مؤكدين|موكدين|مؤكد|حجوزات|حجز|كروت)( (ال)?(مؤكدة|مؤكده|مؤكدين))?$/.test(word)) await send(env, m.from, (await listLink(env)).trim());
       else if (/^(تجربة|تجربه|test)$/.test(word)) {
         // test mode: for 30 minutes this alert number is treated as a guest, so the owner can try Omar
         await kv.put("test:" + m.from, "1", { expirationTtl: 1800 });
@@ -369,10 +370,11 @@ async function maybeReply(m, env, origin) {
     const akey = (urgent ? "alerted:sos:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
     if (await kv.get(akey)) return;
     await kv.put(akey, "1", { expirationTtl: urgent ? 60 : 600 });
-    await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking }), { expirationTtl: 60 * DAY });
     // the owner's booking card: a private page behind a long random key, linked from the alert
     let cardLink = "";
-    try { const ck = newCardKey(); await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
+    const ck = newCardKey();
+    await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking, card: ck }), { expirationTtl: 60 * DAY });
+    try { await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
     await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + chatLink(m) + cardLink +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
   }
@@ -469,7 +471,7 @@ async function ownerRelay(m, env) {
     // not an answer for a guest: it is a question to Omar himself ("what happened today?"), so answer it
     if (!quick && !num && says.trim() && env.ANTHROPIC_API_KEY && (await underCaps(env, null))) {
       const answer = await ownerAsk(env, says.trim().slice(0, 1000), await buildDay(kv, last));
-      if (answer) { await send(env, m.from, answer); return; }
+      if (answer) { await send(env, m.from, answer + (await listLink(env))); return; }
     }
     await send(env, m.from, (last ? "آخر زبون مستني رد: " + (last.name || "") + " +" + last.guest + "\n" : "") +
       "عشان ترد على آخر زبون اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعشان التقرير اكتب: تقرير\nوعشان تجرب عمر كأنك زبون اكتب: تجربة");
@@ -534,6 +536,15 @@ async function buildReport(kv) {
   leads.forEach((l, i) => lines.push("", (i + 1) + ") " + (l.name || "-") + " +" + l.from, l.request));
   if (!leads.length) lines.push("", "مفيش طلبات جديدة.");
   return lines.join("\n");
+}
+
+// A fresh private link to the page of confirmed bookings (names, numbers, requests). It works for a week.
+async function listLink(env) {
+  try {
+    const key = newCardKey();
+    await env.WA_KV.put("list:" + key, "1", { expirationTtl: 7 * DAY });
+    return "\n\n🪪 كل الحجوزات المؤكدة بأرقامها وطلباتها:\n" + siteBase(env) + "/api/card?l=" + key;
+  } catch { return ""; }
 }
 
 // The bare word of a short owner command: no direction marks, tatweel, vowel signs or punctuation.

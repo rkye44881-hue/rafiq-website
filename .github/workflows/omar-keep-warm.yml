@@ -4,7 +4,7 @@
 name: Omar keep warm
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "7,17,27,37,47,57 * * * *"   # off the round minutes: GitHub drops or delays schedules that fire on :00, :10, ...
   workflow_dispatch:
 permissions: {}
 jobs:
