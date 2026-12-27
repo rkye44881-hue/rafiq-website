@@ -382,6 +382,11 @@ async function maybeReply(m, env, origin) {
     try { await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
     await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + chatLink(m) + cardLink +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
+    // a confirmed booking also brings a contact card (name, country, booking date) the owner saves with one tap
+    if (/^\s*حجز مؤكد/.test(booking)) {
+      const c = guestContact(m, booking);
+      if (c) for (const to of ownerNumbers(env)) await sendMedia(env, to, { type: "contacts", contacts: [c] });
+    }
   }
 }
 
@@ -440,6 +445,26 @@ function ownerNumbers(env) {
 
 // WA_OWNER may hold several numbers separated by commas; each one gets the alert.
 // With a guest number, the alert is remembered so the owner can answer it (see ownerRelay).
+// Country by the start of the guest's number, as the owner reads it (longest code first when matching).
+const COUNTRIES = { 1: "أمريكا/كندا", 7: "روسيا", 27: "جنوب أفريقيا", 30: "اليونان", 31: "هولندا", 32: "بلجيكا", 33: "فرنسا", 34: "إسبانيا", 36: "المجر", 39: "إيطاليا", 40: "رومانيا", 41: "سويسرا", 43: "النمسا", 44: "بريطانيا", 45: "الدنمارك", 46: "السويد", 47: "النرويج", 48: "بولندا", 49: "ألمانيا", 52: "المكسيك", 54: "الأرجنتين", 55: "البرازيل", 60: "ماليزيا", 61: "أستراليا", 62: "إندونيسيا", 63: "الفلبين", 64: "نيوزيلندا", 65: "سنغافورة", 66: "تايلاند", 81: "اليابان", 82: "كوريا", 84: "فيتنام", 86: "الصين", 90: "تركيا", 91: "الهند", 92: "باكستان", 94: "سريلانكا", 212: "المغرب", 213: "الجزائر", 216: "تونس", 218: "ليبيا", 234: "نيجيريا", 249: "السودان", 254: "كينيا", 351: "البرتغال", 353: "أيرلندا", 358: "فنلندا", 374: "أرمينيا", 380: "أوكرانيا", 420: "التشيك", 880: "بنجلاديش", 961: "لبنان", 962: "الأردن", 963: "سوريا", 964: "العراق", 965: "الكويت", 966: "السعودية", 967: "اليمن", 968: "عمان", 970: "فلسطين", 971: "الإمارات", 973: "البحرين", 974: "قطر", 20: "مصر" };
+export function guestCountry(num) {
+  const d = digits(num);
+  for (const n of [3, 2, 1]) { const c = COUNTRIES[d.slice(0, n)]; if (c) return c; }
+  return "";
+}
+
+// The contact card sent to the owner with a confirmed booking: "name · country · booking date" and the
+// guest's number in international form. A guest known only by a username has no number, so no card.
+export function guestContact(m, booking) {
+  if (isUserId(m.from)) return null;
+  const num = digits(m.from);
+  if (num.length < 8) return null;
+  const date = ((String(booking || "").match(/التاريخ\s*:\s*([^\n]+)/) || [])[1] || "").trim().slice(0, 30);
+  const first = String(m.name || "").replace(/[\n\r]+/g, " ").trim().slice(0, 40) || "زبون";
+  const full = [first, guestCountry(num), date].filter(Boolean).join(" · ");
+  return { name: { formatted_name: full, first_name: full }, phones: [{ phone: "+" + num, type: "CELL", wa_id: num }] };
+}
+
 async function notifyOwner(env, text, guest, name) {
   if (!env.D360_API_KEY) return false;
   let any = false;
