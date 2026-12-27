@@ -27,7 +27,7 @@
 //                      used for alerts when the owner has not written to the business number in the last 24 h
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
-import { readPhoto, askOmar, followUp, relayOwner, claudeError, keepWarm } from "../_lib/wa-ask.js";
+import { readPhoto, askOmar, followUp, relayOwner, ownerAsk, claudeError, keepWarm } from "../_lib/wa-ask.js";
 import { newCardKey } from "../_lib/card.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, isUserId, who, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
@@ -186,13 +186,15 @@ async function handle(body, env, origin) {
         await kv.put("seen:" + m.id, "1", { expirationTtl: 3 * DAY });
       }
       const answersAlert = m.reply && (await kv.get("ask:" + m.reply));
-      if (/^\s*(تقرير|report)\s*$/i.test(m.text)) await send(env, m.from, await buildReport(kv));
-      else if (/^\s*(تجربة|تجربه|test)\s*$/i.test(m.text)) {
+      // phones add invisible direction marks, a full stop or «ال» around the word: compare the bare word
+      const word = ownerWord(m.text);
+      if (/^(ال)?(تقرير|تقارير)$|^report$/.test(word)) await send(env, m.from, await buildReport(kv));
+      else if (/^(تجربة|تجربه|test)$/.test(word)) {
         // test mode: for 30 minutes this alert number is treated as a guest, so the owner can try Omar
         await kv.put("test:" + m.from, "1", { expirationTtl: 1800 });
         await kv.delete("chat:" + m.from); await kv.delete("pause:" + m.from); await kv.delete("handed:" + m.from); await kv.delete("alerted:" + m.from);
         await send(env, m.from, "🧪 وضع التجربة اشتغل لمدة نص ساعة.\nاكتب دلوقتي كأنك زبون (بأي لغة) وعمر هيرد عليك.\nعشان تخرج اكتب: خلاص");
-      } else if (testing && /^\s*(خلاص|خروج|stop)\s*$/i.test(m.text)) {
+      } else if (testing && /^(خلاص|خروج|stop)$/.test(word)) {
         await kv.delete("test:" + m.from); await kv.delete("chat:" + m.from); await kv.delete("pause:" + m.from); await kv.delete("handed:" + m.from); await kv.delete("alerted:" + m.from);
         await send(env, m.from, "✅ خرجت من وضع التجربة.");
       } else if (testing && !answersAlert) {
@@ -464,6 +466,11 @@ async function ownerRelay(m, env) {
     // never guess which guest he means: a stray message must not reach a customer
     let last = null;
     try { last = JSON.parse((await kv.get("asklast")) || "null"); } catch {}
+    // not an answer for a guest: it is a question to Omar himself ("what happened today?"), so answer it
+    if (!quick && !num && says.trim() && env.ANTHROPIC_API_KEY && (await underCaps(env, null))) {
+      const answer = await ownerAsk(env, says.trim().slice(0, 1000), await buildDay(kv, last));
+      if (answer) { await send(env, m.from, answer); return; }
+    }
     await send(env, m.from, (last ? "آخر زبون مستني رد: " + (last.name || "") + " +" + last.guest + "\n" : "") +
       "عشان ترد على آخر زبون اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعشان التقرير اكتب: تقرير\nوعشان تجرب عمر كأنك زبون اكتب: تجربة");
     return;
@@ -527,6 +534,36 @@ async function buildReport(kv) {
   leads.forEach((l, i) => lines.push("", (i + 1) + ") " + (l.name || "-") + " +" + l.from, l.request));
   if (!leads.length) lines.push("", "مفيش طلبات جديدة.");
   return lines.join("\n");
+}
+
+// The bare word of a short owner command: no direction marks, tatweel, vowel signs or punctuation.
+function ownerWord(text) {
+  return String(text || "").normalize("NFKC").replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff\u0640\u064b-\u0652]/g, "")
+    .replace(/[.،,!?؟:;«»"'()\-]/g, " ").trim().toLowerCase();
+}
+
+// What the owner's question is answered from: the report, who is waiting, and the last day's chats (newest first).
+async function buildDay(kv, last) {
+  const since = Math.floor(Date.now() / 1000) - DAY;
+  const keys = [];
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: "chat:", cursor });
+    for (const k of page.keys) if (k.metadata && k.metadata.t >= since) keys.push(k);
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  keys.sort((a, b) => b.metadata.t - a.metadata.t);
+  const clock = ts => new Date((ts || 0) * 1000).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+  const out = ["Time now in Cairo: " + clock(Date.now() / 1000), "", await buildReport(kv)];
+  if (last && last.guest) out.push("", "Last guest waiting for the owner's answer: " + (last.name || "") + " +" + last.guest);
+  out.push("", "Chats of the last 24 hours (" + keys.length + " guests; guest = the customer, Omar = the assistant, owner = Abu Khaled answering by hand):");
+  for (const k of keys.slice(0, 20)) {
+    const num = k.name.slice(5), h = await getHistory(kv, num);
+    const name = (h.find(x => x.name) || {}).name || "";
+    out.push("", "## " + name + " " + (isUserId(num) ? "(username, no number)" : "+" + num));
+    for (const x of h.slice(-8)) out.push(clock(x.ts) + " " + (x.role === "user" ? "guest" : x.role === "owner" ? "owner (from the business phone)" : "Omar") + ": " + String(x.text || "").replace(/\s+/g, " ").slice(0, 220));
+  }
+  return out.join("\n").slice(0, 24000);
 }
 
 async function send(env, to, text) {
