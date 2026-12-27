@@ -873,6 +873,17 @@ const GAL_X = {
   it: { all: "Tutte", filter: "Filtra le foto", place: "", close: "Chiudi", prev: "Precedente", next: "Successiva", stats: "{n} foto reali dei nostri viaggi e visite. Tocca una foto per ingrandirla", cats: { museums: "Musei", giza: "Giza e Saqqara", cairo: "Il Cairo", "new-capital": "Nuova capitale", alexandria: "Alessandria", "north-coast": "Costa Nord", malls: "Centri commerciali", cars: "Le nostre auto" } }
 };
 /* ---------- photo library page: every photo, with captions and structured data ---------- */
+/* Gallery speed: without width/height every lazy photo starts 0px tall, so the browser thinks all 145 are on screen and downloads ~7 MB at once.
+   Real sizes (read from the WebP header at build time) reserve the space, so only the photos near the screen load; phones also get the 360px copy when one exists. */
+const webpSize = file => { try { const b = _fs.readFileSync(file); if (b.toString("ascii", 0, 4) !== "RIFF" || b.toString("ascii", 8, 12) !== "WEBP") return null;
+  const t = b.toString("ascii", 12, 16);
+  if (t === "VP8 ") return { w: b.readUInt16LE(26) & 0x3fff, h: b.readUInt16LE(28) & 0x3fff };
+  if (t === "VP8L") { const n = b.readUInt32LE(21); return { w: (n & 0x3fff) + 1, h: ((n >> 14) & 0x3fff) + 1 }; }
+  if (t === "VP8X") return { w: b.readUIntLE(24, 3) + 1, h: b.readUIntLE(27, 3) + 1 };
+  return null; } catch (e) { return null; } };
+const galDims = src => { const root = _path.join(__dirname, ".."), d = webpSize(_path.join(root, src)); if (!d) return "";
+  const sm = src.replace(/\.webp$/, "-sm.webp"), ds = sm !== src ? webpSize(_path.join(root, sm)) : null;
+  return ' width="' + d.w + '" height="' + d.h + '"' + (ds && ds.w < d.w ? ' srcset="' + sm + ' ' + ds.w + 'w, ' + src + ' ' + d.w + 'w" sizes="(min-width:1100px) 25vw, (min-width:760px) 33vw, 45vw"' : ""); };
 function renderGallery(lang, c) {
   const ar = lang === "ar", G = GALLERY_UI[lang], set = c.settings;
   const brand = ar ? set.brand_ar : set.brand_latin;
@@ -885,7 +896,7 @@ function renderGallery(lang, c) {
   const chips = '<div class="gal-chips" role="group" aria-label="' + esc(GAL_X[lang].filter) + '"><button type="button" class="on" data-cat="">' + esc(GAL_X[lang].all) + ' <span>' + photos.length + '</span></button>'
     + cats.map(k => '<button type="button" data-cat="' + k + '">' + esc(GAL_X[lang].cats[k]) + ' <span>' + photos.filter(p => p.category === k).length + '</span></button>').join("") + '</div>';
   const figs = photos.map((p, i) => { const t = esc(photoCaption(p, lang));
-    return '<figure class="gal-item" data-cat="' + esc(p.category || "") + '"><a class="gal-open" href="' + fullOf(p) + '" data-i="' + i + '"><img src="' + imgOf(p) + '" alt="' + t + '" loading="lazy" decoding="async"></a><figcaption>' + t + placeLink(p) + '</figcaption></figure>'; }).join("");
+    return '<figure class="gal-item" data-cat="' + esc(p.category || "") + '"><a class="gal-open" href="' + fullOf(p) + '" data-i="' + i + '"><img src="' + imgOf(p) + '"' + galDims(imgOf(p)) + ' alt="' + t + '"' + (i < 2 ? (i ? '' : ' fetchpriority="high"') : ' loading="lazy"') + ' decoding="async"></a><figcaption>' + t + placeLink(p) + '</figcaption></figure>'; }).join("");
   const nPlaces = new Set(photos.filter(p => p.place).map(p => p.place)).size;
   const stats = '<p class="gal-stats">' + esc(GAL_X[lang].stats.replace("{n}", photos.length).replace("{m}", nPlaces)) + '</p>';
   const lightbox = '<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="' + esc(G.title) + '"><button type="button" class="lb-x" aria-label="' + esc(GAL_X[lang].close) + '">×</button><button type="button" class="lb-p" aria-label="' + esc(GAL_X[lang][ar ? "next" : "prev"]) + '">‹</button><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="lb-n" aria-label="' + esc(GAL_X[lang][ar ? "prev" : "next"]) + '">›</button></div>'
