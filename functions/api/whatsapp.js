@@ -488,6 +488,16 @@ async function ownerRelay(m, env) {
   let says = m.text;
   const num = says.match(/^\s*\+?(\d[\d\s]{7,16}\d)\s*[:،,\-]?\s+/);   // "+1 424 ... : tell him ..."
   if (!target && num) { target = { guest: digits(num[1]), name: "" }; says = says.slice(num[0].length); }
+  // «تقييم <اسم أو رقم>»: the owner decides this guest ended happy, so Omar thanks them and asks for a Google review
+  let review = "";
+  const rv = says.replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, "").replace(/[.،!؟]+\s*$/, "").match(/^\s*(?:ال)?(?:تقييم|review)(?:\s+([\s\S]*))?$/i);
+  if (!target && rv) {
+    const who = await reviewGuest(kv, rv[1] || "");
+    if (!who.guest) { await send(env, m.from, who.msg); return; }
+    if (await kv.get("rev:" + who.guest)) { await send(env, m.from, "ℹ️ الزبون " + (who.name || "") + " +" + who.guest + " اتبعت له طلب تقييم قبل كده، مش هبعت تاني."); return; }
+    target = who; review = reviewLink(env);
+    says = "الرحلة خلصت والزبون مبسوط. اشكره بجملة دافية قصيرة على إنه سافر معانا، واطلب منه بلطف في سطر واحد إنه يكتب لنا تقييم على جوجل لأنه بيفرق معانا جدا. ما تكتبش أي لينك، اللينك هيتضاف تحت رسالتك لوحده. ما تتكلمش في أي حجز أو سعر.";
+  }
   // easiest way for the owner: the word «رد» then his words, answers the latest alert
   const quick = says.match(/^\s*(?:رد|ردّ|reply)\s*[:،,\-]?\s+([\s\S]+)/i);
   if (quick) {
@@ -512,17 +522,51 @@ async function ownerRelay(m, env) {
   const messages = toMessages(await getHistory(kv, target.guest));
   const reply = await relayOwner(env, messages, says, target.name);
   const ar = (String(reply || "").match(/\[\[AR:\s*([\s\S]*?)\]\]/) || [])[1] || "";
-  const text = splitMedia(splitBooking(String(reply || "").replace(/\[\[AR:[\s\S]*?\]\]/g, "")).text).text;
+  let text = splitMedia(splitBooking(String(reply || "").replace(/\[\[AR:[\s\S]*?\]\]/g, "")).text).text;
   if (!text) { await send(env, m.from, "⚠️ معرفتش أجهز الرد، جرب تاني أو رد عليه من موبايل الشغل."); return; }
+  if (review) text = text.replace(/https?:\/\/\S+/g, "").trim() + "\n\n" + review;
   if (!(await send(env, target.guest, text))) {
     await send(env, m.from, "⚠️ الرسالة مااتبعتتش للزبون +" + target.guest + ". غالبًا عدى أكتر من 24 ساعة على آخر رسالة منه. رد عليه من موبايل الشغل.");
     return;
   }
   await addHistory(kv, target.guest, { role: "omar", text, ts: Math.floor(Date.now() / 1000) });
+  if (review) await kv.put("rev:" + target.guest, "1", { expirationTtl: 60 * DAY });
   await kv.delete("pause:" + target.guest);                 // answered: Omar may carry on with this guest
   await kv.delete("handed:" + target.guest);
   const done = "✅ اتبعت للزبون " + (target.name || "") + " +" + target.guest + ":\n\n" + text + (ar ? "\n\nيعني بالعربي:\n" + ar.trim() : "");
   for (const o of ownerNumbers(env)) await send(env, o, o === m.from ? done : "ℹ️ الرقم التاني رد على الزبون ده.\n" + done);
+}
+
+// Where a happy guest leaves a review (the Go2Cairo Google profile). WA_REVIEW_LINK replaces it.
+function reviewLink(env) {
+  return String(env.WA_REVIEW_LINK || "https://maps.app.goo.gl/NRNTk4EtjaP9UYEz5").trim();
+}
+
+// Which guest the owner means after the word «تقييم»: a number, or a name from the booking requests Omar
+// passed on. Never guesses: no match or several guests with that name gives him a short Arabic answer instead.
+async function reviewGuest(kv, arg) {
+  const how = "اكتب كلمة «تقييم» وبعدها اسم الزبون أو رقمه، مثلا:\nتقييم Ulrike\nتقييم 491715395243";
+  const a = String(arg || "").trim();
+  if (!a) return { msg: how };
+  const num = digits(a);
+  if (num.length >= 8 && !/[A-Za-z\u0621-\u064a]/.test(a)) {
+    if (num.startsWith("20")) return { msg: "ده رقم مصري، وعمر ما بيبعتش للأرقام المصرية." };
+    return { guest: num, name: "" };
+  }
+  const want = a.toLowerCase();
+  const found = new Map();
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: "lead:", cursor });
+    for (const k of page.keys) {
+      try { const l = JSON.parse(await kv.get(k.name)); if (l && l.from && String(l.name || "").toLowerCase().includes(want)) found.set(l.from, l.name); } catch {}
+    }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  if (!found.size) return { msg: "مالقيتش زبون باسم «" + a.slice(0, 40) + "» في الحجوزات. ابعت رقمه بدل الاسم.\n" + how };
+  if (found.size > 1) return { msg: "في أكتر من زبون بالاسم ده:\n" + [...found].slice(0, 6).map(([f, n]) => n + " +" + f).join("\n") + "\nابعت كلمة «تقييم» وبعدها الرقم." };
+  const [guest, name] = [...found][0];
+  return { guest, name };
 }
 
 async function notifyOne(env, owner, text) {
