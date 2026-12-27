@@ -459,6 +459,150 @@
           }
         ]
       }
+    },
+    {
+      "slug": "serapeum",
+      "n": 3,
+      "date": "2026-12-27",
+      "guide": "saqqara",
+      "art": "serapeum",
+      "seconds": {
+        "ar": 21,
+        "en": 21,
+        "fr": 21,
+        "de": 21,
+        "it": 21
+      },
+      "ar": {
+        "place": "السرابيوم",
+        "where": "سقارة، جنوب الجيزة",
+        "seo_desc": "السرابيوم في سقارة في 20 ثانية: ممر منحوت تحت الأرض طوله 200 متر على الأقل، و24 صندوق جرانيت، وزن الواحد حوالي 40 طن.",
+        "intro": "السرابيوم مدفن تحت الأرض في سقارة، اتعمل لعجول أبيس المقدسة. دخله عالم الآثار أوجست مارييت سنة 1851، وهو على بعد دقايق من هرم زوسر اللي شفناه الرحلة اللي فاتت.",
+        "items": [
+          {
+            "h": "ممر منحوت تحت الأرض",
+            "num": "200",
+            "unit": "م",
+            "cap": "طوله على الأقل"
+          },
+          {
+            "h": "صناديق جرانيت ضخمة",
+            "num": "24",
+            "unit": "",
+            "cap": "صندوق على الجنبين"
+          },
+          {
+            "h": "وزن الصندوق الواحد",
+            "num": "40",
+            "unit": "طن",
+            "cap": "تقريباً، من غير الغطا"
+          }
+        ]
+      },
+      "en": {
+        "place": "The Serapeum of Saqqara",
+        "where": "Saqqara, south of Giza",
+        "seo_desc": "The Serapeum of Saqqara in 20 seconds: a corridor cut in the rock at least 200 m long, 24 granite boxes, each weighing about 40 tonnes.",
+        "intro": "The Serapeum is an underground burial place at Saqqara, made for the sacred Apis bulls. Auguste Mariette entered it in 1851. It is a few minutes from the Step Pyramid we saw on the last trip.",
+        "items": [
+          {
+            "h": "A corridor cut in the rock",
+            "num": "200",
+            "unit": "m",
+            "cap": "long, at least"
+          },
+          {
+            "h": "Giant granite boxes",
+            "num": "24",
+            "unit": "",
+            "cap": "boxes, in side rooms"
+          },
+          {
+            "h": "The weight of one box",
+            "num": "40",
+            "unit": "t",
+            "cap": "roughly, without the lid"
+          }
+        ]
+      },
+      "fr": {
+        "place": "Le Sérapéum de Saqqarah",
+        "where": "Saqqarah, au sud de Gizeh",
+        "seo_desc": "Le Sérapéum de Saqqarah en 20 secondes : un couloir creusé dans la roche d'au moins 200 m, 24 cuves en granit, chacune d'environ 40 tonnes.",
+        "intro": "Le Sérapéum est une nécropole souterraine à Saqqarah, creusée pour les taureaux sacrés Apis. Auguste Mariette y est entré en 1851. Il se trouve à quelques minutes de la pyramide à degrés vue au voyage précédent.",
+        "items": [
+          {
+            "h": "Un couloir creusé dans la roche",
+            "num": "200",
+            "unit": "m",
+            "cap": "de long, au moins"
+          },
+          {
+            "h": "Des cuves géantes en granit",
+            "num": "24",
+            "unit": "",
+            "cap": "cuves, de chaque côté"
+          },
+          {
+            "h": "Le poids d'une cuve",
+            "num": "40",
+            "unit": "t",
+            "cap": "environ, sans le couvercle"
+          }
+        ]
+      },
+      "de": {
+        "place": "Das Serapeum von Sakkara",
+        "where": "Sakkara, südlich von Gizeh",
+        "seo_desc": "Das Serapeum von Sakkara in 20 Sekunden: ein mindestens 200 m langer Gang im Fels, 24 Granitsärge, jeder rund 40 Tonnen schwer.",
+        "intro": "Das Serapeum ist eine unterirdische Grabanlage in Sakkara, angelegt für die heiligen Apis-Stiere. Auguste Mariette betrat sie 1851. Sie liegt wenige Minuten von der Stufenpyramide entfernt, die wir beim letzten Ausflug gesehen haben.",
+        "items": [
+          {
+            "h": "Ein Gang im Fels",
+            "num": "200",
+            "unit": "m",
+            "cap": "lang, mindestens"
+          },
+          {
+            "h": "Riesige Granitsärge",
+            "num": "24",
+            "unit": "",
+            "cap": "Särge, in Seitenkammern"
+          },
+          {
+            "h": "Gewicht eines Sarges",
+            "num": "40",
+            "unit": "t",
+            "cap": "etwa, ohne Deckel"
+          }
+        ]
+      },
+      "it": {
+        "place": "Il Serapeo di Saqqara",
+        "where": "Saqqara, a sud di Giza",
+        "seo_desc": "Il Serapeo di Saqqara in 20 secondi: un corridoio scavato nella roccia lungo almeno 200 m, 24 sarcofagi di granito, ognuno di circa 40 tonnellate.",
+        "intro": "Il Serapeo è una necropoli sotterranea a Saqqara, scavata per i tori sacri Api. Auguste Mariette vi entrò nel 1851. Si trova a pochi minuti dalla piramide a gradoni vista nel viaggio precedente.",
+        "items": [
+          {
+            "h": "Un corridoio scavato nella roccia",
+            "num": "200",
+            "unit": "m",
+            "cap": "di lunghezza, almeno"
+          },
+          {
+            "h": "Enormi sarcofagi di granito",
+            "num": "24",
+            "unit": "",
+            "cap": "sarcofagi, ai due lati"
+          },
+          {
+            "h": "Il peso di un sarcofago",
+            "num": "40",
+            "unit": "t",
+            "cap": "circa, senza coperchio"
+          }
+        ]
+      }
     }
   ]
 }
