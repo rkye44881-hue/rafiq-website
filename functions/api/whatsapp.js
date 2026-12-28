@@ -372,7 +372,7 @@ async function maybeReply(m, env, origin) {
     await kv.put("handed:" + m.from, booking.slice(0, 600), { expirationTtl: DAY });
     // at most one alert per guest every 10 minutes; a confirmed booking has its own limit so it is never swallowed
     const urgent = /^\s*طوارئ/.test(booking);                // an emergency is never held back by the alert limit
-    const akey = (urgent ? "alerted:sos:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
+    const akey = (urgent ? "alerted:sos:" : /^\s*سؤال عن الدفع/.test(booking) ? "alerted:pay:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
     if (await kv.get(akey)) return;
     await kv.put(akey, "1", { expirationTtl: urgent ? 60 : 600 });
     // the owner's booking card: a private page behind a long random key, linked from the alert
