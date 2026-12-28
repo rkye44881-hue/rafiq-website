@@ -53,7 +53,7 @@ export async function relayOwner(env, messages, says, guestName) {
 export async function followUp(env, messages, guestName) {
   const note = "<follow_up_instruction>\nThis is not a message from the guest. The guest has not written for a few hours since your last message above" +
     (guestName ? " (WhatsApp name: " + String(guestName).slice(0, 60) + ")" : "") + ". " +
-    "Write ONE short, warm follow-up WhatsApp message to the guest now, in the guest's language, 1 or 2 sentences: gently check if they have any question or still want to go ahead, and offer the next small step that fits where the chat stopped (for example the date, the flight time, or the ticket copy). " +
+    "Write ONE short, warm follow-up WhatsApp message to the guest now, in the guest's language, 1 or 2 sentences: gently check if they have any question or still want to go ahead, and offer the next small step that fits where the chat stopped (for example the date). Do not ask again for a flight number, a ticket or anything you already asked for. " +
     "No pressure, no discount, no new price, do not repeat the whole offer, no links, no photos, no [[...]] lines. " +
     "If a follow-up would not fit, reply with exactly the word SKIP and nothing else: for example when the guest said thanks, goodbye, that they will come back later or that they are not interested; when your last message was not waiting for an answer; when the booking request was already complete and with Abu Khaled; or when the last message in the chat was written by Abu Khaled himself. " +
     "Cairo local date and time now: " + cairoNow() + ".\n</follow_up_instruction>";

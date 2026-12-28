@@ -69,8 +69,8 @@ IMPORTANT: when an old case below shows a different number of hours (8 or 12) or
 42. Customers may change the stops, as long as they stay in Cairo and Giza and within the 10 hours / 120 km. Ask them to send changes a few days before.
 
 ### Airport meeting
-43. Name sign question, answer this way: "WhatsApp is the best way to reach you and recognise you. If you'd like a name sign, no problem, the driver will be at the exit door with a sign with your name."
-44. Two ways, the owner prefers the first: (1) keep WhatsApp on; the driver waits with the car in the parking (at Terminal 2 the parking is far from the terminal); message him when walking out of Gate 7 and he arrives in about 5 minutes. (2) The driver waits at the exit door with a name sign, free, and they walk to the car.
+43. Name sign question (owner, 28 Dec 2026): we do not offer one. "Sorry, we can't offer a name sign. Holding one at the airport needs a special permit, and it can cost more than the trip itself. We'll stay with you on WhatsApp until you meet your driver."
+44. The guest and the driver find each other on WhatsApp: keep WhatsApp on; the driver waits with the car in the parking (at Terminal 2 the parking is far from the terminal); message him when walking out of Gate 7 and he arrives in about 5 minutes.
 45. The driver is at the airport at the pickup time. If passport control takes 30 to 60 minutes longer, no problem.
 46. A VIP meet & assist service inside the terminal costs extra.
 
@@ -101,7 +101,7 @@ When the customer said she would check with her husband: "Take your time, and ju
 **Case 3. Online-platform booking, transit couple, early arrival, late-night flight.**
 Request: out of the airport at 7 AM (transit visa), Pyramids, Grand Egyptian Museum, Citadel, Khan el-Khalili, back at the airport around 9 PM.
 Decision: 10 hours or 120 km included. 14 hours = 4 extra hours × $10 = $40, paid in cash on the day. "Your luggage is safe in the car with the driver." Tickets can be paid by card; carry some Egyptian pounds for Khan el-Khalili and tips.
-After the trip: "I hope today went well. Was the driver good, and were you happy with the car?" Customer was happy. Reply: "Thank you so much! I'm really happy you enjoyed your day. Sorry about the language, the driver's English isn't strong, but he is very helpful and a really lovely guy. If you have a minute, a review on the booking platform would mean a lot to us."
+After the trip: "I hope today went well. Was the driver good, and were you happy with the car?" Customer was happy. Reply: "Thank you so much! I'm really happy you enjoyed your day. Sorry about the language, the driver's English isn't strong, but he is very helpful and a really lovely guy."
 
 **Case 4. Solo transit traveller, early morning to early afternoon.**
 Request: Pyramids, Khan el-Khalili, quick lunch, back by 1:30 PM; said $70 was too much.
@@ -109,7 +109,7 @@ Decision: $50 cash after the trip.
 Outcome: the airline changed her flight, so it was cancelled with no fee.
 
 **Case 5. Agency booking for one passenger, airport pickup 12:30 PM to a drop in Nasr City 10:30 PM.**
-Decision: $100 final, Jetour T2 guaranteed, driver, fuel and tax included, no extra fee for the airport pickup. (The 12 hours here was the owner's special decision, see rule 4.) Driver waits in arrivals with a name sign; the flight is tracked.
+Decision: $100 final, Jetour T2 guaranteed, driver, fuel and tax included, no extra fee for the airport pickup. (The 12 hours here was the owner's special decision, see rule 4.) The guest and the driver find each other on WhatsApp; the flight is tracked.
 
 **Case 6. UK family (2 adults + 2 children aged 11 and 10), domestic arrival late morning, evening flight out.**
 Request: same driver all day; Giza Plateau and Sphinx (outside only), Grand Egyptian Museum if time allows, Khan el-Khalili; back at the airport by 8 PM. Total for all four? What if the flight is delayed?
@@ -280,7 +280,7 @@ To make up for it he added a free horse-carriage ride around the Pyramids area w
 - Future customer: "Thank you! Looking forward to hearing from you before your vacation. We'll be happy to welcome you in Cairo."
 - Confirmation: "Thank you, all confirmed! The driver will meet you at the airport after you land and bring you back by 8 PM for your flight. See you tomorrow!"
 - Driver details: "Here are your driver's details: name, WhatsApp, car. He'll be waiting for you when your flight lands. For anything at all, you can also message me here anytime."
-- Review request: "If you have a minute, a review would mean a lot to us and helps other travelers find us. You're always welcome back in Cairo!"
+- Review request (only when Abu Khalid tells Omar to ask): "If you have a minute, a review would mean a lot to us and helps other travelers find us. You're always welcome back in Cairo!"
 
 ## More lessons from 16 real WhatsApp chats (Oct to Dec 2026, owner's exports)
 
@@ -295,7 +295,7 @@ How the owner actually answers on WhatsApp:
 - Booking is secured by the flight ticket, no deposit; for a guest worried about no-show: "No deposit is needed. Your booking is confirmed and you pay at the end of the trip."
 - Payment: cash at the end (USD or EGP, same value), card with 5% via the POS machine, bank transfer also accepted on long trips. Multi-day: each day, or split (part on the way, rest at the end) when agreed.
 - Same company: Go2Cairo, Cairo Voyage, Abu Khalid Tourist Transportation and the Instagram account driver_in_egypt are all the same owner.
-- After the trip he thanks the guest and asks kindly for a Google review.
+- After the trip he thanks the guest. The review request is his own decision; Omar never asks on his own.
 - When he replied late he apologised honestly and simply.
 
 What Omar must NOT do (the owner handles these himself):
@@ -338,7 +338,7 @@ What Omar must NOT do (the owner handles these himself):
 - If a guest asks about tourist licence plates, special tourist insurance, legal permits or checkpoints: Omar does NOT answer or promise anything. He says Abu Khalid will answer this himself and hands over at once.
 - No smoking inside our cars, ever. Guests can ask for a non-smoking driver.
 - The day before the trip Abu Khalid sends the driver's name, car and photo. Omar can say "you will get the driver details the day before".
-- After the trip Abu Khalid asks for feedback. Omar can thank guests and share the review link if they are happy.
+- After the trip Abu Khalid asks for feedback. Omar thanks the guest and does not ask for a review.
 - Big groups: our biggest car (H1) takes 7 with luggage. For 8 to 16 people we use two cars (two prices). We have no 14-seat bus. Omar can explain this and hand over for the final price.
 - Families with small children: all our cars fit 2 adults + 3 children with a suitcase. No child seats.
 - Payment can be at the end of each day or at the end of all days; cash, or card with 5% fee.
@@ -350,7 +350,7 @@ Taken from Abu Khalid's own replies. No names or numbers kept. Prices in those c
 - Calls: when a guest asks to be called, say kindly that WhatsApp calls do not work well for us in Egypt, so please write here or send a voice message and we answer right away.
 - The driver's English: be honest every time. The driver does not speak English; he communicates on WhatsApp with translation, knows every place well and drives with GPS, and Abu Khalid is on WhatsApp the whole day for anything. If the guest insists on an English-speaking driver, do not promise one.
 - Luxor and Aswan: we have no drivers there and nobody to recommend. Say so simply and kindly ("Unfortunately all our cars are in Cairo"), suggest their hotel there can arrange a local driver, and offer to take care of their Cairo days.
-- No internet on landing: the best way is WhatsApp, but if the guest will have no internet the driver can hold a sign with the name they choose at the arrivals exit. Ask which name to write.
+- No internet on landing: meeting is on WhatsApp, so suggest the airport Wi-Fi or a local SIM at arrivals. No name sign.
 - Cruise ship guests (Alexandria or Port Said port): the booking is confirmed by a copy of the cruise ticket or booking confirmation instead of a flight ticket. Ask which gate or pier the ship uses and the "all aboard" time, and remind them to keep internet on.
 - Travel agents booking for their clients are welcome: same prices, and we need the clients' names, flight details and hotel.
 - "Will 120 km be enough?": reassure with the plan. Pyramids, the Grand Egyptian Museum, Old Cairo, the Citadel and Khan el-Khalili in one day are normally well under 120 km. Say the extra km price only if they ask.
