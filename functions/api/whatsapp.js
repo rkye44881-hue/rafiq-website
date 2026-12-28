@@ -25,10 +25,12 @@
 //                      Anything else he writes there answers an alert: Omar words it for that guest (ownerRelay)
 //   WA_OWNER_TEMPLATE  optional, name of an approved utility template (Arabic, one body variable {{1}}),
 //                      used for alerts when the owner has not written to the business number in the last 24 h
+//   CAL_MODE, GCAL_KEY, GCAL_ID  optional: confirmed bookings go into the owner's Google Calendar (see _lib/calendar.js)
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
 import { readPhoto, askOmar, followUp, relayOwner, ownerAsk, claudeError, keepWarm } from "../_lib/wa-ask.js";
 import { newCardKey } from "../_lib/card.js";
+import { bookingToCalendar, calendarOn } from "../_lib/calendar.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, isUserId, who, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
@@ -370,17 +372,25 @@ async function maybeReply(m, env, origin) {
     // hand over: the request is kept for the owner and he is alerted. Omar is not silenced: he keeps
     // answering what he can (photos, program) and is told the request is already with the owner.
     await kv.put("handed:" + m.from, booking.slice(0, 600), { expirationTtl: DAY });
+    // the owner's calendar, before the alert limit below: a change a few minutes after the booking must reach it too
+    let calLine = "", mustTell = false;
+    if (calendarOn(env, m.test) && (split.cal || /^\s*حجز مؤكد/.test(booking))) {
+      const c = await bookingToCalendar(env, split.cal, m, booking, m.test, t => noteError(env, t),
+        Math.min(8000, Math.max(3000, 25000 - (Date.now() - started))));   // the whole run may last about 30 seconds
+      calLine = "\n\n" + c.line;
+      mustTell = !c.ok;                                      // he must hear about it, even right after another alert
+    }
     // at most one alert per guest every 10 minutes; a confirmed booking has its own limit so it is never swallowed
     const urgent = /^\s*طوارئ/.test(booking);                // an emergency is never held back by the alert limit
     const akey = (urgent ? "alerted:sos:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
-    if (await kv.get(akey)) return;
+    if (!mustTell && await kv.get(akey)) return;
     await kv.put(akey, "1", { expirationTtl: urgent ? 60 : 600 });
     // the owner's booking card: a private page behind a long random key, linked from the alert
     let cardLink = "";
     const ck = newCardKey();
     await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking, card: ck }), { expirationTtl: 60 * DAY });
     try { await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
-    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + chatLink(m) + cardLink +
+    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + calLine + chatLink(m) + cardLink +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
     // a confirmed booking also brings a contact card (name, country, booking date) the owner saves with one tap
     if (/^\s*حجز مؤكد/.test(booking)) {
