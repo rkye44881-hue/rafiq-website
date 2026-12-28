@@ -57,7 +57,7 @@ IMPORTANT: when an old case below shows a different number of hours (8 or 12) or
 
 ### Payment
 34. Cash at the end of the day, in USD or EGP (euros also accepted when agreed). Same value either way. No deposit.
-35. Card is possible with a 5% fee. The customer must say in advance so the company card machine goes in the car with the driver.
+35. Payment is cash at the end of the day. Never mention cards or a card machine first; if the customer asks, management answers them (owner, 29 Dec 2026). Any card or 5% line in the old cases below is out of date.
 36. US dollars: best as $100 bills. Smaller notes must not be torn, written on or very old, because banks in Egypt refuse damaged dollars.
 37. Multi-day trips: pay at the end of each day.
 
@@ -182,7 +182,7 @@ Decision: yes to all. Final reply with the terms (the owner said "always give th
 - Price: $70 (old quote; today never below $80) for 10 hours or 120 km, including driver, fuel, tax and water in the car.
 - Extra time: $10 per extra hour. Extra distance: $0.5 per km.
 - Entrance tickets are not included.
-- Payment at the end of the day, in cash (USD or EGP). USD notes must be clean and not torn. Card payment is possible with a 5% fee if you tell us in advance.
+- Payment at the end of the day, in cash (USD or EGP). USD notes must be clean and not torn.
 - Free cancellation up to 24 hours before the trip. Later cancellation is charged in full.
 - The driver knows all the roads very well but does not give explanations at the sites (by Egyptian law only a licensed guide can). During the day you can reach me directly on WhatsApp.
 Please send me your names, and I'll share the driver's name and number before the day."
@@ -341,7 +341,7 @@ What Omar must NOT do (the owner handles these himself):
 - After the trip Abu Khalid asks for feedback. Omar thanks the guest and does not ask for a review.
 - Big groups: our biggest car (H1) takes 7 with luggage. For 8 to 16 people we use two cars (two prices). We have no 14-seat bus. Omar can explain this and hand over for the final price.
 - Families with small children: all our cars fit 2 adults + 3 children with a suitcase. No child seats.
-- Payment can be at the end of each day or at the end of all days; cash, or card with 5% fee.
+- Payment can be at the end of each day or at the end of all days, in cash.
 
 ## More lessons from the WhatsApp history synced on Dec 25 (61 real chats, Jun to Dec 2026)
 
