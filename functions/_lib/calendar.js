@@ -52,11 +52,13 @@ export function buildEvents(cal, guest, booking, test) {
   const get = re => (p.rows.find(r => re.test(r.label)) || {}).value || "";
   const service = get(/خدمة/), num = digits(guest.from);
   const known = num && !/^[A-Z]{2}\./.test(String(guest.from));
+  const missing = [cal.time ? "" : "الميعاد", get(/استلام/) ? "" : "مكان الاستلام"].filter(Boolean);
   const title = (test ? "🧪 تجربة: " : "") + (guest.name || "ضيف") + (service ? " · " + service.slice(0, 60) : "");
   const description = [
     "الضيف: " + (guest.name || "-") + (known ? "\nرقم الضيف: +" + num : ""),
     ...p.rows.map(r => r.label + ": " + r.value), ...p.notes,
-    "السواق: لسه ما اتحددش", known ? "واتساب: https://wa.me/" + num : "", "من عمر"
+    // confirmed by the guest's word alone (owner, 28 Dec): no flight or place is fine, but he should see what to ask
+    missing.length ? "ناقص: " + missing.join("، ") : "", "السواق: لسه ما اتحددش", known ? "واتساب: https://wa.me/" + num : "", "من عمر"
   ].filter(Boolean).join("\n");
   const base = { description, location: get(/استلام/).slice(0, 200), status: "confirmed" };
   const mark = (part) => ({ private: { omar: "1", guest: String(guest.from), day: cal.date, t: cal.time, part, h: hash(description) } });
