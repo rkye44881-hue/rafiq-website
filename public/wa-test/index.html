@@ -106,7 +106,7 @@
         (j.pins || []).forEach(function (p) { pin(p); saved += "\n[sent location: " + p.name + "]"; });
         history.push({ role: "omar", text: saved });
         if (j.booking) {
-          sys("🔔 هنا عمر بيسلّم المحادثة ليك ويقف عن الرد، ويوصلك على رقمك التاني:\nطلب حجز جديد من عمر\nالاسم: " + (document.getElementById("name").value || "-") + "\nالطلب: " + j.booking);
+          sys("🔔 التنبيه ده بيوصلك على رقمك التاني، وعمر بيكمل مع الزبون:\nطلب حجز جديد من عمر\nالاسم: " + (document.getElementById("name").value || "-") + "\nالطلب: " + j.booking);
         }
       })
       .catch(function () { typing.remove(); history.pop(); mine.remove(); q.value = text; sys("النت قطع أو السيرفر اتأخر. الرسالة رجعت في الخانة، دوس إرسال تاني."); })
