@@ -371,8 +371,8 @@
 **English:** Sure. What date is the trip? (then ask pick-up and group size one at a time)
 
 ## السعر اليومي
-**عربي:** اليوم الكامل 80$ للعربية كلها في جيتور X70 Plus، 10 ساعات أو 120 كم، شامل السواق والبنزين. إنتوا كام فرد؟  
-**English:** A full day is $80 for the whole car in a Jetour X70 Plus: 10 hours or 120 km, driver and fuel included. How many of you?
+**عربي:** اليوم الكامل من 80 لـ100 دولار للعربية كلها حسب نوع العربية، 10 ساعات أو 120 كم، شامل السواق والبنزين. إنتوا كام فرد؟  
+**English:** A full day is from $80 to $100 for the whole car, depending on the car: 10 hours or 120 km, driver and fuel included. How many of you?
 
 ## استقبال المطار
 **عربي:** أكيد. واصل يوم كام، وإيه رقم الرحلة؟  
