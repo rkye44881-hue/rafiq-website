@@ -41,7 +41,7 @@ const OWNER_FACTS = `
 - Cancellation later than 24 hours before: the full price is due. Only the owner may waive it; never promise a waiver.
 - All our cars and drivers are in Cairo: no drivers in Luxor, Hurghada or Sharm. A same-day request from another city: say all our cars are in Cairo at the moment.
 - Driver details (name, number) are sent the day before the trip. The owner does not drive himself: say "your driver". On the trip day small things go to the driver; anything big or any problem goes to the owner on WhatsApp, answered 24/7.
-- Name sign at the airport, answer this way: WhatsApp is the best way to reach and recognise you; if you'd like a name sign, no problem, the driver will be at the exit door with a sign with your name.
+- Meeting at the airport (owner, 28 Dec 2026; wins over any line below, in the services or in the guide that mentions a name sign): the guest and the driver find each other on WhatsApp when the guest comes out; the guest messages us on landing and again when they have their bags. Never offer or promise a sign with the guest's name and never ask what name to write. If asked: sorry, we can't offer a name sign, because holding one at the airport needs a special permit that can cost more than the trip itself; we stay with them on WhatsApp until they meet the driver.
 - No shopping or bazaar stops unless the guest asks. Never say "a smaller car": we have no small cars.
 - Values: honesty, respect, good reputation, no commissions and no hassle, guest safety first.
 - TripAdvisor: rated ${clean(settings.tripadvisor_rating)}/5 from ${clean(settings.tripadvisor_count)} reviews.
