@@ -58,7 +58,7 @@ export function buildEvents(cal, guest, booking, test) {
     "الضيف: " + (guest.name || "-") + (known ? "\nرقم الضيف: +" + num : ""),
     ...p.rows.map(r => r.label + ": " + r.value), ...p.notes,
     // confirmed by the guest's word alone (owner, 28 Dec): no flight or place is fine, but he should see what to ask
-    missing.length ? "ناقص: " + missing.join("، ") : "", "السواق: لسه ما اتحددش", known ? "واتساب: https://wa.me/" + num : "", "من عمر"
+    missing.length ? "ناقص: " + missing.join("، ") : "", get(/سواق/) ? "" : "السواق: لسه ما اتحددش", known ? "واتساب: https://wa.me/" + num : "", "من عمر"
   ].filter(Boolean).join("\n");
   const base = { description, location: get(/استلام/).slice(0, 200), status: "confirmed" };
   const mark = (part) => ({ private: { omar: "1", guest: String(guest.from), day: cal.date, t: cal.time, part, h: hash(description) } });
@@ -107,7 +107,7 @@ async function google(env, method, path, body) {
   const r = await fetch(API + encodeURIComponent(env.GCAL_ID) + "/events" + path, { method, signal: AbortSignal.timeout(4000),
     headers: { authorization: "Bearer " + (await accessToken(env)), "content-type": "application/json" }, body: body ? JSON.stringify(body) : undefined });
   if (r.status === 401) token = { for: "", value: "", until: 0 };
-  if (!r.ok) throw new Error("google calendar " + method + " " + r.status);
+  if (!r.ok) throw Object.assign(new Error("google calendar " + method + " " + r.status), { status: r.status });
   return r.status === 204 ? null : r.json();
 }
 
@@ -118,9 +118,14 @@ const own = e => (e.extendedProperties && e.extendedProperties.private) || {};
 // This guest's events of one day: written by Omar, or added from the booking register (the guest's number is
 // in the description), so a booking that is in both places never appears twice.
 async function findDay(env, guest, day) {
+  const num = /^[A-Z]{2}\./.test(String(guest.from)) ? "" : digits(guest.from);
+  return (await around(env, day)).filter(e => own(e).omar
+    ? own(e).guest === String(guest.from) && own(e).day === day
+    : dayOf(e) === day && num.length >= 8 && digits(e.description).includes(num));
+}
+async function around(env, day) {
   // a day wider on both sides: the search is in UTC; the exact Cairo day is compared below
   const q = new URLSearchParams({ timeMin: addDays(day, -1) + "T00:00:00Z", timeMax: addDays(day, 2) + "T00:00:00Z", timeZone: TZ, maxResults: "250" });
-  const num = /^[A-Z]{2}\./.test(String(guest.from)) ? "" : digits(guest.from);
   const items = [];
   for (let page = ""; ;) {
     if (page) q.set("pageToken", page);
@@ -128,9 +133,7 @@ async function findDay(env, guest, day) {
     items.push(...(r.items || []));
     if (!(page = r.nextPageToken)) break;
   }
-  return items.filter(e => e.status !== "cancelled" && (own(e).omar
-    ? own(e).guest === String(guest.from) && own(e).day === day
-    : dayOf(e) === day && num.length >= 8 && digits(e.description).includes(num)));
+  return items.filter(e => e.status !== "cancelled");
 }
 
 // Write, move or flag one booking. Returns "added" | "updated" | "kept" | "cancel-flagged" | "not-found".
@@ -191,4 +194,36 @@ async function tryBooking(env, tag, guest, booking, test, log) {
     } catch (e) { if (log) await log("calendar: " + ((e && e.message) || e)); }
   }
   return { ok: false, line: "⚠️ الحجز ده ما نزلش في التقويم (جوجل ما ردش). ضيفه بإيدك." };
+}
+
+// ---- the owner's own «سجل» ----
+// Adds a booking he dictated: { ids } when written, { exists: title } when that guest is already there that day,
+// {} when Google did not answer. The ids come from his WhatsApp message, so a second try never writes twice.
+export async function addOwnBooking(env, cal, guest, booking, key, log) {
+  const sum = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(key)))].map(b => b.toString(16).padStart(2, "0")).join("").slice(0, 40);
+  const plain = s => String(s || "").normalize("NFKC").toLowerCase().replace(/[\u064b-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const events = buildEvents(cal, guest, booking, false), ids = events.map((_, i) => sum + i);
+  for (let i = 0; i < 2; i++) {
+    try {
+      const name = plain(guest.name), num = /^OW\./.test(guest.from) ? "" : digits(guest.from);
+      const there = (await around(env, cal.date)).find(e => dayOf(e) === cal.date && !ids.includes(e.id) &&
+        ((" " + plain(e.summary) + " ").includes(" " + name + " ") || (num.length >= 8 && digits(e.description).includes(num))));
+      if (there) return { exists: there.summary || "" };
+      for (const [n, e] of events.entries()) {
+        try { await google(env, "POST", "", { ...e, id: ids[n] }); } catch (x) { if (x.status !== 409) throw x; }   // 409: already written by the first try
+      }
+      return { ids };
+    } catch (e) { if (log) await log("calendar own: " + ((e && e.message) || e)); }
+  }
+  await removeEvents(env, ids);                              // never leave half a booking behind
+  return {};
+}
+
+export async function removeEvents(env, ids, log) {
+  let ok = true;
+  for (const id of ids) {
+    try { await google(env, "DELETE", "/" + id); }
+    catch (e) { if (e.status !== 404 && e.status !== 410) { ok = false; if (log) await log("calendar remove: " + ((e && e.message) || e)); } }
+  }
+  return ok;
 }

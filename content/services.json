@@ -82,34 +82,34 @@
       "id": "airport",
       "visible": true,
       "title_ar": "استقبال وتوصيل المطارات",
-      "desc_ar": "مطار القاهرة وسفنكس وبرج العرب والعلمين. السائق يتابع موعد رحلتك وينتظرك بلافتة باسمك.",
+      "desc_ar": "مطار القاهرة وسفنكس وبرج العرب والعلمين. السائق يتابع موعد رحلتك، ونتواصل معك على واتساب من الهبوط حتى تقابله.",
       "points_ar": [
         "متابعة الطيران",
         "مساعدة في الحقائب"
       ],
       "title_en": "Airport transfers",
-      "desc_en": "Cairo (CAI), Sphinx (SPX), Borg El Arab (HBE) and El Alamein (DBB). Your driver tracks your flight and meets you in arrivals with your name on a sign.",
+      "desc_en": "Cairo (CAI), Sphinx (SPX), Borg El Arab (HBE) and El Alamein (DBB). Your driver tracks your flight, and we stay in touch on WhatsApp from landing until you meet.",
       "points_en": [
         "Flight tracking",
         "Help with luggage",
         "Any address, any hour"
       ],
       "title_fr": "Transferts aéroport",
-      "desc_fr": "Le Caire (CAI), Sphinx (SPX), Borg El Arab (HBE) et El Alamein (DBB). Votre chauffeur suit votre vol et vous accueille à l'arrivée, une pancarte à votre nom.",
+      "desc_fr": "Le Caire (CAI), Sphinx (SPX), Borg El Arab (HBE) et El Alamein (DBB). Votre chauffeur suit votre vol, et nous restons en contact sur WhatsApp de l'atterrissage jusqu'à votre rencontre.",
       "points_fr": [
         "Suivi des vols",
         "Aide pour les bagages",
         "À toute heure"
       ],
       "title_de": "Flughafentransfers",
-      "desc_de": "Kairo (CAI), Sphinx (SPX), Borg El Arab (HBE) und El Alamein (DBB). Ihr Fahrer verfolgt Ihren Flug und erwartet Sie mit Namensschild in der Ankunftshalle.",
+      "desc_de": "Kairo (CAI), Sphinx (SPX), Borg El Arab (HBE) und El Alamein (DBB). Ihr Fahrer verfolgt Ihren Flug, und wir bleiben ab der Landung per WhatsApp in Kontakt, bis Sie ihn treffen.",
       "points_de": [
         "Flugverfolgung",
         "Hilfe mit dem Gepäck",
         "Zu jeder Uhrzeit"
       ],
       "title_it": "Transfer aeroportuali",
-      "desc_it": "Cairo (CAI), Sphinx (SPX), Borg El Arab (HBE) ed El Alamein (DBB). Il tuo autista segue il volo e ti aspetta all'arrivo con il tuo nome su un cartello.",
+      "desc_it": "Cairo (CAI), Sphinx (SPX), Borg El Arab (HBE) ed El Alamein (DBB). Il tuo autista segue il volo e restiamo in contatto su WhatsApp dall'atterraggio finché non vi incontrate.",
       "points_it": [
         "Monitoraggio del volo",
         "Aiuto con i bagagli",
