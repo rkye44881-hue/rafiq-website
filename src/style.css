@@ -2891,3 +2891,10 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .of-card.is-ended .of-gone{display:block}
 .of-card.is-ended .of-price{display:none}
 .of-card.is-ended :is(h2,ul,.of-date){opacity:.7}
+
+/* videos page: guest review cards sit in the same gold frame as the reviews page */
+.vp-rvc .wv-media{padding:7px;border-radius:22px;background:linear-gradient(145deg,#F2D898,#C9A04A 32%,#8A6420 58%,#EBCB82);box-shadow:0 14px 32px rgba(11,47,55,.22)}
+.vp-rvc .wv-media img{border-radius:15px;box-shadow:0 0 0 2px #F7F5EF}
+.vp-rev{margin-top:10px!important}
+.vp-rev a,.vp-revall a{color:#103F49;font-weight:600;font-size:.92rem;text-decoration:none;border-bottom:1px solid rgba(16,63,73,.4)}
+.vp-revall{margin:18px 0 0;text-align:center}

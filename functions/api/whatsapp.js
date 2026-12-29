@@ -188,7 +188,12 @@ async function handle(body, env, origin) {
       const answersAlert = m.reply && (await kv.get("ask:" + m.reply));
       // phones add invisible direction marks, a full stop or «ال» around the word: compare the bare word
       const word = ownerWord(m.text);
-      if (/^(ال)?(تقرير|تقارير)$|^report$/.test(word)) await send(env, m.from, (await buildReport(kv)) + (await listLink(env)));
+      // «تقرير» alone, or with a period and nothing else: "تقرير آخر 36 ساعة", "تقرير امبارح", "تقرير 25 ديسمبر"
+      const period = ownerWindow(m.text);
+      const bare = word.replace(/\d+|[\/\-.]/g, " ").split(/\s+/).filter(Boolean);
+      const PERIOD_WORDS = /^(ال)?(تقرير|تقارير)$|^report$|^(عن|في|بتاع|يوم|اخر|آخر|أخر|ساعة|ساعه|ساعات|ايام|أيام|يومين|اسبوع|أسبوع|اسبوعين|أسبوعين|شهر|امبارح|إمبارح|امس|أمس|اول|أول|النهارده|النهاردة|اليوم|تاريخ|بتاريخ|كامل|كله)$/;
+      const isReport = /^(ال)?(تقرير|تقارير)(?=\s|$)|^report(?=\s|$)/.test(word) && bare.every(x => PERIOD_WORDS.test(x) || x in MONTHS);
+      if (isReport) await send(env, m.from, (await buildReport(kv, period)) + (await listLink(env)));
       else if (/^(ال)?(مؤكدين|موكدين|مؤكد|حجوزات|حجز|كروت)( (ال)?(مؤكدة|مؤكده|مؤكدين))?$/.test(word)) await send(env, m.from, (await listLink(env)).trim());
       else if (/^(تجربة|تجربه|test)$/.test(word)) {
         // test mode: for 30 minutes this alert number is treated as a guest, so the owner can try Omar
@@ -367,7 +372,7 @@ async function maybeReply(m, env, origin) {
     await kv.put("handed:" + m.from, booking.slice(0, 600), { expirationTtl: DAY });
     // at most one alert per guest every 10 minutes; a confirmed booking has its own limit so it is never swallowed
     const urgent = /^\s*طوارئ/.test(booking);                // an emergency is never held back by the alert limit
-    const akey = (urgent ? "alerted:sos:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
+    const akey = (urgent ? "alerted:sos:" : /^\s*سؤال عن الدفع/.test(booking) ? "alerted:pay:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
     if (await kv.get(akey)) return;
     await kv.put(akey, "1", { expirationTtl: urgent ? 60 : 600 });
     // the owner's booking card: a private page behind a long random key, linked from the alert
@@ -377,6 +382,11 @@ async function maybeReply(m, env, origin) {
     try { await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
     await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + chatLink(m) + cardLink +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
+    // a confirmed booking also brings a contact card (name, country, booking date) the owner saves with one tap
+    if (/^\s*حجز مؤكد/.test(booking)) {
+      const c = guestContact(m, booking);
+      if (c) for (const to of ownerNumbers(env)) await sendMedia(env, to, { type: "contacts", contacts: [c] });
+    }
   }
 }
 
@@ -395,7 +405,7 @@ async function earlierChat(kv, num, history) {
 
 // Daily ceilings so nobody can burn the API credit: one for all guests together, one per guest.
 // Counted before each Claude call. KV counters are not exact under load; close enough for a ceiling.
-const cairoDay = () => new Date(Date.now() + 2 * 3600e3).toISOString().slice(0, 10);
+const cairoDay = (ms = Date.now()) => new Date(ms + 2 * 3600e3).toISOString().slice(0, 10);
 async function bump(kv, key) {
   const n = (Number(await kv.get(key)) || 0) + 1;
   await kv.put(key, String(n), { expirationTtl: 2 * DAY });
@@ -435,6 +445,26 @@ function ownerNumbers(env) {
 
 // WA_OWNER may hold several numbers separated by commas; each one gets the alert.
 // With a guest number, the alert is remembered so the owner can answer it (see ownerRelay).
+// Country by the start of the guest's number, as the owner reads it (longest code first when matching).
+const COUNTRIES = { 1: "أمريكا/كندا", 7: "روسيا", 27: "جنوب أفريقيا", 30: "اليونان", 31: "هولندا", 32: "بلجيكا", 33: "فرنسا", 34: "إسبانيا", 36: "المجر", 39: "إيطاليا", 40: "رومانيا", 41: "سويسرا", 43: "النمسا", 44: "بريطانيا", 45: "الدنمارك", 46: "السويد", 47: "النرويج", 48: "بولندا", 49: "ألمانيا", 52: "المكسيك", 54: "الأرجنتين", 55: "البرازيل", 60: "ماليزيا", 61: "أستراليا", 62: "إندونيسيا", 63: "الفلبين", 64: "نيوزيلندا", 65: "سنغافورة", 66: "تايلاند", 81: "اليابان", 82: "كوريا", 84: "فيتنام", 86: "الصين", 90: "تركيا", 91: "الهند", 92: "باكستان", 94: "سريلانكا", 212: "المغرب", 213: "الجزائر", 216: "تونس", 218: "ليبيا", 234: "نيجيريا", 249: "السودان", 254: "كينيا", 351: "البرتغال", 353: "أيرلندا", 358: "فنلندا", 374: "أرمينيا", 380: "أوكرانيا", 420: "التشيك", 880: "بنجلاديش", 961: "لبنان", 962: "الأردن", 963: "سوريا", 964: "العراق", 965: "الكويت", 966: "السعودية", 967: "اليمن", 968: "عمان", 970: "فلسطين", 971: "الإمارات", 973: "البحرين", 974: "قطر", 20: "مصر" };
+export function guestCountry(num) {
+  const d = digits(num);
+  for (const n of [3, 2, 1]) { const c = COUNTRIES[d.slice(0, n)]; if (c) return c; }
+  return "";
+}
+
+// The contact card sent to the owner with a confirmed booking: "name · country · booking date" and the
+// guest's number in international form. A guest known only by a username has no number, so no card.
+export function guestContact(m, booking) {
+  if (isUserId(m.from)) return null;
+  const num = digits(m.from);
+  if (num.length < 8) return null;
+  const date = ((String(booking || "").match(/التاريخ\s*:\s*([^\n]+)/) || [])[1] || "").trim().slice(0, 30);
+  const first = String(m.name || "").replace(/[\n\r]+/g, " ").trim().slice(0, 40) || "زبون";
+  const full = [first, guestCountry(num), date].filter(Boolean).join(" · ");
+  return { name: { formatted_name: full, first_name: full }, phones: [{ phone: "+" + num, type: "CELL", wa_id: num }] };
+}
+
 async function notifyOwner(env, text, guest, name) {
   if (!env.D360_API_KEY) return false;
   let any = false;
@@ -458,6 +488,16 @@ async function ownerRelay(m, env) {
   let says = m.text;
   const num = says.match(/^\s*\+?(\d[\d\s]{7,16}\d)\s*[:،,\-]?\s+/);   // "+1 424 ... : tell him ..."
   if (!target && num) { target = { guest: digits(num[1]), name: "" }; says = says.slice(num[0].length); }
+  // «تقييم <اسم أو رقم>»: the owner decides this guest ended happy, so Omar thanks them and asks for a Google review
+  let review = "";
+  const rv = says.replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, "").replace(/[.،!؟]+\s*$/, "").match(/^\s*(?:ال)?(?:تقييم|review)(?:\s+([\s\S]*))?$/i);
+  if (!target && rv) {
+    const who = await reviewGuest(kv, rv[1] || "");
+    if (!who.guest) { await send(env, m.from, who.msg); return; }
+    if (await kv.get("rev:" + who.guest)) { await send(env, m.from, "ℹ️ الزبون " + (who.name || "") + " +" + who.guest + " اتبعت له طلب تقييم قبل كده، مش هبعت تاني."); return; }
+    target = who; review = reviewLink(env);
+    says = "الرحلة خلصت والزبون مبسوط. اشكره بجملة دافية قصيرة على إنه سافر معانا، واطلب منه بلطف في سطر واحد إنه يكتب لنا تقييم على جوجل لأنه بيفرق معانا جدا. ما تكتبش أي لينك، اللينك هيتضاف تحت رسالتك لوحده. ما تتكلمش في أي حجز أو سعر.";
+  }
   // easiest way for the owner: the word «رد» then his words, answers the latest alert
   const quick = says.match(/^\s*(?:رد|ردّ|reply)\s*[:،,\-]?\s+([\s\S]+)/i);
   if (quick) {
@@ -470,7 +510,7 @@ async function ownerRelay(m, env) {
     try { last = JSON.parse((await kv.get("asklast")) || "null"); } catch {}
     // not an answer for a guest: it is a question to Omar himself ("what happened today?"), so answer it
     if (!quick && !num && says.trim() && env.ANTHROPIC_API_KEY && (await underCaps(env, null))) {
-      const answer = await ownerAsk(env, says.trim().slice(0, 1000), await buildDay(kv, last));
+      const answer = await ownerAsk(env, says.trim().slice(0, 1000), await buildDay(kv, last, ownerWindow(says)));
       if (answer) { await send(env, m.from, answer + (await listLink(env))); return; }
     }
     await send(env, m.from, (last ? "آخر زبون مستني رد: " + (last.name || "") + " +" + last.guest + "\n" : "") +
@@ -482,17 +522,51 @@ async function ownerRelay(m, env) {
   const messages = toMessages(await getHistory(kv, target.guest));
   const reply = await relayOwner(env, messages, says, target.name);
   const ar = (String(reply || "").match(/\[\[AR:\s*([\s\S]*?)\]\]/) || [])[1] || "";
-  const text = splitMedia(splitBooking(String(reply || "").replace(/\[\[AR:[\s\S]*?\]\]/g, "")).text).text;
+  let text = splitMedia(splitBooking(String(reply || "").replace(/\[\[AR:[\s\S]*?\]\]/g, "")).text).text;
   if (!text) { await send(env, m.from, "⚠️ معرفتش أجهز الرد، جرب تاني أو رد عليه من موبايل الشغل."); return; }
+  if (review) text = text.replace(/https?:\/\/\S+/g, "").trim() + "\n\n" + review;
   if (!(await send(env, target.guest, text))) {
     await send(env, m.from, "⚠️ الرسالة مااتبعتتش للزبون +" + target.guest + ". غالبًا عدى أكتر من 24 ساعة على آخر رسالة منه. رد عليه من موبايل الشغل.");
     return;
   }
   await addHistory(kv, target.guest, { role: "omar", text, ts: Math.floor(Date.now() / 1000) });
+  if (review) await kv.put("rev:" + target.guest, "1", { expirationTtl: 60 * DAY });
   await kv.delete("pause:" + target.guest);                 // answered: Omar may carry on with this guest
   await kv.delete("handed:" + target.guest);
   const done = "✅ اتبعت للزبون " + (target.name || "") + " +" + target.guest + ":\n\n" + text + (ar ? "\n\nيعني بالعربي:\n" + ar.trim() : "");
   for (const o of ownerNumbers(env)) await send(env, o, o === m.from ? done : "ℹ️ الرقم التاني رد على الزبون ده.\n" + done);
+}
+
+// Where a happy guest leaves a review (the Go2Cairo Google profile). WA_REVIEW_LINK replaces it.
+function reviewLink(env) {
+  return String(env.WA_REVIEW_LINK || "https://maps.app.goo.gl/NRNTk4EtjaP9UYEz5").trim();
+}
+
+// Which guest the owner means after the word «تقييم»: a number, or a name from the booking requests Omar
+// passed on. Never guesses: no match or several guests with that name gives him a short Arabic answer instead.
+async function reviewGuest(kv, arg) {
+  const how = "اكتب كلمة «تقييم» وبعدها اسم الزبون أو رقمه، مثلا:\nتقييم Ulrike\nتقييم 491715395243";
+  const a = String(arg || "").trim();
+  if (!a) return { msg: how };
+  const num = digits(a);
+  if (num.length >= 8 && !/[A-Za-z\u0621-\u064a]/.test(a)) {
+    if (num.startsWith("20")) return { msg: "ده رقم مصري، وعمر ما بيبعتش للأرقام المصرية." };
+    return { guest: num, name: "" };
+  }
+  const want = a.toLowerCase();
+  const found = new Map();
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: "lead:", cursor });
+    for (const k of page.keys) {
+      try { const l = JSON.parse(await kv.get(k.name)); if (l && l.from && String(l.name || "").toLowerCase().includes(want)) found.set(l.from, l.name); } catch {}
+    }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  if (!found.size) return { msg: "مالقيتش زبون باسم «" + a.slice(0, 40) + "» في الحجوزات. ابعت رقمه بدل الاسم.\n" + how };
+  if (found.size > 1) return { msg: "في أكتر من زبون بالاسم ده:\n" + [...found].slice(0, 6).map(([f, n]) => n + " +" + f).join("\n") + "\nابعت كلمة «تقييم» وبعدها الرقم." };
+  const [guest, name] = [...found][0];
+  return { guest, name };
 }
 
 async function notifyOne(env, owner, text) {
@@ -511,31 +585,94 @@ async function notifyOne(env, owner, text) {
   return sentId(r);
 }
 
-// Last 24 h: how many guests wrote, and every booking request with name and number.
-async function buildReport(kv) {
-  const since = Date.now() - DAY * 1000;
+// The period the owner asks about, read from his own words: "آخر 36 ساعة", "آخر أسبوع", "امبارح", "25 ديسمبر", "25/12".
+// Times are Cairo. Nothing recognised = the last 24 hours. Chats are kept 30 days, so that is the furthest back.
+const MONTHS = { يناير: 1, فبراير: 2, مارس: 3, ابريل: 4, أبريل: 4, مايو: 5, يونيو: 6, يونيه: 6, يوليو: 7, يوليه: 7, اغسطس: 8, أغسطس: 8, سبتمبر: 9, اكتوبر: 10, أكتوبر: 10, نوفمبر: 11, ديسمبر: 12 };
+export function ownerWindow(text, nowMs = Date.now()) {
+  const t = String(text || "").normalize("NFKC").replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff\u0640\u064b-\u0652]/g, "");
+  const now = Math.floor(nowMs / 1000), today = cairoDay(nowMs);
+  const dayStart = d => Math.floor(Date.parse(d + "T00:00:00+02:00") / 1000);
+  const back = (secs, label) => ({ since: now - Math.min(secs, 30 * DAY), until: now, label, given: true });
+  const oneDay = (d, label) => { const a = dayStart(d); return { since: a, until: Math.min(a + DAY, now), label, given: true }; };
+  let m;
+  if ((m = t.match(/(\d{1,3})\s*(ساعة|ساعه|ساعات)/))) return back(Number(m[1]) * 3600, "آخر " + m[1] + " ساعة");
+  if ((m = t.match(/(\d{1,2})\s*(يوم|ايام|أيام)/))) return back(Number(m[1]) * DAY, "آخر " + m[1] + (Number(m[1]) >= 3 && Number(m[1]) <= 10 ? " أيام" : " يوم"));
+  if (/[اأ]سبوعين/.test(t)) return back(14 * DAY, "آخر أسبوعين");
+  if (/[اأ]سبوع/.test(t)) return back(7 * DAY, "آخر أسبوع");
+  if (/شهر/.test(t) && !Object.keys(MONTHS).some(k => t.includes(k))) return back(30 * DAY, "آخر شهر");
+  if (/يومين/.test(t)) return back(2 * DAY, "آخر يومين");
+  if (/[اأ]ول [اإ]مبارح|[اأ]ول [اأ]مس/.test(t)) return oneDay(cairoDay(nowMs - 2 * DAY * 1000), "أول امبارح");
+  if (/[اإ]مبارح|[اأ]مس(?=\s|$)/.test(t)) return oneDay(cairoDay(nowMs - DAY * 1000), "امبارح");
+  if (/النهارد[هة]|اليوم(?=\s|$)/.test(t)) return { since: dayStart(today), until: now, label: "النهارده", given: true };
+  const year = Number(today.slice(0, 4)), pad = n => String(n).padStart(2, "0");
+  let day = 0, mon = 0;
+  if ((m = t.match(/(\d{1,2})\s*[\/\-.]\s*(\d{1,2})/))) { day = Number(m[1]); mon = Number(m[2]); }
+  else { const name = Object.keys(MONTHS).find(k => t.includes(k)); if (name && (m = t.match(/(\d{1,2})/))) { day = Number(m[1]); mon = MONTHS[name]; } }
+  if (day >= 1 && day <= 31 && mon >= 1 && mon <= 12) {
+    let d = year + "-" + pad(mon) + "-" + pad(day);
+    if (dayStart(d) > now) d = (year - 1) + "-" + pad(mon) + "-" + pad(day);   // "28 ديسمبر" asked in January is last year's
+    return oneDay(d, "يوم " + day + "/" + mon);
+  }
+  return { since: now - DAY, until: now, label: "آخر 24 ساعة", given: false };
+}
+
+// The chats that have a guest message inside the period, newest first, each cut down to that period.
+async function chatsIn(kv, w) {
+  const keys = [];
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: "chat:", cursor });   // each chat key carries the time of its last message
+    for (const k of page.keys) if (k.metadata && k.metadata.t >= w.since) keys.push(k);
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  keys.sort((a, b) => b.metadata.t - a.metadata.t);
+  const out = [];
+  for (const k of keys.slice(0, 200)) {
+    const num = k.name.slice(5), all = await getHistory(kv, num);
+    const h = all.filter(x => (x.ts || 0) >= w.since && (x.ts || 0) <= w.until);
+    if (h.some(x => x.role === "user")) out.push({ num, name: (all.find(x => x.name) || {}).name || "", h });
+  }
+  return out;
+}
+
+// How many guests wrote in the period, and every booking request in it with name and number.
+async function buildReport(kv, w, chats) {
+  w = w || ownerWindow("");
   const leads = [];
   let cursor;
   do {
     const page = await kv.list({ prefix: "lead:", cursor });
     for (const k of page.keys) {
-      if (Number(k.name.split(":")[1]) < since) continue;
+      const at = Number(k.name.split(":")[1]) / 1000;
+      if (at < w.since || at > w.until) continue;
       try { leads.push(JSON.parse(await kv.get(k.name))); } catch {}
     }
     cursor = page.list_complete ? null : page.cursor;
   } while (cursor);
-  let guests = 0;
-  cursor = undefined;
-  do {
-    const page = await kv.list({ prefix: "chat:", cursor });   // each chat key carries the time of its last message
-    guests += page.keys.filter(k => k.metadata && k.metadata.t * 1000 >= since).length;
-    cursor = page.list_complete ? null : page.cursor;
-  } while (cursor);
-  const used = Number(await kv.get("cnt:day:" + cairoDay())) || 0;
-  const lines = ["📋 تقرير عمر (آخر 24 ساعة)", "زباين كلموا: " + guests, "ردود عمر النهارده: " + used, "طلبات مستنياك: " + leads.length];
+  const guests = (chats || await chatsIn(kv, w)).length;
+  const confirmed = leads.filter(l => /^\s*حجز مؤكد/.test(l.request || "")).length;
+  const lines = ["📋 تقرير عمر (" + w.label + ")", "زباين كلموا: " + guests, "حجوزات مؤكدة: " + confirmed, "طلبات وصلتك من عمر: " + leads.length];
+  if (!w.given || w.label === "النهارده") lines.splice(2, 0, "ردود عمر النهارده: " + (Number(await kv.get("cnt:day:" + cairoDay())) || 0));
   leads.forEach((l, i) => lines.push("", (i + 1) + ") " + (l.name || "-") + " +" + l.from, l.request));
-  if (!leads.length) lines.push("", "مفيش طلبات جديدة.");
+  if (!leads.length) lines.push("", "مفيش طلبات في المدة دي.");
   return lines.join("\n");
+}
+
+// What the owner's question is answered from: the report, who is waiting, and the chats of the period he asked about.
+async function buildDay(kv, last, w) {
+  w = w || ownerWindow("");
+  const chats = await chatsIn(kv, w);
+  const clock = ts => new Date((ts || 0) * 1000).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+  const out = ["Time now in Cairo: " + clock(Date.now() / 1000), "Period the owner asked about: " + w.label + " (" + clock(w.since) + " to " + clock(w.until) + ")", "", await buildReport(kv, w, chats)];
+  if (last && last.guest) out.push("", "Last guest waiting for the owner's answer: " + (last.name || "") + " +" + last.guest);
+  // a longer period has more chats: show more of them, each a little shorter, inside the same size limit
+  const many = chats.length > 20, show = chats.slice(0, many ? 45 : 20);
+  out.push("", "Chats in this period (" + chats.length + " guests" + (chats.length > show.length ? ", the newest " + show.length + " shown" : "") + "; guest = the customer, Omar = the assistant, owner = Abu Khaled answering by hand):");
+  for (const c of show) {
+    out.push("", "## " + c.name + " " + (isUserId(c.num) ? "(username, no number)" : "+" + c.num));
+    for (const x of c.h.slice(many ? -5 : -8)) out.push(clock(x.ts) + " " + (x.role === "user" ? "guest" : x.role === "owner" ? "owner (from the business phone)" : "Omar") + ": " + String(x.text || "").replace(/\s+/g, " ").slice(0, many ? 160 : 220));
+  }
+  return out.join("\n").slice(0, 40000);
 }
 
 // A fresh private link to the page of confirmed bookings (names, numbers, requests). It works for a week.
@@ -551,30 +688,6 @@ async function listLink(env) {
 function ownerWord(text) {
   return String(text || "").normalize("NFKC").replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff\u0640\u064b-\u0652]/g, "")
     .replace(/[.،,!?؟:;«»"'()\-]/g, " ").trim().toLowerCase();
-}
-
-// What the owner's question is answered from: the report, who is waiting, and the last day's chats (newest first).
-async function buildDay(kv, last) {
-  const since = Math.floor(Date.now() / 1000) - DAY;
-  const keys = [];
-  let cursor;
-  do {
-    const page = await kv.list({ prefix: "chat:", cursor });
-    for (const k of page.keys) if (k.metadata && k.metadata.t >= since) keys.push(k);
-    cursor = page.list_complete ? null : page.cursor;
-  } while (cursor);
-  keys.sort((a, b) => b.metadata.t - a.metadata.t);
-  const clock = ts => new Date((ts || 0) * 1000).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
-  const out = ["Time now in Cairo: " + clock(Date.now() / 1000), "", await buildReport(kv)];
-  if (last && last.guest) out.push("", "Last guest waiting for the owner's answer: " + (last.name || "") + " +" + last.guest);
-  out.push("", "Chats of the last 24 hours (" + keys.length + " guests; guest = the customer, Omar = the assistant, owner = Abu Khaled answering by hand):");
-  for (const k of keys.slice(0, 20)) {
-    const num = k.name.slice(5), h = await getHistory(kv, num);
-    const name = (h.find(x => x.name) || {}).name || "";
-    out.push("", "## " + name + " " + (isUserId(num) ? "(username, no number)" : "+" + num));
-    for (const x of h.slice(-8)) out.push(clock(x.ts) + " " + (x.role === "user" ? "guest" : x.role === "owner" ? "owner (from the business phone)" : "Omar") + ": " + String(x.text || "").replace(/\s+/g, " ").slice(0, 220));
-  }
-  return out.join("\n").slice(0, 24000);
 }
 
 async function send(env, to, text) {

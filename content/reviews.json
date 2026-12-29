@@ -1,6 +1,67 @@
 {
   "reviews": [
     {
+      "video": "cairo-day-driver-mohamed-guests-review",
+      "name": "",
+      "city": "",
+      "trip": null,
+      "quote": null,
+      "featured": true,
+      "page": "cairo-day-with-driver-mohamed",
+      "title": {
+        "ar": "تلات ضيفات بعد يومهم مع محمد: «قضينا يوم رائع»",
+        "en": "Three guests after their day with Mohamed: “a great day”",
+        "fr": "« On a fait une super journée » : trois voyageuses parlent de Mohamed",
+        "de": "Drei Reisende nach ihrem Tag mit Mohamed: „ein toller Tag“",
+        "it": "Tre viaggiatrici dopo la giornata con Mohamed: «una giornata fantastica»"
+      },
+      "desc": {
+        "ar": "تلات ضيفات صوّروا الفيديو ده من جوه العربية في آخر يومهم مع محمد، سواقهم في القاهرة. كل واحدة قالت كلمتها: سواقته ممتازة، مؤدب وودود، واليوم كان حلو، وبينصحوا بيه. الكلام بالفرنساوي ومعاه كلام عربي وإنجليزي على الشاشة.",
+        "en": "Three guests filmed this inside the car at the end of their day with Mohamed, their driver in Cairo. Each one has her say: he drove very well, he was polite and warm, the day was great, and they recommend him. In French, with Arabic and English text on screen.",
+        "fr": "Trois voyageuses ont filmé cette vidéo dans la voiture, à la fin de leur journée avec Mohamed, leur chauffeur au Caire. Chacune dit son mot : il a très bien conduit, il a été poli et chaleureux, la journée était super, et elles le recommandent. En français, avec textes arabe et anglais à l'écran.",
+        "de": "Drei Reisende haben dieses Video im Auto aufgenommen, am Ende ihres Tages mit Mohamed, ihrem Fahrer in Kairo. Jede sagt etwas: Er ist sehr gut gefahren, war höflich und herzlich, der Tag war toll, und sie empfehlen ihn. Auf Französisch, mit arabischem und englischem Text im Bild.",
+        "it": "Tre viaggiatrici hanno girato questo video in auto, alla fine della giornata con Mohamed, il loro autista al Cairo. Ognuna dice la sua: ha guidato molto bene, è stato educato e cordiale, la giornata è stata bellissima, e lo consigliano. In francese, con testi in arabo e inglese sullo schermo."
+      },
+      "highlight": {
+        "ar": "سواقته ممتازة، ومؤدب جدًا، وودود جدًا.",
+        "en": "He drove very well, he was very polite, very warm.",
+        "fr": "Il a très bien conduit, il a été très poli, très chaleureux.",
+        "de": "Er ist sehr gut gefahren, er war sehr höflich, sehr herzlich.",
+        "it": "Ha guidato molto bene, è stato molto educato, molto cordiale."
+      },
+      "seo": {
+        "ar": [
+          "يوم في القاهرة مع السواق محمد: رأي تلات ضيفات | فيديو",
+          "فيديو حقيقي من جوه العربية: تلات ضيفات بيتكلموا فرنساوي عن يومهم مع محمد في القاهرة. «سواقته ممتازة، ومؤدب جدًا». شوف الفيديو واقرأ الكلام كامل."
+        ],
+        "en": [
+          "Day with a private driver in Cairo: guest video review",
+          "Real guest video from the car: three French-speaking guests on their day with Mohamed in Cairo. “He drove very well, very polite.” Full transcript."
+        ],
+        "fr": [
+          "Journée avec chauffeur au Caire : l'avis vidéo de 3 voyageuses",
+          "« Il a très bien conduit, il a été très poli, très chaleureux » : trois voyageuses racontent leur journée au Caire avec Mohamed. Vidéo et texte complet."
+        ],
+        "de": [
+          "Ein Tag mit Fahrer in Kairo: Video-Bewertung von drei Gästen",
+          "Echtes Gästevideo aus dem Auto: Drei Reisende über ihren Tag mit Mohamed in Kairo. „Er ist sehr gut gefahren, sehr höflich.“ Mit ganzem Transkript."
+        ],
+        "it": [
+          "Una giornata con autista al Cairo: video recensione di 3 ospiti",
+          "Video reale dall'auto: tre viaggiatrici raccontano la giornata con Mohamed al Cairo. «Ha guidato molto bene, molto educato.» Con la trascrizione completa."
+        ]
+      },
+      "date": "2026-12-27",
+      "duration": "PT30S",
+      "transcript": {
+        "ar": "عملنا جولتنا مع محمد. كان ممتاز، وإحنا مبسوطين جدًا. فهّمنا كل حاجة. سواقته ممتازة، ومؤدب جدًا، وودود جدًا. ننصح بيه، لطيف جدًا. فعلًا، قضينا يوم رائع، وسواقته كانت ممتازة. كان يوم جميل فعلًا واستمتعنا، وننصحكم بيه بشدة. شكرًا، شكرًا.",
+        "en": "We did our tour with Mohamed. He was great, we're delighted. He explained everything to us. He drove very well, he was very polite, very warm. We recommend him, so friendly. Yes, it's true, we had a great day, and he drove us very well. It was really great, we loved it, and we highly recommend him. Thank you, thank you.",
+        "fr": "On a fait notre visite avec Mohamed. Il a été super, on est ravies. Il nous a tout expliqué. Il a très bien conduit, il a été très poli, très chaleureux. On recommande, très sympathique. Oui, c'est vrai, on a fait une super journée, il nous a très bien conduit. C'était vraiment génial, on s'est régalées et on vous le recommande très fortement. Merci, merci.",
+        "de": "Wir haben unsere Tour mit Mohamed gemacht. Er war super, wir sind begeistert. Er hat uns alles erklärt. Er ist sehr gut gefahren, er war sehr höflich, sehr herzlich. Wir empfehlen ihn, sehr sympathisch. Ja, das stimmt, wir hatten einen tollen Tag, und er hat uns sehr gut gefahren. Es war wirklich toll, wir haben es genossen, und wir empfehlen ihn sehr. Danke, danke.",
+        "it": "Abbiamo fatto il nostro giro con Mohamed. È stato bravissimo, siamo felicissime. Ci ha spiegato tutto. Ha guidato molto bene, è stato molto educato, molto cordiale. Lo consigliamo, molto simpatico. Sì, è vero, abbiamo passato una giornata fantastica e ha guidato benissimo. È stato davvero bello, ce la siamo goduta, e ve lo consigliamo vivamente. Grazie, grazie."
+      }
+    },
+    {
       "video": "hyundai-h1-family-guest-thank-you",
       "name": "",
       "city": "",
