@@ -1094,6 +1094,16 @@ function renderReviews(lang, c) {
     + '<link rel="stylesheet" href="/assets/style.css?v=' + c.version + '">' + vidLd + analytics(lang, set).head + '</head><body>';
   const hdr = siteHeader(lang, c, "reviews/");
   const WALL = { ar: "كل فيديوهات ضيوفنا", en: "All our guest videos", fr: "Toutes les vidéos de nos voyageurs", de: "Alle Videos unserer Gäste", it: "Tutti i video dei nostri ospiti" }[lang];
+  /* guest messages: words a guest wrote to us on WhatsApp, shared with their OK, shown as a framed card with the text beside it */
+  const MSG = { ar: ["رسائل من ضيوفنا", "رسالة على واتساب أثناء الرحلة", "الترجمة", "رسالة من ضيفنا"], en: ["Messages from our guests", "WhatsApp message, sent during the trip", "", "A message from our guest"], fr: ["Messages de nos voyageurs", "Message WhatsApp, envoyé pendant le voyage", "Traduction", "Message de notre voyageur"], de: ["Nachrichten unserer Gäste", "WhatsApp-Nachricht, während der Reise geschickt", "Übersetzung", "Nachricht unseres Gastes"], it: ["Messaggi dei nostri ospiti", "Messaggio WhatsApp, inviato durante il viaggio", "Traduzione", "Messaggio del nostro ospite"] }[lang];
+  const msgs = (c.reviews_messages || []).map(m => {
+    const tr = m.lang !== lang && m.tr && m.tr[lang];
+    const when = new Date(m.date + "T12:00:00Z").toLocaleDateString(HTML_LANG[lang], { month: "long", year: "numeric", timeZone: "UTC" });
+    return '<figure class="rev-msg"><div class="rev-fr"><img src="/media/reviews/' + esc(m.image) + '.webp" srcset="/media/reviews/' + esc(m.image) + '-sm.webp 540w, /media/reviews/' + esc(m.image) + '.webp 1080w" sizes="(max-width:700px) 86vw, 360px" width="1080" height="1350" loading="lazy" alt="' + esc(MSG[3] + " " + m.name + ": " + m.text) + '"></div>'
+      + '<figcaption><blockquote lang="' + esc(m.lang) + '" dir="auto">' + esc(m.text) + '</blockquote>' + (tr ? '<p class="rev-msg-tr"><b>' + esc(MSG[2]) + '</b> ' + esc(tr) + '</p>' : '')
+      + '<p class="rev-msg-who"><strong>' + esc(m.name) + '</strong><span>' + esc(MSG[1]) + ' · ' + esc(when) + '</span></p></figcaption></figure>';
+  }).join("");
+  const msgBox = msgs ? '<div class="rev-msgs"><p class="rev-wall-t"><span>' + esc(MSG[0]) + '</span></p>' + msgs + '</div>' : '';
   const list = cards ? '<div class="rev-wall"><p class="rev-wall-t"><span>' + esc(WALL) + '</span></p><div class="rev-grid">' + cards + '</div></div>' : '<p class="rev-empty">' + esc(R.empty) + '</p>';
   /* TripAdvisor: a navy card at the top of the page, linking to the Abu Khalid reviews (no third-party script, no review text copied) */
   const TA_URL = set.tripadvisor_url || "https://www.tripadvisor.com.eg/Attraction_Review-g294201-d33028807-Reviews-Abu_Khalid_Tourist_Transport_in_Cairo-Cairo_Cairo_Governorate.html";
@@ -1118,7 +1128,7 @@ function renderReviews(lang, c) {
 
   return head + '<div id="site" class="' + (ar ? "ar" : "lt") + ' page-guide">' + hdr
     + '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(R.title) + '</h1><p class="sub">' + esc(R.intro) + '</p></div></section>'
-    + '<section class="sec"><div class="wrap">' + feat.map((r, i) => featuredReview(lang, r, wa, false, i)).join("") + '<div class="ta-row">' + TA + IG + '</div>' + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
+    + '<section class="sec"><div class="wrap">' + feat.map((r, i) => featuredReview(lang, r, wa, false, i)).join("") + '<div class="ta-row">' + TA + IG + '</div>' + msgBox + list + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + wa(L_HELLO(lang)) + '">' + ic("chat") + esc(R.cta) + '</a></p></div></section>'
     + longCopy(lang, "reviews")
     + '<footer class="foot"><div class="wrap">' + seal(lang) + '<span>© ' + new Date().getFullYear() + ' ' + esc(brand) + '</span>' + founderLine(set, lang) + '<span>' + phoneLinks(set) + '</span><span>' + emailLink(set) + '</span>' + (set.maps_url ? '<span>' + mapLink(set, lang) + '</span>' : '') + revLink(lang) + socials(set, lang) + '</div></footer>'
     + waKit(lang, c) + '</div>' + analytics(lang, set).body + '</body></html>';

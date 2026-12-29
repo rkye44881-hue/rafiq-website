@@ -31,6 +31,7 @@ const content = {
   landingRamadan: read("content/landing-ramadan.json"),
   landingFamilies: read("content/landing-families.json"),
   reviews: read("content/reviews.json").reviews,
+  reviews_messages: read("content/review-messages.json").messages,
   tripadvisor: read("content/tripadvisor.json"),
   /* {clients} in the About text is filled from settings.clients_count (one number for the whole site) */
   about: JSON.parse(fs.readFileSync(path.join(ROOT, "content/about.json"), "utf8").split("{clients}").join(String(require("./src/render.js").clientsNow(read("content/settings.json"))))).about,
