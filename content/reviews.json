@@ -1,6 +1,68 @@
 {
   "reviews": [
     {
+      "video": "a-day-in-cairo-guest-film",
+      "name": "",
+      "city": "",
+      "trip": null,
+      "quote": null,
+      "featured": true,
+      "src": "und",
+      "page": "a-day-in-cairo-guest-film",
+      "kicker": {
+        "ar": "فيديو من ضيوفنا",
+        "en": "Guest video",
+        "fr": "Vidéo de nos voyageurs",
+        "de": "Gästevideo",
+        "it": "Video dei nostri ospiti"
+      },
+      "title": {
+        "ar": "«يوم في القاهرة»: فيلم قصير من بطولة ضيوفنا",
+        "en": "“A Day in Cairo”: a short film starring our guests",
+        "fr": "« Une journée au Caire » : un petit film avec nos voyageurs",
+        "de": "„Ein Tag in Kairo“: ein Kurzfilm mit unseren Gästen",
+        "it": "«Un giorno al Cairo»: un piccolo film con i nostri ospiti"
+      },
+      "desc": {
+        "ar": "ضيوفنا صوّروا نفسهم وهما معانا في العربية، ومعاها صورة ليهم من نفس اليوم. عملنا من الاتنين إعلان فيلم صغير، 20 ثانية، ودخّلنا معاه لقطات من تصويرنا للأهرامات وشارع المعز وخان الخليلي والنيل وقت الغروب. من غير ممثلين ولا سيناريو.",
+        "en": "Our guests filmed themselves in the car with us, and there is a photo of them from the same day. We cut the two into a 20-second film trailer, with our own footage of the Pyramids, Al-Muizz Street, Khan el-Khalili and the Nile at sunset. No actors, no script.",
+        "fr": "Nos voyageurs se sont filmés dans la voiture avec nous, et il y a une photo d'eux prise le même jour. Nous en avons fait une bande-annonce de 20 secondes, avec nos propres images des pyramides, de la rue Al-Muizz, de Khan el-Khalili et du Nil au coucher du soleil. Sans acteurs, sans scénario.",
+        "de": "Unsere Gäste haben sich bei uns im Auto gefilmt, dazu gibt es ein Foto von ihnen vom selben Tag. Daraus haben wir einen Filmtrailer von 20 Sekunden geschnitten, mit unseren eigenen Aufnahmen von den Pyramiden, der Al-Muizz-Straße, Khan el-Khalili und dem Nil bei Sonnenuntergang. Ohne Schauspieler, ohne Drehbuch.",
+        "it": "I nostri ospiti si sono filmati in auto con noi, e c'è una loro foto dello stesso giorno. Ne abbiamo fatto un trailer di 20 secondi, con le nostre riprese delle piramidi, di via Al-Muizz, di Khan el-Khalili e del Nilo al tramonto. Senza attori, senza copione."
+      },
+      "wa": {
+        "ar": "مرحبًا {B}، شفت فيديو «يوم في القاهرة» وعايز أحجز سواق خاص في القاهرة.",
+        "en": "Hello {B}, I saw the “A Day in Cairo” video and I'd like to book a private driver in Cairo.",
+        "fr": "Bonjour {B}, j'ai vu la vidéo « Une journée au Caire » et je souhaite réserver un chauffeur privé au Caire.",
+        "de": "Hallo {B}, ich habe das Video „Ein Tag in Kairo“ gesehen und möchte einen Privatfahrer in Kairo buchen.",
+        "it": "Ciao {B}, ho visto il video «Un giorno al Cairo» e vorrei prenotare un autista privato al Cairo."
+      },
+      "seo": {
+        "ar": [
+          "يوم في القاهرة مع سواق خاص: فيلم قصير من ضيوفنا | فيديو",
+          "فيديو 20 ثانية: ضيوفنا من جوه العربية وصورة من يومهم، ومعاهم لقطات للأهرامات وشارع المعز وخان الخليلي والنيل وقت الغروب."
+        ],
+        "en": [
+          "A Day in Cairo with a private driver: guest short film",
+          "A 20-second film: our guests in the car and a photo from their day, with the Pyramids, Al-Muizz Street, Khan el-Khalili and the Nile at sunset."
+        ],
+        "fr": [
+          "Une journée au Caire avec chauffeur : le film de nos voyageurs",
+          "Un film de 20 secondes : nos voyageurs en voiture, une photo de leur journée, les pyramides, la rue Al-Muizz, Khan el-Khalili et le Nil au coucher du soleil."
+        ],
+        "de": [
+          "Ein Tag in Kairo mit Privatfahrer: Kurzfilm unserer Gäste",
+          "Ein Film von 20 Sekunden: unsere Gäste im Auto, ein Foto von ihrem Tag, dazu Pyramiden, Al-Muizz-Straße, Khan el-Khalili und der Nil bei Sonnenuntergang."
+        ],
+        "it": [
+          "Un giorno al Cairo con autista privato: il film degli ospiti",
+          "Un film di 20 secondi: i nostri ospiti in auto, una foto della loro giornata, le piramidi, via Al-Muizz, Khan el-Khalili e il Nilo al tramonto."
+        ]
+      },
+      "date": "2026-12-29",
+      "duration": "PT20S"
+    },
+    {
       "video": "cairo-day-driver-mohamed-guests-review",
       "name": "",
       "city": "",
