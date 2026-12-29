@@ -185,6 +185,8 @@ async function handle(body, env, origin) {
         if (await kv.get("seen:" + m.id)) continue;
         await kv.put("seen:" + m.id, "1", { expirationTtl: 3 * DAY });
       }
+      // WhatsApp lets us write to him freely for 24 hours from now; notifyOne reads this
+      if (env.WA_OWNER_TEMPLATE) await kv.put("own:" + m.from, "1", { expirationTtl: 23 * 3600 });
       const answersAlert = m.reply && (await kv.get("ask:" + m.reply));
       // phones add invisible direction marks, a full stop or «ال» around the word: compare the bare word
       const word = ownerWord(m.text);
@@ -569,10 +571,17 @@ async function reviewGuest(kv, arg) {
   return { guest, name };
 }
 
+// WhatsApp accepts a plain message outside the 24-hour window (200 and an id) and only later reports it as
+// not delivered, so the answer to send() cannot tell us. When this number has not written to the business
+// number in the last 23 hours, the alert goes out as the approved template instead.
 async function notifyOne(env, owner, text) {
-  const id = await send(env, owner, text);
-  if (id) return id;
-  if (!env.WA_OWNER_TEMPLATE) return false;
+  if (!env.WA_OWNER_TEMPLATE) return send(env, owner, text);
+  const open = env.WA_KV && await env.WA_KV.get("own:" + owner);
+  return open ? (await send(env, owner, text)) || sendTemplate(env, owner, text)
+    : (await sendTemplate(env, owner, text)) || send(env, owner, text);
+}
+
+async function sendTemplate(env, owner, text) {
   const param = text.replace(/\s*\n+\s*/g, " | ").slice(0, 1000);
   const r = await fetch(SEND_URL, {
     method: "POST",
