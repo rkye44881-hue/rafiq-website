@@ -603,6 +603,150 @@
           }
         ]
       }
+    },
+    {
+      "slug": "grand-egyptian-museum",
+      "n": 4,
+      "date": "2026-12-29",
+      "guide": "grand-egyptian-museum",
+      "art": "gem",
+      "seconds": {
+        "ar": 21,
+        "en": 21,
+        "fr": 21,
+        "de": 21,
+        "it": 21
+      },
+      "ar": {
+        "place": "المتحف المصري الكبير",
+        "where": "الجيزة، على بعد حوالي 2 كم من الأهرامات",
+        "seo_desc": "المتحف المصري الكبير في 20 ثانية: تمثال رمسيس التاني بطول 11 متر، الدرج العظيم وعليه أكتر من 60 قطعة، و5398 قطعة من مقبرة توت عنخ آمون.",
+        "intro": "المتحف المصري الكبير افتتح رسمياً في نوفمبر 2025، قريب من أهرامات الجيزة. أول ما تدخل يقابلك تمثال رمسيس التاني، وبعده الدرج العظيم اللي بيوصلك لقاعات العرض وكنوز توت عنخ آمون.",
+        "items": [
+          {
+            "h": "تمثال رمسيس التاني",
+            "num": "11",
+            "unit": "م",
+            "cap": "طوله، ووزنه 83 طن"
+          },
+          {
+            "h": "قطعة وأكتر على الدرج العظيم",
+            "num": "60",
+            "unit": "",
+            "cap": "قطعة أثرية وأكتر"
+          },
+          {
+            "h": "قطعة من مقبرة توت عنخ آمون",
+            "num": "5398",
+            "unit": "",
+            "cap": "قطعة من مقبرته"
+          }
+        ]
+      },
+      "en": {
+        "place": "The Grand Egyptian Museum",
+        "where": "Giza, about 2 km from the Pyramids",
+        "seo_desc": "The Grand Egyptian Museum in 20 seconds: the 11 m statue of Ramesses II, more than 60 pieces on the Grand Staircase and 5,398 from Tutankhamun's tomb.",
+        "intro": "The Grand Egyptian Museum opened officially in November 2025, close to the Giza Pyramids. The statue of Ramesses II meets you in the entrance hall. The Grand Staircase then leads up to the galleries and Tutankhamun's treasures.",
+        "items": [
+          {
+            "h": "The statue of Ramesses II",
+            "num": "11",
+            "unit": "m",
+            "cap": "tall, and 83 tonnes"
+          },
+          {
+            "h": "Pieces on the Grand Staircase",
+            "num": "60+",
+            "unit": "",
+            "cap": "ancient pieces"
+          },
+          {
+            "h": "Pieces from Tutankhamun's tomb",
+            "num": "5398",
+            "unit": "",
+            "cap": "pieces from his tomb"
+          }
+        ]
+      },
+      "fr": {
+        "place": "Le Grand Musée égyptien",
+        "where": "Gizeh, à environ 2 km des pyramides",
+        "seo_desc": "Le Grand Musée égyptien en 20 secondes : la statue de Ramsès II, haute de 11 m, plus de 60 pièces sur le Grand Escalier et 5 398 de la tombe de Toutânkhamon.",
+        "intro": "Le Grand Musée égyptien a ouvert officiellement en novembre 2025, près des pyramides de Gizeh. La statue de Ramsès II vous accueille dans le hall. Le Grand Escalier mène ensuite aux galeries et aux trésors de Toutânkhamon.",
+        "items": [
+          {
+            "h": "La statue de Ramsès II",
+            "num": "11",
+            "unit": "m",
+            "cap": "de haut, et 83 tonnes"
+          },
+          {
+            "h": "Pièces sur le Grand Escalier",
+            "num": "60+",
+            "unit": "",
+            "cap": "pièces antiques"
+          },
+          {
+            "h": "Pièces de la tombe de Toutânkhamon",
+            "num": "5398",
+            "unit": "",
+            "cap": "pièces de sa tombe"
+          }
+        ]
+      },
+      "de": {
+        "place": "Das Große Ägyptische Museum",
+        "where": "Gizeh, etwa 2 km von den Pyramiden",
+        "seo_desc": "Das Große Ägyptische Museum in 20 Sekunden: die 11 m hohe Statue Ramses' II., über 60 Stücke auf der Großen Treppe und 5.398 aus Tutanchamuns Grab.",
+        "intro": "Das Große Ägyptische Museum wurde im November 2025 offiziell eröffnet, nahe den Pyramiden von Gizeh. In der Eingangshalle steht die Statue Ramses' II. Die Große Treppe führt dann hinauf zu den Sälen und zu Tutanchamuns Schätzen.",
+        "items": [
+          {
+            "h": "Die Statue Ramses' II.",
+            "num": "11",
+            "unit": "m",
+            "cap": "hoch und 83 Tonnen schwer"
+          },
+          {
+            "h": "Stücke auf der Großen Treppe",
+            "num": "60+",
+            "unit": "",
+            "cap": "antike Stücke"
+          },
+          {
+            "h": "Stücke aus Tutanchamuns Grab",
+            "num": "5398",
+            "unit": "",
+            "cap": "Stücke aus seinem Grab"
+          }
+        ]
+      },
+      "it": {
+        "place": "Il Grande Museo Egizio",
+        "where": "Giza, a circa 2 km dalle piramidi",
+        "seo_desc": "Il Grande Museo Egizio in 20 secondi: la statua di Ramses II alta 11 m, oltre 60 reperti sulla Grande Scalinata e 5.398 dalla tomba di Tutankhamon.",
+        "intro": "Il Grande Museo Egizio è stato inaugurato ufficialmente nel novembre 2025, vicino alle piramidi di Giza. Nell'atrio vi accoglie la statua di Ramses II. La Grande Scalinata porta poi alle sale e ai tesori di Tutankhamon.",
+        "items": [
+          {
+            "h": "La statua di Ramses II",
+            "num": "11",
+            "unit": "m",
+            "cap": "di altezza e 83 tonnellate"
+          },
+          {
+            "h": "Reperti sulla Grande Scalinata",
+            "num": "60+",
+            "unit": "",
+            "cap": "reperti antichi"
+          },
+          {
+            "h": "Reperti dalla tomba di Tutankhamon",
+            "num": "5398",
+            "unit": "",
+            "cap": "reperti dalla sua tomba"
+          }
+        ]
+      }
     }
   ]
 }
