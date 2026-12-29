@@ -2898,3 +2898,22 @@ html.wac-open .wac-ask{opacity:0;pointer-events:none}
 .vp-rev{margin-top:10px!important}
 .vp-rev a,.vp-revall a{color:#103F49;font-weight:600;font-size:.92rem;text-decoration:none;border-bottom:1px solid rgba(16,63,73,.4)}
 .vp-revall{margin:18px 0 0;text-align:center}
+
+/* guest messages on the reviews page: one framed card (the shared WhatsApp words) with the same words as text beside it */
+.rev-msgs{margin-top:34px}
+.rev-msg{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(18px,4vw,44px);align-items:center;margin:0 auto;max-width:900px}
+.rev-msg+.rev-msg{margin-top:28px}
+.rev-msg .rev-fr img{display:block;width:100%;height:auto;border-radius:11px;box-shadow:0 0 0 2px #F7F5EF}
+.rev-msg figcaption{display:grid;gap:14px}
+.rev-msg blockquote{margin:0;padding-inline-start:16px;border-inline-start:3px solid #C9A04A;color:#103F49;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35}
+.rev-msg-tr{margin:0;color:#24343A;line-height:1.7}
+.rev-msg-tr b{color:#42766F;font-weight:600;margin-inline-end:6px}
+.rev-msg-who{margin:0;display:grid;gap:2px}
+.rev-msg-who strong{color:#103F49;font-size:1.05rem}
+.rev-msg-who span{color:#4A5C61;font-size:.92rem}
+@media (max-width:700px){
+  .rev-msg{grid-template-columns:1fr;gap:16px}
+  .rev-msg .rev-fr{max-width:86vw;margin-inline:auto}
+  .rev-msg blockquote{display:none}
+  .rev-msg figcaption{text-align:center}
+}
