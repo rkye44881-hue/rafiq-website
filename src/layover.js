@@ -33,7 +33,7 @@ function renderLayover(lang, c, analytics) {
     provider: { "@type": "LocalBusiness", name: set.brand_latin, url: base + "/", telephone: "+" + String(set.whatsapp).replace(/\D/g, "") },
     offers: { "@type": "Offer", price: "80", priceCurrency: "USD", url, description: L.from } };
   const vl = ar ? "ar" : "en", vsrc = "/media/layover/layover-reel-" + vl + ".mp4", vpost = "/media/layover/layover-reel-" + vl + "-poster.webp";
-  const vidLd = { "@context": "https://schema.org", "@type": "VideoObject", name: L.vidName, description: L.vidS, thumbnailUrl: [base + vpost], uploadDate: "2026-12-13", duration: "PT29S", contentUrl: base + vsrc, inLanguage: vl };
+  const vidLd = { "@context": "https://schema.org", "@type": "VideoObject", name: L.vidName, description: L.vidS, thumbnailUrl: [base + vpost], uploadDate: "2026-12-13T00:00:00+02:00", duration: "PT29S", contentUrl: base + vsrc, inLanguage: vl };
   const ld = o => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, "\\u003c") + '</script>';
   const head = '<!doctype html><html lang="' + lang + '" dir="' + (ar ? "rtl" : "ltr") + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
     + '<title>' + esc(L.seo_title) + '</title><meta name="description" content="' + esc(L.seo_desc) + '">'
