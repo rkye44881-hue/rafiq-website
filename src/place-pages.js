@@ -212,6 +212,8 @@ function renderPlacePage(lang, c, p, h) {
     + '</div></section>'
     + '<section class="sec pp-body"><div class="wrap pp-grid"><article class="pp-main">'
     + T.intro.map(t => '<p>' + esc(t) + '</p>').join("")
+    /* SEO 12-30: on phones the booking box sits far below the article, so repeat a short one right after the intro */
+    + '<div class="pp-book-in"><b>' + esc(U.ctaT.split("{p}").join(T.name)) + '</b><a class="v2-btn gold" target="_blank" rel="noopener" href="' + esc(wa) + '">' + ic("chat") + esc(U.ctaB) + '</a></div>'
     + (p.sites && p.sites.length ? '<h2>' + esc(U.sitesH + " (" + p.sites.length + ")") + '</h2><p class="pp-sites-sub">' + esc(U.sitesSub) + '</p><ol class="pp-sites">' + p.sites.map(x => '<li><b>' + esc(x[lang][0]) + '</b><span>' + esc(x[lang][1]) + '</span></li>').join("") + '</ol>' : '')
     + '<h2>' + esc(U.highlights) + '</h2><ul class="pp-list">' + T.highlights.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul>'
     + (p.dayMap ? '<h2>' + esc(p.dayMap[lang].title) + '</h2>' + fayoumMap(p.dayMap[lang].names) + '<p class="bl-link"><a href="/' + lang + '/blog/' + esc(p.dayMap.article) + '/">' + esc(p.dayMap[lang].link) + '</a></p>' : '')
