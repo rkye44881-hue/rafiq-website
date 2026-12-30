@@ -1636,6 +1636,7 @@ p,li,.sub,.meta,small{color:inherit}
 .pp-faq summary{cursor:pointer;font-weight:700;color:#103F49;padding:14px 0;list-style-position:inside}
 .pp-faq p{margin:0 0 14px}
 .pp-side{position:sticky;top:96px}
+.pp-book-in{display:none}
 .pp-cta{background:#103F49;color:#F7F5EF;border-radius:22px;padding:24px;box-shadow:0 14px 32px rgba(11,47,55,.18)}
 .pp-cta h2{color:#fff;font-size:1.25rem;margin:0 0 8px;line-height:1.4}
 .pp-cta p{color:#DCCBB2;margin:0 0 16px;line-height:1.7}
@@ -1659,7 +1660,7 @@ p,li,.sub,.meta,small{color:inherit}
 .md-empty{background:#fff;border:1px dashed #DCCBB2;border-radius:16px;padding:22px;text-align:center}
 .md-install{margin-top:26px;padding:16px;border-radius:16px;background:#eef3f1;color:#24343A}
 .md-install p{margin:4px 0 0}
-@media (max-width:900px){.pp-hero-in,.pp-grid{grid-template-columns:1fr}.pp-pic{order:-1}.pp-side{position:static}}
+@media (max-width:900px){.pp-hero-in,.pp-grid{grid-template-columns:1fr}.pp-pic{order:-1}.pp-side{position:static}.pp-book-in{display:flex;flex-direction:column;gap:12px;align-items:stretch;background:#103F49;color:#fff;border-radius:18px;padding:18px;margin:18px 0 8px}.pp-book-in b{font-size:1.05rem;line-height:1.5}.pp-book-in .v2-btn{justify-content:center}}
 /* guide: search first, then top places, then the chapters */
 .enc-qsec{padding-block:24px 4px}
 .enc-qsec .enc-search{margin:0}
