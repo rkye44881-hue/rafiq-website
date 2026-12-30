@@ -109,7 +109,7 @@ Decision: $50 cash after the trip.
 Outcome: the airline changed her flight, so it was cancelled with no fee.
 
 **Case 5. Agency booking for one passenger, airport pickup 12:30 PM to a drop in Nasr City 10:30 PM.**
-Decision: $100 final, Jetour T2 guaranteed, driver, fuel and tax included, no extra fee for the airport pickup. (The 12 hours here was the owner's special decision, see rule 4.) The guest and the driver find each other on WhatsApp; the flight is tracked.
+Decision: $100 final, Jetour T2 (the owner confirmed the car himself; Omar never guarantees a car), driver, fuel and tax included, no extra fee for the airport pickup. (The 12 hours here was the owner's special decision, see rule 4.) The guest and the driver find each other on WhatsApp; the flight is tracked.
 
 **Case 6. UK family (2 adults + 2 children aged 11 and 10), domestic arrival late morning, evening flight out.**
 Request: same driver all day; Giza Plateau and Sphinx (outside only), Grand Egyptian Museum if time allows, Khan el-Khalili; back at the airport by 8 PM. Total for all four? What if the flight is delayed?
