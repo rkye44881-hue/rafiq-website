@@ -114,6 +114,37 @@ export async function ownerAsk(env, question, data) {
   }
 }
 
+// The owner's «سجل ...» message as a list of bookings. null = Claude did not answer or the answer was not readable.
+export async function ownerBookings(env, text, about) {
+  const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: 15e3 });
+  lastError = "";
+  const model = env.WA_MODEL || env.CLAUDE_MODEL || "claude-opus-5-5";
+  const fallback = /haiku/.test(model) ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
+  // the next two weeks written out, so "Friday" or "after tomorrow" is read from a list and not worked out
+  const now = Date.now(), days = [];
+  for (let i = 0; i < 14; i++) days.push(new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", weekday: "long", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(now + i * 864e5)));
+  try {
+    const res = await client.beta.messages.create({
+      model, max_tokens: 1500, output_config: { effort: "low" }, ...fallback,
+      system: `The owner of a Cairo private-driver company writes, in Egyptian Arabic, bookings to put in his calendar. Turn his message into a JSON array and answer with the JSON only, no other words. One object per booking:
+{"name": guest name as he wrote it, "date": "YYYY-MM-DD" first day in Cairo, "weekday_said": 0-6 (0 = Sunday) only if he named a weekday together with a date, else null, "time": "HH:MM" 24-hour pickup time or "", "days": number of days in a row, "phone": guest number in digits with country code or "", "service": what the job is, short, in Arabic, "pickup": "", "dropoff": "", "pax": "", "flight": "", "price": amount with its currency, "driver": "", "notes": anything else he said}
+- Write only what he said. Leave a field as "" when he did not say it; never fill in a price, a place, a time or a name yourself.
+- No day in his words: "date" is "". A day and month without a year means the next time that date comes. If the day can be read in two ways, "date" is "".
+- An hour without morning or evening: take the usual one for that job (a tour at 9 is 09:00). If it can really be both, "time" is "" and say so in notes.
+- If the message holds no booking (a question, or only the word itself), answer [].`,
+      messages: [{ role: "user", content: "Today and the next days in Cairo:\n" + days.join("\n") + (about ? "\n\nHe is answering an alert about this guest: " + (about.name || "") + " +" + about.guest : "") + "\n\nHis message:\n" + text }]
+    });
+    if (res.stop_reason === "refusal" || res.stop_reason === "max_tokens") { lastError = res.stop_reason; return null; }
+    const out = res.content.filter(b => b.type === "text").map(b => b.text).join("");
+    const list = JSON.parse(out.slice(out.indexOf("["), out.lastIndexOf("]") + 1));
+    return Array.isArray(list) ? list.filter(b => b && typeof b === "object") : null;
+  } catch (e) {
+    console.log("wa owner booking error", e && e.status, e && e.message);
+    lastError = ((e && e.status) || "") + " " + String((e && e.message) || e).slice(0, 200);
+    return null;
+  }
+}
+
 export const claudeError = () => lastError;
 let lastUsage = null;
 export const claudeUsage = () => lastUsage;   // token counts of the last answer (cache check on previews)

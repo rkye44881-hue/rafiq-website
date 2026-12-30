@@ -25,10 +25,12 @@
 //                      Anything else he writes there answers an alert: Omar words it for that guest (ownerRelay)
 //   WA_OWNER_TEMPLATE  optional, name of an approved utility template (Arabic, one body variable {{1}}),
 //                      used for alerts when the owner has not written to the business number in the last 24 h
+//   CAL_MODE, GCAL_KEY, GCAL_ID  optional: confirmed bookings go into the owner's Google Calendar (see _lib/calendar.js)
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
-import { readPhoto, askOmar, followUp, relayOwner, ownerAsk, claudeError, keepWarm } from "../_lib/wa-ask.js";
+import { readPhoto, askOmar, followUp, relayOwner, ownerAsk, ownerBookings, claudeError, keepWarm } from "../_lib/wa-ask.js";
 import { newCardKey } from "../_lib/card.js";
+import { bookingToCalendar, calendarOn, parseCal, addOwnBooking, removeEvents } from "../_lib/calendar.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, isUserId, who, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
@@ -193,7 +195,10 @@ async function handle(body, env, origin) {
       const bare = word.replace(/\d+|[\/\-.]/g, " ").split(/\s+/).filter(Boolean);
       const PERIOD_WORDS = /^(ال)?(تقرير|تقارير)$|^report$|^(عن|في|بتاع|يوم|اخر|آخر|أخر|ساعة|ساعه|ساعات|ايام|أيام|يومين|اسبوع|أسبوع|اسبوعين|أسبوعين|شهر|امبارح|إمبارح|امس|أمس|اول|أول|النهارده|النهاردة|اليوم|تاريخ|بتاريخ|كامل|كله)$/;
       const isReport = /^(ال)?(تقرير|تقارير)(?=\s|$)|^report(?=\s|$)/.test(word) && bare.every(x => PERIOD_WORDS.test(x) || x in MONTHS);
-      if (isReport) await send(env, m.from, (await buildReport(kv, period)) + (await listLink(env)));
+      // «سجل <الحجز>»: the owner puts a booking in his calendar himself; it works in test mode too
+      if (/^سجل(ي|ى|لي|لى)?(\s|$)/.test(word)) await ownerRegister(m, env, answersAlert);
+      else if (/^(الغي|الغى|الغ|إلغي|ألغي|امسح|شيل)\s+(اخر|آخر|أخر)\s+(تسجيل|تسجيله|تسجيلة|حجز)$/.test(word)) await ownerUnregister(m, env);
+      else if (isReport) await send(env, m.from, (await buildReport(kv, period)) + (await listLink(env)));
       else if (/^(ال)?(مؤكدين|موكدين|مؤكد|حجوزات|حجز|كروت)( (ال)?(مؤكدة|مؤكده|مؤكدين))?$/.test(word)) await send(env, m.from, (await listLink(env)).trim());
       else if (/^(تجربة|تجربه|test)$/.test(word)) {
         // test mode: for 30 minutes this alert number is treated as a guest, so the owner can try Omar
@@ -370,17 +375,25 @@ async function maybeReply(m, env, origin) {
     // hand over: the request is kept for the owner and he is alerted. Omar is not silenced: he keeps
     // answering what he can (photos, program) and is told the request is already with the owner.
     await kv.put("handed:" + m.from, booking.slice(0, 600), { expirationTtl: DAY });
+    // the owner's calendar, before the alert limit below: a change a few minutes after the booking must reach it too
+    let calLine = "", mustTell = false;
+    if (calendarOn(env, m.test) && (split.cal || /^\s*حجز مؤكد/.test(booking))) {
+      const c = await bookingToCalendar(env, split.cal, m, booking, m.test, t => noteError(env, t),
+        Math.min(8000, Math.max(3000, 25000 - (Date.now() - started))));   // the whole run may last about 30 seconds
+      calLine = "\n\n" + c.line;
+      mustTell = !c.ok;                                      // he must hear about it, even right after another alert
+    }
     // at most one alert per guest every 10 minutes; a confirmed booking has its own limit so it is never swallowed
     const urgent = /^\s*طوارئ/.test(booking);                // an emergency is never held back by the alert limit
     const akey = (urgent ? "alerted:sos:" : /^\s*سؤال عن الدفع/.test(booking) ? "alerted:pay:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : "alerted:") + m.from;
-    if (await kv.get(akey)) return;
+    if (!mustTell && await kv.get(akey)) return;
     await kv.put(akey, "1", { expirationTtl: urgent ? 60 : 600 });
     // the owner's booking card: a private page behind a long random key, linked from the alert
     let cardLink = "";
     const ck = newCardKey();
     await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking, card: ck }), { expirationTtl: 60 * DAY });
     try { await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
-    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + chatLink(m) + cardLink +
+    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + calLine + chatLink(m) + cardLink +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
     // a confirmed booking also brings a contact card (name, country, booking date) the owner saves with one tap
     if (/^\s*حجز مؤكد/.test(booking)) {
@@ -514,7 +527,7 @@ async function ownerRelay(m, env) {
       if (answer) { await send(env, m.from, answer + (await listLink(env))); return; }
     }
     await send(env, m.from, (last ? "آخر زبون مستني رد: " + (last.name || "") + " +" + last.guest + "\n" : "") +
-      "عشان ترد على آخر زبون اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعشان التقرير اكتب: تقرير\nوعشان تجرب عمر كأنك زبون اكتب: تجربة");
+      "عشان ترد على آخر زبون اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعشان التقرير اكتب: تقرير\nوعشان تنزّل حجز في التقويم اكتب: سجل وبعدها الحجز\nوعشان تجرب عمر كأنك زبون اكتب: تجربة");
     return;
   }
   if (!env.ANTHROPIC_API_KEY) return;
@@ -535,6 +548,59 @@ async function ownerRelay(m, env) {
   await kv.delete("handed:" + target.guest);
   const done = "✅ اتبعت للزبون " + (target.name || "") + " +" + target.guest + ":\n\n" + text + (ar ? "\n\nيعني بالعربي:\n" + ar.trim() : "");
   for (const o of ownerNumbers(env)) await send(env, o, o === m.from ? done : "ℹ️ الرقم التاني رد على الزبون ده.\n" + done);
+}
+
+// «سجل حجز جون يوم 5 يناير الساعة 9 من الماريوت 80 دولار» (owner, 29 Dec): his own words become calendar entries.
+// Claude only reads the words; the date is checked here, and he is shown what was written so he can undo it.
+async function ownerRegister(m, env, alert) {
+  if (!calendarOn(env, true)) { await send(env, m.from, "⚠️ التقويم لسه مش متوصل بعمر، فالحجز ما اتسجلش."); return; }
+  if (!env.ANTHROPIC_API_KEY || !(await underCaps(env, null))) { await send(env, m.from, "⚠️ عمر واقف النهارده (وصل للحد الأقصى)، فالحجز ما اتسجلش."); return; }
+  let about = null;
+  try { about = JSON.parse(alert || "null"); } catch {}
+  const again = "\n\nابعت الأمر تاني كامل في رسالة واحدة، مثلا:\nسجل حجز جون سميث يوم 5 يناير الساعة 9 الصبح من فندق الماريوت للأهرامات 80 دولار";
+  const list = await ownerBookings(env, String(m.text || "").slice(0, 2000), about);
+  if (!list) { await send(env, m.from, "⚠️ معرفتش أقرا الحجز دلوقتي، فما اتسجلش. جرب تاني بعد شوية."); return; }
+  if (!list.length) { await send(env, m.from, "⚠️ مش لاقي حجز في كلامك، فما سجلتش حاجة." + again); return; }
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo" }).format(new Date());
+  const out = [], ids = [], names = [];
+  for (const [i, b] of list.slice(0, 5).entries()) {
+    const clean = v => String(v == null ? "" : v).replace(/[\n;؛]+/g, "، ").trim().slice(0, 300);
+    const name = clean(b.name) || (about && about.name) || "";
+    const cal = parseCal(clean(b.date) + (clean(b.time) ? " " + clean(b.time) : "") + "; days=" + (b.days || 1));
+    const day = cal && !cal.cancel ? new Date(cal.date + "T00:00:00Z") : null;
+    const bad = !name ? "ناقص اسم الضيف" : !day ? "اليوم مش واضح" : cal.date < today ? "اليوم ده عدى" :
+      Number.isInteger(b.weekday_said) && b.weekday_said !== day.getUTCDay() ? "التاريخ واليوم مش راكبين على بعض: " + dayText(cal.date) : "";
+    if (bad) { out.push("⚠️ " + (name || "حجز") + ": ما اتسجلش، " + bad + "."); continue; }
+    const phone = digits(b.phone).length >= 8 ? digits(b.phone).replace(/^00/, "").replace(/^0(?=1\d{9}$)/, "20") : (about && about.guest) || "";
+    const text = [["الخدمة", b.service], ["الاستلام", b.pickup], ["التوصيل", b.dropoff], ["الأفراد", b.pax], ["الطيران", b.flight], ["السعر", b.price], ["السواق", b.driver], ["ملاحظات", b.notes]]
+      .filter(r => clean(r[1])).map(r => r[0] + ": " + clean(r[1]));
+    const r = await addOwnBooking(env, cal, { from: phone || "OW." + name, name }, text.join("\n"), m.id + ":" + i, t => noteError(env, t));
+    if (r.ids) { ids.push(...r.ids); names.push(name); }
+    const what = "الضيف: " + name + "\nاليوم: " + dayText(cal.date) + (cal.days > 1 ? " (لمدة " + cal.days + " أيام)" : "") + "\nالساعة: " + (cal.time ? hourText(cal.time) : "لسه مش محددة") +
+      (text.length ? "\n" + text.join("\n") : "") + (phone ? "\nرقمه: +" + phone : "");
+    out.push(r.ids ? "📅 نزل في التقويم\n" + what : r.exists ? "ℹ️ " + name + ": فيه حجز بنفس الاسم أو الرقم في اليوم ده في التقويم، فما كررتوش:\n" + r.exists : "⚠️ " + name + ": ما اتسجلش، جوجل ما ردش. ابعته تاني بعد شوية.");
+  }
+  if (list.length > 5) out.push("⚠️ بسجل 5 حجوزات بس في الرسالة. ابعت الباقي في رسالة تانية.");
+  if (ids.length) {
+    await env.WA_KV.put("calundo:" + m.from, JSON.stringify({ ids, names }), { expirationTtl: 7 * DAY });
+    out.push("لو فيه غلط اكتب: الغي آخر تسجيل");
+  } else if (out.some(t => t.startsWith("⚠️") && /واضح|ناقص|عدى|راكبين/.test(t))) out[out.length - 1] += again;
+  await send(env, m.from, out.join("\n\n"));
+}
+
+// «الغي آخر تسجيل» removes only what his own last «سجل» wrote, nothing else in the calendar.
+async function ownerUnregister(m, env) {
+  let last = null;
+  try { last = JSON.parse((await env.WA_KV.get("calundo:" + m.from)) || "null"); } catch {}
+  if (!last || !last.ids) { await send(env, m.from, "ℹ️ مفيش تسجيل منك أقدر ألغيه."); return; }
+  if (!calendarOn(env, true) || !(await removeEvents(env, last.ids, t => noteError(env, t)))) { await send(env, m.from, "⚠️ جوجل ما ردش، والحجز لسه في التقويم. جرب تاني بعد شوية."); return; }
+  await env.WA_KV.delete("calundo:" + m.from);
+  await send(env, m.from, "🗑️ اتشال من التقويم: " + last.names.join("، "));
+}
+const dayText = date => new Date(date + "T00:00:00Z").toLocaleDateString("ar-EG-u-nu-latn", { timeZone: "UTC", weekday: "long", day: "numeric", month: "long", year: "numeric" });
+function hourText(time) {
+  const [h, min] = time.split(":").map(Number);
+  return (h % 12 || 12) + ":" + String(min).padStart(2, "0") + " " + (h < 12 ? (h < 6 ? "الفجر" : "الصبح") : h < 15 ? "الضهر" : h < 18 ? "العصر" : "بالليل");
 }
 
 // Where a happy guest leaves a review (the Go2Cairo Google profile). WA_REVIEW_LINK replaces it.
