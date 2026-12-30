@@ -1036,7 +1036,7 @@ const srcUi = (lang, r) => { const s = r.src || "fr"; return Object.assign({ src
 /* a guest video with no spoken words written down: the link to its page says so instead of promising a transcript */
 const NO_TX = { ar: "افتح صفحة الفيديو", en: "Open the video page", fr: "Voir la page de la vidéo", de: "Zur Videoseite", it: "Apri la pagina del video" };
 function featuredReview(lang, r, wa, own, n) {
-  const S = srcUi(lang, r);
+  const S = srcUi(lang, r.hsrc ? { src: r.hsrc } : r); /* hsrc: the language of a written quote when it differs from the film's */
   const U = FEAT_UI[lang], pick = o => (o && (o[lang] || o.en)) || "", H = own ? "h1" : "h2", src = "/media/reviews/" + r.video;
   return '<article class="rv-feat' + (own ? ' rv-own' : '') + (n % 2 ? ' rv-alt' : '') + '"><div class="rv-frame"><video controlsList="nodownload noplaybackrate" disablePictureInPicture src="' + esc(src) + '.mp4" poster="' + esc(src) + '-poster.webp" width="720" height="1280" controls playsinline preload="none" aria-label="' + esc(pick(r.title)) + '"></video></div>'
     + '<div class="rv-tx"><p class="rv-k">' + esc(pick(r.kicker) || (n ? U.k2 : U.k)) + '</p><' + H + ' class="rv-t">' + esc(pick(r.title)) + '</' + H + '>'
