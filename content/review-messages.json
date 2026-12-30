@@ -1,0 +1,17 @@
+{
+  "messages": [
+    {
+      "image": "guest-message-maten-dec-2026",
+      "name": "Maten",
+      "date": "2026-12-29",
+      "lang": "en",
+      "text": "Mohamed is such a wonderful person. We’re having a great time on our trip. Thank you so much for everything! 😊",
+      "tr": {
+        "ar": "محمد إنسان رائع. مستمتعين جدًا برحلتنا. شكرًا جدًا على كل حاجة!",
+        "fr": "Mohamed est une personne formidable. Notre voyage se passe très bien. Merci beaucoup pour tout !",
+        "de": "Mohamed ist ein wunderbarer Mensch. Wir haben eine tolle Zeit auf unserer Reise. Vielen Dank für alles!",
+        "it": "Mohamed è una persona meravigliosa. Il viaggio sta andando benissimo. Grazie mille di tutto!"
+      }
+    }
+  ]
+}
