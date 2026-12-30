@@ -29,6 +29,7 @@
 // Without WA_KV Omar never answers (he could not see the owner's replies).
 import { readPhoto, askOmar, followUp, relayOwner, ownerAsk, claudeError, keepWarm } from "../_lib/wa-ask.js";
 import { newCardKey } from "../_lib/card.js";
+import { ownerPairing } from "../_lib/office-auth.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, isUserId, who, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
@@ -185,6 +186,9 @@ async function handle(body, env, origin) {
         if (await kv.get("seen:" + m.id)) continue;
         await kv.put("seen:" + m.id, "1", { expirationTtl: 3 * DAY });
       }
+      // «ربط <number>» / «فصل كلود»: his own Claude may read these chats, or stops (functions/api/omar)
+      const paired = await ownerPairing(env, m.from, m.text);
+      if (paired) { await send(env, m.from, paired); continue; }
       const answersAlert = m.reply && (await kv.get("ask:" + m.reply));
       // phones add invisible direction marks, a full stop or «ال» around the word: compare the bare word
       const word = ownerWord(m.text);
