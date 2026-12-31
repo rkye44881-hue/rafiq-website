@@ -484,7 +484,7 @@ export function guestContact(m, booking) {
   return { name: { formatted_name: full, first_name: full }, phones: [{ phone: "+" + num, type: "CELL", wa_id: num }] };
 }
 
-async function notifyOwner(env, text, guest, name) {
+export async function notifyOwner(env, text, guest, name) {
   if (!env.D360_API_KEY) return false;
   let any = false;
   const kv = env.WA_KV;

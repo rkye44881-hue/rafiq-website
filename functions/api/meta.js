@@ -1,0 +1,295 @@
+// /api/meta — Omar answers guests in Instagram direct messages (and Facebook Messenger later).
+// Meta sends every message of the Instagram account here. This file never touches the WhatsApp number
+// or 360dialog settings; it only uses the WhatsApp alert to tell the owner about a booking.
+//
+// Settings in Cloudflare Pages (Settings > Variables and Secrets), nothing secret in the repo:
+//   META_ENABLED=1      Omar only answers when this is 1 (otherwise he reads and stores, but stays quiet)
+//   META_VERIFY_TOKEN   any long text; the same text is typed in the Meta app when the webhook is added
+//   META_APP_SECRET     the Meta app's secret (secret). Every webhook is signed with it; unsigned ones are refused.
+//                       Several secrets may be given, separated by commas (Instagram app + Facebook app)
+//   IG_TOKEN            access token for the Instagram business account (secret). New Meta apps ("unified login")
+//                       give a system-user token that never expires and is used on graph.facebook.com (the default here)
+//   IG_GRAPH            optional. Set to https://graph.instagram.com/v25.0 only for an older app with "Instagram login";
+//                       its 60-day token is then renewed here weekly
+//   FB_PAGE_TOKEN       optional, Facebook Page access token (secret) for Messenger
+//   META_PAUSE_MINUTES  optional, default 30: Omar stays quiet in a chat this long after the owner writes in it
+//   META_MAX_PER_GUEST  optional, default 40: Omar's answers to one guest per day
+// The daily ceiling for all guests is shared with WhatsApp (WA_MAX_PER_DAY, default 300).
+// Storage: the same KV namespace (WA_KV), under keys that start with "m" so the WhatsApp code never reads them:
+//   mchat:<ig|fb>:<guest id>   chat history      mpause:…  owner answered himself      mhanded:…  request passed to the owner
+import { askOmar, claudeError } from "../_lib/wa-ask.js";
+import { notifyOwner } from "./whatsapp.js";
+import { isResume, splitBooking, splitTrip, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep } from "../_lib/wa.js";
+
+const FB_GRAPH = "https://graph.facebook.com/v25.0";
+const graph = (env, ch) => ch === "ig" ? String(env.IG_GRAPH || FB_GRAPH).replace(/\/+$/, "") : FB_GRAPH;
+const CHANNEL = { ig: "Instagram", fb: "Facebook Messenger" };
+const CHANNEL_AR = { ig: "انستجرام", fb: "ماسنجر فيسبوك" };
+const DAY = 86400, KEEP = 100, WAIT_MS = 6000;
+const enc = new TextEncoder();
+const json = (obj, status = 200) => new Response(JSON.stringify(obj), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+
+// GET: Meta's one-time check when the webhook is added (it must get its "challenge" text back),
+// otherwise a health line without secrets.
+export async function onRequestGet({ request, env }) {
+  const q = new URL(request.url).searchParams;
+  if (q.get("hub.mode") === "subscribe") {
+    const okToken = env.META_VERIFY_TOKEN && q.get("hub.verify_token") === env.META_VERIFY_TOKEN;
+    return new Response(okToken ? String(q.get("hub.challenge") || "") : "forbidden", { status: okToken ? 200 : 403 });
+  }
+  return json({ enabled: env.META_ENABLED === "1", kv: !!env.WA_KV, secret: !!env.META_APP_SECRET, instagram: !!env.IG_TOKEN, messenger: !!env.FB_PAGE_TOKEN, claude: !!env.ANTHROPIC_API_KEY });
+}
+
+export async function onRequestPost({ request, env, waitUntil }) {
+  const raw = await request.text();
+  if (!(await signed(env, raw, request.headers.get("x-hub-signature-256")))) return new Response("forbidden", { status: 403 });
+  let body;
+  try { body = JSON.parse(raw); } catch { return new Response("ok"); }
+  // Meta wants a fast 200; the work continues in the background
+  waitUntil(handle(body, env).catch(e => note(env, "handle: " + String((e && e.message) || e))));
+  return new Response("ok");
+}
+
+// Meta signs the exact body with the app secret (HMAC-SHA256, header "sha256=<hex>").
+export async function signed(env, raw, header) {
+  const got = String(header || "").replace(/^sha256=/, "").toLowerCase();
+  if (!/^[0-9a-f]{64}$/.test(got)) return false;
+  for (const secret of String(env.META_APP_SECRET || "").split(",").map(s => s.trim()).filter(Boolean)) {
+    const key = await crypto.subtle.importKey("raw", enc.encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+    const mac = [...new Uint8Array(await crypto.subtle.sign("HMAC", key, enc.encode(raw)))].map(b => b.toString(16).padStart(2, "0")).join("");
+    let diff = 0;
+    for (let i = 0; i < 64; i++) diff |= mac.charCodeAt(i) ^ got.charCodeAt(i);
+    if (!diff) return true;
+  }
+  return false;
+}
+
+// What we need out of Meta's webhook (Instagram and Messenger share the shape).
+// incoming: guest text; other: guest messages without text (photo, voice, story reply...);
+// echoes: messages sent from our own account (the owner in the app, or Omar himself).
+export function parseMeta(body) {
+  const ch = body && body.object === "instagram" ? "ig" : body && body.object === "page" ? "fb" : "";
+  const out = { ch, incoming: [], other: [], echoes: [] };
+  if (!ch) return out;
+  for (const entry of body.entry || []) {
+    const me = String(entry.id || "");
+    for (const ev of entry.messaging || []) {
+      const msg = ev.message, from = String((ev.sender && ev.sender.id) || ""), to = String((ev.recipient && ev.recipient.id) || "");
+      if (!msg || !msg.mid || msg.is_deleted) continue;
+      const ts = Math.floor((Number(ev.timestamp) || Date.now()) / (Number(ev.timestamp) > 1e11 ? 1000 : 1));
+      const text = String(msg.text || "").trim();
+      if (msg.is_echo || (me && from === me)) { if (to) out.echoes.push({ id: msg.mid, guest: ch + ":" + to, text, ts, me }); continue; }
+      if (!from) continue;
+      (text ? out.incoming : out.other).push({ id: msg.mid, from: ch + ":" + from, text, ts, me, ch });
+    }
+  }
+  return out;
+}
+
+async function handle(body, env) {
+  const kv = env.WA_KV;
+  if (!kv) return;
+  const { ch, incoming, other, echoes } = parseMeta(body);
+  if (!ch) return;
+
+  // 1) a message from our own account. Omar's own answers come back as echoes too: those are already in the
+  //    chat (same id or same words). Anything else was written by the owner in the app: Omar goes quiet there.
+  for (const e of echoes) {
+    let h = await getHistory(kv, e.guest);
+    const ours = x => x.role === "omar" && (x.id === e.id || (e.text && String(x.text || "").includes(e.text)));
+    if (!h.some(ours)) { await sleep(4000); h = await getHistory(kv, e.guest); }   // Omar's send may still be on its way into the chat
+    if (h.some(ours) || h.some(x => x.id === e.id)) continue;
+    if (isResume(e.text)) { await kv.delete("mpause:" + e.guest); continue; }
+    if (e.text) await addHistory(kv, e.guest, { role: "owner", text: e.text, ts: e.ts, id: e.id });
+    await kv.put("mpause:" + e.guest, String(Date.now()), { expirationTtl: Math.max(60, pauseMinutes(env) * 60) });
+  }
+
+  // 2) photos, voice notes, story replies: Omar can't read them here, the owner sees them in the app
+  for (const m of other) await addHistory(kv, m.from, { role: "user", text: "[media message]", ts: m.ts, id: m.id });
+
+  // 3) text from a guest
+  const latest = {};
+  for (const m of incoming) {
+    if (await addHistory(kv, m.from, { role: "user", text: m.text.slice(0, 2000), ts: m.ts, id: m.id })) latest[m.from] = m;
+  }
+  for (const m of Object.values(latest)) await maybeReply(m, env);
+}
+
+const pauseMinutes = env => Math.round(Number(env.META_PAUSE_MINUTES) || 30);
+const paused = async (kv, guest) => !!(await kv.get("mpause:" + guest));
+
+async function maybeReply(m, env) {
+  const kv = env.WA_KV, ch = m.ch;
+  const token = await channelToken(env, ch);
+  if (env.META_ENABLED !== "1" || !token || !env.ANTHROPIC_API_KEY) return;
+  await sleep(WAIT_MS);                                     // several quick messages get one answer
+  let history = await getHistory(kv, m.from);
+  if (lastUserId(history) !== m.id) return;                 // a newer message came; that run answers
+  if (await paused(kv, m.from)) return;                     // the owner is handling this chat
+  const messages = toMessages(history);
+  if (!messages.length || messages[messages.length - 1].role !== "user") return;
+
+  // the guest's name, asked from Meta once per chat
+  let name = (history.find(x => x.name) || {}).name || "";
+  if (!name) {
+    name = await guestName(env, ch, token, m.from.slice(3));
+    if (name) { const first = history.find(x => x.id === m.id); if (first) { first.name = name; await putHistory(kv, m.from, history); } }
+  }
+  if (!(await underCaps(env, m, history, name))) return;
+
+  const handed = await kv.get("mhanded:" + m.from);
+  let reply = await askOmar(env, messages, name, handed, "", CHANNEL[ch]);
+  if (!reply) { await sleep(1500); reply = await askOmar(env, toMessages(history), name, handed, "", CHANNEL[ch]); }
+  if (!reply) { await note(env, "no answer for " + CHANNEL[ch] + " guest: " + claudeError()); return; }
+
+  const who = "الاسم: " + (name || "-") + "\nالزبون ده بيكلمنا على " + CHANNEL_AR[ch] + " (مش واتساب)";
+  const how = "\n\nرد عليه من تطبيق " + CHANNEL_AR[ch] + " نفسه. أول ما تكتب له هناك عمر يسكت معاه " + pauseMinutes(env) + " دقيقة.";
+  const trip = splitTrip(reply);
+  if (trip) {                                               // a guest on a running trip: Omar stays silent, the owner is told
+    if (await kv.get("malerted:trip:" + m.from)) return;
+    await kv.put("malerted:trip:" + m.from, "1", { expirationTtl: 180 });
+    await notifyOwner(env, "🚨 زبون في رحلة شغالة بيكلمك دلوقتي (عمر ما ردش عليه)\n" + who + "\nعايز إيه: " + trip.slice(0, 300) + "\nرسالته: " + m.text.slice(0, 300) + how);
+    return;
+  }
+  const split = splitBooking(reply);
+  const { text, photos, pins } = splitMedia(split.text);
+  if (!text) { await note(env, "reply had no text: " + reply.slice(0, 200)); return; }
+  // last check: the owner may have answered, or the guest written again, while Claude was thinking
+  if (await paused(kv, m.from)) return;
+  if (lastUserId(await getHistory(kv, m.from)) !== m.id) return;
+
+  const ids = await sendText(env, ch, token, m, text);
+  if (!ids) return;
+  const extras = [];
+  for (const k of photos) {
+    await sleep(1200);
+    const id = await sendRaw(env, ch, token, m, { attachment: { type: "image", payload: { url: siteBase(env) + "/media/wa/" + CAR_PHOTOS[k].file } } });
+    if (id) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]"); else await note(env, "photo not sent: " + k);
+  }
+  for (const k of pins) { const p = PINS[k]; if (await sendText(env, ch, token, m, p.name + "\n" + p.address)) extras.push("[sent meeting point: " + p.name + "]"); }
+  await addHistory(kv, m.from, { role: "omar", text: [text, ...extras].join("\n"), ts: Math.floor(Date.now() / 1000), id: ids[ids.length - 1] });
+
+  if (split.booking) {
+    const booking = split.booking;
+    await kv.put("mhanded:" + m.from, booking.slice(0, 600), { expirationTtl: DAY });
+    const urgent = /^\s*طوارئ/.test(booking), sure = /^\s*حجز مؤكد/.test(booking);
+    const akey = "malerted:" + (urgent ? "sos:" : sure ? "ok:" : "") + m.from;   // one alert per guest every 10 minutes
+    if (await kv.get(akey)) return;
+    await kv.put(akey, "1", { expirationTtl: urgent ? 60 : 600 });
+    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : sure ? "✅ حجز جديد مؤكد 100% (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\n" + who + "\nالطلب: " + booking + how);
+  }
+}
+
+// The same daily ceiling as WhatsApp (one counter for every channel), and one per guest counted from the chat.
+const cairoDay = (ms = Date.now()) => new Date(ms + 2 * 3600e3).toISOString().slice(0, 10);
+async function underCaps(env, m, history, name) {
+  const kv = env.WA_KV, day = cairoDay(), key = "cnt:day:" + day;
+  const used = Number(await kv.get(key)) || 0;
+  if (used >= (Number(env.WA_MAX_PER_DAY) || 300)) return false;      // the WhatsApp side tells the owner about this one
+  const dayStart = Math.floor(Date.parse(day + "T00:00:00+02:00") / 1000), max = Number(env.META_MAX_PER_GUEST) || 40;
+  if (history.filter(h => h.role === "omar" && (h.ts || 0) >= dayStart).length >= max) {
+    if (!(await kv.get("mpause:" + m.from))) {
+      await kv.put("mpause:" + m.from, "cap", { expirationTtl: DAY });
+      await notifyOwner(env, "⚠️ زبون على " + CHANNEL_AR[m.ch] + " كتب كتير أوي النهارده وعمر وقف معاه (" + max + " رد).\nالاسم: " + (name || "-") + "\nلو زبون جد رد عليه من تطبيق " + CHANNEL_AR[m.ch] + ".");
+    }
+    return false;
+  }
+  await kv.put(key, String(used + 1), { expirationTtl: 2 * DAY });
+  return true;
+}
+
+// A system-user token (new Meta apps) never expires and is used as it is. Only an older "Instagram login" app
+// (IG_GRAPH on graph.instagram.com) has a 60-day token: that one is exchanged weekly and kept in KV.
+async function channelToken(env, ch) {
+  if (ch === "fb") return env.FB_PAGE_TOKEN || "";
+  const base = env.IG_TOKEN || "";
+  if (!base || !/graph\.instagram\.com/.test(graph(env, "ig"))) return base;
+  const kv = env.WA_KV, tag = base.slice(-8);
+  const kept = await kv.get("meta:igtoken:" + tag);
+  const token = kept || base;
+  if (!(await kv.get("meta:igfresh:" + tag))) {
+    await kv.put("meta:igfresh:" + tag, "1", { expirationTtl: 7 * DAY });
+    try {
+      const r = await fetch("https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=" + encodeURIComponent(token));
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.access_token) { await kv.put("meta:igtoken:" + tag, j.access_token, { expirationTtl: 55 * DAY }); return j.access_token; }
+      await note(env, "instagram token not renewed: " + r.status + " " + JSON.stringify(j).slice(0, 200));
+    } catch (e) { await note(env, "instagram token renew failed: " + (e && e.message)); }
+  }
+  return token;
+}
+
+async function guestName(env, ch, token, id) {
+  try {
+    const url = graph(env, ch) + "/" + encodeURIComponent(id) + "?fields=" + (ch === "ig" ? "name,username" : "first_name,last_name");
+    const r = await fetch(url, { headers: { authorization: "Bearer " + token } });
+    if (!r.ok) return "";
+    const j = await r.json();
+    return String(ch === "ig" ? (j.name || j.username || "") : [j.first_name, j.last_name].filter(Boolean).join(" ")).replace(/\s+/g, " ").trim().slice(0, 60);
+  } catch { return ""; }
+}
+
+// Instagram takes at most 1,000 bytes of text in one message: a longer answer goes out in pieces,
+// cut at a line break or a space. Returns the ids of the sent pieces, or null if the first one failed.
+export function pieces(text, maxBytes = 900) {
+  const out = [];
+  let rest = String(text || "").trim();
+  while (rest && enc.encode(rest).length > maxBytes) {
+    let end = rest.length;
+    while (enc.encode(rest.slice(0, end)).length > maxBytes) end = Math.floor(end * 0.9);
+    const cut = Math.max(rest.lastIndexOf("\n", end), rest.lastIndexOf(" ", end));
+    const at = cut > end * 0.5 ? cut : end;
+    out.push(rest.slice(0, at).trim());
+    rest = rest.slice(at).trim();
+  }
+  if (rest) out.push(rest);
+  return out;
+}
+
+async function sendText(env, ch, token, m, text) {
+  const ids = [];
+  for (const part of pieces(text)) {
+    const id = await sendRaw(env, ch, token, m, { text: part });
+    if (!id) return ids.length ? ids : null;
+    ids.push(id);
+  }
+  return ids.length ? ids : null;
+}
+
+async function sendRaw(env, ch, token, m, message) {
+  const guest = m.from.slice(3);
+  const url = graph(env, ch) + "/" + (m.me || "me") + "/messages";
+  const body = { recipient: { id: guest }, message, ...(ch === "fb" ? { messaging_type: "RESPONSE" } : {}) };
+  try {
+    const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token }, body: JSON.stringify(body) });
+    if (!r.ok) { console.log("meta send error", r.status, (await r.text()).slice(0, 300)); return ""; }
+    const j = await r.json().catch(() => ({}));
+    return String(j.message_id || "sent");
+  } catch (e) { console.log("meta send failed", e && e.message); return ""; }
+}
+
+const siteBase = env => String(env.WA_SITE || "https://cairovoyage.com").replace(/\/+$/, "");
+
+async function note(env, text) {
+  console.log("meta note", text);
+  try { if (env.WA_KV) await env.WA_KV.put("err:" + Date.now(), ("meta: " + text).slice(0, 500), { expirationTtl: DAY }); } catch {}
+}
+
+async function getHistory(kv, guest) {
+  try { return JSON.parse((await kv.get("mchat:" + guest)) || "[]"); } catch { return []; }
+}
+async function putHistory(kv, guest, h) {
+  await kv.put("mchat:" + guest, JSON.stringify(h.slice(-KEEP)), { expirationTtl: 30 * DAY, metadata: { t: Math.floor(Date.now() / 1000), r: h[h.length - 1].role } });
+}
+async function addHistory(kv, guest, item) {
+  const h = await getHistory(kv, guest);
+  if (item.id && h.some(x => x.id === item.id)) return false;
+  h.push(item);
+  h.sort((a, b) => (a.ts || 0) - (b.ts || 0));
+  await putHistory(kv, guest, h);
+  return true;
+}
+function lastUserId(history) {
+  for (let i = history.length - 1; i >= 0; i--) if (history[i].role === "user") return history[i].id || "";
+  return "";
+}
