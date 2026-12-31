@@ -20,9 +20,11 @@ export async function askOmar(env, messages, guestName, handed, earlier, channel
       : "\nToday's exchange rate could not be read. The guest may pay in Egyptian pounds at the day's exchange rate: confirm that, and do not invent a rate or an amount.";
   }
   if (guestName) live += "\nThe guest's " + (channel || "WhatsApp") + " name: " + String(guestName).slice(0, 60) + ".";
-  if (channel) live += "\nThis chat is in " + channel + " direct messages, not on WhatsApp. Everything in your WhatsApp instructions applies here the same way, with these differences: " +
-    "you cannot see the guest's phone number here, and the driver meets the guest through WhatsApp, so before you treat a booking as agreed ask once for the guest's WhatsApp number with the country code, and write it in the [[BOOK: ...]] line. " +
-    "Keep each message short (under 600 characters). Never send a [[PIN: ...]] line here.";
+  // Owner, 1 Jan: on Instagram Omar is brief, and every booking is finished and confirmed on WhatsApp.
+  if (channel) live += "\nThis chat is in " + channel + " direct messages, not on WhatsApp. Your prices, rules and tone are the same, with these differences that come first here: " +
+    "Be even shorter than on WhatsApp: one or two short sentences, under 300 characters, answer only what was asked, and do not send a program or a list unless the guest asks for it. " +
+    "Nothing is booked or confirmed in this chat, and you never say a booking is confirmed here. As soon as the guest wants to book, agrees to a price, sends a date or flight details, or after you have answered two or three questions, close warmly by asking them to message us on WhatsApp to confirm and book: +20 120 157 3544 (https://wa.me/201201573544). Giving this WhatsApp number and link is allowed here. Do not collect the booking details (hotel, flight number, ticket) in this chat; that happens on WhatsApp. " +
+    "If the guest says they do not use WhatsApp, say Abu Khaled will answer them here himself and add the [[BOOK: ...]] line with what they want. Apart from that, add a [[BOOK: ...]] line here only for an emergency or a guest on a running trip. Never send a [[PIN: ...]] line here.";
   // a request of this guest already went to the owner and he has not answered yet: keep helping meanwhile
   if (handed) live += "\nAlready passed to Abu Khaled for this guest, still waiting for his answer: " + String(handed).slice(0, 600) +
     "\nDo not pass the same thing again and do not keep repeating that he will answer. Keep helping the guest with everything else you can answer yourself (car photos, a suggested program, general questions). " +
