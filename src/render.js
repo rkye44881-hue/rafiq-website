@@ -1440,7 +1440,7 @@ function renderVideos(lang, c) {
     .map(v => v.lang !== lang && v.tr && v.tr[lang] ? Object.assign({}, v, v.tr[lang], { trd: true }) : v); /* title and text in the page's language; the film keeps its own */
   const own = v => v.lang === vlang ? 0 : 1;
   const vids = all.filter(v => v.start <= today).sort((a, b) => a.start === b.start ? 0 : a.start < b.start ? 1 : -1).concat(all.filter(v => v.start > today).sort((a, b) => a.start < b.start ? -1 : 1)).sort((a, b) => own(a) - own(b))
-    .filter((v, i, arr) => { const k = v.article || v.pair; return own(v) === 0 || !k || !arr.some(x => own(x) === 0 && (x.article || x.pair) === k); }); /* the same film in the other language is not repeated */
+    .filter((v, i, arr) => { const k = v.article || v.pair; return own(v) === 0 || !k || v.solo || !arr.some(x => own(x) === 0 && (x.article || x.pair) === k); }); /* the same film in the other language is not repeated */
   /* car and place clips from the photo library: shown after the weekly videos, same tap-to-play card, nothing loads until play */
   const pickL = o => (o && (o[lang] || o.en)) || "";
   const libV = (c.library || []).filter(p => p.type === "video").map(p => ({ lang, lib: true, start: p.date, title: pickL(p.title) || pickL(p.caption), description: pickL(p.desc), video: "/media/" + p.slug + ".mp4", poster: "/media/" + p.slug + "-poster.webp", seconds: p.seconds }));
