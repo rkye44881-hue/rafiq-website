@@ -391,7 +391,7 @@ async function maybeReply(m, env, origin) {
     }
     // at most one alert per guest every 10 minutes; a confirmed booking has its own limit so it is never swallowed
     const urgent = /^\s*طوارئ/.test(booking);                // an emergency is never held back by the alert limit
-    const akey = (urgent ? "alerted:sos:" : /^\s*سؤال عن الدفع/.test(booking) ? "alerted:pay:" : /^\s*مستني تأكيد العربية/.test(booking) ? "alerted:car:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : /^\s*زبون فياتور/.test(booking) ? "alerted:via:" : "alerted:") + m.from;
+    const akey = (urgent ? "alerted:sos:" : /^\s*سؤال عن الدفع/.test(booking) ? "alerted:pay:" : /^\s*مستني تأكيد العربية/.test(booking) ? "alerted:car:" : /^\s*حجز مؤكد/.test(booking) ? "alerted:ok:" : /^\s*زبون فياتور عاوز/.test(booking) ? "alerted:viachg:" : /^\s*زبون فياتور/.test(booking) ? "alerted:via:" : "alerted:") + m.from;
     if (!mustTell && await kv.get(akey)) return;
     await kv.put(akey, "1", { expirationTtl: urgent ? 60 : 600 });
     // the owner's booking card: a private page behind a long random key, linked from the alert
@@ -399,7 +399,7 @@ async function maybeReply(m, env, origin) {
     const ck = newCardKey();
     await kv.put("lead:" + Date.now() + ":" + m.from, JSON.stringify({ from: m.from, name: m.name, request: booking, card: ck }), { expirationTtl: 60 * DAY });
     try { await kv.put("card:" + ck, JSON.stringify({ from: m.from, name: m.name, request: booking, ts: Date.now() }), { expirationTtl: 60 * DAY }); cardLink = "\n\n🪪 كارت الحجز:\n" + base + "/api/card?k=" + ck; } catch {}
-    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد[^\n]*فياتور/.test(booking) ? "✅ زبون فياتور كمّل بياناته، ويومه مدفوع على الموقع (من عمر)\nطابق رقم الحجز مع إيميل فياتور." : /^\s*زبون فياتور/.test(booking) ? "🟢 زبون فياتور بيكلم عمر" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : /^\s*مستني تأكيد العربية/.test(booking) ? "🚗 زبون عاوز عربية معينة ومستني تأكيدك (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + calLine + chatLink(m) + cardLink +
+    await notifyOwner(env, (urgent ? "🚨 طوارئ: زبون محتاجك حالا (من عمر)" : /^\s*حجز مؤكد[^\n]*فياتور/.test(booking) ? "✅ زبون فياتور كمّل بياناته، ويومه مدفوع على الموقع (من عمر)\nطابق رقم الحجز مع إيميل فياتور." : /^\s*زبون فياتور عاوز/.test(booking) ? "⚠️ زبون فياتور عاوز يغير أو يلغي، ومحتاج ردك (من عمر)" : /^\s*زبون فياتور/.test(booking) ? "🟢 زبون فياتور بيكلم عمر" : /^\s*حجز مؤكد/.test(booking) ? "✅ حجز جديد مؤكد 100% (من عمر)" : /^\s*مستني تأكيد العربية/.test(booking) ? "🚗 زبون عاوز عربية معينة ومستني تأكيدك (من عمر)" : "🔔 زبون محتاجك (من عمر)") + "\nالاسم: " + (m.name || "-") + "\n" + numberLine(m) + "\nالطلب: " + booking + calLine + chatLink(m) + cardLink +
       "\n\n↩️ عشان ترد عليه من هنا اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعمر يبعتهوله بلغته.", m.from, m.name);
     // a confirmed booking also brings a contact card (name, country, booking date) the owner saves with one tap
     if (/^\s*حجز مؤكد/.test(booking)) {
