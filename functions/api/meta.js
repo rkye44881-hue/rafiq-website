@@ -7,7 +7,10 @@
 //   META_VERIFY_TOKEN   any long text; the same text is typed in the Meta app when the webhook is added
 //   META_APP_SECRET     the Meta app's secret (secret). Every webhook is signed with it; unsigned ones are refused.
 //                       Several secrets may be given, separated by commas (Instagram app + Facebook app)
-//   IG_TOKEN            Instagram user access token of the business account (secret, long-lived; renewed here weekly)
+//   IG_TOKEN            access token for the Instagram business account (secret). New Meta apps ("unified login")
+//                       give a system-user token that never expires and is used on graph.facebook.com (the default here)
+//   IG_GRAPH            optional. Set to https://graph.instagram.com/v25.0 only for an older app with "Instagram login";
+//                       its 60-day token is then renewed here weekly
 //   FB_PAGE_TOKEN       optional, Facebook Page access token (secret) for Messenger
 //   META_PAUSE_MINUTES  optional, default 30: Omar stays quiet in a chat this long after the owner writes in it
 //   META_MAX_PER_GUEST  optional, default 40: Omar's answers to one guest per day
@@ -18,7 +21,8 @@ import { askOmar, claudeError } from "../_lib/wa-ask.js";
 import { notifyOwner } from "./whatsapp.js";
 import { isResume, splitBooking, splitTrip, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep } from "../_lib/wa.js";
 
-const GRAPH = { ig: "https://graph.instagram.com/v25.0", fb: "https://graph.facebook.com/v25.0" };
+const FB_GRAPH = "https://graph.facebook.com/v25.0";
+const graph = (env, ch) => ch === "ig" ? String(env.IG_GRAPH || FB_GRAPH).replace(/\/+$/, "") : FB_GRAPH;
 const CHANNEL = { ig: "Instagram", fb: "Facebook Messenger" };
 const CHANNEL_AR = { ig: "انستجرام", fb: "ماسنجر فيسبوك" };
 const DAY = 86400, KEEP = 100, WAIT_MS = 6000;
@@ -128,7 +132,7 @@ async function maybeReply(m, env) {
   // the guest's name, asked from Meta once per chat
   let name = (history.find(x => x.name) || {}).name || "";
   if (!name) {
-    name = await guestName(ch, token, m.from.slice(3));
+    name = await guestName(env, ch, token, m.from.slice(3));
     if (name) { const first = history.find(x => x.id === m.id); if (first) { first.name = name; await putHistory(kv, m.from, history); } }
   }
   if (!(await underCaps(env, m, history, name))) return;
@@ -154,15 +158,15 @@ async function maybeReply(m, env) {
   if (await paused(kv, m.from)) return;
   if (lastUserId(await getHistory(kv, m.from)) !== m.id) return;
 
-  const ids = await sendText(ch, token, m, text);
+  const ids = await sendText(env, ch, token, m, text);
   if (!ids) return;
   const extras = [];
   for (const k of photos) {
     await sleep(1200);
-    const id = await sendRaw(ch, token, m, { attachment: { type: "image", payload: { url: siteBase(env) + "/media/wa/" + CAR_PHOTOS[k].file } } });
+    const id = await sendRaw(env, ch, token, m, { attachment: { type: "image", payload: { url: siteBase(env) + "/media/wa/" + CAR_PHOTOS[k].file } } });
     if (id) extras.push("[sent photo: " + CAR_PHOTOS[k].caption + "]"); else await note(env, "photo not sent: " + k);
   }
-  for (const k of pins) { const p = PINS[k]; if (await sendText(ch, token, m, p.name + "\n" + p.address)) extras.push("[sent meeting point: " + p.name + "]"); }
+  for (const k of pins) { const p = PINS[k]; if (await sendText(env, ch, token, m, p.name + "\n" + p.address)) extras.push("[sent meeting point: " + p.name + "]"); }
   await addHistory(kv, m.from, { role: "omar", text: [text, ...extras].join("\n"), ts: Math.floor(Date.now() / 1000), id: ids[ids.length - 1] });
 
   if (split.booking) {
@@ -194,12 +198,12 @@ async function underCaps(env, m, history, name) {
   return true;
 }
 
-// Instagram tokens live 60 days. Once a week the current one is exchanged for a fresh one and kept in KV,
-// so nobody has to paste a new token every two months. A new IG_TOKEN pasted in Cloudflare starts over.
+// A system-user token (new Meta apps) never expires and is used as it is. Only an older "Instagram login" app
+// (IG_GRAPH on graph.instagram.com) has a 60-day token: that one is exchanged weekly and kept in KV.
 async function channelToken(env, ch) {
   if (ch === "fb") return env.FB_PAGE_TOKEN || "";
   const base = env.IG_TOKEN || "";
-  if (!base) return "";
+  if (!base || !/graph\.instagram\.com/.test(graph(env, "ig"))) return base;
   const kv = env.WA_KV, tag = base.slice(-8);
   const kept = await kv.get("meta:igtoken:" + tag);
   const token = kept || base;
@@ -215,10 +219,10 @@ async function channelToken(env, ch) {
   return token;
 }
 
-async function guestName(ch, token, id) {
+async function guestName(env, ch, token, id) {
   try {
-    const url = GRAPH[ch] + "/" + encodeURIComponent(id) + "?fields=" + (ch === "ig" ? "name,username" : "first_name,last_name") + (ch === "fb" ? "&access_token=" + encodeURIComponent(token) : "");
-    const r = await fetch(url, ch === "ig" ? { headers: { authorization: "Bearer " + token } } : undefined);
+    const url = graph(env, ch) + "/" + encodeURIComponent(id) + "?fields=" + (ch === "ig" ? "name,username" : "first_name,last_name");
+    const r = await fetch(url, { headers: { authorization: "Bearer " + token } });
     if (!r.ok) return "";
     const j = await r.json();
     return String(ch === "ig" ? (j.name || j.username || "") : [j.first_name, j.last_name].filter(Boolean).join(" ")).replace(/\s+/g, " ").trim().slice(0, 60);
@@ -242,22 +246,22 @@ export function pieces(text, maxBytes = 900) {
   return out;
 }
 
-async function sendText(ch, token, m, text) {
+async function sendText(env, ch, token, m, text) {
   const ids = [];
   for (const part of pieces(text)) {
-    const id = await sendRaw(ch, token, m, { text: part });
+    const id = await sendRaw(env, ch, token, m, { text: part });
     if (!id) return ids.length ? ids : null;
     ids.push(id);
   }
   return ids.length ? ids : null;
 }
 
-async function sendRaw(ch, token, m, message) {
+async function sendRaw(env, ch, token, m, message) {
   const guest = m.from.slice(3);
-  const url = ch === "ig" ? GRAPH.ig + "/" + (m.me || "me") + "/messages" : GRAPH.fb + "/me/messages?access_token=" + encodeURIComponent(token);
+  const url = graph(env, ch) + "/" + (m.me || "me") + "/messages";
   const body = { recipient: { id: guest }, message, ...(ch === "fb" ? { messaging_type: "RESPONSE" } : {}) };
   try {
-    const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json", ...(ch === "ig" ? { authorization: "Bearer " + token } : {}) }, body: JSON.stringify(body) });
+    const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token }, body: JSON.stringify(body) });
     if (!r.ok) { console.log("meta send error", r.status, (await r.text()).slice(0, 300)); return ""; }
     const j = await r.json().catch(() => ({}));
     return String(j.message_id || "sent");
