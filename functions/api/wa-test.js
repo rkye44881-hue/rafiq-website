@@ -4,6 +4,7 @@
 // POST { history: [{ role: "user"|"omar", text }], name?: string }
 //  -> { text, photos: [{url, caption}], pins: [{name, address, lat, lng}], booking }
 import { askOmar, claudeUsage, claudeError, keepWarm } from "../_lib/wa-ask.js";
+import { readDriver, driverError, cleanItems, itemLine } from "../_lib/drivers.js";
 import { splitBooking, splitMedia, CAR_PHOTOS, PINS, toMessages } from "../_lib/wa.js";
 
 const PREVIEW = /^[a-z0-9-]+\.rafiq-website\.pages\.dev$/;
@@ -25,6 +26,14 @@ export async function onRequestPost({ request, env }) {
   let body;
   try { body = await request.json(); } catch { return json({ error: "bad request" }, 400); }
   if (body.warm) return json(await keepWarm(env));           // check the keep-alive request itself
+  // { driver: { text, image?: base64 jpeg/png, mime? } }: how a driver's report would be read and logged (nothing is stored)
+  if (body.driver) {
+    const d = body.driver, img = typeof d.image === "string" && d.image.length < 6e6 && /^image\/(jpeg|png|webp)$/.test(d.mime || "image/jpeg") ? { mime: d.mime || "image/jpeg", data: d.image } : null;
+    const out = await readDriver(env, { name: "تجربة", car: String(d.car || "").slice(0, 40) }, String(d.text || "").slice(0, 1500), img);
+    if (!out) return json({ error: driverError() });
+    const items = cleanItems(out.items, new Date(Date.now() + 2 * 3600e3).toISOString().slice(0, 10), Math.floor(Date.now() / 1000));
+    return json({ items, lines: items.map(itemLine), ask: out.ask });
+  }
   const history = (Array.isArray(body.history) ? body.history : []).slice(-30)
     .map(h => ({ role: h.role === "user" ? "user" : "omar", text: String(h.text || "").slice(0, 1500) }));
   const messages = toMessages(history);
