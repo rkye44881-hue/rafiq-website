@@ -1390,7 +1390,7 @@ function renderTerms(lang, c) {
   const hdr = siteHeader(lang, c, "terms/");
   const chk = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>';
   const ask = { ar: "مرحبًا، عندي سؤال عن شروط الحجز.", en: "Hello, I have a question about the booking terms.", fr: "Bonjour, j'ai une question sur les conditions de réservation.", de: "Hallo, ich habe eine Frage zu den Buchungsbedingungen.", it: "Ciao, ho una domanda sulle condizioni di prenotazione." }[lang];
-  const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(T.title) + '</h1><p class="sub">' + esc(T.intro) + '</p></div></section>'
+  const body = '<section class="sec guide-hero"><div class="wrap"><p class="eyebrow">' + esc(brand) + '</p><h1>' + esc(T.title) + '</h1><p class="sub">' + esc(T.intro) + '</p>' + (T.updated ? '<p class="tm-upd">' + esc(T.updated) + '</p>' : '') + '</div></section>'
     + '<section class="sec"><div class="wrap"><ul class="v2-terms tm-hl">' + T.highlights.map(h => '<li>' + chk + esc(h) + '</li>').join("") + '</ul>'
     + '<div class="tm-grid">' + T.sections.map((s, i) => '<div class="tm-card"><h2><span>' + arDigits(i + 1, lang) + '</span>' + esc(s.h) + '</h2><ul>' + s.items.map(t => '<li>' + esc(t) + '</li>').join("") + '</ul></div>').join("") + '</div>'
     + '<p class="svc-cta"><a class="btn btn-acc" target="_blank" rel="noopener" href="' + waLink(set.whatsapp, ask) + '">' + ic("chat") + esc(T.cta) + '</a></p></div></section>';
