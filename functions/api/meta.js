@@ -222,7 +222,7 @@ async function handle(body, env) {
   }
 
   // 2) photos, voice notes, story replies: Omar can't read them here, the owner sees them in the app
-  for (const m of other) await addHistory(kv, m.from, { role: "user", text: "[media message]", ts: m.ts, id: m.id });
+  for (const m of other) await addHistory(kv, m.from, { role: "user", text: "[the guest sent something that is not text (a voice note, photo, video or story reply) and you cannot open it here; do not guess which kind it was; say you cannot open voice notes or attachments here and ask them to write it, or send it on WhatsApp]", ts: m.ts, id: m.id });
 
   // 3) text from a guest
   const latest = {};
