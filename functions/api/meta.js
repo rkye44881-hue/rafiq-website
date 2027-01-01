@@ -38,7 +38,50 @@ export async function onRequestGet({ request, env }) {
     return new Response(okToken ? String(q.get("hub.challenge") || "") : "forbidden", { status: okToken ? 200 : 403 });
   }
   if (env.META_DIAG === "1" && q.get("diag")) return json(await diagnose(env, q));
+  if (env.META_DIAG === "1" && q.get("oauthstart")) return json(await oauthStart(env, q, new URL(request.url).origin));
+  if (q.get("state") && (q.get("code") || q.get("error"))) return oauthBack(env, q, new URL(request.url).origin);
   return json({ enabled: env.META_ENABLED === "1", kv: !!env.WA_KV, secret: !!env.META_APP_SECRET, instagram: !!env.IG_TOKEN, messenger: !!env.FB_PAGE_TOKEN, claude: !!env.ANTHROPIC_API_KEY });
+}
+
+// Page route for Instagram messages (the older "Facebook login" setup): the owner signs in with Facebook once,
+// Meta sends him back here with a one-time code, and this function turns it into the Page's own token and keeps
+// it in KV (meta:page). No token is ever shown on a screen or put in a link.
+//   ?oauthstart=1&app=<app id>&config=<login configuration id>&ig=<instagram account id>   (only while META_DIAG=1)
+async function oauthStart(env, q, origin) {
+  const num = k => String(q.get(k) || "").replace(/\D/g, "");
+  const app = num("app"), config = num("config"), ig = num("ig");
+  if (!env.WA_KV || !app || !ig) return { error: "kv, app or ig missing" };
+  const state = crypto.randomUUID().replace(/-/g, "");
+  await env.WA_KV.put("moauth:" + state, JSON.stringify({ app, ig }), { expirationTtl: 900 });
+  const redirect = origin + "/api/meta";
+  const scope = "pages_show_list,pages_manage_metadata,pages_read_engagement,pages_messaging,instagram_basic,instagram_manage_messages,business_management";
+  return { redirect, url: "https://www.facebook.com/v25.0/dialog/oauth?client_id=" + app + (config ? "&config_id=" + config : "&scope=" + scope) + "&response_type=code&redirect_uri=" + encodeURIComponent(redirect) + "&state=" + state };
+}
+async function oauthBack(env, q, origin) {
+  const page = (ok, line) => new Response("<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width'><body style='font-family:sans-serif;direction:rtl;text-align:center;padding:3em 1em'><h2>" + (ok ? "تم الربط ✅" : "الربط ما تمش") + "</h2><p>" + line + "</p>", { status: ok ? 200 : 400, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
+  const kv = env.WA_KV, state = String(q.get("state") || "").replace(/[^a-f0-9]/g, "");
+  const saved = kv && state ? await kv.get("moauth:" + state) : null;
+  if (!saved) return page(false, "الرابط قديم. اطلب رابط جديد.");
+  await kv.delete("moauth:" + state);
+  if (!q.get("code")) return page(false, "الموافقة اتلغت.");
+  const { app, ig } = JSON.parse(saved);
+  const secret = String(env.META_APP_SECRET || "").split(",")[0].trim();
+  const get = async url => { const r = await fetch(url); const j = await r.json().catch(() => ({})); return { ok: r.ok, j }; };
+  const fail = async (step, j) => { await note(env, "oauth " + step + ": " + JSON.stringify((j && j.error) || j).slice(0, 300)); return page(false, "وقفت عند: " + step); };
+  const a = await get(FB_GRAPH + "/oauth/access_token?client_id=" + app + "&client_secret=" + encodeURIComponent(secret) + "&redirect_uri=" + encodeURIComponent(origin + "/api/meta") + "&code=" + encodeURIComponent(q.get("code")));
+  if (!a.j.access_token) return fail("code", a.j);
+  const b = await get(FB_GRAPH + "/oauth/access_token?grant_type=fb_exchange_token&client_id=" + app + "&client_secret=" + encodeURIComponent(secret) + "&fb_exchange_token=" + encodeURIComponent(a.j.access_token));
+  const user = b.j.access_token || a.j.access_token;
+  const c = await get(FB_GRAPH + "/me/accounts?fields=id,name,access_token,instagram_business_account&limit=100&access_token=" + encodeURIComponent(user));
+  const found = ((c.j && c.j.data) || []).find(p => p.instagram_business_account && String(p.instagram_business_account.id) === ig && p.access_token);
+  if (!found) { await note(env, "oauth pages: " + JSON.stringify(((c.j && c.j.data) || []).map(p => ({ id: p.id, name: p.name, ig: p.instagram_business_account && p.instagram_business_account.id }))).slice(0, 300) + " " + JSON.stringify(c.j && c.j.error || "").slice(0, 150)); return page(false, "ملقتش الصفحة المربوطة بحساب الانستجرام."); }
+  await kv.put("meta:page", JSON.stringify({ id: found.id, name: found.name, ig, token: found.access_token, long: !!b.j.access_token, at: new Date().toISOString() }));
+  const sub = await fetch(FB_GRAPH + "/" + found.id + "/subscribed_apps?subscribed_fields=messages", { method: "POST", headers: { authorization: "Bearer " + found.access_token } });
+  if (!sub.ok) return fail("subscribe", await sub.json().catch(() => ({})));
+  return page(true, "عمر اتربط بصفحة «" + String(found.name).replace(/[<>&]/g, "") + "». تقدر تقفل الصفحة دي.");
+}
+async function pageRoute(env) {
+  try { const v = env.WA_KV && (await env.WA_KV.get("meta:page")); return v ? JSON.parse(v) : null; } catch { return null; }
 }
 
 // Setup help, only while META_DIAG=1 is set: asks Meta what it knows about our Instagram account and token.
@@ -79,6 +122,13 @@ async function diagnose(env, q) {
       out.sendProbe = { status: r.status, error: j.error && { message: j.error.message, code: j.error.code, sub: j.error.error_subcode } };
     } catch (e) { out.sendProbe = { failed: String((e && e.message) || e) }; }
   }
+  const pr = await pageRoute(env);
+  if (pr) {
+    const pcall = async (path, method = "GET") => { try { const r = await fetch(FB_GRAPH + path, { method, headers: { authorization: "Bearer " + pr.token } }); const j = await r.json().catch(() => ({})); return { status: r.status, ...(j.error ? { error: { message: j.error.message, code: j.error.code, sub: j.error.error_subcode } } : { body: j }) }; } catch (e) { return { failed: String((e && e.message) || e) }; } };
+    const pc = await pcall("/" + pr.id + "/conversations?platform=instagram&limit=5");
+    out.page = { id: pr.id, name: pr.name, long: pr.long, at: pr.at, conversations: pc.body ? { status: pc.status, count: (pc.body.data || []).length } : pc, subscribed: await pcall("/" + pr.id + "/subscribed_apps") };
+    if (q.get("sub") === "1") out.page.subscribe = await pcall("/" + pr.id + "/subscribed_apps?subscribed_fields=messages", "POST");
+  } else out.page = null;
   try { out.inbound = env.WA_KV ? JSON.parse((await env.WA_KV.get("mdiag:in")) || "[]") : "no kv"; } catch { out.inbound = "unreadable"; }
   return out;
 }
@@ -263,6 +313,9 @@ async function underCaps(env, m, history, name) {
 // (IG_GRAPH on graph.instagram.com) has a 60-day token: that one is exchanged weekly and kept in KV.
 async function channelToken(env, ch) {
   if (ch === "fb") return env.FB_PAGE_TOKEN || "";
+  // Page route: the Page's own token (kept by the one-time Facebook sign-in) answers Instagram messages
+  const pr = await pageRoute(env);
+  if (pr && pr.token) return pr.token;
   const base = env.IG_TOKEN || "";
   if (!base || !/graph\.instagram\.com/.test(graph(env, "ig"))) return base;
   const kv = env.WA_KV, tag = base.slice(-8);
@@ -319,7 +372,9 @@ async function sendText(env, ch, token, m, text) {
 
 async function sendRaw(env, ch, token, m, message) {
   const guest = m.from.slice(3);
-  const url = graph(env, ch) + "/" + (m.me || "me") + "/messages";
+  // a Page token (Messenger, or Instagram through its Page) sends from "me"; a unified-login token names the Instagram account
+  const viaPage = ch === "fb" || token !== (env.IG_TOKEN || "");
+  const url = (viaPage ? FB_GRAPH : graph(env, ch)) + "/" + (viaPage ? "me" : (m.me || "me")) + "/messages";
   const body = { recipient: { id: guest }, message, ...(ch === "fb" ? { messaging_type: "RESPONSE" } : {}) };
   try {
     const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token }, body: JSON.stringify(body) });
