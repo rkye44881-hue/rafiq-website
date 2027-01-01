@@ -145,15 +145,15 @@ export function toMessages(history, maxTurns = 16, maxChars = 6000) {
   const out = [];
   for (const h of history.slice(-maxTurns)) {
     const role = h.role === "user" ? "user" : "assistant";
-    const text = String(h.text || "").trim().slice(0, role === "user" ? 1000 : 2000);
+    const text = String(h.text || "").trim().slice(0, role === "user" ? 3000 : 2000);
     if (!text) continue;
     if (out.length && out[out.length - 1].role === role) out[out.length - 1].content += "\n" + text;
     else out.push({ role, content: text });
   }
-  while (out.length && out[0].role !== "user") out.shift();
   let total = out.reduce((n, m) => n + m.content.length, 0);
   while (total > maxChars && out.length > 1) total -= out.shift().content.length;
-  while (out.length && out[0].role !== "user") out.shift();
+  // the API wants a guest line first; what the owner wrote before it (a price, an offer) must not be lost
+  if (out.length && out[0].role !== "user") out.unshift({ role: "user", content: "[earlier messages are not shown]" });
   return out;
 }
 
