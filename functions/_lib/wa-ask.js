@@ -16,7 +16,7 @@ export async function askOmar(env, messages, guestName, handed, earlier, channel
   if (asksPounds(asked)) {
     const rate = await usdToEgp();
     live += rate
-      ? "\nToday's exchange rate: 1 US dollar = " + rate + " Egyptian pounds. The guest may pay in Egyptian pounds: confirm it and give the amount in pounds for the price in question (dollars x rate, rounded to the nearest 10 pounds), say it is at today's rate, and that the amount on the day is counted at that day's rate."
+      ? "\nToday's exchange rate: 1 US dollar = " + rate + " Egyptian pounds. The guest may pay in Egyptian pounds: confirm it and give the amount in pounds for the price in question (dollars x rate, rounded to the nearest 10 pounds), say it is at today's rate, and that the amount on the day is counted at that day's rate. Always write the amount itself, worked out (never only 'the equivalent'); for a price range give both ends. This wins over any line that says not to quote pounds."
       : "\nToday's exchange rate could not be read. The guest may pay in Egyptian pounds at the day's exchange rate: confirm that, and do not invent a rate or an amount.";
   }
   if (guestName) live += "\nThe guest's " + (channel || "WhatsApp") + " name: " + String(guestName).slice(0, 60) + ".";
@@ -164,10 +164,13 @@ export async function keepWarm(env) {
   return lastUsage ? { usage: lastUsage } : { error: lastError };
 }
 
-async function callClaude(env, messages, maxTokens = 1500) {
+async function callClaude(env, messages, maxTokens = 1800) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: 18e3 });   // the caller retries; a hidden retry here could outlive the request
   lastError = "";
-  const model = env.WA_MODEL || env.CLAUDE_MODEL || "claude-opus-5-5";
+  // Guests' replies run on Sonnet 5.6 (owner, 1 Jan 2027, after a 28-reply trial against Opus 5.5: same prices and
+  // dates, about 45% cheaper). To go back: WA_MODEL=claude-opus-5-5. Photos and the owner's own questions were not
+  // in the trial and stay on the model above.
+  const model = env.WA_MODEL || "claude-sonnet-5-6";
   const fallback = /haiku/.test(model) ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
   const today = new Date().toISOString().slice(0, 10);
   let reply = "";

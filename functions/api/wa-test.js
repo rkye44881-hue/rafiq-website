@@ -30,14 +30,17 @@ export async function onRequestPost({ request, env }) {
   const messages = toMessages(history);
   if (!messages.length || messages[messages.length - 1].role !== "user") return json({ error: "last message must be the guest's" }, 400);
 
-  const reply = await askOmar(env, messages, String(body.name || "").slice(0, 60));
+  // trial of another model, on previews only
+  const use = ["claude-opus-5-5", "claude-sonnet-5-6"].includes(body.model) ? { ...env, WA_MODEL: body.model } : env;
+  const t0 = Date.now();
+  const reply = await askOmar(use, messages, String(body.name || "").slice(0, 60));
   if (!reply) return json({ text: "", photos: [], pins: [], booking: "", note: "Omar stayed quiet (error or refusal)", error: claudeError() });
   const split = splitBooking(reply);
   const { text, photos, pins } = splitMedia(split.text);
   const base = new URL(request.url).origin;
   return json({
     text,
-    booking: split.booking,
+    booking: split.booking, cal: split.cals.join(" | "), ms: Date.now() - t0,
     photos: photos.map(k => ({ url: base + "/media/wa/" + CAR_PHOTOS[k].file, caption: CAR_PHOTOS[k].caption })),
     pins: pins.map(k => PINS[k]),
     usage: (u => u && { fresh: u.input_tokens, cacheWrite: u.cache_creation_input_tokens, cacheRead: u.cache_read_input_tokens, out: u.output_tokens })(claudeUsage())
