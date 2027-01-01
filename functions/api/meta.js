@@ -49,10 +49,10 @@ export async function onRequestGet({ request, env }) {
 //   ?oauthstart=1&app=<app id>&config=<login configuration id>&ig=<instagram account id>   (only while META_DIAG=1)
 async function oauthStart(env, q, origin) {
   const num = k => String(q.get(k) || "").replace(/\D/g, "");
-  const app = num("app"), config = num("config"), ig = num("ig");
+  const app = num("app"), config = num("config"), ig = num("ig"), pg = num("page");
   if (!env.WA_KV || !app || !ig) return { error: "kv, app or ig missing" };
   const state = crypto.randomUUID().replace(/-/g, "");
-  await env.WA_KV.put("moauth:" + state, JSON.stringify({ app, ig }), { expirationTtl: 900 });
+  await env.WA_KV.put("moauth:" + state, JSON.stringify({ app, ig, pg }), { expirationTtl: 900 });
   const redirect = origin + "/api/meta";
   const scope = "pages_show_list,pages_manage_metadata,pages_read_engagement,pages_messaging,instagram_basic,instagram_manage_messages,business_management";
   return { redirect, url: "https://www.facebook.com/v25.0/dialog/oauth?client_id=" + app + (config ? "&config_id=" + config : "&scope=" + scope) + "&response_type=code&redirect_uri=" + encodeURIComponent(redirect) + "&state=" + state };
@@ -64,7 +64,7 @@ async function oauthBack(env, q, origin) {
   if (!saved) return page(false, "الرابط قديم. اطلب رابط جديد.");
   await kv.delete("moauth:" + state);
   if (!q.get("code")) return page(false, "الموافقة اتلغت.");
-  const { app, ig } = JSON.parse(saved);
+  const { app, ig, pg } = JSON.parse(saved);
   const secret = String(env.META_APP_SECRET || "").split(",")[0].trim();
   const get = async url => { const r = await fetch(url); const j = await r.json().catch(() => ({})); return { ok: r.ok, j }; };
   const fail = async (step, j) => { await note(env, "oauth " + step + ": " + JSON.stringify((j && j.error) || j).slice(0, 300)); return page(false, "وقفت عند: " + step); };
@@ -73,7 +73,13 @@ async function oauthBack(env, q, origin) {
   const b = await get(FB_GRAPH + "/oauth/access_token?grant_type=fb_exchange_token&client_id=" + app + "&client_secret=" + encodeURIComponent(secret) + "&fb_exchange_token=" + encodeURIComponent(a.j.access_token));
   const user = b.j.access_token || a.j.access_token;
   const c = await get(FB_GRAPH + "/me/accounts?fields=id,name,access_token,instagram_business_account&limit=100&access_token=" + encodeURIComponent(user));
-  const found = ((c.j && c.j.data) || []).find(p => p.instagram_business_account && String(p.instagram_business_account.id) === ig && p.access_token);
+  let found = ((c.j && c.j.data) || []).find(p => p.instagram_business_account && String(p.instagram_business_account.id) === ig && p.access_token);
+  // a Page that sits in a business portfolio is often missing from /me/accounts: ask for it by its id
+  if (!found && pg) {
+    const d = await get(FB_GRAPH + "/" + pg + "?fields=id,name,access_token,instagram_business_account&access_token=" + encodeURIComponent(user));
+    if (d.j && d.j.access_token && d.j.instagram_business_account && String(d.j.instagram_business_account.id) === ig) found = d.j;
+    else await note(env, "oauth page " + pg + ": " + JSON.stringify(d.j && (d.j.error || { id: d.j.id, name: d.j.name, token: !!d.j.access_token, ig: d.j.instagram_business_account })).slice(0, 300));
+  }
   if (!found) { await note(env, "oauth pages: " + JSON.stringify(((c.j && c.j.data) || []).map(p => ({ id: p.id, name: p.name, ig: p.instagram_business_account && p.instagram_business_account.id }))).slice(0, 300) + " " + JSON.stringify(c.j && c.j.error || "").slice(0, 150)); return page(false, "ملقتش الصفحة المربوطة بحساب الانستجرام."); }
   await kv.put("meta:page", JSON.stringify({ id: found.id, name: found.name, ig, token: found.access_token, long: !!b.j.access_token, at: new Date().toISOString() }));
   const sub = await fetch(FB_GRAPH + "/" + found.id + "/subscribed_apps?subscribed_fields=messages", { method: "POST", headers: { authorization: "Bearer " + found.access_token } });
