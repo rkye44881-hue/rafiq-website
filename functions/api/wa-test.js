@@ -40,7 +40,7 @@ export async function onRequestPost({ request, env }) {
   const base = new URL(request.url).origin;
   return json({
     text,
-    booking: split.booking, cal: split.cal, ms: Date.now() - t0,
+    booking: split.booking, cal: split.cals.join(" | "), ms: Date.now() - t0,
     photos: photos.map(k => ({ url: base + "/media/wa/" + CAR_PHOTOS[k].file, caption: CAR_PHOTOS[k].caption })),
     pins: pins.map(k => PINS[k]),
     usage: (u => u && { fresh: u.input_tokens, cacheWrite: u.cache_creation_input_tokens, cacheRead: u.cache_read_input_tokens, out: u.output_tokens })(claudeUsage())

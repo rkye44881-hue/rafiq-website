@@ -384,9 +384,12 @@ async function maybeReply(m, env, origin) {
     // the owner's calendar, before the alert limit below: a change a few minutes after the booking must reach it too
     let calLine = "", mustTell = false;
     if (calendarOn(env, m.test) && (split.cal || /^\s*حجز مؤكد/.test(booking))) {
-      const c = await bookingToCalendar(env, split.cal, m, booking, m.test, t => noteError(env, t),
-        Math.min(8000, Math.max(3000, 25000 - (Date.now() - started))));   // the whole run may last about 30 seconds
-      calLine = "\n\n" + c.line;
+      const budget = Math.min(8000, Math.max(3000, 25000 - (Date.now() - started)));   // the whole run may last about 30 seconds
+      // one booking can hold several services on different days: each has its own line
+      const tags = split.cals.length ? split.cals : [""];
+      const done = await Promise.all(tags.map(t => bookingToCalendar(env, t, m, booking, m.test, x => noteError(env, x), budget)));
+      calLine = "\n\n" + done.map((d, i) => d.line + (tags.length > 1 ? " (" + ((tags[i].match(/\d{4}-\d\d-\d\d/) || ["؟"])[0]) + ")" : "")).join("\n");
+      const c = { ok: done.every(d => d.ok) };
       mustTell = !c.ok;                                      // he must hear about it, even right after another alert
     }
     // at most one alert per guest every 10 minutes; a confirmed booking has its own limit so it is never swallowed

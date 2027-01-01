@@ -164,7 +164,7 @@ export async function keepWarm(env) {
   return lastUsage ? { usage: lastUsage } : { error: lastError };
 }
 
-async function callClaude(env, messages, maxTokens = 1500) {
+async function callClaude(env, messages, maxTokens = 1800) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: 18e3 });   // the caller retries; a hidden retry here could outlive the request
   lastError = "";
   const model = env.WA_MODEL || env.CLAUDE_MODEL || "claude-opus-5-5";
