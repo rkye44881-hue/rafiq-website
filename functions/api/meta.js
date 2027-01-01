@@ -214,8 +214,10 @@ async function handle(body, env) {
   for (const e of echoes) {
     let h = await getHistory(kv, e.guest);
     const ours = x => x.role === "omar" && (x.id === e.id || (e.text && String(x.text || "").includes(e.text)));
+    if (await kv.get("msent:" + e.id)) continue;
     if (!h.some(ours)) { await sleep(4000); h = await getHistory(kv, e.guest); }   // Omar's send may still be on its way into the chat
-    if (h.some(ours) || h.some(x => x.id === e.id)) continue;
+    if (h.some(ours) || h.some(x => x.id === e.id) || (await kv.get("msent:" + e.id))) continue;
+    if (!e.text && h.some(x => x.role === "omar" && e.ts - x.ts < 120 && e.ts >= x.ts - 120)) continue;   // a wordless echo right around Omar's own answer is his photo
     if (isResume(e.text)) { await kv.delete("mpause:" + e.guest); continue; }
     if (e.text) await addHistory(kv, e.guest, { role: "owner", text: e.text, ts: e.ts, id: e.id });
     await kv.put("mpause:" + e.guest, String(Date.now()), { expirationTtl: Math.max(60, pauseMinutes(env) * 60) });
@@ -386,7 +388,10 @@ async function sendRaw(env, ch, token, m, message) {
     const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token }, body: JSON.stringify(body) });
     if (!r.ok) { console.log("meta send error", r.status, (await r.text()).slice(0, 300)); return ""; }
     const j = await r.json().catch(() => ({}));
-    return String(j.message_id || "sent");
+    const id = String(j.message_id || "");
+    // remember every id Omar sent: its echo (a photo has no words to match) must not look like the owner writing
+    if (id && env.WA_KV) { try { await env.WA_KV.put("msent:" + id, "1", { expirationTtl: 900 }); } catch {} }
+    return id || "sent";
   } catch (e) { console.log("meta send failed", e && e.message); return ""; }
 }
 
