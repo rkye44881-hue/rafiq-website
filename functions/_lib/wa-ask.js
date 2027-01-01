@@ -16,7 +16,7 @@ export async function askOmar(env, messages, guestName, handed, earlier, channel
   if (asksPounds(asked)) {
     const rate = await usdToEgp();
     live += rate
-      ? "\nToday's exchange rate: 1 US dollar = " + rate + " Egyptian pounds. The guest may pay in Egyptian pounds: confirm it and give the amount in pounds for the price in question (dollars x rate, rounded to the nearest 10 pounds), say it is at today's rate, and that the amount on the day is counted at that day's rate."
+      ? "\nToday's exchange rate: 1 US dollar = " + rate + " Egyptian pounds. The guest may pay in Egyptian pounds: confirm it and give the amount in pounds for the price in question (dollars x rate, rounded to the nearest 10 pounds), say it is at today's rate, and that the amount on the day is counted at that day's rate. Always write the amount itself, worked out (never only 'the equivalent'); for a price range give both ends. This wins over any line that says not to quote pounds."
       : "\nToday's exchange rate could not be read. The guest may pay in Egyptian pounds at the day's exchange rate: confirm that, and do not invent a rate or an amount.";
   }
   if (guestName) live += "\nThe guest's " + (channel || "WhatsApp") + " name: " + String(guestName).slice(0, 60) + ".";
