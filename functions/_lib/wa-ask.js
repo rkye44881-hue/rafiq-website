@@ -167,7 +167,10 @@ export async function keepWarm(env) {
 async function callClaude(env, messages, maxTokens = 1800) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: 18e3 });   // the caller retries; a hidden retry here could outlive the request
   lastError = "";
-  const model = env.WA_MODEL || env.CLAUDE_MODEL || "claude-opus-5-5";
+  // Guests' replies run on Sonnet 5.6 (owner, 1 Jan 2027, after a 28-reply trial against Opus 5.5: same prices and
+  // dates, about 45% cheaper). To go back: WA_MODEL=claude-opus-5-5. Photos and the owner's own questions were not
+  // in the trial and stay on the model above.
+  const model = env.WA_MODEL || "claude-sonnet-5-6";
   const fallback = /haiku/.test(model) ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
   const today = new Date().toISOString().slice(0, 10);
   let reply = "";

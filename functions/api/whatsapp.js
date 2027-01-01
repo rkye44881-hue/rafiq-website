@@ -15,7 +15,7 @@
 //   WA_PAUSE_MINUTES   optional, default 15 (owner, 25 Dec): Omar stays quiet in a chat this long after the owner writes in it;
 //   WA_PAUSE_MINUTES_AR optional, default 30: the same for Arabic-speaking guests
 //                      (the old WA_PAUSE_HOURS is no longer read)
-//   WA_MODEL           optional, default CLAUDE_MODEL, then claude-opus-5-5
+//   WA_MODEL           optional; default claude-sonnet-5-6 for guest replies, CLAUDE_MODEL or claude-opus-5-5 for the rest
 //   WA_MAX_PER_DAY     optional, default 300: Omar's answers per day (Cairo date) for all guests together;
 //                      past it he stays quiet until tomorrow and the owner is told once (protects the API credit)
 //   WA_MAX_PER_GUEST   optional, default 40: Omar's answers to one guest per day; past it the chat is handed over
