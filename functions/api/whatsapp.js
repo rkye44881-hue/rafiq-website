@@ -25,6 +25,8 @@
 //                      Anything else he writes there answers an alert: Omar words it for that guest (ownerRelay)
 //   WA_OWNER_TEMPLATE  optional, name of an approved utility template (Arabic, one body variable {{1}}),
 //                      used for alerts when the owner has not written to the business number in the last 24 h
+//   WA_DRIVER_MODEL    optional, the model that reads drivers' reports (default CLAUDE_MODEL or claude-opus-5-5)
+//   WA_DRIVER_HOUR     optional, default 21: the Cairo hour of the evening reminder to drivers and the owner's daily log
 //   CAL_MODE, GCAL_KEY, GCAL_ID  optional: confirmed bookings go into the owner's Google Calendar (see _lib/calendar.js)
 // Storage: a KV namespace bound as WA_KV (chat history, pauses, handed-over bookings).
 // Without WA_KV Omar never answers (he could not see the owner's replies).
@@ -32,6 +34,7 @@ import { readPhoto, askOmar, followUp, relayOwner, ownerAsk, ownerBookings, clau
 import { newCardKey } from "../_lib/card.js";
 import { ownerPairing } from "../_lib/office-auth.js";
 import { bookingToCalendar, calendarOn, parseCal, addOwnBooking, removeEvents } from "../_lib/calendar.js";
+import { getCrew, saveCrew, findDriver, pickDriver, crewCommand, driverLabel, readDriver, driverError, cleanItems, applyCar, itemLine, fmt, dayShort, reportKeys, reports, logText, normNum } from "../_lib/drivers.js";
 import { parseWebhook, isSilent, isResume, splitBooking, splitTrip, isUserId, who, splitMedia, CAR_PHOTOS, PINS, toMessages, sleep, digits } from "../_lib/wa.js";
 
 const SEND_URL = "https://waba-v2.360dialog.io/messages";
@@ -84,6 +87,7 @@ export async function onRequestGet({ request, env }) {
   // timer): it does at most one cheap cache-refresh every 50 minutes, whoever calls it.
   if (url.searchParams.get("warm") === "1") {
     if (env.WA_ENABLED !== "1" || !env.ANTHROPIC_API_KEY || !env.WA_KV) return new Response(JSON.stringify({ warm: "off" }), { headers: head });
+    await driverSweep(env).catch(e => console.log("wa driver sweep error", e && e.message));   // this timer is the only clock we have
     if (await env.WA_KV.get("warm:last")) return new Response(JSON.stringify({ warm: "fresh" }), { headers: head });
     await env.WA_KV.put("warm:last", String(Date.now()), { expirationTtl: 50 * 60 });
     const r = await keepWarm(env);
@@ -171,7 +175,19 @@ async function handle(body, env, origin) {
   // 2) voice notes, photos, locations...: Omar can't read them, the owner answers
   // A photo or a PDF from a guest Omar answers is read first (a flight ticket confirms the booking, owner 26 Dec);
   // what was read goes into the chat as a line and Omar answers it like a text message.
+  // 1b) one of our own drivers reports a day, fuel or the odometer: it is logged and he gets a short receipt.
+  // His ordinary talk with the office is left alone, and he never reaches the guests' Omar.
+  const owners = ownerNumbers(env);
+  const crew = incoming.length || other.length ? await getCrew(kv) : { list: [], oilKm: 0 };
+  const testDriver = async num => owners.includes(num) && await kv.get("testdrv:" + num) ? { num, name: "تجربة", car: "عربية التجربة", test: true } : null;
   for (const m of other) {
+    const d = owners.includes(m.from) ? await testDriver(m.from) : findDriver(crew, m.from);
+    if (!d) continue;
+    m.driver = true;
+    if (m.media) await driverReport(m, d, env, crew).catch(e => noteError(env, "driver: " + String((e && e.message) || e).slice(0, 200)));
+  }
+  for (const m of other) {
+    if (m.driver) continue;
     const seen = m.media && await seenPhoto(m, env) ? await readGuestPhoto(m, env) : "";
     if (seen) { m.text = seen; incoming.push(m); continue; }
     await addHistory(kv, m.from, { role: "user", text: `[${m.type || "media"} message]`, ts: m.ts, id: m.id });
@@ -179,8 +195,9 @@ async function handle(body, env, origin) {
 
   // 3) text from a guest
   const latest = {};
-  const owners = ownerNumbers(env);
   for (const m of incoming) {
+    const driver = owners.includes(m.from) ? null : findDriver(crew, m.from);
+    if (driver) { await driverReport(m, driver, env, crew).catch(e => noteError(env, "driver: " + String((e && e.message) || e).slice(0, 200))); continue; }
     if (owners.includes(m.from)) {                          // the owner (or a second alert number) asks for the report
       if (!env.D360_API_KEY) continue;
       const testing = await kv.get("test:" + m.from);
@@ -198,6 +215,14 @@ async function handle(body, env, origin) {
       const word = ownerWord(m.text);
       // «تقرير» alone, or with a period and nothing else: "تقرير آخر 36 ساعة", "تقرير امبارح", "تقرير 25 ديسمبر"
       const period = ownerWindow(m.text);
+      // «تجربة سواق»: for 30 minutes this number is treated as a driver, so the owner can try the reports himself
+      const asDriver = await testDriver(m.from);
+      if (asDriver) {
+        if (/^(خلاص|خروج|stop)$/.test(word)) { await kv.delete("testdrv:" + m.from); await send(env, m.from, "✅ خرجت من تجربة السواق."); }
+        else await driverReport(m, asDriver, env, crew);
+        continue;
+      }
+      if (await crewOrder(m, env, crew, period)) continue;
       const bare = word.replace(/\d+|[\/\-.]/g, " ").split(/\s+/).filter(Boolean);
       const PERIOD_WORDS = /^(ال)?(تقرير|تقارير)$|^report$|^(عن|في|بتاع|يوم|اخر|آخر|أخر|ساعة|ساعه|ساعات|ايام|أيام|يومين|اسبوع|أسبوع|اسبوعين|أسبوعين|شهر|امبارح|إمبارح|امس|أمس|اول|أول|النهارده|النهاردة|اليوم|تاريخ|بتاريخ|كامل|كله)$/;
       const isReport = /^(ال)?(تقرير|تقارير)(?=\s|$)|^report(?=\s|$)/.test(word) && bare.every(x => PERIOD_WORDS.test(x) || x in MONTHS);
@@ -225,6 +250,165 @@ async function handle(body, env, origin) {
   for (const m of Object.values(latest)) await maybeReply(m, env, origin);
   await rescue(env, origin).catch(e => console.log("wa rescue error", e && e.message));
   await followUps(env).catch(e => console.log("wa follow-up error", e && e.message));
+  await driverSweep(env).catch(e => console.log("wa driver sweep error", e && e.message));
+}
+
+// ---- Drivers (owner, 1 Jan 2027) ----
+// A driver's message: read once, logged under drv:<Cairo date>:<time>:<number>:<id>, and answered with a receipt.
+// Talk that reports nothing gets no answer (the owner reads it on the business phone as always).
+async function driverReport(m, d, env, crew) {
+  const kv = env.WA_KV;
+  if (env.WA_ENABLED !== "1" || !env.D360_API_KEY || !env.ANTHROPIC_API_KEY) return;
+  const ts = m.ts || Math.floor(Date.now() / 1000), today = cairoDay();
+  const key = "drv:" + cairoDay(ts * 1000) + ":" + ts + ":" + m.from + ":" + String(m.id || "").replace(/[^A-Za-z0-9]/g, "").slice(-8);
+  if (!d.test) {
+    if (await kv.get(key)) return;                           // WhatsApp delivered it twice
+    await kv.put(key, "{}", { expirationTtl: DAY });         // also marks "he wrote today" for the evening reminder
+  }
+  const words = String(m.text || (m.media && m.media.caption) || "").slice(0, 1500);
+  // «غلط»: he takes back what his last message logged
+  if (!m.media && /^(غلط|غلطه|غلطة|غلطان|امسح|الغي|إلغي)$/.test(ownerWord(words))) {
+    let last = null;
+    try { last = JSON.parse((await kv.get("drvundo:" + m.from)) || "null"); } catch {}
+    if (!last) { await send(env, m.from, "ℹ️ مفيش حاجة متسجلة منك دلوقتي أقدر أمسحها."); return; }
+    await kv.delete(last.key); await kv.delete("drvundo:" + m.from);
+    if (last.car) await kv.put("car:" + m.from, last.car);
+    await send(env, m.from, "🗑️ اتمسح آخر تسجيل:\n" + last.lines.join("\n") + "\nابعته تاني صح.");
+    return;
+  }
+  const mine = d.test ? [] : (await reportKeys(kv, Math.floor(Date.now() / 1000) - 8 * DAY)).filter(k => k.num === m.from);
+  if (mine.filter(k => k.key.startsWith("drv:" + today + ":")).length > 40) return;   // one driver must not use up the day's answers
+  let image = null;
+  if (m.media) {
+    if (!/^image\/(jpeg|png|webp|gif)$/.test(m.media.mime)) return;
+    image = await mediaBase64(m, env);
+    if (!image) { await send(env, m.from, "⚠️ الصورة ما فتحتش معايا. ابعتها تاني من فضلك."); return; }
+  }
+  if (!words && !image) return;
+  if (!(await underCaps(env, null))) return;
+  const out = await readDriver(env, d, words, image);
+  if (!out) { await noteError(env, "driver: not read for ..." + String(m.from).slice(-4) + ": " + driverError()); return; }
+  const items = cleanItems(out.items, today, ts);
+  if (!items.length) { if (out.ask) await send(env, m.from, out.ask); return; }
+
+  const carBefore = d.test ? "" : (await kv.get("car:" + m.from)) || "";
+  let car = {};
+  try { car = JSON.parse(carBefore || "{}"); } catch {}
+  const had = new Set(mine.flatMap(k => (k.meta && k.meta.d) || []));
+  const keep = [], lines = [], notes = [];
+  let warn = null;
+  for (const it of items) {
+    if (it.kind === "day" && (had.has(it.date) || keep.some(x => x.kind === "day" && x.date === it.date))) { notes.push("ℹ️ يومية " + dayShort(it.date) + " متسجلة قبل كده، ما كررتهاش."); continue; }
+    if (it.kind === "odo" || it.kind === "oil") {
+      const r = applyCar(car, it, crew.oilKm);
+      if (r.reject) { notes.push("⚠️ " + r.reject + ". اتأكد وابعت القراءة تاني."); continue; }
+      car = r.car;
+      if (r.warn) warn = r;
+    }
+    keep.push(it); lines.push("• " + itemLine(it));
+  }
+  if (!keep.length) { await send(env, m.from, notes.join("\n")); return; }
+  // after a worked day: ask for the odometer when the last reading is over a week old (no extra message needed)
+  if (keep.some(x => x.kind === "day") && !keep.some(x => x.kind === "odo") && (!car.odoTs || ts - car.odoTs > 7 * DAY)) notes.push("📸 ابعت صورة عداد العربية من فضلك.");
+  if (d.test) {
+    await send(env, m.from, "🧪 تجربة (ما اتسجلش حاجة). لو سواق بعت كده كان هيتسجل:\n" + lines.join("\n") + (notes.length ? "\n" + notes.join("\n") : "") + "\n\nعشان تخرج اكتب: خلاص");
+    return;
+  }
+  const first = String(d.name || "").split(" ")[0];
+  await kv.put(key, JSON.stringify({ num: m.from, name: d.name, car: d.car || "", ts, src: image ? "photo" : "text", raw: words.slice(0, 300), items: keep }),
+    { expirationTtl: 180 * DAY, metadata: { n: m.from, d: keep.filter(x => x.kind === "day").map(x => x.date), k: [...new Set(keep.map(x => x.kind))].join(",") } });
+  const carNow = JSON.stringify(car);
+  if (carNow !== (carBefore || "{}")) await kv.put("car:" + m.from, carNow);
+  await kv.put("drvundo:" + m.from, JSON.stringify({ key, lines, car: carBefore }), { expirationTtl: DAY });
+  await send(env, m.from, "✅ اتسجل يا " + first + ":\n" + lines.join("\n") + (notes.length ? "\n" + notes.join("\n") : "") + "\nلو فيه غلط اكتب: غلط");
+  if (warn) await notifyOwner(env, "🔧 " + driverLabel(d) + ": " + (warn.warn === 2 ? "معاد تغيير الزيت جه (عدّى " + fmt(-warn.left) + " كم)." : "فاضل " + fmt(warn.left) + " كم على تغيير الزيت.") + "\nالعداد دلوقتي " + fmt(car.odo) + " كم، وآخر تغيير زيت كان على " + fmt(car.oilAt) + " كم.");
+  if (keep.some(x => x.kind === "maint")) await notifyOwner(env, "🔧 " + driverLabel(d) + " بلّغ عن صيانة:\n" + keep.filter(x => x.kind === "maint").map(x => "• " + itemLine(x)).join("\n"));
+}
+
+// The owner's commands about the drivers. Returns true when the message was one of them.
+async function crewOrder(m, env, crew, period) {
+  const kv = env.WA_KV, c = crewCommand(m.text);
+  if (!c) return false;
+  const how = "اكتبها كده في رسالة واحدة:\nضيف سواق 01012345678 هيثم حمدي - جيتور X70";
+  if (c.cmd === "add") {
+    if (!/^\d{10,15}$/.test(c.num) || !c.name) { await send(env, m.from, "⚠️ ناقص رقم السواق أو اسمه.\n" + how); return true; }
+    if (ownerNumbers(env).includes(c.num)) { await send(env, m.from, "⚠️ ده رقم من أرقام التنبيهات بتاعتك، مش هينفع يبقى سواق."); return true; }
+    crew.list = crew.list.filter(d => d.num !== c.num).concat({ num: c.num, name: c.name, car: c.car });
+    await saveCrew(kv, crew);
+    await send(env, m.from, "✅ اتضاف السواق: " + driverLabel(c) + " +" + c.num + "\nمن دلوقتي لما يبعت لرقم الشغل يومية أو بنزين أو صورة العداد، عمر يسجلها ويرد عليه.\nالسواقين عندي دلوقتي: " + crew.list.length);
+  } else if (c.cmd === "remove") {
+    const d = pickDriver(crew, c.who);
+    if (!d) { await send(env, m.from, "⚠️ مش لاقي سواق واحد بالاسم ده. اكتب: السواقين، وشوف الأسماء."); return true; }
+    crew.list = crew.list.filter(x => x.num !== d.num);
+    await saveCrew(kv, crew);
+    await send(env, m.from, "🗑️ اتشال السواق: " + driverLabel(d) + ". اللي اتسجل منه قبل كده لسه محفوظ.");
+  } else if (c.cmd === "list") {
+    if (!crew.list.length) { await send(env, m.from, "لسه مفيش سواقين متسجلين عند عمر.\n" + how); return true; }
+    const out = ["🚗 السواقين عند عمر (" + crew.list.length + ")" + (crew.oilKm ? "\nتغيير الزيت كل " + fmt(crew.oilKm) + " كم" : "")];
+    for (const d of crew.list) {
+      let car = {};
+      try { car = JSON.parse((await kv.get("car:" + d.num)) || "{}"); } catch {}
+      out.push("", driverLabel(d) + " +" + d.num, car.odo ? "العداد: " + fmt(car.odo) + " كم (" + dayShort(cairoDay(car.odoTs * 1000)) + ")" : "العداد: لسه ما بعتش",
+        ...(car.oilAt ? ["آخر زيت على " + fmt(car.oilAt) + " كم" + (crew.oilKm && car.odo ? "، فاضل " + fmt(car.oilAt + crew.oilKm - car.odo) + " كم" : "")] : []));
+    }
+    out.push("", "الأوامر: يوميات · يوميات امبارح · للسواقين وبعدها رسالتك · زيت كل 5000 · زيت هيثم 42000 · شيل سواق هيثم · تجربة سواق");
+    await send(env, m.from, out.join("\n"));
+  } else if (c.cmd === "log") {
+    const w = period.given ? period : { ...ownerWindow("النهارده") };
+    await send(env, m.from, logText(await reports(kv, w.since, w.until), w.label));
+  } else if (c.cmd === "tell") {
+    if (!crew.list.length) { await send(env, m.from, "لسه مفيش سواقين متسجلين عند عمر.\n" + how); return true; }
+    // WhatsApp only delivers a free message to someone who wrote to the business number in the last 24 hours
+    const since = Math.floor(Date.now() / 1000) - 23 * 3600, wrote = new Set((await reportKeys(kv, since)).map(k => k.num));
+    const ok = [], no = [];
+    for (const d of crew.list) {
+      if (wrote.has(d.num) && await send(env, d.num, "📢 رسالة من الإدارة:\n" + c.text)) ok.push(d.name); else no.push(d.name);
+      await sleep(300);
+    }
+    await send(env, m.from, (ok.length ? "✅ اتبعتت لـ: " + ok.join("، ") : "⚠️ ما اتبعتتش لحد.") +
+      (no.length ? "\n⚠️ ما اتبعتتش لـ: " + no.join("، ") + "\nدول ما كتبوش لرقم الشغل في آخر 24 ساعة، والواتساب بيمنع عمر يبدأ هو الكلام. ابعت لهم من موبايل الشغل." : ""));
+  } else if (c.cmd === "test") {
+    await kv.put("testdrv:" + m.from, "1", { expirationTtl: 1800 });
+    await send(env, m.from, "🧪 تجربة السواق اشتغلت لمدة نص ساعة.\nابعت دلوقتي كأنك سواق: «اشتغلت النهارده»، «فولت بـ 800»، أو صورة العداد، وعمر هيرد عليك.\nمفيش حاجة هتتسجل. عشان تخرج اكتب: خلاص");
+  } else if (c.cmd === "oilKm") {
+    crew.oilKm = c.km;
+    await saveCrew(kv, crew);
+    await send(env, m.from, "✅ تمام، تغيير الزيت كل " + fmt(c.km) + " كم لكل العربيات. هنبهك قبلها بـ 500 كم ولما المعاد ييجي.");
+  } else if (c.cmd === "oilAt") {
+    const d = pickDriver(crew, c.who);
+    if (!d) { await send(env, m.from, "⚠️ مش لاقي سواق واحد بالاسم ده. اكتب: السواقين، وشوف الأسماء."); return true; }
+    let car = {};
+    try { car = JSON.parse((await kv.get("car:" + d.num)) || "{}"); } catch {}
+    car.oilAt = c.km; car.oilTs = Math.floor(Date.now() / 1000); car.warned = 0;
+    await kv.put("car:" + d.num, JSON.stringify(car));
+    await send(env, m.from, "✅ " + driverLabel(d) + ": آخر تغيير زيت على " + fmt(c.km) + " كم." + (crew.oilKm ? "" : "\nلسه محتاج أعرف الزيت بيتغير كل كام كيلو. اكتب مثلا: زيت كل 5000"));
+  }
+  return true;
+}
+
+// Once an evening (Cairo): a driver who wrote today but logged no work day gets one reminder, and the owner
+// gets the day's log with who reported and who did not. Runs off the keep-warm timer and incoming webhooks.
+let crewSwept = "";
+async function driverSweep(env) {
+  const kv = env.WA_KV;
+  if (!kv || env.WA_ENABLED !== "1" || !env.D360_API_KEY) return;
+  const today = cairoDay(), hour = new Date(Date.now() + 2 * 3600e3).getUTCHours();
+  if (crewSwept === today || hour < (Number(env.WA_DRIVER_HOUR) || 21)) return;
+  crewSwept = today;
+  if (await kv.get("drvsweep:" + today)) return;
+  const crew = await getCrew(kv);
+  if (!crew.list.length) return;
+  await kv.put("drvsweep:" + today, "1", { expirationTtl: 2 * DAY });
+  const since = Math.floor(Date.parse(today + "T00:00:00+02:00") / 1000), keys = await reportKeys(kv, since);
+  const done = [], quiet = [], nudged = [];
+  for (const d of crew.list) {
+    const mine = keys.filter(k => k.num === d.num);
+    if (mine.some(k => k.meta && (k.meta.d || []).includes(today))) { done.push(d.name); continue; }
+    if (mine.length && await send(env, d.num, "مساء الخير يا " + String(d.name).split(" ")[0] + " 👋\nلو اشتغلت النهارده ابعت كلمة «يومية» عشان تتسجل لك، ومعاها صورة العداد لو ينفع.\nلو ما اشتغلتش خلاص، ما تردش.")) nudged.push(d.name);
+    else quiet.push(d.name);
+  }
+  await notifyOwner(env, logText(await reports(kv, since), "النهارده") + "\n\n" +
+    ["✅ بعتوا يومية: " + (done.join("، ") || "محدش"), ...(nudged.length ? ["🔔 فكّرتهم دلوقتي: " + nudged.join("، ")] : []), ...(quiet.length ? ["⚪ ما كتبوش النهارده: " + quiet.join("، ")] : [])].join("\n"));
 }
 
 // One polite follow-up to a guest who got Omar's answer and then went quiet (owner, 25 Dec).
@@ -536,7 +720,7 @@ async function ownerRelay(m, env) {
       if (answer) { await send(env, m.from, answer + (await listLink(env))); return; }
     }
     await send(env, m.from, (last ? "آخر زبون مستني رد: " + (last.name || "") + " +" + last.guest + "\n" : "") +
-      "عشان ترد على آخر زبون اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعشان التقرير اكتب: تقرير\nوعشان تنزّل حجز في التقويم اكتب: سجل وبعدها الحجز\nوعشان تجرب عمر كأنك زبون اكتب: تجربة");
+      "عشان ترد على آخر زبون اكتب كلمة «رد» وبعدها كلامك في نفس الرسالة، مثلا:\nرد السعر 80 دولار في اليوم\nوعشان التقرير اكتب: تقرير\nوعشان تنزّل حجز في التقويم اكتب: سجل وبعدها الحجز\nوعشان تجرب عمر كأنك زبون اكتب: تجربة\nوعشان السواقين ويومياتهم اكتب: السواقين");
     return;
   }
   if (!env.ANTHROPIC_API_KEY) return;
@@ -754,6 +938,8 @@ async function buildDay(kv, last, w) {
     out.push("", "## " + c.name + " " + (isUserId(c.num) ? "(username, no number)" : "+" + c.num));
     for (const x of c.h.slice(many ? -5 : -8)) out.push(clock(x.ts) + " " + (x.role === "user" ? "guest" : x.role === "owner" ? "owner (from the business phone)" : "Omar") + ": " + String(x.text || "").replace(/\s+/g, " ").slice(0, many ? 160 : 220));
   }
+  const crewLog = await reports(kv, w.since, w.until, 80);
+  if (crewLog.length) out.splice(4, 0, "", "The company's own drivers reported this in the period (their private chats with the office):", logText(crewLog, w.label));
   return out.join("\n").slice(0, 40000);
 }
 
@@ -863,7 +1049,8 @@ async function seenPhoto(m, env) {
 }
 
 // Download the guest's picture from 360dialog and have it read. Returns the chat line, or "" when it failed.
-async function readGuestPhoto(m, env) {
+const mediaBase64 = async (m, env) => (await readGuestPhoto(m, env, true)) || null;
+async function readGuestPhoto(m, env, raw) {
   try {
     const head = { "D360-API-KEY": env.D360_API_KEY };
     const meta = await fetch("https://waba-v2.360dialog.io/" + encodeURIComponent(m.media.id), { headers: head });
@@ -876,6 +1063,7 @@ async function readGuestPhoto(m, env) {
     const bytes = new Uint8Array(await file.arrayBuffer());
     if (!bytes.length || bytes.length > 4.5e6) { await noteError(env, "photo: bad size " + bytes.length); return ""; }
     let bin = ""; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    if (raw) return { mime: m.media.mime, data: btoa(bin) };
     const seen = await readPhoto(env, btoa(bin), m.media.mime);
     if (!seen) { await noteError(env, "photo: not read for guest ..." + String(m.from).slice(-4) + ": " + claudeError()); return ""; }
     return "[the guest sent a " + (m.media.mime === "application/pdf" ? "file" : "photo") + ": " + seen + "]" + (m.media.caption ? "\n" + m.media.caption : "");
