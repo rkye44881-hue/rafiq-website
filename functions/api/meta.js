@@ -37,7 +37,37 @@ export async function onRequestGet({ request, env }) {
     const okToken = env.META_VERIFY_TOKEN && q.get("hub.verify_token") === env.META_VERIFY_TOKEN;
     return new Response(okToken ? String(q.get("hub.challenge") || "") : "forbidden", { status: okToken ? 200 : 403 });
   }
+  if (env.META_DIAG === "1" && q.get("diag")) return json(await diagnose(env, q));
   return json({ enabled: env.META_ENABLED === "1", kv: !!env.WA_KV, secret: !!env.META_APP_SECRET, instagram: !!env.IG_TOKEN, messenger: !!env.FB_PAGE_TOKEN, claude: !!env.ANTHROPIC_API_KEY });
+}
+
+// Setup help, only while META_DIAG=1 is set: asks Meta what it knows about our Instagram account and token.
+// Never returns the token; message texts are not returned either, only counts and Meta's error lines.
+// ?diag=1&ig=<instagram account id>   add &sub=1 to (re)subscribe the account to the "messages" webhook.
+async function diagnose(env, q) {
+  const token = env.IG_TOKEN, ig = String(q.get("ig") || "").replace(/\D/g, ""), base = graph(env, "ig");
+  if (!token || !ig) return { error: "IG_TOKEN or ig id missing" };
+  const call = async (path, method = "GET") => {
+    try {
+      const r = await fetch(base + path, { method, headers: { authorization: "Bearer " + token } });
+      const j = await r.json().catch(() => ({}));
+      return { status: r.status, ...(j.error ? { error: { message: j.error.message, code: j.error.code, sub: j.error.error_subcode, type: j.error.type } } : { body: j }) };
+    } catch (e) { return { failed: String((e && e.message) || e) }; }
+  };
+  const out = { base };
+  const dbg = await call("/debug_token?input_token=" + encodeURIComponent(token));
+  const d = dbg.body && dbg.body.data;
+  out.token = d ? { type: d.type, app_id: d.app_id, valid: d.is_valid, expires: d.expires_at, scopes: d.scopes, granular: d.granular_scopes } : dbg;
+  out.account = await call("/" + ig + "?fields=id,username,name");
+  if (q.get("sub") === "1") out.subscribe = await call("/" + ig + "/subscribed_apps?subscribed_fields=messages", "POST");
+  out.subscribed = await call("/" + ig + "/subscribed_apps");
+  const conv = await call("/" + ig + "/conversations?platform=instagram&limit=5");
+  out.conversations = conv.body ? { status: conv.status, count: (conv.body.data || []).length } : conv;
+  const me = await call("/me?fields=id,name");
+  out.me = me;
+  const pages = await call("/me/accounts?fields=id,name,instagram_business_account&limit=10");
+  out.pages = pages.body ? { status: pages.status, list: (pages.body.data || []).map(p => ({ id: p.id, name: p.name, ig: p.instagram_business_account && p.instagram_business_account.id })) } : pages;
+  return out;
 }
 
 export async function onRequestPost({ request, env, waitUntil }) {
@@ -45,6 +75,8 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (!(await signed(env, raw, request.headers.get("x-hub-signature-256")))) return new Response("forbidden", { status: 403 });
   let body;
   try { body = JSON.parse(raw); } catch { return new Response("ok"); }
+  // shape only, no message text: shows in the live log which kind of event Meta sent
+  console.log("meta in", body.object, (body.entry || []).map(e => Object.keys(e).filter(k => k !== "id" && k !== "time").join("+") + ((e.changes || []).map(c => ":" + c.field).join(""))).join(","));
   // Meta wants a fast 200; the work continues in the background
   waitUntil(handle(body, env).catch(e => note(env, "handle: " + String((e && e.message) || e))));
   return new Response("ok");
@@ -73,7 +105,9 @@ export function parseMeta(body) {
   if (!ch) return out;
   for (const entry of body.entry || []) {
     const me = String(entry.id || "");
-    for (const ev of entry.messaging || []) {
+    // Meta has two shapes for the same message: entry.messaging[] and entry.changes[] with field "messages"
+    const events = [...(entry.messaging || []), ...(entry.changes || []).filter(c => c && c.field === "messages" && c.value).map(c => c.value)];
+    for (const ev of events) {
       const msg = ev.message, from = String((ev.sender && ev.sender.id) || ""), to = String((ev.recipient && ev.recipient.id) || "");
       if (!msg || !msg.mid || msg.is_deleted) continue;
       const ts = Math.floor((Number(ev.timestamp) || Date.now()) / (Number(ev.timestamp) > 1e11 ? 1000 : 1));
