@@ -55,6 +55,7 @@ async function diagnose(env, q) {
     } catch (e) { return { failed: String((e && e.message) || e) }; }
   };
   const out = { base };
+  const count = async path => { const c = await call(path); return c.body ? { status: c.status, count: (c.body.data || []).length } : c; };
   const dbg = await call("/debug_token?input_token=" + encodeURIComponent(token));
   const d = dbg.body && dbg.body.data;
   out.token = d ? { type: d.type, app_id: d.app_id, valid: d.is_valid, expires: d.expires_at, scopes: d.scopes, granular: d.granular_scopes } : dbg;
@@ -67,14 +68,40 @@ async function diagnose(env, q) {
   out.me = me;
   const pages = await call("/me/accounts?fields=id,name,instagram_business_account&limit=10");
   out.pages = pages.body ? { status: pages.status, list: (pages.body.data || []).map(p => ({ id: p.id, name: p.name, ig: p.instagram_business_account && p.instagram_business_account.id })) } : pages;
+  out.conversationsAll = await count("/" + ig + "/conversations?limit=5");
+  out.assigned = await call("/me/assigned_instagram_accounts?fields=id,username");
+  out.business = await call("/me?fields=client_business_id");
+  // a send to a recipient that cannot exist: nothing is delivered, the error code tells whether messaging is open to this token
+  if (q.get("send") === "1") {
+    try {
+      const r = await fetch(base + "/" + ig + "/messages", { method: "POST", headers: { authorization: "Bearer " + token, "content-type": "application/json" }, body: JSON.stringify({ recipient: { id: "1" }, message: { text: "." } }) });
+      const j = await r.json().catch(() => ({}));
+      out.sendProbe = { status: r.status, error: j.error && { message: j.error.message, code: j.error.code, sub: j.error.error_subcode } };
+    } catch (e) { out.sendProbe = { failed: String((e && e.message) || e) }; }
+  }
+  try { out.inbound = env.WA_KV ? JSON.parse((await env.WA_KV.get("mdiag:in")) || "[]") : "no kv"; } catch { out.inbound = "unreadable"; }
   return out;
+}
+
+// last 15 webhook deliveries (time + shape only, never text), kept one day, only while META_DIAG=1
+async function recordIn(env, shape) {
+  try {
+    if (!env.WA_KV) return;
+    const list = JSON.parse((await env.WA_KV.get("mdiag:in")) || "[]");
+    list.push({ t: new Date().toISOString(), shape: String(shape).slice(0, 300) });
+    await env.WA_KV.put("mdiag:in", JSON.stringify(list.slice(-15)), { expirationTtl: DAY });
+  } catch {}
 }
 
 export async function onRequestPost({ request, env, waitUntil }) {
   const raw = await request.text();
-  if (!(await signed(env, raw, request.headers.get("x-hub-signature-256")))) return new Response("forbidden", { status: 403 });
+  if (!(await signed(env, raw, request.headers.get("x-hub-signature-256")))) {
+    if (env.META_DIAG === "1") waitUntil(recordIn(env, "unsigned"));
+    return new Response("forbidden", { status: 403 });
+  }
   let body;
   try { body = JSON.parse(raw); } catch { return new Response("ok"); }
+  if (env.META_DIAG === "1") waitUntil(recordIn(env, String(body.object) + " " + (body.entry || []).map(e => Object.keys(e).filter(k => k !== "id" && k !== "time").map(k => k + (Array.isArray(e[k]) ? "[" + e[k].map(x => x && typeof x === "object" ? (x.field || Object.keys(x).filter(y => !["sender", "recipient", "timestamp"].includes(y)).join("/")) : "").join(",") + "]" : "")).join("+")).join(" | ")));
   // shape only, no message text: shows in the live log which kind of event Meta sent
   console.log("meta in", body.object, (body.entry || []).map(e => Object.keys(e).filter(k => k !== "id" && k !== "time").join("+") + ((e.changes || []).map(c => ":" + c.field).join(""))).join(","));
   // Meta wants a fast 200; the work continues in the background
