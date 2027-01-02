@@ -747,6 +747,150 @@
           }
         ]
       }
+    },
+    {
+      "slug": "great-pyramid",
+      "n": 5,
+      "date": "2026-12-31",
+      "guide": "giza-pyramids",
+      "art": "khufu",
+      "seconds": {
+        "ar": 21,
+        "en": 21,
+        "fr": 21,
+        "de": 21,
+        "it": 21
+      },
+      "ar": {
+        "place": "هرم خوفو",
+        "where": "هضبة الجيزة",
+        "seo_desc": "هرم خوفو في 20 ثانية: كان ارتفاعه 146 متر وفضل أعلى بناء في العالم أكتر من 3700 سنة، فيه حوالي 2.3 مليون حجر، وجواه البهو العظيم بطول 47 متر.",
+        "intro": "هرم خوفو هو أكبر أهرامات الجيزة، اتبنى من حوالي 4600 سنة. قمته وقعت مع الزمن فبقى ارتفاعه دلوقتي حوالي 138 متر. ممكن تدخله من جوه بتذكرة منفصلة، وهو قريب من المتحف الكبير اللي شفناه الرحلة اللي فاتت.",
+        "items": [
+          {
+            "h": "ارتفاع الهرم لما اتبنى",
+            "num": "146",
+            "unit": "م",
+            "cap": "ارتفاعه لما اتبنى"
+          },
+          {
+            "h": "حجر في الهرم تقريباً",
+            "num": "2.3",
+            "unit": "مليون",
+            "cap": "حجر تقريباً"
+          },
+          {
+            "h": "طول البهو العظيم من جوه",
+            "num": "47",
+            "unit": "م",
+            "cap": "طوله تقريباً"
+          }
+        ]
+      },
+      "en": {
+        "place": "The Great Pyramid of Khufu",
+        "where": "Giza Plateau",
+        "seo_desc": "The Great Pyramid in 20 seconds: 146 m high when built, the tallest structure on earth for 3,700 years, about 2.3 million blocks and a 47 m gallery inside.",
+        "intro": "The Great Pyramid is the largest at Giza, built for King Khufu about 4,600 years ago. It has lost its tip, so today it stands about 138 m high. You can go inside with a separate ticket. It is close to the Grand Egyptian Museum we saw on the last trip.",
+        "items": [
+          {
+            "h": "Height when it was built",
+            "num": "146",
+            "unit": "m",
+            "cap": "high when it was built"
+          },
+          {
+            "h": "Blocks of stone, roughly",
+            "num": "2.3",
+            "unit": "million",
+            "cap": "blocks, roughly"
+          },
+          {
+            "h": "Length of the Grand Gallery inside",
+            "num": "47",
+            "unit": "m",
+            "cap": "long, roughly"
+          }
+        ]
+      },
+      "fr": {
+        "place": "La pyramide de Khéops",
+        "where": "Plateau de Gizeh",
+        "seo_desc": "La pyramide de Khéops en 20 secondes : 146 m à l'origine, la plus haute construction du monde pendant 3 700 ans, 2,3 millions de blocs et une galerie de 47 m.",
+        "intro": "La pyramide de Khéops est la plus grande de Gizeh, construite il y a environ 4 600 ans. Elle a perdu sa pointe et mesure aujourd'hui environ 138 m. On peut y entrer avec un billet séparé. Elle est proche du Grand Musée égyptien vu au voyage précédent.",
+        "items": [
+          {
+            "h": "Hauteur à l'origine",
+            "num": "146",
+            "unit": "m",
+            "cap": "de haut à l'origine"
+          },
+          {
+            "h": "De blocs de pierre, environ",
+            "num": "2,3",
+            "unit": "millions",
+            "cap": "de blocs environ"
+          },
+          {
+            "h": "Longueur de la Grande Galerie",
+            "num": "47",
+            "unit": "m",
+            "cap": "de long environ"
+          }
+        ]
+      },
+      "de": {
+        "place": "Die Cheops-Pyramide",
+        "where": "Plateau von Gizeh",
+        "seo_desc": "Die Cheops-Pyramide in 20 Sekunden: einst 146 m hoch, 3.700 Jahre lang das höchste Bauwerk der Welt, rund 2,3 Millionen Blöcke und eine 47 m lange Galerie.",
+        "intro": "Die Cheops-Pyramide ist die größte in Gizeh und wurde vor rund 4.600 Jahren gebaut. Die Spitze fehlt heute, deshalb ist sie noch etwa 138 m hoch. Hinein kommt man mit einem eigenen Ticket. Sie liegt nahe am Großen Ägyptischen Museum vom letzten Ausflug.",
+        "items": [
+          {
+            "h": "Höhe, als sie gebaut wurde",
+            "num": "146",
+            "unit": "m",
+            "cap": "hoch, als sie gebaut wurde"
+          },
+          {
+            "h": "Steinblöcke, ungefähr",
+            "num": "2,3",
+            "unit": "Mio.",
+            "cap": "Blöcke, etwa"
+          },
+          {
+            "h": "Länge der Großen Galerie",
+            "num": "47",
+            "unit": "m",
+            "cap": "lang, ungefähr"
+          }
+        ]
+      },
+      "it": {
+        "place": "La Piramide di Cheope",
+        "where": "Piana di Giza",
+        "seo_desc": "La Piramide di Cheope in 20 secondi: alta 146 m all'origine, la costruzione più alta del mondo per 3.700 anni, 2,3 milioni di blocchi e una galleria di 47 m.",
+        "intro": "La Piramide di Cheope è la più grande di Giza, costruita circa 4.600 anni fa. Ha perso la punta e oggi è alta circa 138 m. Si può entrare con un biglietto a parte. È vicina al Grande Museo Egizio visto nel viaggio precedente.",
+        "items": [
+          {
+            "h": "Altezza all'origine",
+            "num": "146",
+            "unit": "m",
+            "cap": "di altezza all'origine"
+          },
+          {
+            "h": "Di blocchi di pietra, circa",
+            "num": "2,3",
+            "unit": "milioni",
+            "cap": "di blocchi, circa"
+          },
+          {
+            "h": "Lunghezza della Grande Galleria",
+            "num": "47",
+            "unit": "m",
+            "cap": "di lunghezza, circa"
+          }
+        ]
+      }
     }
   ]
 }
