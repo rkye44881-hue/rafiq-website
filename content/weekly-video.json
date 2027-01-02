@@ -279,6 +279,130 @@
           "description": "Il villaggio di Tunis e i suoi vasai, il deserto, Wadi Al-Hitan e il lago Qarun al tramonto. Girato durante il nostro viaggio."
         }
       }
+    },
+    {
+      "lang": "ar",
+      "start": "2027-01-01",
+      "title": "سيوة بكاميرا الرحلة",
+      "description": "تصويرنا من الطريق ومن سيوة، بالتواريخ والساعات الحقيقية، في 26 ثانية.",
+      "video": "/media/weekly/ar-siwa-camera.mp4",
+      "poster": "/media/weekly/ar-siwa-camera-poster.webp",
+      "seconds": 26,
+      "visible": true,
+      "added": "2026-12-31",
+      "article": "siwa-road-trip-from-cairo",
+      "solo": true,
+      "tr": {
+        "en": {
+          "title": "Siwa on the trip camera",
+          "description": "Our footage from the road and from Siwa, with the real dates and times. Captions in Arabic."
+        },
+        "fr": {
+          "title": "Siwa au caméscope",
+          "description": "Nos images de la route et de Siwa, avec les vraies dates et heures. Textes en arabe."
+        },
+        "de": {
+          "title": "Siwa mit der Reisekamera",
+          "description": "Unsere Aufnahmen von der Straße und aus Siwa, mit echten Daten und Uhrzeiten. Texte auf Arabisch."
+        },
+        "it": {
+          "title": "Siwa con la videocamera di viaggio",
+          "description": "Le nostre riprese dalla strada e da Siwa, con date e orari veri. Testi in arabo."
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "start": "2027-01-01",
+      "title": "Guess where this is",
+      "description": "Four places from our trip that look like another country. Every answer is Egypt.",
+      "video": "/media/weekly/en-siwa-guess.mp4",
+      "poster": "/media/weekly/en-siwa-guess-poster.webp",
+      "seconds": 22,
+      "visible": true,
+      "added": "2026-12-31",
+      "article": "siwa-road-trip-from-cairo",
+      "solo": true,
+      "tr": {
+        "ar": {
+          "title": "خمّن ده فين؟",
+          "description": "أربع أماكن من رحلتنا شكلها من بره مصر، وكلها في مصر. الفيديو بالإنجليزي."
+        },
+        "fr": {
+          "title": "Devinez où c'est",
+          "description": "Quatre lieux de notre voyage qui font penser à un autre pays. La réponse est toujours l'Égypte. Vidéo en anglais."
+        },
+        "de": {
+          "title": "Raten Sie, wo das ist",
+          "description": "Vier Orte unserer Fahrt, die nach einem anderen Land aussehen. Die Antwort ist jedes Mal Ägypten. Video auf Englisch."
+        },
+        "it": {
+          "title": "Indovina dov'è",
+          "description": "Quattro posti del nostro viaggio che sembrano un altro paese. La risposta è sempre l'Egitto. Video in inglese."
+        }
+      }
+    },
+    {
+      "lang": "ar",
+      "start": "2026-12-31",
+      "title": "ألوان سيوة",
+      "description": "لون من كل صورة: تركواز الملح، وأزرق البحر، ورمل الغروب.",
+      "video": "/media/weekly/ar-siwa-colours.mp4",
+      "poster": "/media/weekly/ar-siwa-colours-poster.webp",
+      "seconds": 23,
+      "visible": true,
+      "added": "2026-12-31",
+      "article": "siwa-road-trip-from-cairo",
+      "solo": true,
+      "tr": {
+        "en": {
+          "title": "Colours of Siwa",
+          "description": "One colour from each photo: salt-lake turquoise, sea blue, sunset sand."
+        },
+        "fr": {
+          "title": "Les couleurs de Siwa",
+          "description": "Une couleur par photo : turquoise du sel, bleu de la mer, sable du couchant."
+        },
+        "de": {
+          "title": "Die Farben von Siwa",
+          "description": "Aus jedem Foto eine Farbe: Türkis der Salzseen, Blau des Meeres, Sand im Abendlicht."
+        },
+        "it": {
+          "title": "I colori di Siwa",
+          "description": "Un colore da ogni foto: turchese del sale, blu del mare, sabbia al tramonto."
+        }
+      }
+    },
+    {
+      "lang": "ar",
+      "start": "2026-12-30",
+      "title": "كروت بوستال من سيوة",
+      "description": "صور الرحلة على كروت بطوابع وخط إيد.",
+      "video": "/media/weekly/ar-siwa-postcards.mp4",
+      "poster": "/media/weekly/ar-siwa-postcards-poster.webp",
+      "seconds": 21,
+      "visible": true,
+      "added": "2026-12-31",
+      "article": "siwa-road-trip-from-cairo",
+      "solo": true,
+      "tr": {
+        "en": {
+          "title": "Postcards from Siwa",
+          "description": "Photos from the trip as stamped postcards with handwriting."
+        },
+        "fr": {
+          "title": "Cartes postales de Siwa",
+          "description": "Les photos du voyage en cartes postales, avec timbres et écriture à la main."
+        },
+        "de": {
+          "title": "Postkarten aus Siwa",
+          "description": "Die Fotos der Reise als Postkarten mit Briefmarke und Handschrift."
+        },
+        "it": {
+          "title": "Cartoline da Siwa",
+          "description": "Le foto del viaggio come cartoline, con francobolli e scritte a mano."
+        }
+      }
     }
   ]
 }
